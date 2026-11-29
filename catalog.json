@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T06:48:18.075Z",
-  "totalArchiveVideos": 4382,
+  "generatedAt": "2026-11-29T09:00:18.179Z",
+  "totalArchiveVideos": 4386,
   "count": 500,
   "videos": [
     {
@@ -712,6 +712,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/J7rF3jq15hM",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "8ndonOPuW6Y",
+      "title": "Californie: un séisme de magnitude 5 secoue Los Angeles et ses environs",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8ndonOPuW6Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lAAmli40kjg",
+      "title": "¡Karina se mete en la campaña electoral! Así versiona su canción más famosa",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lAAmli40kjg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8CisEaD995Y",
+      "title": "Josele y su experiencia en rehabilitación: \"Tenía la música, los libros\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Cultura",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8CisEaD995Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7gKqINFRxD0",
+      "title": "Madi, l'art de raconter son vécu • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7gKqINFRxD0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/E3noUyQJKFk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RYvwaf_LuOY",
-      "title": "He used to be on the streets. Now he wows crowds with his homemade DJ decks",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RYvwaf_LuOY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4s1F-oFi_Lk",
-      "title": "Will Mariah Carey’s \"All I Want for Christmas Is You\" top the charts again this year?",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4s1F-oFi_Lk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4f7eh1raCAM",
-      "title": "Top News",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4f7eh1raCAM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nhSU60-qOq4",
-      "title": "Marine Le Pen peut-elle finir par lâcher Jordan Bardella ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nhSU60-qOq4",
       "publishedAt": null,
       "durationSeconds": null
     }
