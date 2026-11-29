@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T22:00:18.179Z",
-  "totalArchiveVideos": 4586,
+  "generatedAt": "2026-11-29T22:32:28.290Z",
+  "totalArchiveVideos": 4590,
   "count": 500,
   "videos": [
     {
@@ -640,6 +640,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TV01r0oW9rk",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "zySXSUjzbHU",
+      "title": "Llegan dos provocadores a Ferraz: Así han reaccionado los simpatizantes de Sánchez #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zySXSUjzbHU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gNRA-nwwmgs",
+      "title": "SHORT Rufián asegura que hay 'poco que celebrar' tras el buen resultado del PP y Vox",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gNRA-nwwmgs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qbzad1jRwM0",
+      "title": "El PP pincha 'Callaíta' en la sede de Génova tras la victoria electoral del PP #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qbzad1jRwM0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LsJybtSRTD0",
+      "title": "New Jersey trooper helps guide turkey safely off highway on Thanksgiving eve",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LsJybtSRTD0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MQciqvK0Cms",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-01h47_L-Xs",
-      "title": "VENEZUELA:  Enfrenta el 'Black Friday' con incertidumbre #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-01h47_L-Xs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w4oIESbHz-M",
-      "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
-      "source": "Euronews English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w4oIESbHz-M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RoGOI7-9wHA",
-      "title": "Estonia shuts the door on Russia | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RoGOI7-9wHA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Nel15Jofl58",
-      "title": "Robot collects evidence of deepest known volcanic eruption on Earth",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nel15Jofl58",
       "publishedAt": null,
       "durationSeconds": null
     }
