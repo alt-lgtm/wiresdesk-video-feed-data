@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T21:34:52.510Z",
-  "totalArchiveVideos": 4580,
+  "generatedAt": "2026-11-29T22:00:18.179Z",
+  "totalArchiveVideos": 4586,
   "count": 500,
   "videos": [
     {
@@ -76,6 +76,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ao3TwtUyoB8",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RymZz7rLz4k",
+      "title": "Giro a la derecha en España: el PP y el Vox logran una amplia mayoría y desbancan a Pedro Sánchez",
+      "source": "LA NACION",
+      "category": "Política",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RymZz7rLz4k",
+      "publishedAt": "2026-11-29",
+      "durationSeconds": null
+    },
+    {
+      "id": "RaIE3PkbixQ",
+      "title": "Yvonne: 'Não querem o nome ligado a um projeto que está no território mais violento do RJ'",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RaIE3PkbixQ",
+      "publishedAt": "2026-11-29",
+      "durationSeconds": null
+    },
+    {
+      "id": "Wu-W3Yl4Y5M",
+      "title": "Législatives en Espagne: la droite obtient la majorité absolue avec l’extrême droite",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wu-W3Yl4Y5M",
+      "publishedAt": "2026-11-29",
       "durationSeconds": null
     },
     {
@@ -604,6 +640,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TV01r0oW9rk",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "m4KZUFsNThs",
+      "title": "Rufián, sobre el resultado electoral: \"Sería un extraterrestre si celebrara\" #elecciones #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m4KZUFsNThs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2jigwOP1SrI",
+      "title": "Semitruck slides, gets caught in gap on highway",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2jigwOP1SrI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DeMaQ-ydUI0",
+      "title": "Unrest in Bangladesh as supporters of ousted leader hold rallies | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DeMaQ-ydUI0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Nel15Jofl58",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qcwyUKPOBDg",
-      "title": "‘Activists of rhythm’: Fighting Spain’s far-right through art | #ajshorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qcwyUKPOBDg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WB9_wc9Hr3o",
-      "title": "\"Somos zurdos y zurdas\": Pedro Sánchez cerró su campaña a días de la eleccion presidencial en España",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WB9_wc9Hr3o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SAn1BqXXEA4",
-      "title": "¿Cuál es la mejor pizzería de la calle Corrientes?",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SAn1BqXXEA4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v6az5h0OIZ4",
-      "title": "Police clash with soccer fans displaying Palestinian flags",
-      "source": "CNN",
-      "category": "Deportes",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v6az5h0OIZ4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_QuQ9LigNwM",
-      "title": "Abascal cierra la campaña electoral en Valencia #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_QuQ9LigNwM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oNV__tHv85M",
-      "title": "\"Prezydent bawi się w małego Trumpa\" - Krzysztof Śmiszek o wecie Nawrockiego do obniżki PIT",
-      "source": "TVN24",
-      "category": "Política",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oNV__tHv85M",
       "publishedAt": null,
       "durationSeconds": null
     }
