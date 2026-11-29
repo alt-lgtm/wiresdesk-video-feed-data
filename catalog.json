@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T01:52:18.354Z",
-  "totalArchiveVideos": 4366,
+  "generatedAt": "2026-11-29T03:00:18.058Z",
+  "totalArchiveVideos": 4370,
   "count": 500,
   "videos": [
     {
@@ -724,6 +724,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kwyLaDTaeb4",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "sWsRv0R1ino",
+      "title": "LA earthquake forces plane to abort LAX landing | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sWsRv0R1ino",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rE2ipSPJayg",
+      "title": "Anti-government protests turn violent in Tirana on Albania's Independence Day",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rE2ipSPJayg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jGP7spnRn6U",
+      "title": "Zelenskyy tells Al Jazeera Ukraine is ready for ceasefire on current front lines",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jGP7spnRn6U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FrrtNg5SSVo",
+      "title": "Woman says officers ripped her out of North Carolina home",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FrrtNg5SSVo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mDlbPltbRFw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "82dY1kcHG4c",
-      "title": "Fachin prorroga inquérito sobre 'Dark Horse' por 60 dias #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/82dY1kcHG4c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aYZ5Ou3Io-0",
-      "title": "Professor de jiu-jitsu é preso suspeito de conrolar e ameaçar ex #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aYZ5Ou3Io-0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bb-Ifa5RzyQ",
-      "title": "Fernando Haddad parebeniza Luiz Trabuco pelo cargo no Ministério da Fazenda",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bb-Ifa5RzyQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CZfetVHPEMA",
-      "title": "Altercados entre hinchas del Olympique de Marsella y el Levski Sofía: \"Eran saludos nazis\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Salud",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CZfetVHPEMA",
       "publishedAt": null,
       "durationSeconds": null
     }
