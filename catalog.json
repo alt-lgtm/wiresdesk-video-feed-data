@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T21:00:18.423Z",
-  "totalArchiveVideos": 4575,
+  "generatedAt": "2026-11-29T21:34:52.510Z",
+  "totalArchiveVideos": 4580,
   "count": 500,
   "videos": [
     {
@@ -76,6 +76,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ao3TwtUyoB8",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5VF-R7ASBKg",
+      "title": "Tellado celebra el voto \"masivo\" en las elecciones: \"La participación ha sido histórica\" #Tellado",
+      "source": "El Mundo",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5VF-R7ASBKg",
+      "publishedAt": "2026-11-29",
+      "durationSeconds": null
+    },
+    {
+      "id": "Rd4fksWOfpo",
+      "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Rd4fksWOfpo",
+      "publishedAt": "2026-11-29",
       "durationSeconds": null
     },
     {
@@ -580,6 +604,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TV01r0oW9rk",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "kNKRZURQ1go",
+      "title": "Egypt football fans pay tribute to victims of road tragedy | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kNKRZURQ1go",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xzjYgfcNEH4",
+      "title": "RESULTADO 29N: Los partidos piden prudencia y destacan la alta participación #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xzjYgfcNEH4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "C2kngsQFn9E",
+      "title": "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C2kngsQFn9E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pl",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oNV__tHv85M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jyBuSoSqWIg",
-      "title": "Floods linked to El Nino batter northern Peru",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jyBuSoSqWIg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5DCd0cQ1O0I",
-      "title": "\"Espero que en breve nos parezca una locura\":el discurso de Agustín Coto sobre la ludopatía infantil",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5DCd0cQ1O0I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OwNeg7wtfGA",
-      "title": "\"Stand-Up en calle Corrientes\": el divertido cruce entre Bullrich y Mayans en el Senado",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OwNeg7wtfGA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EOiAxESMknk",
-      "title": "CAEN POR FRAUDE | Engañaban con empleos para cobrar seguros",
-      "source": "Azteca Noticias",
-      "category": "Economía",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EOiAxESMknk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PwjRR1T4aA0",
-      "title": "FEIJÓO cierra la campaña y pide el voto a la izquierda para que su partido sea “honesto” #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PwjRR1T4aA0",
       "publishedAt": null,
       "durationSeconds": null
     }
