@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T17:32:53.127Z",
-  "totalArchiveVideos": 4520,
+  "generatedAt": "2026-11-29T18:00:18.188Z",
+  "totalArchiveVideos": 4526,
   "count": 500,
   "videos": [
     {
@@ -544,6 +544,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jp4-T4Ynrcg",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "GzSEBcFoZqE",
+      "title": "Millions head home amid Thanksgiving travel rush",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GzSEBcFoZqE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KYdD1pnxHNM",
+      "title": "Female veterans in Congress call for impeachment of Secretary Hegseth",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KYdD1pnxHNM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jHIvmjFAS1k",
+      "title": "'Succession' acress on work towards state Democratic majorities",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jHIvmjFAS1k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SGQfbSz9d2Q",
+      "title": "College Board investigating potential cyberattack",
+      "source": "ABC News",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SGQfbSz9d2Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JY9TMjNogh4",
+      "title": "Nikki Haley says U.S. must ‘quit trying to negotiate a deal’ with Iran",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JY9TMjNogh4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mi98vc_5178",
+      "title": "Why did Nvidia chips turn up in China? The discourse begins",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mi98vc_5178",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cJrYl5eQBF4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZHdE9NoISzQ",
-      "title": "Large tree falls on home during Thanksgiving storm",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZHdE9NoISzQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Qg6_0W2mJr8",
-      "title": "Thanksgiving storm floods roads in New Jersey’s Stone Harbor",
-      "source": "Reuters",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Qg6_0W2mJr8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4_vGVufjZBk",
-      "title": "Cannabis farm hidden in bunker under playground in Spain. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4_vGVufjZBk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wNH-Pm9ZU8c",
-      "title": "David Lisnard, c'est Zemmour 2022 ou Macron 2017 ? \"On/Off\", épisode 11",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wNH-Pm9ZU8c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pLvyn6JO8sU",
-      "title": "Ukraine, combien donne la France ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pLvyn6JO8sU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9_mZ87yF5AQ",
-      "title": "Côte d'Ivoire : 234 détenus en marge de la présidentielle de 2025 libérés • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9_mZ87yF5AQ",
       "publishedAt": null,
       "durationSeconds": null
     }
