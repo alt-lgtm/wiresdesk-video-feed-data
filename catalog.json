@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T00:00:18.436Z",
-  "totalArchiveVideos": 4357,
+  "generatedAt": "2026-11-29T01:00:18.320Z",
+  "totalArchiveVideos": 4359,
   "count": 500,
   "videos": [
     {
@@ -724,6 +724,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kwyLaDTaeb4",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "Y18-dhBRYrw",
+      "title": "Albania: Clashes erupt as thousands protest PM Rama's government | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Y18-dhBRYrw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wd3GGnENuf0",
+      "title": "Pilot ordered to abort landing as earthquake shakes LAX | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wd3GGnENuf0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/uic5aIa53mg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bSPL8b_93b8",
-      "title": "El Museo de la Acrópolis exhibe los tesoros de la Armenia antigua",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bSPL8b_93b8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v-EsYWnVTwE",
-      "title": "Scènes de chaos entre supporters à Marseille",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v-EsYWnVTwE",
       "publishedAt": null,
       "durationSeconds": null
     }
