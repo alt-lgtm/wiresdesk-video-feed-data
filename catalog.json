@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T04:03:27.374Z",
-  "totalArchiveVideos": 4378,
+  "generatedAt": "2026-11-29T06:00:18.088Z",
+  "totalArchiveVideos": 4380,
   "count": 500,
   "videos": [
     {
@@ -712,6 +712,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/J7rF3jq15hM",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "yr-p00dpdrE",
+      "title": "Un avion contraint de remettre les gaz en plein séisme à Los Angeles",
+      "source": "Franceinfo",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yr-p00dpdrE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pv2VqSw7kSU",
+      "title": "Dans la jungle, tous les tigres sont verts",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pv2VqSw7kSU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/19AbHoooL8g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9XeUQr6QHy4",
-      "title": "US curbs leave Nvidia shipment halt in limbo",
-      "source": "Reuters",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9XeUQr6QHy4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iD9yP8PKQMw",
-      "title": "Fachin mantém prisão preventiva do ex-presidente do BRB Paulo Henrique Costa #g1 #shorts",
-      "source": "g1",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iD9yP8PKQMw",
       "publishedAt": null,
       "durationSeconds": null
     }
