@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T19:34:22.066Z",
-  "totalArchiveVideos": 4550,
+  "generatedAt": "2026-11-29T20:00:18.198Z",
+  "totalArchiveVideos": 4554,
   "count": 500,
   "videos": [
     {
@@ -76,6 +76,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ao3TwtUyoB8",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Nzvknb8Cf-Q",
+      "title": "Kostüme selbstgemacht – wie Cosplayer monatelang für ihr Hobby basteln",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Nzvknb8Cf-Q",
+      "publishedAt": "2026-11-29",
+      "durationSeconds": null
+    },
+    {
+      "id": "ulv_yVteMiQ",
+      "title": "Jordi Hereu se encuentra al ex presidente del Barça Sandro Rosell como miembro de una mesa electoral",
+      "source": "El Mundo",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ulv_yVteMiQ",
+      "publishedAt": "2026-11-29",
       "durationSeconds": null
     },
     {
@@ -520,6 +544,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ckmnc9Z0uhY",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "uIWUutFoQMw",
+      "title": "Duterte on ICC trial over Philippines drug war killings",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uIWUutFoQMw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1Wht1Yu0qnY",
+      "title": "Así votaba Alberto Núñez Feijóo: el candidato del PP busca ser el nuevo presidente de España",
+      "source": "LA NACION",
+      "category": "Política",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1Wht1Yu0qnY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OCMAdOkfhQE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H25VTwvohTU",
-      "title": "Could Spain's socialists be about to lose power? #Spain #Election #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H25VTwvohTU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "f6kb4irP7AQ",
-      "title": "29N: Almodóvar, en el cierre de campaña del PSOE: \"Formáis una imagen que no voy a olvidar\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f6kb4irP7AQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1lsjzuUJFOs",
-      "title": "Hamas chief's last surviving son escapes Israeli strike in Gaza",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1lsjzuUJFOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-GEBOToISfM",
-      "title": "Inside Austria's Green Tech Valley: Europe's hub for green innovation",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-GEBOToISfM",
       "publishedAt": null,
       "durationSeconds": null
     }
