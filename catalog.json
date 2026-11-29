@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-29T04:00:18.277Z",
-  "totalArchiveVideos": 4377,
+  "generatedAt": "2026-11-29T04:03:27.374Z",
+  "totalArchiveVideos": 4378,
   "count": 500,
   "videos": [
     {
@@ -712,6 +712,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/J7rF3jq15hM",
       "publishedAt": "2026-11-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "ybEz291Mis4",
+      "title": "Aftershocks hit Southern California after initial quake",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ybEz291Mis4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iD9yP8PKQMw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "t96HFlV_6GU",
-      "title": "Famiglia nel bosco: sospesa l'assistente sociale Veruska d'Angelo, ha 2 mesi per presentare ricorso",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/t96HFlV_6GU",
       "publishedAt": null,
       "durationSeconds": null
     }
