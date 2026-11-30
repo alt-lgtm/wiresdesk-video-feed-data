@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-11-30T04:33:21.394Z",
-  "totalArchiveVideos": 4657,
+  "generatedAt": "2026-11-30T04:44:18.199Z",
+  "totalArchiveVideos": 4659,
   "count": 500,
   "videos": [
     {
@@ -484,6 +484,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1lSiOfhs1qY",
       "publishedAt": "2026-11-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "Sm-kSXI2hxc",
+      "title": "Santa kicks off Greenland Christmas season",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Sm-kSXI2hxc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Akga362u41s",
+      "title": "New videos capture 5.0 quake in Southern California",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Akga362u41s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rMtDEBic6f8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "a3vr6Vg0wMQ",
-      "title": "Habitantes del Ajusco ya enfrentan temperaturas por debajo de los 6 °C y temen un invierno crudo",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a3vr6Vg0wMQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L_1kYeiyOT4",
-      "title": "Horror en Sinaloa | Ejecutan en Culiacán al regidor Julio César Osuna",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L_1kYeiyOT4",
       "publishedAt": null,
       "durationSeconds": null
     }
