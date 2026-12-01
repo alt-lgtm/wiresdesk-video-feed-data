@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-01T06:55:48.235Z",
-  "totalArchiveVideos": 5208,
+  "generatedAt": "2026-12-01T07:33:22.231Z",
+  "totalArchiveVideos": 5213,
   "count": 500,
   "videos": [
     {
@@ -232,6 +232,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/smXleD4R37E",
       "publishedAt": "2026-11-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "gWHOfF_Fj80",
+      "title": "\"Europa falha em enfrentar sabotagem russa\", diz ex-presidente da Estónia",
+      "source": "Euronews Português",
+      "category": "Política",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gWHOfF_Fj80",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SwZ8m_d9m3g",
+      "title": "Pourquoi donner des droits au vivant, c’est protéger les droits humains",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SwZ8m_d9m3g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CkGRxY3HcRg",
+      "title": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CkGRxY3HcRg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bMh3x2VSpXM",
+      "title": "Andy Burnham atribuye a herramientas de IA el ciberataque a uno de sus ministerios",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bMh3x2VSpXM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QIqWsykFPCA",
+      "title": "Meloni e Merz reúnem-se em Roma para debater a Ucrânia e o reforço dos laços no domínio da defesa",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/QIqWsykFPCA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1do1yau14Co",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9s9Snd-IReY",
-      "title": "North Korean leader Kim Jong-un to head to China on state visit",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9s9Snd-IReY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mJ_HFi0nOeA",
-      "title": "Socialist leader Pedro Sanchez fails re-election in Spain",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mJ_HFi0nOeA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y11rN_AeedU",
-      "title": "Dois ciclistas morrem atropelados no Grande Recife",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y11rN_AeedU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hczS9MKqpHo",
-      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hczS9MKqpHo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1Tf_21n4Pn4",
-      "title": "Reunião entre Netanyahu e Eisenkot termina sem acordo para novo governo em Israel",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1Tf_21n4Pn4",
       "publishedAt": null,
       "durationSeconds": null
     }
