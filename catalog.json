@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-01T00:00:20.164Z",
-  "totalArchiveVideos": 5129,
+  "generatedAt": "2026-12-01T00:33:22.403Z",
+  "totalArchiveVideos": 5133,
   "count": 500,
   "videos": [
     {
@@ -232,6 +232,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/smXleD4R37E",
       "publishedAt": "2026-11-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "vZmSl1SFZtk",
+      "title": "¿Dónde está Taddei? Avanza la investigación por corrupción en INE",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vZmSl1SFZtk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g1HyfPuTPq8",
+      "title": "Ana Flor: BRB mostra rombo para a Caixa e busca socorro",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g1HyfPuTPq8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cX3BRdSKfhA",
+      "title": "Story behind the video of a woman being pulled from her house by police",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cX3BRdSKfhA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RpfsdnAy9W0",
+      "title": "¿Venden los medicamentos que hacen falta? Secretaria de Salud de Veracruz señala al personal médico",
+      "source": "Azteca Noticias",
+      "category": "Salud",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RpfsdnAy9W0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lN8FzgUJV_g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r6urh0PcAUA",
-      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’ | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r6urh0PcAUA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DY_D3jXqSSM",
-      "title": "Ada Colau, tras los resultados de Frente Amplio: \"Nos ponemos a trabajar con la mano extendida\"",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DY_D3jXqSSM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SCKET179cDs",
-      "title": "Spain's People's Party supporters celebrate as Sanchez's snap election gamble backfires",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SCKET179cDs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p71IfHmXEtM",
-      "title": "Aldama se venga de Sánchez: “No haga maletas, en soto del Real le dan un kit”",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p71IfHmXEtM",
       "publishedAt": null,
       "durationSeconds": null
     }
