@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-01T03:33:52.520Z",
-  "totalArchiveVideos": 5176,
+  "generatedAt": "2026-12-01T04:00:19.492Z",
+  "totalArchiveVideos": 5179,
   "count": 500,
   "videos": [
     {
@@ -256,6 +256,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/smXleD4R37E",
       "publishedAt": "2026-11-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "4cjURklEMko",
+      "title": "Waack: PCC volta a cruzar o caminho político de Alckmin | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4cjURklEMko",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KXeBred81lE",
+      "title": "ZAPATISTAS llegan a la Ciudad de México para reunirse con MADRES BUSCADORAS #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KXeBred81lE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pXH-wUNnsCY",
+      "title": "Estonia closes Russia border for six months amid 'hybrid war' allegations",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pXH-wUNnsCY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GQix-GbcHdk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-uT44srbNDA",
-      "title": "Albânia: confrontos em Tirana, milhares exigem demissão de Edi Rama",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-uT44srbNDA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pN7vzOyJYpA",
-      "title": "Elezioni in Spagna 2026: Sánchez perde e la sinistra crolla",
-      "source": "Fanpage.it",
-      "category": "Política",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pN7vzOyJYpA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0OGWvsjg_DQ",
-      "title": "Deer swim through floodwaters in Delaware",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0OGWvsjg_DQ",
       "publishedAt": null,
       "durationSeconds": null
     }
