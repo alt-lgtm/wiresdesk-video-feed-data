@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-01T02:58:18.172Z",
-  "totalArchiveVideos": 5169,
+  "generatedAt": "2026-12-01T03:33:52.520Z",
+  "totalArchiveVideos": 5176,
   "count": 500,
   "videos": [
+    {
+      "id": "HkGIOnxswFY",
+      "title": "🔴 Pedro Sánchez: «Este final también debe ser un nuevo principio».",
+      "source": "El Confidencial",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HkGIOnxswFY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
     {
       "id": "yGrrTdYT-Pg",
       "title": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota en las elecciones",
@@ -79,6 +91,18 @@
       "durationSeconds": null
     },
     {
+      "id": "L0tjU2hXDow",
+      "title": "Espanha: Pedro Sánchez demite-se do cargo de secretário-geral do PSOE",
+      "source": "Euronews Português",
+      "category": "Política",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L0tjU2hXDow",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
       "id": "Pmztt0mwF9U",
       "title": "Pedro Sánchez renunció como líder del Partido Socialista y no asumirá su banca tras la derrota",
       "source": "LA NACION",
@@ -91,14 +115,14 @@
       "durationSeconds": null
     },
     {
-      "id": "L0tjU2hXDow",
-      "title": "Espanha: Pedro Sánchez demite-se do cargo de secretário-geral do PSOE",
-      "source": "Euronews Português",
+      "id": "ifbo2IcxST0",
+      "title": "El análisis de Alberto Sotillos sobre la Dimisión de Pedro Sánchez como líder del PSOE",
+      "source": "ESdiario TV",
       "category": "Política",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L0tjU2hXDow",
+      "country": "es",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/ifbo2IcxST0",
       "publishedAt": null,
       "durationSeconds": null
     },
@@ -232,6 +256,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/smXleD4R37E",
       "publishedAt": "2026-11-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "avZLd2J7QK4",
+      "title": "Policía dispara frente a ciudadanos en Hermosillo: \"¿Era necesario que el policía disparara? \"",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/avZLd2J7QK4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6Aep0wf5erA",
+      "title": "STF mantém decisão que cancelou passaportes de Flávio Bolsonaro e proibiu contato com advogado",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6Aep0wf5erA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-sLFKEoWMz8",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-sLFKEoWMz8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6HvSzJzajvY",
+      "title": "¿Qué provocó los misteriosos estruendos en CDMX antes de la alerta sísmica?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6HvSzJzajvY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pxnS4P8e1wY",
+      "title": "Árvore de Natal da Casa Branca homenageia famílias de militares mortos em combate",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pxnS4P8e1wY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2uYZr2Ph5sY",
+      "title": "Cyber Monday: what is 'surveillance pricing' and are you paying more than others?",
+      "source": "Al Jazeera English",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2uYZr2Ph5sY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yIwKp5e7wkM",
+      "title": "Rep. Dean accuses GOP of trying to 'bury' Nvidia CEO testimony",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yIwKp5e7wkM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -4063,18 +4171,6 @@
       "durationSeconds": null
     },
     {
-      "id": "ifbo2IcxST0",
-      "title": "El análisis de Alberto Sotillos sobre la Dimisión de Pedro Sánchez como líder del PSOE",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/ifbo2IcxST0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
       "id": "OOzimGCeA_Y",
       "title": "Abascal da con la palabra justa: \"Hemos echado a Sánchez, misión cumplida\"",
       "source": "ESdiario TV",
@@ -5179,18 +5275,6 @@
       "durationSeconds": null
     },
     {
-      "id": "HkGIOnxswFY",
-      "title": "🔴 Pedro Sánchez: «Este final también debe ser un nuevo principio».",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HkGIOnxswFY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
       "id": "QtkGu6mDlO4",
       "title": "Trabuco pode conseguir de Lula o aval que Haddad não teve",
       "source": "g1",
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0OGWvsjg_DQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qzMoTFEc25I",
-      "title": "Trump celebra la derrota electoral de Sánchez: \"Merece perder\"",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qzMoTFEc25I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CWDpgRRi2fg",
-      "title": "Armed miners, poisoned rivers and a billion-dollar scramble for gold",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CWDpgRRi2fg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jcjOMbfRRTk",
-      "title": "Nearly 2,000 migrants arrive on Greek island of Crete in weekend crossings",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jcjOMbfRRTk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KpBBq3mz7Qk",
-      "title": "29N: El PP gana las elecciones y suma una amplia mayoría con el partido ultraderechista Vox",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KpBBq3mz7Qk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EdDK0HrPYxA",
-      "title": "New Florida law pushes for heart safety in student-athletes",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EdDK0HrPYxA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6QZ53rULUC4",
-      "title": "Spain Swings Right: PP, Vox win majority in election",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6QZ53rULUC4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kbAMjoNbWcw",
-      "title": "Nicolas Sarkozy va-t-il retourner en prison ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kbAMjoNbWcw",
       "publishedAt": null,
       "durationSeconds": null
     }
