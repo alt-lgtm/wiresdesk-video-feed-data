@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T03:34:48.978Z",
-  "totalArchiveVideos": 5767,
+  "generatedAt": "2026-12-02T04:00:19.751Z",
+  "totalArchiveVideos": 5772,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sePsN1hX3z0",
+      "title": "ONU aponta possíveis crimes de guerra cometidos por Israel no Líbano",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sePsN1hX3z0",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -268,6 +280,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "Yklw6KaxWBA",
+      "title": "Ana Flor conta bastidores de evento da Febraban com Trabuco: 'O clima era efervescente'",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Yklw6KaxWBA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Dq9dX2H9XP8",
+      "title": "Documentário 'Para Vigo Me Voy', que celebra a vida e a obra de Cacá Diegues, chega aos cinemas",
+      "source": "GloboNews",
+      "category": "Cultura",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dq9dX2H9XP8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4A8YLtLQAdU",
+      "title": "Jensen Huang says he doesn't believe he gave sensitive information to alleged China spy. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4A8YLtLQAdU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UHi9A5QHNSc",
+      "title": "‘We feel confident heaviest rain is behind us’: Los Angeles Mayor Bass",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UHi9A5QHNSc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/q5-S3Nzh4T8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FoO_P3eP22M",
-      "title": "Marruecos trabajó para Sánchez en un pucherazo en Melilla: lo investiga la Policía y el CNI",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FoO_P3eP22M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Dbent2b7_QQ",
-      "title": "Ônibus bate em van escolar, que tomba e deixa cinco feridos na Zona Sul de SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dbent2b7_QQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YQhcMbjEYVw",
-      "title": "Ministros vão ao Pará acompanhar combate a incêndios florestais",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YQhcMbjEYVw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_SORkWAbb5U",
-      "title": "Au Portugal, une streameuse conduit en plein live et provoque un accident",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_SORkWAbb5U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "s9M7XBRn3no",
-      "title": "Deux nouveaux pandas au zoo de Beauval",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/s9M7XBRn3no",
       "publishedAt": null,
       "durationSeconds": null
     }
