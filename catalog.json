@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T01:32:58.903Z",
-  "totalArchiveVideos": 5738,
+  "generatedAt": "2026-12-02T01:55:18.189Z",
+  "totalArchiveVideos": 5741,
   "count": 500,
   "videos": [
     {
@@ -136,6 +136,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "onJymMJ4I8I",
+      "title": "Miss Universe, Jennifer Barreto, on historic win",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/onJymMJ4I8I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nz4R1JHC3t0",
+      "title": "Lebanese soldier killed during Hezbollah protests | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nz4R1JHC3t0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Km0c_FaGPwM",
+      "title": "California resident wakes up to find home flooded",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Km0c_FaGPwM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sLN8eGai4Wk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PbyOZc-DUgM",
-      "title": "Tate brothers lose appeal for bail as lawyer says they’re ‘malnourished’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PbyOZc-DUgM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PBfdkcBeQbM",
-      "title": "Video shows Kim Jong Un's armoured train arriving in Beijing ahead of Xi talks",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PBfdkcBeQbM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H0eRT0GIkZ8",
-      "title": "What we know of Kim Jong Un’s visit to China",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H0eRT0GIkZ8",
       "publishedAt": null,
       "durationSeconds": null
     }
