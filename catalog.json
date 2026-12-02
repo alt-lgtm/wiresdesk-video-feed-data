@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T06:33:21.572Z",
-  "totalArchiveVideos": 5796,
+  "generatedAt": "2026-12-02T07:00:26.131Z",
+  "totalArchiveVideos": 5799,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-t6iSOhygCs",
+      "title": "Uncovering America's invisible war in Somalia",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-t6iSOhygCs",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -436,6 +448,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "ORoiuGEB2eY",
+      "title": "Malawi fuel crisis drives black market as motorists face long queues",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ORoiuGEB2eY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rRYVSXCnWAQ",
+      "title": "Azerbaijan president gifts Donald Trump a rug with his face. #BBCNews",
+      "source": "BBC News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rRYVSXCnWAQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iwwadrbX3ek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YsNQqiY6KYI",
-      "title": "Ucrânia discute garantias de segurança com alto comandante da NATO",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YsNQqiY6KYI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IupFWMl89mI",
-      "title": "Como a extrema-direita avança mesmo quando perde eleições",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IupFWMl89mI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "996OHp29U4M",
-      "title": "Burocracia federal, que não dialoga com a Segurança, é o principal desafio de Alckmin",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/996OHp29U4M",
       "publishedAt": null,
       "durationSeconds": null
     }
