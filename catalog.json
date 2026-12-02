@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T04:33:21.882Z",
-  "totalArchiveVideos": 5777,
+  "generatedAt": "2026-12-02T04:48:18.554Z",
+  "totalArchiveVideos": 5780,
   "count": 500,
   "videos": [
     {
@@ -304,6 +304,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "dPmQbf3BLsQ",
+      "title": "VECINOS AL RESCATE: Salvan a conductor atrapado entre las inundaciones de Tijuana",
+      "source": "Azteca Noticias",
+      "category": "Sociedad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dPmQbf3BLsQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Dvyr2KhcRqk",
+      "title": "REPARAN TRAS ACCIDENTE: Motociclista cae en coladera sin tapa en avenida Constituyentes",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dvyr2KhcRqk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BG_TqgAm0Hk",
+      "title": "US lawmakers react to Jensen Huang closed-door testimony | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BG_TqgAm0Hk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/x3_WIeiU2Bg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vZjyVJeCGhU",
-      "title": "Trump reafirma su respaldo al plan de paz en Gaza tras reunirse con la Junta de Paz",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vZjyVJeCGhU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SskTXzSLlMU",
-      "title": "Zelenski aborda garantías de seguridad \"concretas\" con un alto mando de la OTAN",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SskTXzSLlMU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UGHKL4WhW1Y",
-      "title": "Kim Jong Un arrives in Beijing",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UGHKL4WhW1Y",
       "publishedAt": null,
       "durationSeconds": null
     }
