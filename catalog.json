@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T15:34:22.400Z",
-  "totalArchiveVideos": 6035,
+  "generatedAt": "2026-12-02T16:00:19.735Z",
+  "totalArchiveVideos": 6043,
   "count": 500,
   "videos": [
     {
@@ -112,6 +112,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/eAgRSDGv8qs",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iJpmH1ZRXEA",
+      "title": "Droit de vote à 16 ans ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iJpmH1ZRXEA",
+      "publishedAt": "2026-12-02",
       "durationSeconds": null
     },
     {
@@ -1792,6 +1804,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "hNx0B5YoFGA",
+      "title": "Greek frigate Navarino patrols Mediterranean in EU bid to track Russian shadow fleet",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hNx0B5YoFGA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Q7x6jKfitvU",
+      "title": "Deux militantes de PETA interrompent une audience du pape Léon XIV contre la corrida",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Q7x6jKfitvU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_BJXu4Nf3RE",
+      "title": "Former Swiss fire station moved in just over 6 hours",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_BJXu4Nf3RE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0WJQZ7sFkRI",
+      "title": "Supreme Court weighs constitutionality of assault weapons ban",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0WJQZ7sFkRI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7Fzi4P0adho",
+      "title": "Hundreds flee eastern DR Congo into Burundi as rebels advance",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7Fzi4P0adho",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9v5YjNdDbRg",
+      "title": "Russian drone attack sparks fire near Kyiv opera house",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9v5YjNdDbRg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gJIJMxJzw5M",
+      "title": "Isabel Díaz Ayuso siente \"alivio\" por la salida de Sánchez #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gJIJMxJzw5M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mhGa7P0cqto",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "F4eeePlQqIM",
-      "title": "Trump praises Huang’s opening remarks to lawmakers",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/F4eeePlQqIM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KmOkhgVRsdc",
-      "title": "IST : un site pour prévenir anonymement  ses partenaires sexuels",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KmOkhgVRsdc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pCjhZfeDe3c",
-      "title": "Faux abonnements, vrais prélèvements",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pCjhZfeDe3c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qiuBNH3RrFE",
-      "title": "Trump reacts to Schumer re-election",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qiuBNH3RrFE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZTqFhrmfDDs",
-      "title": "Portugal's Rangel urges US not to treat Putin 'like all the others'",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZTqFhrmfDDs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RrCuTK-c3yc",
-      "title": "Schumer speaks alongside Dem challenger after Senate majority leader win",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RrCuTK-c3yc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1iEYpyDW43c",
-      "title": "Trump says he expects to work with re-elected Democratic leader Schumer",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1iEYpyDW43c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1Yhyq4MotGM",
-      "title": "¿Sánchez Secretario General de la ONU? Esta es la página que lo promociona",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1Yhyq4MotGM",
       "publishedAt": null,
       "durationSeconds": null
     }
