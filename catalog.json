@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T04:00:19.751Z",
-  "totalArchiveVideos": 5772,
+  "generatedAt": "2026-12-02T04:33:21.882Z",
+  "totalArchiveVideos": 5777,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AiIQPslQUbA",
+      "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AiIQPslQUbA",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "4ktM2gSP7b8",
+      "title": "France strike puts wages and students' futures in the spotlight | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4ktM2gSP7b8",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -280,6 +304,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "ofw9jzQgC9s",
+      "title": "‘Injecting democracy was a good thing’: Sen. Van Hollen on majority leader race",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ofw9jzQgC9s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4tGXwa1-xmk",
+      "title": "Ordenan detener a la exprimera dama de Paraguay, Leticia Ocampos #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4tGXwa1-xmk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3lxOBS4WkNw",
+      "title": "Tributes flow for Michael Caine, dead at 93",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3lxOBS4WkNw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UGHKL4WhW1Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "75yDl6Utxac",
-      "title": "Sénégal : Diomaye Faye reste évasif sur une dissolution de l'Assemblée ntaionale • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/75yDl6Utxac",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H7IBcR-j9vY",
-      "title": "Una librería de cuento… y el plan perfecto para este otoño #libros #librerías #otoño #belgica",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H7IBcR-j9vY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pdlL_cdLcM8",
-      "title": "Jorge Begega contesta a La Lectura sobre influencias o quién le gustaría que leyese su libro.",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pdlL_cdLcM8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j8BnN3b7T8Q",
-      "title": "'Slopaganda' beats 'doomerism' to Word of the Year Award",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j8BnN3b7T8Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "q5-S3Nzh4T8",
-      "title": "Vers une autorisation du DPI-A ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/q5-S3Nzh4T8",
       "publishedAt": null,
       "durationSeconds": null
     }
