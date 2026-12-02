@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T09:32:52.158Z",
-  "totalArchiveVideos": 5839,
+  "generatedAt": "2026-12-02T10:00:18.488Z",
+  "totalArchiveVideos": 5842,
   "count": 500,
   "videos": [
     {
@@ -88,6 +88,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WLeINWTDD7k",
+      "title": "Cuatro muertos y 13 heridos en el incendio de un edificio de Sant Boi Barcelona",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WLeINWTDD7k",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "Fl4JVohDptk",
+      "title": "What's the legacy that Warren Buffett leaves behind?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fl4JVohDptk",
+      "publishedAt": "2026-12-02",
       "durationSeconds": null
     },
     {
@@ -640,6 +664,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "HBczn6RiCj0",
+      "title": "US House approves bill to force release of more Epstein files",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HBczn6RiCj0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/g3uyWU_SmbE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XAs6OQGXQRc",
-      "title": "Hay un restaurante en el País Vasco que casi nadie conoce… y allí se come como en casa",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XAs6OQGXQRc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MGuJmt4pfY4",
-      "title": "Feijóo se propone lograr \"un Gobierno estable\" que no tenga que \"aguantar a toda costa\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MGuJmt4pfY4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_w-GAdT2ueM",
-      "title": "Kim Jong Un arrives in China for state visit | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_w-GAdT2ueM",
       "publishedAt": null,
       "durationSeconds": null
     }
