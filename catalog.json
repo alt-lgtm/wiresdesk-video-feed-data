@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T02:32:22.194Z",
-  "totalArchiveVideos": 5751,
+  "generatedAt": "2026-12-02T03:00:18.466Z",
+  "totalArchiveVideos": 5757,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vnrh68EIl-c",
+      "title": "LO QUE EL AGUA SE LLEVÓ | Intensas lluvias en Tijuana dejan inundaciones y autos arrastrados",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vnrh68EIl-c",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -196,6 +208,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "eM63u4X4tsc",
+      "title": "Bannon says immigration stance was key to far right surge in Spain",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eM63u4X4tsc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1J2j5jxK_Pc",
+      "title": "What to watch: SCOTUS weighs AR-15 gun laws",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1J2j5jxK_Pc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Z9de6241cJU",
+      "title": "TIEMPO DE AGRADECER: Luciano Pascoe comparte un mensaje navideño para la familia TV Azteca",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z9de6241cJU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Ot5fB0R-5eA",
+      "title": "Video | Colombia prende las alarmas por el uso de pólvora en Navidad",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ot5fB0R-5eA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wb0yNiSPeXE",
+      "title": "Witkoff and Kushner brief Congress as Ukraine peace remains out of reach",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wb0yNiSPeXE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CuNGeIbukvM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Rz3loQB5fO4",
-      "title": "UK culture secretary vows to 'go after' ticket touts with new legislation. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Rz3loQB5fO4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9BNBu3cz4mU",
-      "title": "Rescatan a 182 migrantes que llegaron a La Restinga a bordo de dos embarcaciones #shorts",
-      "source": "EL PAÍS",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9BNBu3cz4mU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EzX-NCKCGWQ",
-      "title": "Spagna, perché il franchismo divide ancora il Paese",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EzX-NCKCGWQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sM6oLhvgSIM",
-      "title": "⚠️ Crítica dura a la DEGRADACIÓN política del gobierno de SÁNCHEZ",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sM6oLhvgSIM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XDG8_O2_juo",
-      "title": "Los Javis y los protagonistas de la Bola Negra comentan el resultado de las elecciones",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XDG8_O2_juo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r2uw8-QTza4",
-      "title": "Detenidas 23 personas por explotar a inmigrantes en prostíbulos",
-      "source": "Euronews en español",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r2uw8-QTza4",
       "publishedAt": null,
       "durationSeconds": null
     }
