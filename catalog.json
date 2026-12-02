@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T04:48:18.554Z",
-  "totalArchiveVideos": 5780,
+  "generatedAt": "2026-12-02T05:32:50.108Z",
+  "totalArchiveVideos": 5788,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bBy8j_qccvw",
+      "title": "NAYARIT BAJO FUEGO: Balaceras y narcobloqueos provocan la suspensión de corridas de autobuses",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bBy8j_qccvw",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "PaPVrtCRiSk",
+      "title": "NO SE RETIRARÁN: PAN y PRI mantienen tomado el salón de sesiones del INE",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PaPVrtCRiSk",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "0ktGTfUD34w",
+      "title": "Detienen a Ángel Aguirre, exgobernador de Guerrero, por caso de los 43 normalistas de Ayotzinapa",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0ktGTfUD34w",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "ozxBQTgju78",
+      "title": "Hallan a 360 migrantes encerrados en un camión y bodega en Puebla #shorts",
+      "source": "EL PAÍS",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ozxBQTgju78",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "p3GRbONeQYg",
+      "title": "France: Workers and students vow to keep up pressure despite lower protest turnout",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/p3GRbONeQYg",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "vN-9biQi238",
+      "title": "Powerful storm hits Southern California unleashing flooding | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vN-9biQi238",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "QdJZB52ReT8",
+      "title": "Mast says Huang showed ‘willful blindness’ in testimony",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QdJZB52ReT8",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -304,6 +388,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "9tsA09MvBiE",
+      "title": "Alimentation saine : 12 mesures aux candidats",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9tsA09MvBiE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MLpAHlndmgk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GXCaEwHFYYI",
-      "title": "Tate brothers’ lawyer says he doesn’t expect them to be released from jail",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GXCaEwHFYYI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "g0M0FBR9Bno",
-      "title": "Nordkoreas Machthaber zu Besuch in Peking",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/g0M0FBR9Bno",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cnev7C79_74",
-      "title": "¿Por qué GTA VI no cuenta con doblaje en castellano? #doblaje #gtavi #videojuegos",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cnev7C79_74",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9Z7qkrGpam0",
-      "title": "¿Qué diferencias hay entre Congreso y Senado?",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9Z7qkrGpam0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x88iEcvhJJs",
-      "title": "Al menos 13 muertos y varios mineros atrapados en una mina de oro ilegal inundada al sur de Yakarta",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x88iEcvhJJs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v2KloC8nvCw",
-      "title": "The real story of Abraham Lincoln | Nikole Hannah-Jones #DejaVu #Shorts #Podcast",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/v2KloC8nvCw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "F8HDVqIICEE",
-      "title": "Veja o momento em que van escolar é atingida por ônibus na Zona Sul de SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/F8HDVqIICEE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x3_WIeiU2Bg",
-      "title": "White House Christmas decorations unveiled. #WhiteHouse #MelaniaTrump #Christmas #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x3_WIeiU2Bg",
       "publishedAt": null,
       "durationSeconds": null
     }
