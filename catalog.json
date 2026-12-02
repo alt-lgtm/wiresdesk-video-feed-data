@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T07:00:26.131Z",
-  "totalArchiveVideos": 5799,
+  "generatedAt": "2026-12-02T07:32:52.317Z",
+  "totalArchiveVideos": 5806,
   "count": 500,
   "videos": [
     {
@@ -31,6 +31,18 @@
       "durationSeconds": null
     },
     {
+      "id": "eAgRSDGv8qs",
+      "title": "How Warren Buffett became a US billionaire through investing. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eAgRSDGv8qs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
       "id": "IsNj_vGu5pI",
       "title": "Warren Buffet, billionaire investor known as 'Oracle of Omaha,' dead at 96",
       "source": "ABC News",
@@ -40,6 +52,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zbQAAi5S34M",
+      "title": "La Californie touchée par des inondations après de fortes pluies",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zbQAAi5S34M",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "D6-v9thTzo8",
+      "title": "Japan's Cat Island faces an uncertain future as its cats grow old",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D6-v9thTzo8",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "2LGS7zHmdI4",
+      "title": "Trump gifted rug with his face on it - as he gives update on Iran",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2LGS7zHmdI4",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "6ILzEjhtw8E",
+      "title": "Francia, en huelga: Protestas por los salarios y la educación",
+      "source": "Euronews en español",
+      "category": "Economía",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6ILzEjhtw8E",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -448,6 +508,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "lZLdCgJYNzU",
+      "title": "Europa reforça rede de centros oncológicos abrangentes para reduzir desigualdades no acesso aos...",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lZLdCgJYNzU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AIGaas6QN34",
+      "title": "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AIGaas6QN34",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LEp1OgBufa4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4qkTmn0Y-Xw",
-      "title": "📢 Otegi convoca a los soberanistas y a la izquierda del PSOE para hacer frente a PP y Vox 🏛️🇪🇸",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4qkTmn0Y-Xw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2HUCs24quS8",
-      "title": "Cisgiordania, coloni israeliani attaccano tre chiese. Incendi e scritte contro i cristiani: “Guerra",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2HUCs24quS8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pBJyK1pn1JI",
-      "title": "Présidentielle 2027: Emmanuel Macron demande à Donald Trump de ne pas \"interférer\" dans l'élection",
-      "source": "BFMTV",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pBJyK1pn1JI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MSuGUnANBVY",
-      "title": "PrEP e PEP: entenda por que apenas uma das estratégias de prevenção ao HIV pode ser usada por anos.",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MSuGUnANBVY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LLq5isbC8Gk",
-      "title": "Paulo Vieira fala sobre terapia com produção de 'Pablo e Luisão'",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LLq5isbC8Gk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dtq7Pv70oxE",
-      "title": "Como o Vox conquistou jovens que não viveram a ditadura espanhola",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dtq7Pv70oxE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iwwadrbX3ek",
-      "title": "La colère de J.-N. Barrot contre J.-L. Mélenchon",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iwwadrbX3ek",
       "publishedAt": null,
       "durationSeconds": null
     }
