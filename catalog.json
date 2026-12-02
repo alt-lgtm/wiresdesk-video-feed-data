@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T07:32:52.317Z",
-  "totalArchiveVideos": 5806,
+  "generatedAt": "2026-12-02T08:00:18.584Z",
+  "totalArchiveVideos": 5814,
   "count": 500,
   "videos": [
     {
@@ -52,6 +52,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MxVaEH6UN-M",
+      "title": "Emmanuel Macron ne ferme pas la porte à un retour à l'Élysée en 2032 (Doc. Decoded by Politico)",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MxVaEH6UN-M",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "qiKAPKQoCkc",
+      "title": "Morreu Michael Caine. Ator britânico tinha 93 anos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qiKAPKQoCkc",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "Ih82_iScqdg",
+      "title": "Guerre en Ukraine: la Russie frappe Kiev en plein jour et fait au moins cinq morts",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ih82_iScqdg",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "gbnc5OCcL1c",
+      "title": "Venezuela’s interim president promises to release political prisoners",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gbnc5OCcL1c",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "UTN7-_ihE0s",
+      "title": "Actor Michael Caine dies at 93",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UTN7-_ihE0s",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -508,6 +568,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "mSRXLZZ5KOU",
+      "title": "Residents in Kyiv shelter in metro as Russia launches daytime attack",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mSRXLZZ5KOU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zBnjWq4s2po",
+      "title": "Floodwaters create chaos for drivers in California",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zBnjWq4s2po",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "l9w_x9CWmX8",
+      "title": "Unwetter in Kalifornien #Nachrichten #news #tagesschau #Kalifornien #USA #Unwetter",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/l9w_x9CWmX8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cUkgfJeB1AQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "krA5hcOAk1Q",
-      "title": "Andrew Garfield among stars at Gotham Film Awards",
-      "source": "Reuters",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/krA5hcOAk1Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DepTX7DpzjU",
-      "title": "Il Natale di Melania tra tradizione e tecnologia",
-      "source": "RaiNews",
-      "category": "Tecnología",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DepTX7DpzjU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1I9y-jVO0cA",
-      "title": "Il treno blindato di Kim Jong Un",
-      "source": "RaiNews",
-      "category": "Sociedad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1I9y-jVO0cA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9PBnH_pSA4k",
-      "title": "Guerre en Ukraine: au moins quatre morts à Kiev dans une attaque de missiles russes en plein jour",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9PBnH_pSA4k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AUnZTdEJaTc",
-      "title": "Israeli settlers set fire to three churches in West Bank | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AUnZTdEJaTc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hNyy36cJEgg",
-      "title": "Kim Jong Un arrives in China for state visit | DW News1",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hNyy36cJEgg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zOpYVp0ScMk",
-      "title": "Former Anthropic employee says ‘self-policing is not enough’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zOpYVp0ScMk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LEp1OgBufa4",
-      "title": "Estonie : la frontière avec la Russie fermée sur fond de tension • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LEp1OgBufa4",
       "publishedAt": null,
       "durationSeconds": null
     }
