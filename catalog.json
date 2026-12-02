@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T08:00:18.584Z",
-  "totalArchiveVideos": 5814,
+  "generatedAt": "2026-12-02T08:32:52.303Z",
+  "totalArchiveVideos": 5819,
   "count": 500,
   "videos": [
+    {
+      "id": "0EvvC8y4GQM",
+      "title": "Las pinturas profanas de Sijena salen del MNAC de Barcelona hacia el Monasterio de Huesca",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0EvvC8y4GQM",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
     {
       "id": "kSLgbo1-icc",
       "title": "La líder del BCE, Christine Lagarde, será la próxima presidenta del Foro Económico Mundial",
@@ -568,6 +580,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "LR_TSJbWLNQ",
+      "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LR_TSJbWLNQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8wapy8ttpkU",
+      "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8wapy8ttpkU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iG8vfdekyS4",
+      "title": "People and pets rescued from flood waters as powerful winter storm hits California. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iG8vfdekyS4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nAb8Q9GRknk",
+      "title": "Michael Caine en images, après la mort de l’acteur britannique doublement oscarisé",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nAb8Q9GRknk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qc-OH_NJBSs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7Mmlaqy7HWc",
-      "title": "Veja o momento exato em que ônibus bate em van escolar e deixa feridos em SP",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7Mmlaqy7HWc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b5P_T2nYfHY",
-      "title": "Kim Jong Un arrives in Beijing for his first state visit to China",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b5P_T2nYfHY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TL0FiTkszlA",
-      "title": "Le donne nel mondo del lavoro in Italia: Silvia Salis a Direct",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TL0FiTkszlA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r9OD1AvtvJk",
-      "title": "Un Français soupçonné d'avoir voyagé jusqu'aux États-Unis pour tuer son ex-petite amie",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r9OD1AvtvJk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cUkgfJeB1AQ",
-      "title": "Nicolas Sarkozy et François Hollande : deux ex inséparables",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cUkgfJeB1AQ",
       "publishedAt": null,
       "durationSeconds": null
     }
