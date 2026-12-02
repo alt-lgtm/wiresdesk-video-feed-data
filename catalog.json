@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T06:00:18.133Z",
-  "totalArchiveVideos": 5790,
+  "generatedAt": "2026-12-02T06:33:21.572Z",
+  "totalArchiveVideos": 5796,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vVDs1YJPA3c",
+      "title": "Congressman says he’s not opposed to playing to ‘Trump’s ego’ for relief",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vVDs1YJPA3c",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "AXohBhcGfoQ",
+      "title": "Dramatic rescue over rushing water near Los Angeles",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AXohBhcGfoQ",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -412,6 +436,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k8SgVLiuZp8",
       "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "C9C4qE7t0II",
+      "title": "Meeks says White House gave guidance on Huang's testimony",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C9C4qE7t0II",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oKp69J3Liw4",
+      "title": "Huang’s devices were ‘left alone’ with alleged China asset",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oKp69J3Liw4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "J5Ms4lCbRPw",
+      "title": "Videcolumna Vanessa Romero | La izquierda mexicana a contracorriente",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J5Ms4lCbRPw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-EMHkvcCbfM",
+      "title": "Puigdemont sobre las elecciones: \"No veo margen para acuerdos con el PP\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-EMHkvcCbfM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/996OHp29U4M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wWyrWgRVU4o",
-      "title": "Un immense sapin s'effondre au Liban à cause de vents violents",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wWyrWgRVU4o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yq03K7kqqhA",
-      "title": "Michigan teen finds apparent live grenade",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yq03K7kqqhA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PRjbJK6Bbuw",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PRjbJK6Bbuw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ynTVskvYaMY",
-      "title": "Cuchillos largos en el PSOE, y Feijóo prepara el Gobierno: escandalosa victoria del PSOE en Melilla",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ynTVskvYaMY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KJ1b_ERHWok",
-      "title": "Estonia closes Russian borders",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KJ1b_ERHWok",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dxsANVh6JhE",
-      "title": "Is Europe prepared to face space threats?",
-      "source": "Euronews English",
-      "category": "Ciencia",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dxsANVh6JhE",
       "publishedAt": null,
       "durationSeconds": null
     }
