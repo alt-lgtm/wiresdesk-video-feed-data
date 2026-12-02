@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T05:32:50.108Z",
-  "totalArchiveVideos": 5788,
+  "generatedAt": "2026-12-02T06:00:18.133Z",
+  "totalArchiveVideos": 5790,
   "count": 500,
   "videos": [
     {
@@ -40,6 +40,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IsNj_vGu5pI",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "x3hd-FE-r3o",
+      "title": "Gadi Eisenkot acuerda formar gobierno sin Netanyahu en Israel",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x3hd-FE-r3o",
+      "publishedAt": "2026-12-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "3Klst3vFYow",
+      "title": "'Complicit'? Ex-Pentagon official doubts Nvidia CEO’s testimony on smuggling tech to Chin",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3Klst3vFYow",
+      "publishedAt": "2026-12-01",
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dxsANVh6JhE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Mb4kVi7qORk",
-      "title": "“500 euro al mese per fare da prestanome” La confessione",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Mb4kVi7qORk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MLpAHlndmgk",
-      "title": "Les premières images de la frontière estonienne, fermée face à la Russie",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MLpAHlndmgk",
       "publishedAt": null,
       "durationSeconds": null
     }
