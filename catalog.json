@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T02:04:29.341Z",
-  "totalArchiveVideos": 6347,
+  "generatedAt": "2026-12-03T02:35:57.628Z",
+  "totalArchiveVideos": 6355,
   "count": 500,
   "videos": [
     {
@@ -55,6 +55,18 @@
       "durationSeconds": null
     },
     {
+      "id": "bAv58JK92Cs",
+      "title": "Jabareen calls out Netanyahu’s rhetoric against Arab citizens",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bAv58JK92Cs",
+      "publishedAt": "2026-12-03T02:25:22.000Z",
+      "durationSeconds": 131
+    },
+    {
       "id": "VYDxMTRv82s",
       "title": "Como foi o teste da China com arma no espaço e o que isso significa #g1 #shorts",
       "source": "g1",
@@ -89,6 +101,66 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "wqTRzdMMrV8",
+      "title": "El origen de la crisis en Sinaloa  ¿La culpa es de la Segunda Guerra Mundial?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wqTRzdMMrV8",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "92JBG3tGLS8",
+      "title": "NFL announces Alicia Keys performance at Super Bowl",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/92JBG3tGLS8",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "dmUo2NB1WBU",
+      "title": "TRAGEDIA EN ECUADOR: Autobús cae en un socavón en Santo Domingo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dmUo2NB1WBU",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "ujCssabxQUA",
+      "title": "Políticos querem liberou geral para ocupação de cargos, diz Waack",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ujCssabxQUA",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "ESjKm7KIr2U",
+      "title": "Lance Bass on new children’s book, “The Legend of Mrs. Claws.”",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ESjKm7KIr2U",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "6VVHWvSZQ9w",
@@ -2983,51 +3055,27 @@
       "durationSeconds": null
     },
     {
-      "id": "1CkWU6GDV9I",
-      "title": "Pytanie do Petru i wybuch śmiechu Ryszarda Kalisza  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1CkWU6GDV9I",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "H4b5twg6yBI",
-      "title": "Detenido el hijo de un marqués de Chamberí por asesinar a un inmigrante #asesinato #xenofobia",
-      "source": "El Mundo",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H4b5twg6yBI",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "9KiaiYSomoY",
-      "title": "Bangladesh PM says ‘thieves’ from Sheikh Hasina’s party must be ‘driven out’",
+      "id": "5t18b26bRik",
+      "title": "Thar Desert communities in Pakistan face existential threat",
       "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9KiaiYSomoY",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/5t18b26bRik",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Cd4_SzbTC-o",
-      "title": "Surfers ride waves in flooded San Diego Streets",
-      "source": "ABC News",
+      "id": "OeDBd2p0fjs",
+      "title": "Moment missile hits central Kyiv | AJ Shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Cd4_SzbTC-o",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/OeDBd2p0fjs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0joOAPNdWV0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NPiDq5lAAV8",
-      "title": "Former US commander: \"We are not the good guys\"",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NPiDq5lAAV8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "exJiAGqxYv0",
-      "title": "California officials vote to strip John Wayne's name from airport. #California #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/exJiAGqxYv0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hh0KgIbULNY",
-      "title": "BARCELONA | Mueren cuatro jóvenes en el INCENDIO de una vivienda en Sant Boi de Llobregat #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hh0KgIbULNY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iyk6CuBmQ-o",
-      "title": "Grenoble veut rompre son jumelage avec une ville israélienne",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iyk6CuBmQ-o",
       "publishedAt": null,
       "durationSeconds": null
     }
