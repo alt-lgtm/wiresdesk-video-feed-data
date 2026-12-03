@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T03:33:22.388Z",
-  "totalArchiveVideos": 6366,
+  "generatedAt": "2026-12-03T04:00:25.853Z",
+  "totalArchiveVideos": 6370,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "qvEBfXq1qEM",
+      "title": "Ilha com mais gatos do que humanos vira atração turística no Japão",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qvEBfXq1qEM",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "UPaNs1u0Vas",
@@ -3043,51 +3055,39 @@
       "durationSeconds": null
     },
     {
-      "id": "oslSwjM3FRc",
-      "title": "Casos de dengue aumentaram mais de 12 vezes desde 1990",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oslSwjM3FRc",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "QGp8ypJ9wkg",
-      "title": "Polizei verfolgt E-Scooter – viele sind zu schnell",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QGp8ypJ9wkg",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "zCEiFhQSNEo",
-      "title": "Burlarse del miembro del David de Miguel Ángel le cuesta casi medio millón de euros a Netflix",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zCEiFhQSNEo",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "zKXrwLDPgMU",
-      "title": "John Wayne's name to be stripped from California airport",
+      "id": "li3dhAgiIc0",
+      "title": "Rockefeller Center Christmas tree sparkles over NYC",
       "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zKXrwLDPgMU",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/li3dhAgiIc0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VteUJBqF5Vs",
+      "title": "MapBiomas: garimpo ilegal avança e já ocupa área equivalente a quase três cidades de São Paulo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VteUJBqF5Vs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5LYXZlhVSdg",
+      "title": "Percepção maior de ameaça russa faz Europa reforçar defesas diante de risco de guerra",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5LYXZlhVSdg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
