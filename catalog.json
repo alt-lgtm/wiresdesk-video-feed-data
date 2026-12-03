@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-02T23:33:52.290Z",
-  "totalArchiveVideos": 6298,
+  "generatedAt": "2026-12-03T00:00:29.427Z",
+  "totalArchiveVideos": 6305,
   "count": 500,
   "videos": [
     {
@@ -103,18 +103,6 @@
       "durationSeconds": null
     },
     {
-      "id": "eAgRSDGv8qs",
-      "title": "How Warren Buffett became a US billionaire through investing. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eAgRSDGv8qs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
       "id": "VYDxMTRv82s",
       "title": "Como foi o teste da China com arma no espaço e o que isso significa #g1 #shorts",
       "source": "g1",
@@ -149,6 +137,30 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "3FDzN86TD30",
+      "title": "Appeals court clears the way for Nidal Hasan's execution",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3FDzN86TD30",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "Kz-MvkBAbug",
+      "title": "Likeness consent and the use of AI",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Kz-MvkBAbug",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "zfUlVh4ZhXg",
@@ -2971,51 +2983,63 @@
       "durationSeconds": null
     },
     {
-      "id": "D6-v9thTzo8",
-      "title": "Japan's Cat Island faces an uncertain future as its cats grow old",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D6-v9thTzo8",
-      "publishedAt": "2026-12-01",
-      "durationSeconds": null
-    },
-    {
-      "id": "2LGS7zHmdI4",
-      "title": "Trump gifted rug with his face on it - as he gives update on Iran",
+      "id": "bTkxyxWlvc8",
+      "title": "Premier League club boss wants swift resolution this season to Manchester City case",
       "source": "Sky News",
-      "category": "Política",
+      "category": "Actualidad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2LGS7zHmdI4",
-      "publishedAt": "2026-12-01",
+      "url": "https://www.youtube.com/shorts/bTkxyxWlvc8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "6ILzEjhtw8E",
-      "title": "Francia, en huelga: Protestas por los salarios y la educación",
-      "source": "Euronews en español",
-      "category": "Economía",
-      "country": "global",
+      "id": "QYQpjaNy0-E",
+      "title": "How Polish forces are preparing for potential Russian attack",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QYQpjaNy0-E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9hJ2xI_5uNI",
+      "title": "Como as flores de Monet mudaram o rumo da história da arte #g1 #g1dw #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9hJ2xI_5uNI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2ob8XPy1XqM",
+      "title": "Video shows child approaching deputy as her mother is detained",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2ob8XPy1XqM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "I3cuja9bSVQ",
+      "title": "Trump visita el museo que replica la Casa Blanca #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6ILzEjhtw8E",
-      "publishedAt": "2026-12-01",
-      "durationSeconds": null
-    },
-    {
-      "id": "-t6iSOhygCs",
-      "title": "Uncovering America's invisible war in Somalia",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-t6iSOhygCs",
-      "publishedAt": "2026-12-01",
+      "url": "https://www.youtube.com/shorts/I3cuja9bSVQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/l9w_x9CWmX8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lZLdCgJYNzU",
-      "title": "Europa reforça rede de centros oncológicos abrangentes para reduzir desigualdades no acesso aos...",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lZLdCgJYNzU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AIGaas6QN34",
-      "title": "L'investisseur américain Warren Buffet est mort à l'âge de 96 ans",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AIGaas6QN34",
       "publishedAt": null,
       "durationSeconds": null
     }
