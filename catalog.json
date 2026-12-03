@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T02:35:57.628Z",
-  "totalArchiveVideos": 6355,
+  "generatedAt": "2026-12-03T03:00:29.368Z",
+  "totalArchiveVideos": 6357,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "PHcyk4P-gMI",
+      "title": "¡FIRULAIS AL VOLANTE! Perrito invade la cabina del conductor y protagoniza divertida persecución",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PHcyk4P-gMI",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "wqTRzdMMrV8",
@@ -3031,27 +3043,15 @@
       "durationSeconds": null
     },
     {
-      "id": "fPRY5SArCoU",
-      "title": "Así son los curiosos desplazamientos de Kim Jong-un. #kimjongun #coreadelnorte #trenes",
-      "source": "El Mundo",
-      "category": "Sociedad",
-      "country": "es",
+      "id": "iXv1gx9iP2s",
+      "title": "Milei elogió a su hermana y a Quirno por los avances en el sector minero argentino",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fPRY5SArCoU",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "iH4SH6VgGhI",
-      "title": "MP faz operação contra esquema do PCC em prefeituras da Grande SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iH4SH6VgGhI",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/iXv1gx9iP2s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
