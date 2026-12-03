@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T05:32:48.116Z",
-  "totalArchiveVideos": 6390,
+  "generatedAt": "2026-12-03T06:00:26.718Z",
+  "totalArchiveVideos": 6394,
   "count": 500,
   "videos": [
     {
@@ -28,18 +28,6 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vV1ObsJGAlA",
       "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9jmn-v3MwKw",
-      "title": "¿Quién debería ser el sucesor de Pedro Sánchez? #psoe #secretariogeneral",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9jmn-v3MwKw",
-      "publishedAt": "2026-12-02",
       "durationSeconds": null
     },
     {
@@ -101,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "SVx64uDGK8E",
+      "title": "TRAGEDIA EN IRAPUATO: Ataque armado deja sin vida a tres personas",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SVx64uDGK8E",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "AA7x2Q9TREY",
+      "title": "Er krachte durchs Geländer und stürzte in einen Kanal: In Hamburg wurde ein Gelenkbus geborgen",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AA7x2Q9TREY",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "1SbjaDz0pLM",
@@ -3007,15 +3019,27 @@
       "durationSeconds": null
     },
     {
-      "id": "bRi5xlgxfD8",
-      "title": "Alckmin assume pasta que pode pesar em seus planos políticos para 2030",
-      "source": "g1",
+      "id": "2nQx71wlKq4",
+      "title": "Detienen a Michelle “N”, alcaldesa de Valle de Bravo, Edomex",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bRi5xlgxfD8",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/2nQx71wlKq4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R3HRQXNaPtY",
+      "title": "¿REACCIONARON DEMASIADO TARDE? La oposición toma el INE tras decisión sobre plurinominales",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R3HRQXNaPtY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_o_2-wJxEnU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ohv-jVOwFN0",
-      "title": "French FM calls NATO withdraw cowardly",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ohv-jVOwFN0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cqDyLDiwEvI",
-      "title": "Christa Pike's attorneys say Tennessee will move her from prison infirmary after failed execution",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cqDyLDiwEvI",
       "publishedAt": null,
       "durationSeconds": null
     }
