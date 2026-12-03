@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T04:00:25.853Z",
-  "totalArchiveVideos": 6370,
+  "generatedAt": "2026-12-03T04:33:49.676Z",
+  "totalArchiveVideos": 6376,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,30 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "wkvJPYrca2w",
+      "title": "Congress votes to release more Epstein files | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wkvJPYrca2w",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "NgSdebvPczg",
+      "title": "Officials investigate fires at two mosques in Texas",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NgSdebvPczg",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "qvEBfXq1qEM",
@@ -3055,6 +3079,54 @@
       "durationSeconds": null
     },
     {
+      "id": "pTi9NN6fc-E",
+      "title": "Can Spain keep growing without migration? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pTi9NN6fc-E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7ie8aQTrEIU",
+      "title": "Meeks: Alleged Chinese asset asked Jensen Huang for a job",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7ie8aQTrEIU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wdJ_KpxWKGs",
+      "title": "¡HASTA LOS PELUCHES! Máquina de premios termina flotando entre calles inundadas de Tijuana",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wdJ_KpxWKGs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9WStJ1XW5nk",
+      "title": "DEA CELEBRA CAPTURA de presunto operador financiero del CJNG; alertan por Nayarit",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9WStJ1XW5nk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
       "id": "li3dhAgiIc0",
       "title": "Rockefeller Center Christmas tree sparkles over NYC",
       "source": "NBC News",
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/egbbcUqixYU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VdKDQihjgmQ",
-      "title": "Man and dog airlifted to safety during powerful storm in southern California",
-      "source": "Associated Press",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VdKDQihjgmQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bveLKHPgFGI",
-      "title": "15 Français arrêtés en République démocratique du Congo",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bveLKHPgFGI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fcFTLF2oJ1M",
-      "title": "The bets that defined Warren Buffett's legacy",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fcFTLF2oJ1M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Iur7BLy0lvs",
-      "title": "Puigdemont sobre Cataluña: \"Hace falta un Gobierno de confrontación nacional\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Iur7BLy0lvs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1YDICCefJzo",
-      "title": "Putin wants to dismantle the EU",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1YDICCefJzo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PtPNqpUjQM8",
-      "title": "🏉 Alicia Keys to headline Super Bowl LXI pregame show",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PtPNqpUjQM8",
       "publishedAt": null,
       "durationSeconds": null
     }
