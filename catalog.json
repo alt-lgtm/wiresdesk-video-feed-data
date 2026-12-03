@@ -2,22 +2,10 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T11:33:18.957Z",
-  "totalArchiveVideos": 6486,
+  "generatedAt": "2026-12-03T12:00:20.708Z",
+  "totalArchiveVideos": 6494,
   "count": 500,
   "videos": [
-    {
-      "id": "lQ--bXklkQM",
-      "title": "Tezanos presenta su Dimisión tras el batacazo del CIS en el 29n",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lQ--bXklkQM",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
     {
       "id": "vV1ObsJGAlA",
       "title": "Así ha sido la llegada de las ‘pinturas profanas’ a Sijena 66 años después #shorts",
@@ -31,6 +19,18 @@
       "durationSeconds": null
     },
     {
+      "id": "lQ--bXklkQM",
+      "title": "Tezanos presenta su Dimisión tras el batacazo del CIS en el 29n",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lQ--bXklkQM",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
       "id": "wee4SGtxYKY",
       "title": "Omaha reflects on Warren Buffett's legacy",
       "source": "Reuters",
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/wee4SGtxYKY",
       "publishedAt": "2026-12-02",
       "durationSeconds": null
+    },
+    {
+      "id": "x75U5Cj-Fpw",
+      "title": "Diputados piden equiparar dietas con el Senado; imputan a Santiago Peña por enriquecimiento ilícito",
+      "source": "LA NACION",
+      "category": "Política",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x75U5Cj-Fpw",
+      "publishedAt": "2026-12-03T11:44:57.000Z",
+      "durationSeconds": 125
     },
     {
       "id": "-lCV4WB4Oik",
@@ -113,6 +125,30 @@
       "url": "https://www.youtube.com/shorts/bAv58JK92Cs",
       "publishedAt": "2026-12-03T02:25:22.000Z",
       "durationSeconds": 131
+    },
+    {
+      "id": "jKlO6GcREbI",
+      "title": "Como evitar ligações de spam e chamadas suspeitas no celular",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jKlO6GcREbI",
+      "publishedAt": "2026-12-03",
+      "durationSeconds": null
+    },
+    {
+      "id": "A8_YzAVJIIk",
+      "title": "Violence by Israeli settlers in the West Bank continues.",
+      "source": "Euronews English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A8_YzAVJIIk",
+      "publishedAt": "2026-12-03",
+      "durationSeconds": null
     },
     {
       "id": "gfQacLd_8KY",
@@ -3055,6 +3091,66 @@
       "durationSeconds": null
     },
     {
+      "id": "yL27Qp0z83U",
+      "title": "Violences conjugales: Fugu placé en garde à vue après la plainte de son ex-compagne Helydia",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yL27Qp0z83U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_RlmPrfhs18",
+      "title": "Marine Le Pen souhaite revenir sur la reconnaissance de la Palestine",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_RlmPrfhs18",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pg8JmAMr5H8",
+      "title": "Mathieu Lefèvre, soutien d'E. Philippe",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pg8JmAMr5H8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "arGS6bB_wSA",
+      "title": "Small plane crashes into a house in Texas",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/arGS6bB_wSA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DmfSMnoeOB4",
+      "title": "🟣 Las historias detrás de las cifras 🎙️ 3X3N #Antena3Noticias",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DmfSMnoeOB4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
       "id": "z0mEexWj02M",
       "title": "At least 24 killed in Russian strikes across Ukraine",
       "source": "Euronews English",
@@ -5907,102 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mIwkaLXCsBY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DYz1dj76O8A",
-      "title": "BUENOS DÍAS | Instalan casas de campaña en el INE",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DYz1dj76O8A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xGtlVMqikc0",
-      "title": "Luto en Hollywood | Muere el actor británico Michael Caine a los 93 años",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xGtlVMqikc0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dfEnDGCr0Sk",
-      "title": "Sandra Cuevas ofrece 100 mil pesos de recompensa por responsables del ataque contra su hermano",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dfEnDGCr0Sk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IjU6lyLS2Ug",
-      "title": "Albania uses Israeli drones to curb protests | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IjU6lyLS2Ug",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y4x_4LHwetA",
-      "title": "La cuisine chinoise fait entrée au patrimoine immatériel de l'Unesco",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y4x_4LHwetA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0nepgYLazz0",
-      "title": "China and North Korea draw closer as leaders pledge deeper cooperation",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0nepgYLazz0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uIjYDreK48c",
-      "title": "Man rescued after being swept away in San Diego floods",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uIjYDreK48c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3oa7wVfk4T8",
-      "title": "🔝 📰 #TopNews | Ha llegado el momento de subir de nivel",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3oa7wVfk4T8",
       "publishedAt": null,
       "durationSeconds": null
     }
