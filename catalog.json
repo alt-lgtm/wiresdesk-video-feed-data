@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T06:34:01.237Z",
-  "totalArchiveVideos": 6400,
+  "generatedAt": "2026-12-03T07:00:23.639Z",
+  "totalArchiveVideos": 6405,
   "count": 500,
   "videos": [
     {
@@ -28,6 +28,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vV1ObsJGAlA",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wee4SGtxYKY",
+      "title": "Omaha reflects on Warren Buffett's legacy",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wee4SGtxYKY",
+      "publishedAt": "2026-12-02",
       "durationSeconds": null
     },
     {
@@ -77,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "RCvfklrAEOc",
+      "title": "Vaga de frio atinge Balcãs com temperaturas a chegar aos 20 graus negativos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RCvfklrAEOc",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "0KmiZKOgD6M",
+      "title": "Bodycamera video in Wisconsin gymnast murder shown in trial",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0KmiZKOgD6M",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "gmR9JPPne3Y",
@@ -2983,63 +3019,27 @@
       "durationSeconds": null
     },
     {
-      "id": "ETjhjvzW1As",
-      "title": "Poços ilegais intensificam crise de abastecimento de água na Espanha",
-      "source": "g1",
+      "id": "-flPeQtRbrE",
+      "title": "McDonald's gets 'Home Alone' makeover",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ETjhjvzW1As",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "dbW0vBOD3-4",
-      "title": "Ministério Público investiga ligação do PCC em fraudes de licitações em São Paulo",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dbW0vBOD3-4",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "mwUnzTtOT-4",
-      "title": "Targhe straniere per evadere l’Iva: Dietro il sistema King Cars",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mwUnzTtOT-4",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "2FOVizQhodc",
-      "title": "Cuatro muertos y 13 heridos en el incendio de un edificio de Sant Boi Barcelona",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2FOVizQhodc",
-      "publishedAt": "2026-12-02",
-      "durationSeconds": null
-    },
-    {
-      "id": "f8zIhKH8nkE",
-      "title": "Burnham's 10-year plan: Will it be underwhelming?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f8zIhKH8nkE",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/-flPeQtRbrE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5CfU5TWWD-k",
+      "title": "A closer look at the ‘magnificent masterpiece’ gifted to Trump",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5CfU5TWWD-k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
