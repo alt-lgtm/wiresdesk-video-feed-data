@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T07:32:52.717Z",
-  "totalArchiveVideos": 6413,
+  "generatedAt": "2026-12-03T08:00:22.839Z",
+  "totalArchiveVideos": 6418,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "EDwvz835T1M",
+      "title": "Jensen Huang, CEO da Nvidia, faz aparição surpresa numa conferência em Washington",
+      "source": "Euronews Português",
+      "category": "Economía",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EDwvz835T1M",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "8Q-MXqdoHtw",
@@ -3055,6 +3067,54 @@
       "durationSeconds": null
     },
     {
+      "id": "G01RxYSBq78",
+      "title": "L'ambassade d'Allemagne et l'Opéra national d'Ukraine touchés par des frappes russes à Kiev",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G01RxYSBq78",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5lPwt376I-k",
+      "title": "GOP senators have heated exchange after Hawley accuses Cassidy of breaking promise",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5lPwt376I-k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YVcHCc6iWpA",
+      "title": "Iran says US naval blockade is worse than military conflict",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YVcHCc6iWpA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "498NbBqjZ9g",
+      "title": "Dashcam footage captures moment Russian drone strikes near Kyiv Opera House. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/498NbBqjZ9g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
       "id": "7iRRxxsB4_4",
       "title": "Wild animals found in car holding up Chick-fil-A drive-thru line",
       "source": "CNN",
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SeYqkNiUfbw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lV4LQE0R4eE",
-      "title": "Warren Buffett leaves behind legendary investing legacy",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lV4LQE0R4eE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4lQJcOKMp2Q",
-      "title": "US House of Representatives passes bill to release more Epstein files. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4lQJcOKMp2Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1TeIZcBkPa8",
-      "title": "Man arrested for pointing laser at sheriff's office helicopter",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1TeIZcBkPa8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4w0d8S7p5cA",
-      "title": "Israeli settlers attack churches in new ‘religious war’",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4w0d8S7p5cA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uGAD_TUuxKU",
-      "title": "El BID financiará al país con US$6000 millones; autorizan a Mercado Pago a operar como un banco",
-      "source": "LA NACION",
-      "category": "Economía",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uGAD_TUuxKU",
       "publishedAt": null,
       "durationSeconds": null
     }
