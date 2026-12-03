@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-03T06:00:26.718Z",
-  "totalArchiveVideos": 6394,
+  "generatedAt": "2026-12-03T06:34:01.237Z",
+  "totalArchiveVideos": 6400,
   "count": 500,
   "videos": [
     {
@@ -27,18 +27,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vV1ObsJGAlA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FFQ4b-QSHi4",
-      "title": "Milliardär Warren Buffet ist tot #tagesschau #nachrichten #news #buffett",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FFQ4b-QSHi4",
       "publishedAt": null,
       "durationSeconds": null
     },
@@ -89,6 +77,54 @@
       "url": "https://www.youtube.com/shorts/r38jsoH0jRI",
       "publishedAt": "2026-12-02T18:30:41.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "gmR9JPPne3Y",
+      "title": "Sigue Contingencia Ambiental; no circulan autos con engomado verde y terminación de placa 1 y 2",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gmR9JPPne3Y",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "_UZoa9YLUFg",
+      "title": "Chile fines French athletes over geoglyph trespass",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_UZoa9YLUFg",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "cafraRi3MSM",
+      "title": "Legendary war photographer: Why I would never go to war today",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cafraRi3MSM",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "OuA6VD-QDGM",
+      "title": "En la Demanda de Jesulín se aportan pruebas de Andrea Janeiro que no van a gustar a Belén Esteban",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OuA6VD-QDGM",
+      "publishedAt": "2026-12-02",
+      "durationSeconds": null
     },
     {
       "id": "SVx64uDGK8E",
@@ -3007,15 +3043,27 @@
       "durationSeconds": null
     },
     {
-      "id": "UQowYdbAAds",
-      "title": "Ketty Garat revela la presencia de la delegada de Melilla para \"Dirigir\" El voto musulmán el 29n",
-      "source": "ESdiario TV",
+      "id": "VKU8ZxCUsgE",
+      "title": "MÁS ALLÁ DE Taddei: Los antecedentes de la sobrerrepresentación en México",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "es",
+      "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UQowYdbAAds",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/VKU8ZxCUsgE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "M56GJ394meQ",
+      "title": "¿ADIÓS A LA DEMOCRACIA? Estos son los riesgos de la reforma electoral de Morena",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M56GJ394meQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/fG0MHwDo2v8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eMzfRPCKzDI",
-      "title": "Macron: \"Nunca me he inmiscuido en la política estadounidense\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eMzfRPCKzDI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6-em90yL_us",
-      "title": "Sybiha urges renewed diplomacy",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6-em90yL_us",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7YFBFXPPaEE",
-      "title": "El sanchismo continúa haciendo trampas: se afilan los cuchillos en Ferraz | editorial",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/7YFBFXPPaEE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_o_2-wJxEnU",
-      "title": "Nadal y Federer empuñan de nuevo la raqueta juntos en Manacor",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_o_2-wJxEnU",
       "publishedAt": null,
       "durationSeconds": null
     }
