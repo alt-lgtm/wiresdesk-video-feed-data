@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T08:06:19.293Z",
-  "totalArchiveVideos": 6961,
+  "generatedAt": "2026-12-04T08:37:37.968Z",
+  "totalArchiveVideos": 6967,
   "count": 500,
   "videos": [
     {
@@ -101,18 +101,6 @@
       "url": "https://www.youtube.com/shorts/-lCV4WB4Oik",
       "publishedAt": "2026-12-03T11:30:19.000Z",
       "durationSeconds": 69
-    },
-    {
-      "id": "Kf5ot2mQ4yA",
-      "title": "Why AI getting 'unbelievably good' at maths is causing concern",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kf5ot2mQ4yA",
-      "publishedAt": "2026-12-03T10:51:17.000Z",
-      "durationSeconds": 179
     },
     {
       "id": "4ptlGG1hvUE",
@@ -580,6 +568,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/X5Whbr3y4Qc",
       "publishedAt": "2026-12-03",
+      "durationSeconds": null
+    },
+    {
+      "id": "kVnt8-TJZB0",
+      "title": "Le véhicule de Jordan Bardella chahuté par des opposants en Guadeloupe",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kVnt8-TJZB0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BYfLg-sIoEg",
+      "title": "The AfD has radical plans for schools in Saxony-Anhalt | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BYfLg-sIoEg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OyTIQpn1Rhc",
+      "title": "González Urrutia aterriza en Caracas sin ser retenido pese a la recompensa de 100.000 dólares",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OyTIQpn1Rhc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "B3BnTFBxrN4",
+      "title": "Huang im Fragen-Hagel: \"Glauben Sie etwa, dass Elvis noch lebt?\"  #nvidia #huang #anhörung #usa",
+      "source": "ZDFheute",
+      "category": "Economía",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B3BnTFBxrN4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Tv7Z3Suo-qw",
+      "title": "Euronews Culture's Film of the Week: 'La Bola Negra' - 'Nobody disappears completely'",
+      "source": "Euronews English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Tv7Z3Suo-qw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ArB6zzJLm58",
+      "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ArB6zzJLm58",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/e_qT054DB04",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v2LCEau5gzg",
-      "title": "Fos-sur-Mer: l'accès au dépôt pétrolier bloqué par des marins",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v2LCEau5gzg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vT2dgx0FTVU",
-      "title": "Seit seinem 7. Lebensjahr sitzt Leopold Rupp im Rollstuhl – seit 7 Jahren arbeitet er als Arzt",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vT2dgx0FTVU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DKeuZsneUGs",
-      "title": "Are there parallels to Gaza in modern history #DohaDebates",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/DKeuZsneUGs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TGENUEjHSwk",
-      "title": "World's largest wildlife crossing opens in California",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TGENUEjHSwk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B3AjXfPMKJ8",
-      "title": "Torcedor do Santos morre após confronto com torcida do Botafogo na rodovia dos Imigrantes, SP",
-      "source": "g1",
-      "category": "Sociedad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B3AjXfPMKJ8",
       "publishedAt": null,
       "durationSeconds": null
     }
