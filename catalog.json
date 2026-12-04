@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T23:00:10.059Z",
-  "totalArchiveVideos": 7377,
+  "generatedAt": "2026-12-04T23:33:52.673Z",
+  "totalArchiveVideos": 7387,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/-4YSDPJAjzM",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "KX9nFQldUqo",
+      "title": "Un juez dictó prisión preventiva oficiosa a Michelle N, alcaldesa de Valle de Bravo, por extorsión",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KX9nFQldUqo",
+      "publishedAt": "2026-12-04T23:20:23.000Z",
+      "durationSeconds": 41
     },
     {
       "id": "pElr13bVU9E",
@@ -245,6 +257,54 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "QPy3neVLA1A",
+      "title": "Bloquean Insurgentes Sur por desabasto de medicinas en INP",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QPy3neVLA1A",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "nBs3SYScLac",
+      "title": "Corpo é encontrado nos escombros de hipermercado que pegou fogo em Belo Horizonte",
+      "source": "GloboNews",
+      "category": "Economía",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nBs3SYScLac",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "1fl9gfpRna0",
+      "title": "JAVIER MILEI insiste en negociar en separado del Mercosur #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1fl9gfpRna0",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "n7UqeJCDosc",
+      "title": "What is ARTEX and why is the AI-powered hacking tool such a threat?",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/n7UqeJCDosc",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "o-cP9BrNoCg",
@@ -1876,6 +1936,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "8vjbjHUa0y8",
+      "title": "Iran hosts ECO summit as it looks to offset US blockade",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8vjbjHUa0y8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g7MeFdrlY44",
+      "title": "Chef assaulted on New York City subway platform declared dead, Brooklyn DA says",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g7MeFdrlY44",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iUZiZiVX0hI",
+      "title": "LULA anuncia que BRASIL negociará en solitario con otros países en el MERCOSUR #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iUZiZiVX0hI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qCNwAdH_IJM",
+      "title": "Chris Wright: ‘No plans’ to restore Huang’s security clearance",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qCNwAdH_IJM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "40rzQd_VUJA",
+      "title": "Las nuevas emergencias que podrán activar una alerta en tu celular",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/40rzQd_VUJA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5883,126 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qADKZWr8Few",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XXvNgwFkD1E",
-      "title": "Rehabilitated bears released in Colorado",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XXvNgwFkD1E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N3xUMumJwHI",
-      "title": "Canadian tourist injured in crocodile attack on Mexico beach",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N3xUMumJwHI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N1wgXG2YPk0",
-      "title": "Watch Nvidia’s stock price as Huang faces Congress",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N1wgXG2YPk0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "no6VniUQNVw",
-      "title": "¡NO TIENEN LLENADERA! | Multan a automovilistas en Tijuana pese a las inundaciones",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/no6VniUQNVw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PlPyHsThi5A",
-      "title": "INFANCIA BAJO AMENAZA | Crimen organizado recluta a 136 menores en Jalisco",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PlPyHsThi5A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "auYvefZ_fXw",
-      "title": "Queman gas LP de forma controlada tras fuga en ducto; evacúan a 260 personas en Hidalgo",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/auYvefZ_fXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sb60w5HBZ3U",
-      "title": "Clashes in Beirut as Hezbollah protests enter third day | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sb60w5HBZ3U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pUTdgYhDl8Y",
-      "title": "Devastating floods impact thousands of displaced Palestinians in war-torn Gaza",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pUTdgYhDl8Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gS8iW8E9oLU",
-      "title": "Hundreds of animals killed in SoCal storm",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gS8iW8E9oLU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cu8rrinsrS0",
-      "title": "Why the Trump Administration Is Split Over Selling A.I. Chips to China",
-      "source": "The New York Times",
-      "category": "Tecnología",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cu8rrinsrS0",
       "publishedAt": null,
       "durationSeconds": null
     }
