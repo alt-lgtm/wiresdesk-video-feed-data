@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T20:05:18.793Z",
-  "totalArchiveVideos": 7305,
+  "generatedAt": "2026-12-04T20:36:56.411Z",
+  "totalArchiveVideos": 7313,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/-4YSDPJAjzM",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "W8RD0pbvLLc",
+      "title": "NYC teen's emotional Ivy league acceptance goes viral",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W8RD0pbvLLc",
+      "publishedAt": "2026-12-04T20:22:53.000Z",
+      "durationSeconds": 46
     },
     {
       "id": "2WW-njUS1r8",
@@ -173,6 +185,42 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "A_hcVfIbJzs",
+      "title": "El duro discurso de Lula da Silva sobre el futuro del Mercosur: dio golpes a la mesa",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A_hcVfIbJzs",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "J6jFELL1j-M",
+      "title": "Murió un bebé en el IMSS de San Luis Potosí y nadie lleva la cuenta de cuántos van",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J6jFELL1j-M",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "LkBKcsPeC2E",
+      "title": "Exclusivo: UE vai prolongar restrições de vistos a responsáveis georgianos por mais dois anos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LkBKcsPeC2E",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "DLc0SyE75Xc",
@@ -1456,6 +1504,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "tQt__WwWk-0",
+      "title": "Brazilian president warns Mercosur allies over independent trade deals",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tQt__WwWk-0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zfKjbk4LnAE",
+      "title": "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zfKjbk4LnAE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-LEr0bGnd_c",
+      "title": "Spider-Man fan recreates iconic scene with action figure and fairy lights",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-LEr0bGnd_c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "F4Q0l6Y5ebc",
+      "title": "How did restricted Nvidia AI chips get into China?",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/F4Q0l6Y5ebc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/m2j9zx2dz4k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z-SaloMZXoc",
-      "title": "Dangerous big rig police chase in Oklahoma",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z-SaloMZXoc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IlgMlXoWeRM",
-      "title": "Brasileira é aprovada no Bolshoi: 'Ser a 6ª brasileira aqui é uma emoção muito grande' #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IlgMlXoWeRM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "440Ek3aHQcE",
-      "title": "Com avanço da IA, big techs temem ataques e pedem 'upgrade' urgente de criptografia; entenda",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/440Ek3aHQcE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tJwB0sOGLTg",
-      "title": "50-vehicle pile-up in northern Italy leaves several people injured",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tJwB0sOGLTg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hU8yRtE9IRE",
-      "title": "Motorcyclist rescued after falling in front of oncoming train",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hU8yRtE9IRE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pbhny0HlwyM",
-      "title": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pbhny0HlwyM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cBavilIsZRo",
-      "title": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cBavilIsZRo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xsp0o7zk8RU",
-      "title": "El director de Nvidia admite que existe un contrabando de sus chips fuera de Estados Unidos",
-      "source": "Euronews en español",
-      "category": "Economía",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xsp0o7zk8RU",
       "publishedAt": null,
       "durationSeconds": null
     }
