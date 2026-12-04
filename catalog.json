@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T02:00:08.511Z",
-  "totalArchiveVideos": 6907,
+  "generatedAt": "2026-12-04T02:18:15.789Z",
+  "totalArchiveVideos": 6910,
   "count": 500,
   "videos": [
     {
@@ -859,27 +859,39 @@
       "durationSeconds": null
     },
     {
-      "id": "9Af6VdX1O0g",
-      "title": "Italy sues Netflix over d*** joke | DW News",
-      "source": "DW News",
+      "id": "tex45XQgC5g",
+      "title": "NO SON IMPROVISADOS | Así nacieron las fuerzas especiales del Ejército mexicano",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9Af6VdX1O0g",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/tex45XQgC5g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "1FKSROhMKDA",
-      "title": "Dog does impressive handstand in Norway",
-      "source": "ABC News",
+      "id": "aDbAE0q4Zxs",
+      "title": "Quase 30% das cidades brasileiras têm áreas de descarte consideradas lixões",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aDbAE0q4Zxs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bSKUfUD7fxY",
+      "title": "Tim Scott calls Jensen Huang a ‘walking contradiction’",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1FKSROhMKDA",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/shorts/bSKUfUD7fxY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/498NbBqjZ9g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7iRRxxsB4_4",
-      "title": "Wild animals found in car holding up Chick-fil-A drive-thru line",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7iRRxxsB4_4",
       "publishedAt": null,
       "durationSeconds": null
     }
