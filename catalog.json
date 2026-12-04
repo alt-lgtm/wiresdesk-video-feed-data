@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T21:34:52.664Z",
-  "totalArchiveVideos": 7340,
+  "generatedAt": "2026-12-04T22:00:20.118Z",
+  "totalArchiveVideos": 7349,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,30 @@
       "url": "https://www.youtube.com/shorts/-4YSDPJAjzM",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "BebHsmmTEH8",
+      "title": "Eric Kim wants you to trust professionals",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BebHsmmTEH8",
+      "publishedAt": "2026-12-04T21:59:17.000Z",
+      "durationSeconds": 91
+    },
+    {
+      "id": "dRUQZXOomlI",
+      "title": "No Mercosul, Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dRUQZXOomlI",
+      "publishedAt": "2026-12-04T21:55:51.000Z",
+      "durationSeconds": 32
     },
     {
       "id": "W8RD0pbvLLc",
@@ -185,6 +209,66 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "hTdNkcg2Qqg",
+      "title": "Lula: Brasil decidiu negociar sozinho com outros países",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hTdNkcg2Qqg",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "GQ1WOA8kayE",
+      "title": "Lula cita Putin, Xi e Trump e diz que nenhum líder ajudará América do Sul",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GQ1WOA8kayE",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "yUH6L1mpCM0",
+      "title": "Milei pede apoio regional em fala sobre soberania argentina nas Malvinas",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yUH6L1mpCM0",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "GekRLsz8xV4",
+      "title": "CUBA: Un video desde el avión que sobrevoló LA HABANA y repartió panfletos #shorts",
+      "source": "EL PAÍS",
+      "category": "Ciencia",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GekRLsz8xV4",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "k20XK1Rg29M",
+      "title": "U.S. Coast Guard seizes cocaine worth over $144 in 72 hours",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k20XK1Rg29M",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "otaMW92Ol4E",
@@ -1624,6 +1708,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "q3hDUaht5qA",
+      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/q3hDUaht5qA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2L4wW6skz8Y",
+      "title": "Why John Bolton’s decades of public service couldn’t keep him out of prison",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2L4wW6skz8Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5895,114 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dlXfTT1K2kU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MoE6PDKLdFw",
-      "title": "Mercosul divulga foto alterada com IA e chanceler do Brasil \"ganha\" bigode",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MoE6PDKLdFw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kA2WWgShJxY",
-      "title": "Rusia atacó con drones a la Ópera Nacional de Ucrania: falleció un músico de la orquesta",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kA2WWgShJxY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DcSbjJhrElU",
-      "title": "Chuva deixa a Ilha de Ormuz completamente vermelha no Irã",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DcSbjJhrElU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ygqbhP3sItQ",
-      "title": "\"Ya en casita, todo tranquilo\": el video que subió Boca tras la consagración de la Copa Argentina",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ygqbhP3sItQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e7iD4Mff_P4",
-      "title": "Pela 1ª vez em 10 anos, venezuelanos retornam ao país mais do que saem",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e7iD4Mff_P4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D47OqmUoJns",
-      "title": "Canon français: Rémi réagit à la proposition de Raphaël Glucksmann de créer ses propres banquets",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D47OqmUoJns",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hsMEqrOGyO8",
-      "title": "Nursery safety: Time to make CCTV compulsory?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hsMEqrOGyO8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kiz2znZiwZY",
-      "title": "‘What was the first clue, Sherlock?’: Sen. Kennedy grills Huang",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kiz2znZiwZY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GJjV0VD1txM",
-      "title": "Acidente envolvendo 50 veículos deixa mortos na Itália",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GJjV0VD1txM",
       "publishedAt": null,
       "durationSeconds": null
     }
