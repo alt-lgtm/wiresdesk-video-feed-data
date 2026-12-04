@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T06:12:18.757Z",
-  "totalArchiveVideos": 6948,
+  "generatedAt": "2026-12-04T07:00:28.599Z",
+  "totalArchiveVideos": 6951,
   "count": 500,
   "videos": [
     {
@@ -655,27 +655,39 @@
       "durationSeconds": null
     },
     {
-      "id": "z25gP40zIJw",
-      "title": "Japão: robô da Mitsubishi Electric resolve cubo Rubik em 0,081 s e bate recorde",
+      "id": "Vy8itrMYfok",
+      "title": "Estados Unidos: CEO da Nvidia admite contrabando de chips em audição no Senado",
       "source": "Euronews Português",
-      "category": "Actualidad",
+      "category": "Economía",
       "country": "pt",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z25gP40zIJw",
-      "publishedAt": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/Vy8itrMYfok",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "LX1pqucXtjk",
-      "title": "360 migrants found trapped in Mexico | DW News",
-      "source": "DW News",
+      "id": "QBLGO9YTRPM",
+      "title": "Storm rips roof off of California home",
+      "source": "ABC News",
       "category": "Sociedad",
-      "country": "global",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LX1pqucXtjk",
-      "publishedAt": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/QBLGO9YTRPM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JwCQnkgTXcU",
+      "title": "Jensen Huang was praised by tech leaders, then grilled by senators",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JwCQnkgTXcU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/IiHalWHOI1c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XhqfRpDqbvU",
-      "title": "Russische Drohne schlägt vor deutscher Botschaft ein #Nachrichten #news #tagesschau #Ukraine",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XhqfRpDqbvU",
       "publishedAt": null,
       "durationSeconds": null
     }
