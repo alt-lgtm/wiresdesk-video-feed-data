@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T07:00:28.599Z",
-  "totalArchiveVideos": 6951,
+  "generatedAt": "2026-12-04T07:34:51.875Z",
+  "totalArchiveVideos": 6954,
   "count": 500,
   "videos": [
     {
@@ -652,6 +652,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/peZI2ryhfJ8",
       "publishedAt": "2026-12-03",
+      "durationSeconds": null
+    },
+    {
+      "id": "l8_QS0EAIWY",
+      "title": "Meta obrigada a facilitar denúncia de conteúdos ilegais no Facebook e Instagram na UE",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/l8_QS0EAIWY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FU4UkkCTY80",
+      "title": "China 2.0 export wave hits UK",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FU4UkkCTY80",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "z72hMYOK--A",
+      "title": "Jordan Bardella pris à partie lors d'un déplacement en Guadeloupe",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z72hMYOK--A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/hKyyEylyZVw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "omGifXY4dQQ",
-      "title": "🌹 ¿El nuevo Pedro Sánchez? Quién es Borja Sanjuán, el concejal socialista de Valencia 🏛️🇪🇸",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/omGifXY4dQQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "o4Z8AS1yUME",
-      "title": "🚨 Al menos ocho muertos en KIEV tras un ataque RUSO 🇺🇦🔥",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/o4Z8AS1yUME",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IiHalWHOI1c",
-      "title": "Did America betray its Black citizens? | Nikole Hannah-Jones #DejaVu #Shorts #Podcast",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/IiHalWHOI1c",
       "publishedAt": null,
       "durationSeconds": null
     }
