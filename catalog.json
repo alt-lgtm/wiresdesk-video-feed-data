@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T06:00:22.169Z",
-  "totalArchiveVideos": 6947,
+  "generatedAt": "2026-12-04T06:12:18.757Z",
+  "totalArchiveVideos": 6948,
   "count": 500,
   "videos": [
     {
@@ -125,18 +125,6 @@
       "url": "https://www.youtube.com/shorts/2I0Ks4OoHek",
       "publishedAt": "2026-12-03T10:30:27.000Z",
       "durationSeconds": 75
-    },
-    {
-      "id": "hyUs3yt7lmM",
-      "title": "Robot de Mitsubishi Electric resuelve el cubo de Rubik en 0,081 segundos y bate el récord mundial",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hyUs3yt7lmM",
-      "publishedAt": "2026-12-03T09:55:34.000Z",
-      "durationSeconds": 42
     },
     {
       "id": "4ptlGG1hvUE",
@@ -688,6 +676,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LX1pqucXtjk",
       "publishedAt": "2026-12-03",
+      "durationSeconds": null
+    },
+    {
+      "id": "JrcDL03rHg0",
+      "title": "SIN PERDER SU ESENCIA: Luis Miguel explica cómo cantar para todas las generaciones",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JrcDL03rHg0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
