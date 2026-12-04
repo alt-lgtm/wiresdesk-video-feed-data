@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T03:33:31.475Z",
-  "totalArchiveVideos": 6923,
+  "generatedAt": "2026-12-04T03:49:17.086Z",
+  "totalArchiveVideos": 6924,
   "count": 500,
   "videos": [
     {
@@ -787,15 +787,15 @@
       "durationSeconds": null
     },
     {
-      "id": "3hF5Ghr8yR0",
-      "title": "US Congress sends bill to force release of more Epstein files to Trump",
-      "source": "Euronews English",
+      "id": "LBMBUU2y_Vs",
+      "title": "GOP senator who questioned Huang said he ‘misled’ Congress with testimony",
+      "source": "CNN",
       "category": "Política",
-      "country": "global",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3hF5Ghr8yR0",
-      "publishedAt": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/LBMBUU2y_Vs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
