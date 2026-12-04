@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T04:32:51.894Z",
-  "totalArchiveVideos": 6932,
+  "generatedAt": "2026-12-04T05:00:24.901Z",
+  "totalArchiveVideos": 6936,
   "count": 500,
   "videos": [
     {
@@ -751,15 +751,51 @@
       "durationSeconds": null
     },
     {
-      "id": "QUnqwL-PQXo",
-      "title": "Rescuers save 19 people stranded on ski lift in western Ukraine. #Ukraine #Skiing #BBCNews",
-      "source": "BBC News",
-      "category": "Sociedad",
-      "country": "gb",
+      "id": "YrOpUcrUkj8",
+      "title": "¿VOLVIÓ O REPITIÓ? | El regreso musical de Luis Miguel divide opiniones",
+      "source": "Azteca Noticias",
+      "category": "Cultura",
+      "country": "mx",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/YrOpUcrUkj8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "85Fxo1IbKBY",
+      "title": "Anti-death penalty activists rally against Nidal Hasan execution",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QUnqwL-PQXo",
-      "publishedAt": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/85Fxo1IbKBY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "snoGM5-8Y6k",
+      "title": "UK fuel prices see record monthly fall",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/snoGM5-8Y6k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "T8SqnWnIpAk",
+      "title": "California farmers facing $100 million in flood damage",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/T8SqnWnIpAk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZlcVZ_4AMwM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PxJlkrLrBQk",
-      "title": "Mourinho contra los \"gatos escondidos\" y contento con el árbitro \"no es un arbitrino\"",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PxJlkrLrBQk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kNKjIzH5d8w",
-      "title": "Fuertes lluvias dejan inundaciones en los capos de refugiados de Gaza #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kNKjIzH5d8w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bP8bG8BJbbQ",
-      "title": "Les Écologistes veulent instaurer le congé climatique",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bP8bG8BJbbQ",
       "publishedAt": null,
       "durationSeconds": null
     }
