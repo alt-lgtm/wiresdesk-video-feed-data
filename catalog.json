@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T03:00:09.989Z",
-  "totalArchiveVideos": 7425,
+  "generatedAt": "2026-12-05T03:34:28.328Z",
+  "totalArchiveVideos": 7432,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,30 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "NoWhSgLw0j0",
+      "title": "Habló el autor del video en el que Javier Milei golpea periodistas: “Son las reglas del juego”",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NoWhSgLw0j0",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "Lm3C1WQmJUY",
+      "title": "Un auto quedó sobre el muro de contención en avenida 602 tras perder el control por velocidad",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Lm3C1WQmJUY",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "t6rWrnEdQTs",
@@ -2188,6 +2212,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "IHF1qKtBnXI",
+      "title": "Veja conversas com Vorcaro que levaram ao afastamento do presidente do Fundo Garantidor de Créditos",
+      "source": "GloboNews",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IHF1qKtBnXI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lNskOwGkVwc",
+      "title": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lNskOwGkVwc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pC5ekW3FzvQ",
+      "title": "Gen Alpha puppeteer keeps wayang alive | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pC5ekW3FzvQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "a4c7XakMOD4",
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a4c7XakMOD4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5wPgk3sUhgE",
+      "title": "Influencer who rafted down LA River during storm detained by ICE",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5wPgk3sUhgE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/T8SqnWnIpAk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "o19x_TTEmjo",
-      "title": "HUIR NO LE SALVÓ LA VIDA| Karen intentó escapar de su agresor, pero él la persiguió",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/o19x_TTEmjo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fzpJFEDxsZs",
-      "title": "More Gambian women head to Europe in search of work",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fzpJFEDxsZs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "shHgh21XNlI",
-      "title": "ANUNCIA SU REGRESO | Edmundo González Urrutia prepara su vuelta a Venezuela",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/shHgh21XNlI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qSffhdm6xgY",
-      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qSffhdm6xgY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cE31-VSH1uQ",
-      "title": "Tourist injured in crocodile attack on Mexico beach",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cE31-VSH1uQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9HutJV7dTCw",
-      "title": "Trumps light National Christmas Tree in DC",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9HutJV7dTCw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "txwce7g1554",
-      "title": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/txwce7g1554",
       "publishedAt": null,
       "durationSeconds": null
     }
