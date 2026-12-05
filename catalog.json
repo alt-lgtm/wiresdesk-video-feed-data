@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T08:34:22.445Z",
-  "totalArchiveVideos": 7458,
+  "generatedAt": "2026-12-05T09:00:17.173Z",
+  "totalArchiveVideos": 7459,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "-PRIY0wBeXI",
+      "title": "\"Je pense que ce sera moi\", Bruno Retailleau",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-PRIY0wBeXI",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "ZJz7UTYyldA",
@@ -5991,18 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xAvPzqI03Mc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "STuT2xXvED4",
-      "title": "Pytanie o podsłuchiwanie Pegasusem polityków PiS-u i wymowna cisza...  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/STuT2xXvED4",
       "publishedAt": null,
       "durationSeconds": null
     }
