@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T12:00:20.581Z",
-  "totalArchiveVideos": 7491,
+  "generatedAt": "2026-12-05T12:30:14.273Z",
+  "totalArchiveVideos": 7497,
   "count": 500,
   "videos": [
     {
@@ -91,6 +91,18 @@
       "durationSeconds": 21
     },
     {
+      "id": "7tudDxOSTV8",
+      "title": "🌹 Francina Armengol, presidenta de la gestora del PSOE: \"Un gracias enorme a Pedro Sánchez\" 🏛️🇪🇸",
+      "source": "El Confidencial",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7tudDxOSTV8",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
       "id": "vI9H5bWFH2c",
       "title": "Sujetos armados balearon y asaltaron un tráiler en Acatzingo, Puebla, llevándose al conductor",
       "source": "Azteca Noticias",
@@ -125,6 +137,18 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "gRjxvYfIdTk",
+      "title": "\"Mechanizm jest dokładnie ten sam\"",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gRjxvYfIdTk",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "OMFZ9-n4jLA",
@@ -2596,6 +2620,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "XBTm8EOrRSU",
+      "title": "Cuba denuncia violação do espaço aéreo após avião lançar panfletos sobre Havana",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XBTm8EOrRSU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "N6_gsG23N9s",
+      "title": "The real woman behind a viral AI chatbot explains why she did it. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N6_gsG23N9s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5C59Vq-Sq7M",
+      "title": "MI6 chief gives 'catastrophic' AI warning and calls for 'hotline' with China",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5C59Vq-Sq7M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-6728ROpKqA",
+      "title": "‘The public needs to know which voting records are AI’",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-6728ROpKqA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2sRdcld3LV0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J_xWzgbgjn4",
-      "title": "\"Il a été ass*ssiné parce qu'il était noir\"",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J_xWzgbgjn4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nrYp9dJkZrY",
-      "title": "Rentenrefom - aber auf wessen Kosten? | #lanz #ZDFheute #Rente",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nrYp9dJkZrY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "79E1F6goPho",
-      "title": "Why rumors of AI breakthroughs have bitcoin spooked",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/79E1F6goPho",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D4RBYOzBiPQ",
-      "title": "Want a sustainable way to eat fish? Forget it, there isn't one",
-      "source": "The Guardian",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D4RBYOzBiPQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fiBR1Lf1Q5Q",
-      "title": "Itália negoceia com von der Leyen um orçamento da UE mais equilibrado",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fiBR1Lf1Q5Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ei36xzktdiA",
-      "title": "EU security advisor: shooting down Russian missiles is 'necessary'",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ei36xzktdiA",
       "publishedAt": null,
       "durationSeconds": null
     }
