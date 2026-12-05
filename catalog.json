@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T15:00:13.378Z",
-  "totalArchiveVideos": 7521,
+  "generatedAt": "2026-12-05T15:30:13.966Z",
+  "totalArchiveVideos": 7527,
   "count": 500,
   "videos": [
     {
@@ -2632,6 +2632,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "y0yoYWRULFc",
+      "title": "Brasil registra feito histórico no combate ao HIV após 40 anos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y0yoYWRULFc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2kURL_SMQFY",
+      "title": "Acidente na BR-040 deixa quatro mortos e 23 feridos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2kURL_SMQFY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pKQPoPGbvcA",
+      "title": "Guerre en Ukraine: plus de 16.000 civils toujours détenus par les Russes",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pKQPoPGbvcA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6DtZ4Qzl5H0",
+      "title": "Fourmis : le secret de leur super-pouvoir révélé",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6DtZ4Qzl5H0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BGhUPCB9FAI",
+      "title": "Qatar y sus socios hacen todo lo posible por la paz en Irán en el estreno del Foro de Doha",
+      "source": "Euronews en español",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BGhUPCB9FAI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tDS5i0BiQHc",
+      "title": "Trump names Mike Waltz as new White House press secretary",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tDS5i0BiQHc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Wxbu0Y-l9BM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BYjCGvgj4tw",
-      "title": "the French president called for more investment in AI.",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BYjCGvgj4tw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "doFG2oJc5pA",
-      "title": "L'inverno con le bollette più care di sempre",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/doFG2oJc5pA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vsg_1Wi2dZc",
-      "title": "Alluvione tra gli sfollati, a Gaza annega un bimbo di 5 anni",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vsg_1Wi2dZc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Qt3t0_bVoG4",
-      "title": "L’Algérie fait inscrire l’art du zellige au patrimoine de l’Unesco",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Qt3t0_bVoG4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "S2RVk_UHEyg",
-      "title": "«Un cri de douleur»: le discours de la mère de Pengo Bossio Wangi, victime de l'attentat de Trappes",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S2RVk_UHEyg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pA1tpYsCN1c",
-      "title": "Radikale Siedler haben Kirchen im besetzten Westjordanland angegriffen. #shorts #tagesschau",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pA1tpYsCN1c",
       "publishedAt": null,
       "durationSeconds": null
     }
