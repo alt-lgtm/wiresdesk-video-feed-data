@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T01:00:08.147Z",
-  "totalArchiveVideos": 7402,
+  "generatedAt": "2026-12-05T01:32:56.329Z",
+  "totalArchiveVideos": 7406,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,30 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "OqBOyNsFYOQ",
+      "title": "Man shot by ICE in San Antonio in critical condition",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OqBOyNsFYOQ",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "IT6xbucS4bY",
+      "title": "Trump tries to move AI focus away from Nvidia scandal",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IT6xbucS4bY",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "qMu-mQpwrv0",
@@ -2020,6 +2044,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "EZPGm6_msio",
+      "title": "Cuatro policías municipales de Ecatepec fueron detenidos por presunto secuestro exprés agravado",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EZPGm6_msio",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_1EyAEtPssI",
+      "title": "Bracing for the execution of her son’s murderer",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_1EyAEtPssI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/eQElSdzPlCg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tED3YfYHIRk",
-      "title": "¡TREMENDA OLA INESPERADA! | Automovilista empapa a pareja en calles inundadas de Tijuana",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tED3YfYHIRk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LXGOdx0RY_0",
-      "title": "MERECE SER AMADA | Cachorrita abandonada y atropellada busca un hogar en CDMX",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LXGOdx0RY_0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ftCyTexHVhE",
-      "title": "‘The love didn’t die just because the person did’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ftCyTexHVhE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1yRW0oe3buQ",
-      "title": "Unconscious man rescued from train tracks in Vietnam",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1yRW0oe3buQ",
       "publishedAt": null,
       "durationSeconds": null
     }
