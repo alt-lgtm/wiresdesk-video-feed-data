@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T03:34:28.328Z",
-  "totalArchiveVideos": 7432,
+  "generatedAt": "2026-12-05T03:48:19.668Z",
+  "totalArchiveVideos": 7434,
   "count": 500,
   "videos": [
     {
@@ -2212,6 +2212,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "BwbG1bZazd8",
+      "title": "Milhares de pessoas celebram festa de Santa Bárbara e Iansã em Salvador",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BwbG1bZazd8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "t7M8w3DtXUQ",
+      "title": "Gaza families face second winter in waterlogged tents as aid groups warn of disease",
+      "source": "Al Jazeera English",
+      "category": "Salud",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/t7M8w3DtXUQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/85Fxo1IbKBY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "snoGM5-8Y6k",
-      "title": "UK fuel prices see record monthly fall",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/snoGM5-8Y6k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "T8SqnWnIpAk",
-      "title": "California farmers facing $100 million in flood damage",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T8SqnWnIpAk",
       "publishedAt": null,
       "durationSeconds": null
     }
