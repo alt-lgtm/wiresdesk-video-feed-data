@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T08:09:23.597Z",
-  "totalArchiveVideos": 7457,
+  "generatedAt": "2026-12-05T08:34:22.445Z",
+  "totalArchiveVideos": 7458,
   "count": 500,
   "videos": [
     {
@@ -2356,6 +2356,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "3Q8C7qOsaKU",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3Q8C7qOsaKU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "pl",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/STuT2xXvED4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YNSOt9iFppc",
-      "title": "Enfant du Téléthon, Lubin est devenu photographe professionnel",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YNSOt9iFppc",
       "publishedAt": null,
       "durationSeconds": null
     }
