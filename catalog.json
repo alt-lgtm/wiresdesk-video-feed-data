@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T07:06:03.566Z",
-  "totalArchiveVideos": 7453,
+  "generatedAt": "2026-12-05T07:38:15.943Z",
+  "totalArchiveVideos": 7455,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,30 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "c3ZgeX68Ry4",
+      "title": "Banquet du Canon français: la CRS8 déployée à Vannes pour encadrer l'événement",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c3ZgeX68Ry4",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "Zr6Huu_1sXc",
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zr6Huu_1sXc",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "-KSPJhmyqWU",
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ppRsa9SIuJE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GCPGZ3uKabo",
-      "title": "La cesta de Navidad en Portugal sube casi un 11% en un año con el bacalao disparado",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GCPGZ3uKabo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l8_QS0EAIWY",
-      "title": "Meta obrigada a facilitar denúncia de conteúdos ilegais no Facebook e Instagram na UE",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l8_QS0EAIWY",
       "publishedAt": null,
       "durationSeconds": null
     }
