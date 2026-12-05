@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T01:32:56.329Z",
-  "totalArchiveVideos": 7406,
+  "generatedAt": "2026-12-05T02:00:20.786Z",
+  "totalArchiveVideos": 7413,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,42 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "OHcx4sJNS6U",
+      "title": "Continúan las investigaciones por los 13 funcionarios detenidos recientemente en el Edomex",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OHcx4sJNS6U",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "LOio38n8K8Y",
+      "title": "Análise: Lula põe peso econômico do Brasil na mesa do Mercosul | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LOio38n8K8Y",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "Jw8W2pDJ488",
+      "title": "Masked Officer Drags a Worker Out of a Grocery Store",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Jw8W2pDJ488",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "OqBOyNsFYOQ",
@@ -2044,6 +2080,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "nMAxEvTFLac",
+      "title": "Millions impacted by severe storms across the country",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nMAxEvTFLac",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4Y2K3dXaVcQ",
+      "title": "What's to become of Warren Buffett's billions? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4Y2K3dXaVcQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Jcdrx-hpYEM",
+      "title": "Plane drops leaflets in Cuba calling for free elections",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Jcdrx-hpYEM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "24ioCXkeK5E",
+      "title": "Huge crowds join Sadr-called prayer in Baghdad demanding reform and an end to corruption",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/24ioCXkeK5E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ryFZJPfruBQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4nhNCIGjduE",
-      "title": "Investigan a Federico Beligoy: levantan su secreto fiscal",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4nhNCIGjduE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V3SL1oD0ED4",
-      "title": "COCHES BOMBA EXPLOTAN | ¿Por qué no se consideran actos de terrorismo en México?",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V3SL1oD0ED4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kIYkAK3J6F8",
-      "title": "Italy's farmers at risk as rising costs threaten family businesses",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kIYkAK3J6F8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tex45XQgC5g",
-      "title": "NO SON IMPROVISADOS | Así nacieron las fuerzas especiales del Ejército mexicano",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tex45XQgC5g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aDbAE0q4Zxs",
-      "title": "Quase 30% das cidades brasileiras têm áreas de descarte consideradas lixões",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aDbAE0q4Zxs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bSKUfUD7fxY",
-      "title": "Tim Scott calls Jensen Huang a ‘walking contradiction’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bSKUfUD7fxY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eQElSdzPlCg",
-      "title": "¿MÉXICO REPITE HISTORIA? | Ocho años de Morena: la advertencia desde Bolivia",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eQElSdzPlCg",
       "publishedAt": null,
       "durationSeconds": null
     }
