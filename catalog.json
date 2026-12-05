@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T22:00:25.669Z",
-  "totalArchiveVideos": 7635,
+  "generatedAt": "2026-12-05T22:30:20.884Z",
+  "totalArchiveVideos": 7639,
   "count": 500,
   "videos": [
     {
@@ -2488,6 +2488,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VNRrj3Sw7pg",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "MkuUNH78oP0",
+      "title": "Despedida tumbera: así fue el homenaje a un delincuente abatido por su víctima",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MkuUNH78oP0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ikoYaq-OLXA",
+      "title": "'Like something out of a movie': Media witnesses on Fort Hood execution",
+      "source": "Sky News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ikoYaq-OLXA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sGbJ1JIlwok",
+      "title": "Hegseth: ‘Justice’ was served with Fort Hood execution",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sGbJ1JIlwok",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nroWp5jfWZI",
+      "title": "¿Quién garantiza la imparcialidad del INE?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nroWp5jfWZI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5Kckxt4jYCo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "m7ynjmkKk3E",
-      "title": "Ex-Trump adviser John Bolton arrives for sentencing over classified files sent to relatives",
-      "source": "Associated Press",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/m7ynjmkKk3E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oT1g_FM9exg",
-      "title": "Fonction publique: l'IA permettrait de supprimer \"150.000 postes\", selon Bruno Retailleau",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oT1g_FM9exg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vUTkD03rEWE",
-      "title": "Cybersécurité et IA",
-      "source": "Franceinfo",
-      "category": "Tecnología",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vUTkD03rEWE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "shfZyaYaD0Y",
-      "title": "Femmes 2026 vdef.mp4",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/shfZyaYaD0Y",
       "publishedAt": null,
       "durationSeconds": null
     }
