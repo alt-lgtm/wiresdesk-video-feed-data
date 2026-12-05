@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T10:35:01.333Z",
-  "totalArchiveVideos": 7475,
+  "generatedAt": "2026-12-05T11:00:25.319Z",
+  "totalArchiveVideos": 7478,
   "count": 500,
   "videos": [
     {
@@ -55,18 +55,6 @@
       "durationSeconds": null
     },
     {
-      "id": "-4YSDPJAjzM",
-      "title": "Activistas contra la pena de muerte protestan frente a Fort Hood ante el fusilamiento de Nidal Hasan",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-4YSDPJAjzM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
       "id": "vI9H5bWFH2c",
       "title": "Sujetos armados balearon y asaltaron un tráiler en Acatzingo, Puebla, llevándose al conductor",
       "source": "Azteca Noticias",
@@ -101,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "vtah_jg2f5A",
+      "title": "#YaTDijo... Raffaella Carrà 🔷 \"Con los inmigrantes y los muros vamos a la locura”",
+      "source": "RTVE Noticias",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vtah_jg2f5A",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "9TsJbad9HNg",
+      "title": "Sentencian a 6 meses de prisión a John Bolton por manejo indebido de información clasificada",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9TsJbad9HNg",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "rLsxnqZEcxA",
@@ -2476,6 +2488,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "LOsthqj3Dnk",
+      "title": "Gaza families face winter storms in fragile, flooded tents",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LOsthqj3Dnk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1DxguY8mMRc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eqFSK3hc2GQ",
-      "title": "Presupuesto UE 2028-2034: Meloni pide a von der Leyen un acuerdo más equilibrado",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eqFSK3hc2GQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yx4tlByyr5U",
-      "title": "El momento de la llegada de Edmundo González Urrutia a Venezuela desde su exilio #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yx4tlByyr5U",
       "publishedAt": null,
       "durationSeconds": null
     }
