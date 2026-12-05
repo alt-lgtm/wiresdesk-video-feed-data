@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T13:30:19.412Z",
-  "totalArchiveVideos": 7505,
+  "generatedAt": "2026-12-05T13:48:04.318Z",
+  "totalArchiveVideos": 7511,
   "count": 500,
   "videos": [
     {
@@ -2632,6 +2632,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "ViSTidtHPcw",
+      "title": "China investiga el incendio en un túnel que ha dejado 26 muertos",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ViSTidtHPcw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_ntdQOkat48",
+      "title": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic #g1 #notícias",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_ntdQOkat48",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6ATZKwx0k7Q",
+      "title": "Depressão não tratada aumenta risco de demência, alerta psiquiatra",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6ATZKwx0k7Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xR3ogRkyPvU",
+      "title": "El Comité Federal del PSOE se pone en pie y dedica un aplauso a Pedro SÁNCHEZ #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xR3ogRkyPvU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iMX3eb1ojqo",
+      "title": "An EU leader with no English? Spain's Feijóo divides opinion online",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/iMX3eb1ojqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xLLv06AgLJI",
+      "title": "Pilar Alegría llama 'Francostein' al posible Gobierno de coalición PP-Vox #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xLLv06AgLJI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jgJ9ZNYcBek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pQoT6gOzH08",
-      "title": "EU security advisor: shooting down Russian missiles is 'necessary'",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pQoT6gOzH08",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JzgWYMidq3U",
-      "title": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JzgWYMidq3U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LX1KfZj-aDI",
-      "title": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LX1KfZj-aDI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HDpwxqlFjFo",
-      "title": "Attentat de Trappes: la mère de Pengo Bossio Wangi \"refuse que la haine raciale devienne réalité\"",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HDpwxqlFjFo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b9zzcwNtkyI",
-      "title": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b9zzcwNtkyI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BArQ_xjeBcA",
-      "title": "My name is Kafa. I kill Russians. TVN24+",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BArQ_xjeBcA",
       "publishedAt": null,
       "durationSeconds": null
     }
