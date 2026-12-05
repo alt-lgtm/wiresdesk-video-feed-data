@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T07:38:15.943Z",
-  "totalArchiveVideos": 7455,
+  "generatedAt": "2026-12-05T08:09:23.597Z",
+  "totalArchiveVideos": 7457,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "ZJz7UTYyldA",
+      "title": "Argentina: explosão em fábrica química da PECOM provoca derrame no Atlântico",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZJz7UTYyldA",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "KX9nFQldUqo",
@@ -2344,6 +2356,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "yuwRPMBpTek",
+      "title": "'Maybe he was hit... but he's in great shape': Trump on F-16 pilot",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yuwRPMBpTek",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YNSOt9iFppc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OLyU96IhcQs",
-      "title": "unknown",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OLyU96IhcQs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ppRsa9SIuJE",
-      "title": "Edmundo González, recibido por cientos de personas tras regresar a Venezuela tras dos años de exilio",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ppRsa9SIuJE",
       "publishedAt": null,
       "durationSeconds": null
     }
