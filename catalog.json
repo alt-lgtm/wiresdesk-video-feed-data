@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T04:22:11.413Z",
-  "totalArchiveVideos": 7437,
+  "generatedAt": "2026-12-05T05:00:25.264Z",
+  "totalArchiveVideos": 7440,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "yPzE0kmpRbc",
+      "title": "Dan prisión preventiva a alcaldesa de Valle de Bravo, tras caer en la \"Operación Enjambre\".",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yPzE0kmpRbc",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "NoWhSgLw0j0",
@@ -2212,6 +2224,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "JwSqdFirih0",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JwSqdFirih0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ey7x_c7Kesc",
+      "title": "Mercosur leaders split over individual trade deals as Lula and Milei clash in Uruguay",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ey7x_c7Kesc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zbsfGZyMQUg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H1tjQ6cvrOs",
-      "title": "Former FBI counterintelligence agent weighs in on Huang testimony",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H1tjQ6cvrOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "G2TtMGCWXWk",
-      "title": "Could Ethiopia’s conflict become a regional war?",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/G2TtMGCWXWk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yfeB2AExuRU",
-      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yfeB2AExuRU",
       "publishedAt": null,
       "durationSeconds": null
     }
