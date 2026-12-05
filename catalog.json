@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T22:30:20.884Z",
-  "totalArchiveVideos": 7639,
+  "generatedAt": "2026-12-05T22:49:22.668Z",
+  "totalArchiveVideos": 7642,
   "count": 500,
   "videos": [
     {
@@ -51,18 +51,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1pafpHs-PlE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "I-0fQE93ykw",
-      "title": "Dudas en la Fiscalía sobre la imputación de Sánchez: antes debe declarar Leire, Cerdán y Dolset",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/I-0fQE93ykw",
       "publishedAt": null,
       "durationSeconds": null
     },
@@ -2467,27 +2455,39 @@
       "durationSeconds": null
     },
     {
-      "id": "SeUjvyF-ouI",
-      "title": "Trump ‘hasn’t seen anything’ that warrants Huang leaving Nvidia",
+      "id": "At4gjdH5Tis",
+      "title": "‘Mr. Mmmmm’: Horse with 16-1 odds and announcer go viral",
       "source": "CNN",
-      "category": "Economía",
+      "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SeUjvyF-ouI",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/At4gjdH5Tis",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "VNRrj3Sw7pg",
-      "title": "El PSOE abierto en canal: se organiza la corriente socialdemócrata",
-      "source": "ESdiario TV",
+      "id": "yqt01_IMGm0",
+      "title": "Bethlehem lights Christmas tree as struggling businesses hope for visitors to return",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VNRrj3Sw7pg",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/yqt01_IMGm0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "L7oY1PEIuZ0",
+      "title": "How Google Maps is failing Palestinians",
+      "source": "Al Jazeera English",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L7oY1PEIuZ0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
