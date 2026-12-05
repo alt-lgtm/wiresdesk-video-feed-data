@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-04T23:33:52.673Z",
-  "totalArchiveVideos": 7387,
+  "generatedAt": "2026-12-05T00:00:11.725Z",
+  "totalArchiveVideos": 7393,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,18 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "nkHNhE0OEtU",
+      "title": "Un bombero quedó envuelto en llamas mientras combatía un incendio en un edificio de Kazajistán",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nkHNhE0OEtU",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "QPy3neVLA1A",
@@ -1936,6 +1948,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "4IRD0qowJi8",
+      "title": "#AstroNoticias | La Luna, Venus y Espiga formarán un triángulo en el cielo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4IRD0qowJi8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pTn4Yspale0",
+      "title": "Man rushes at Chris Hemsworth during 'Avengers' premiere",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pTn4Yspale0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tByadiup_0g",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tByadiup_0g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gbMJpN6vmNY",
+      "title": "U.S. fighter jet goes down near Strait of Hormuz; pilot reportedly rescued",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gbMJpN6vmNY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SbrLaupkcUw",
+      "title": "Melania Trump and West Wing at odds over Oleshky ceasefire",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SbrLaupkcUw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-65u1bKDI4U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p8FAOBHG23Y",
-      "title": "New Jersey man allegedly killed by 'neighbor from hell'",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p8FAOBHG23Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4QtVYVGU4n8",
-      "title": "Trump administration proposes new nutrition rules for school meals",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4QtVYVGU4n8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pn1ca3v1fa8",
-      "title": "Elle Fanning announces engagement",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pn1ca3v1fa8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sz8kYGcNW74",
-      "title": "Justiça autoriza Discord a retomar lives para maiores de 18 anos #g1 #globonews #notícias",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sz8kYGcNW74",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LIufeDGeJgk",
-      "title": "Slow-moving meteor streaks over Puerto Rico",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LIufeDGeJgk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qADKZWr8Few",
-      "title": "Body found in vehicle swept away by Arizona floodwaters",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qADKZWr8Few",
       "publishedAt": null,
       "durationSeconds": null
     }
