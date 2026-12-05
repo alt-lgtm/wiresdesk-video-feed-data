@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T00:00:11.725Z",
-  "totalArchiveVideos": 7393,
+  "generatedAt": "2026-12-05T00:33:52.622Z",
+  "totalArchiveVideos": 7399,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,54 @@
       "url": "https://www.youtube.com/shorts/zW-5cbNlGOA",
       "publishedAt": "2026-12-04T14:05:39.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "z944qUULyK0",
+      "title": "Un hombre y dos mujeres cayeron a un socavón de seis metros al hundirse una acera en Turquía",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z944qUULyK0",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "E_fA1l5m1R8",
+      "title": "PRI, PAN Y PRD levantan paro en el INE y esto es lo que piensa la presidenta sobre sus declaraciones",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/E_fA1l5m1R8",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "iIPgaCwGy7E",
+      "title": "Moment man saves unconscious motorcyclist from oncoming train | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iIPgaCwGy7E",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "KQz9K0HChuI",
+      "title": "Trump praises Lutnick, invites him onstage amid scrutiny over ties to Nvidia",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KQz9K0HChuI",
+      "publishedAt": "2026-12-04",
+      "durationSeconds": null
     },
     {
       "id": "nkHNhE0OEtU",
@@ -1948,6 +1996,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "V4TUli1_vhg",
+      "title": "Anvisa deu autorizações a farmácia de canetas emagrecedoras antes de local ficar pronto #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/V4TUli1_vhg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LuokSGnv72k",
+      "title": "ICE officer shoots person in San Antonio, police say",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LuokSGnv72k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cq48G6sSmFI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sQPpQimh8Qc",
-      "title": "Watch Nvidia’s stock price as Huang faces Congress",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sQPpQimh8Qc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "O0f4T09jYk0",
-      "title": "¿ESTO ES GOBERNAR? | Alcalde de Río Bravo presume cerveza desde su oficina",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/O0f4T09jYk0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YvE2EycsNGI",
-      "title": "Milei aparece vestido de herói e agredindo jornalistas em vídeo de IA divulgado por ele mesmo",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YvE2EycsNGI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "acWu4MNgmoY",
-      "title": "Kennedy presses Huang on status of employee he had an affair with",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/acWu4MNgmoY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dMeCLGLcZ6M",
-      "title": "World’s Biggest Wildlife Crossing Opens Near Los Angeles",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dMeCLGLcZ6M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-65u1bKDI4U",
-      "title": "What we learned from Jensen Huang’s Senate hearing",
-      "source": "Associated Press",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-65u1bKDI4U",
       "publishedAt": null,
       "durationSeconds": null
     }
