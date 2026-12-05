@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T13:00:19.179Z",
-  "totalArchiveVideos": 7503,
+  "generatedAt": "2026-12-05T13:30:19.412Z",
+  "totalArchiveVideos": 7505,
   "count": 500,
   "videos": [
     {
@@ -28,18 +28,6 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oKpTXBCjSb4",
       "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
-      "id": "zmDyNndYOsg",
-      "title": "Golpe a la cúpula de los Ñetas en Puente de Vallecas",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zmDyNndYOsg",
-      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -149,6 +137,18 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "bDXp1V3WKOA",
+      "title": "Les participants au banquet du Canon français rassemblés tandis qu'une manifestation est en cours",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bDXp1V3WKOA",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "gRjxvYfIdTk",
@@ -2632,6 +2632,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "C9FjOXav3TU",
+      "title": "🚨🐶 Alarma por el envenenamiento de perros en la localidad de Llodio, Álava #Antena3Noticias",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C9FjOXav3TU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "pl",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BArQ_xjeBcA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CbtntIWLM6k",
-      "title": "Attentat raciste de Trappes: Sébastien Lecornu appelle à \"regarder en face le racisme qui tue\"",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CbtntIWLM6k",
       "publishedAt": null,
       "durationSeconds": null
     }
