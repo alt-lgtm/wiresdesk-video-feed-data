@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T11:00:25.319Z",
-  "totalArchiveVideos": 7478,
+  "generatedAt": "2026-12-05T11:34:21.997Z",
+  "totalArchiveVideos": 7485,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,66 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "UZuHU49EN4Y",
+      "title": "Yannick Jadot est l'invité du .30 franceinfo",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UZuHU49EN4Y",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "lV0Ovwhw_WQ",
+      "title": "Un tramway déraille à Vénissieux",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lV0Ovwhw_WQ",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "eyg40RMIm3Y",
+      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eyg40RMIm3Y",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "SyoP7HtfaG0",
+      "title": "On this Japanese island, even the cats are getting old",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SyoP7HtfaG0",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "mmZnj-yyqyw",
+      "title": "How drones superpowers are killing civilians with impunity",
+      "source": "The Guardian",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mmZnj-yyqyw",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "vtah_jg2f5A",
@@ -2488,6 +2548,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "QEEkADkKjaE",
+      "title": "⚖️ ¿Acabará Pedro Sánchez imputado por el 'caso Cloacas'? 🏛️🇪🇸",
+      "source": "El Confidencial",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QEEkADkKjaE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_cvfHHo48l4",
+      "title": "The Lion: le auto di King Cars  utilizzate per scopi criminali",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_cvfHHo48l4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pKEuqs-1GpQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RkLEHmWyI10",
-      "title": "Russell Brand appeals his conviction and prison sentence for rape and sexual assault",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RkLEHmWyI10",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DNDhlCX-bXE",
-      "title": "El partido de Vučić boicoteará las elecciones presidenciales en Serbia",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DNDhlCX-bXE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fTiNHRJCzLk",
-      "title": "\"Riconosceresti la Palestina?\", la risposta di Silvia Salis a Direct di Fanpage",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fTiNHRJCzLk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2ICIZGACceY",
-      "title": "Canon français à Vannes: le préfet du Morbihan, affirme “qu’il ne tolérera aucune violence”",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2ICIZGACceY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3K72R44CouM",
-      "title": "Sérvia: partido de Vučić boicota presidenciais e abre caminho à Lista de Estudantes",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3K72R44CouM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H_0Z8Jmj1ME",
-      "title": "Venezuela: González Urrutia regressa a Caracas sem ser detido",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H_0Z8Jmj1ME",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1DxguY8mMRc",
-      "title": "Snow causes low visibility on California roads",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1DxguY8mMRc",
       "publishedAt": null,
       "durationSeconds": null
     }
