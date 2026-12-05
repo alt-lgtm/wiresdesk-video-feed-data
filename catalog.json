@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T09:00:17.173Z",
-  "totalArchiveVideos": 7459,
+  "generatedAt": "2026-12-05T09:34:52.094Z",
+  "totalArchiveVideos": 7462,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "yWzQ99hhtLE",
+      "title": "Téléthon: le témoignage d'Armand, premier bébé-bulle guéri grâce à la thérapie génique il y a 25 ans",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yWzQ99hhtLE",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "source": "BBC News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uIdD7TL9jmc",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "UOWqBlb8ybM",
+      "title": "The woman who killed the paedophile who sexually assaulted her sons",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UOWqBlb8ybM",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "-PRIY0wBeXI",
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Tv7Z3Suo-qw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ArB6zzJLm58",
-      "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ArB6zzJLm58",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KOz3f73Xevg",
-      "title": "unknown",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KOz3f73Xevg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xAvPzqI03Mc",
-      "title": "Europa deve acelerar investimento em IA face aos EUA e à China, diz Macron",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xAvPzqI03Mc",
       "publishedAt": null,
       "durationSeconds": null
     }
