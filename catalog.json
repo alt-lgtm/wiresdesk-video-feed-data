@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T12:30:14.273Z",
-  "totalArchiveVideos": 7497,
+  "generatedAt": "2026-12-05T13:00:19.179Z",
+  "totalArchiveVideos": 7503,
   "count": 500,
   "videos": [
     {
@@ -16,6 +16,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Mg--vh667iQ",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oKpTXBCjSb4",
+      "title": "Armengol interviene como presidenta de la gestora en el Comité Federal del PSOE: \"Pie en pared\"",
+      "source": "El Mundo",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oKpTXBCjSb4",
+      "publishedAt": "2026-12-05",
       "durationSeconds": null
     },
     {
@@ -2620,6 +2632,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "huIx7QV1bM0",
+      "title": "Antigo conselheiro de segurança dos EUA John Bolton condenado a seis meses de prisão",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/huIx7QV1bM0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-m8I7sdSBcs",
+      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-m8I7sdSBcs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "e8EOFL1BmGo",
+      "title": "Indonesian Forces deployed to Papua after worst riots in decades",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e8EOFL1BmGo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3_ME1iHwPTA",
+      "title": "\"Dare il cognome della madre al figlio è un gesto di libertà\"",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3_ME1iHwPTA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tiRNRYJrIVY",
+      "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tiRNRYJrIVY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CbtntIWLM6k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "O2Gvt76c4RI",
-      "title": "Small parties lift ban on cooperation with far right | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/O2Gvt76c4RI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J1wRInOhVr4",
-      "title": "Shocking footage shows dolphins, whales and turtles trapped in vast nets",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J1wRInOhVr4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ctsl9MsixKA",
-      "title": "Emma Watson se emociona al homenajear al director de Harry Potter #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ctsl9MsixKA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0Ux8YGLPoYY",
-      "title": "Poland's former national security chief on EuropeToday.",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0Ux8YGLPoYY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "46ojFmWr4Wk",
-      "title": "Two people and a dog pulled from car submerged in floodwater",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/46ojFmWr4Wk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2sRdcld3LV0",
-      "title": "\"Six autochtones guyanais rentrent chez eux, 134 ans après leur mort",
-      "source": "Franceinfo",
-      "category": "Sociedad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2sRdcld3LV0",
       "publishedAt": null,
       "durationSeconds": null
     }
