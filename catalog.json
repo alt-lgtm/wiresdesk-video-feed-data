@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T17:30:09.666Z",
-  "totalArchiveVideos": 7575,
+  "generatedAt": "2026-12-05T18:00:25.130Z",
+  "totalArchiveVideos": 7579,
   "count": 500,
   "videos": [
     {
@@ -2644,6 +2644,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "GT3HBS_dfT0",
+      "title": "How to stay active and boost your mood to beat 'winter blues'",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GT3HBS_dfT0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pmPNGSBEWRM",
+      "title": "NFL, Players Union launch review into Jalen Hurts’ blood clot diagnosis",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pmPNGSBEWRM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KELckGnkue8",
+      "title": "Here’s why Americans are super defensive about chain restaurants",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KELckGnkue8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Z1TP_FqgzIA",
+      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z1TP_FqgzIA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_hHHZ3dc0H0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YcO1j22xwY4",
-      "title": "Sénégal : Bargny attend le retour des rescapés après le drame en mer • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YcO1j22xwY4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ylo1v5mgOsg",
-      "title": "Mass Sunni and Shia rallies in Iraq call for national unity",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ylo1v5mgOsg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n1xFQ4NsMZ8",
-      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n1xFQ4NsMZ8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X5W0zlYBlkw",
-      "title": "Francia repara la exhibición en París de hace 134 años con indígenas de la Guyana como animales",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X5W0zlYBlkw",
       "publishedAt": null,
       "durationSeconds": null
     }
