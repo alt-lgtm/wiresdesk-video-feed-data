@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T14:30:15.553Z",
-  "totalArchiveVideos": 7516,
+  "generatedAt": "2026-12-05T15:00:13.378Z",
+  "totalArchiveVideos": 7521,
   "count": 500,
   "videos": [
     {
@@ -2632,6 +2632,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "LXIneTzSxP0",
+      "title": "Sergei Lavrov: Russia will 'never' accept Ukraine as NATO member",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LXIneTzSxP0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "04VVEISi-LM",
+      "title": "États-Unis: un homme grièvement blessé par balle par un agent de l'ICE",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/04VVEISi-LM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g-7r2fKd79o",
+      "title": "Plus de 16.000 Ukrainiens civils sont détenus arbitrairement par la Russie, selon deux ONG",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g-7r2fKd79o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_PnpbrMg-cU",
+      "title": "President Trump says he's naming Mike Waltz as new White House press secretary",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_PnpbrMg-cU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4kkatXse8EA",
+      "title": "Trump names Michael Waltz as next White House press secretary",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4kkatXse8EA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pA1tpYsCN1c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5QDpP0BykEI",
-      "title": "CNN finds new evidence that contradicts DHS account of agent shooting",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5QDpP0BykEI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TkEDhNG7Rnk",
-      "title": "\"Marracash racconta le difficolltà\", l'intervista di Silvia Salis a Direct di Fanpage",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TkEDhNG7Rnk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TfvO4EH018U",
-      "title": "Cina: Capriole e giochi tra la neve per i panda Zhi Shi e Zhi Ma",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TfvO4EH018U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x9neyZ1RTY4",
-      "title": "Attentat raciste de Trappes: un hommage national rendu aux victimes",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x9neyZ1RTY4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5CjfrFlNeRw",
-      "title": "Les trésors des narc0s aux enchères",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5CjfrFlNeRw",
       "publishedAt": null,
       "durationSeconds": null
     }
