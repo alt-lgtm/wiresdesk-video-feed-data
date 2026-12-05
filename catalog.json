@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T03:48:19.668Z",
-  "totalArchiveVideos": 7434,
+  "generatedAt": "2026-12-05T04:22:11.413Z",
+  "totalArchiveVideos": 7437,
   "count": 500,
   "videos": [
     {
@@ -2212,6 +2212,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "ogjYTOZuym4",
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ogjYTOZuym4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0KN6JTKtERA",
+      "title": "The Gambia's marble voting: how a 1950s system still decides presidents",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0KN6JTKtERA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9_dTanPYUds",
+      "title": "Mystery plane drops 'freedom' leaflets over Havana | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9_dTanPYUds",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yfeB2AExuRU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "khbx_d6UBL4",
-      "title": "Jonas Brothers and Disney Cruise Line announce JonasCon",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/khbx_d6UBL4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YrOpUcrUkj8",
-      "title": "¿VOLVIÓ O REPITIÓ? | El regreso musical de Luis Miguel divide opiniones",
-      "source": "Azteca Noticias",
-      "category": "Cultura",
-      "country": "mx",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/YrOpUcrUkj8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "85Fxo1IbKBY",
-      "title": "Anti-death penalty activists rally against Nidal Hasan execution",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/85Fxo1IbKBY",
       "publishedAt": null,
       "durationSeconds": null
     }
