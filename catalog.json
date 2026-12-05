@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T11:34:21.997Z",
-  "totalArchiveVideos": 7485,
+  "generatedAt": "2026-12-05T12:00:20.581Z",
+  "totalArchiveVideos": 7491,
   "count": 500,
   "videos": [
     {
@@ -15,6 +15,18 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Mg--vh667iQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zmDyNndYOsg",
+      "title": "Golpe a la cúpula de los Ñetas en Puente de Vallecas",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zmDyNndYOsg",
       "publishedAt": null,
       "durationSeconds": null
     },
@@ -31,18 +43,6 @@
       "durationSeconds": null
     },
     {
-      "id": "zmDyNndYOsg",
-      "title": "Golpe a la cúpula de los Ñetas en Puente de Vallecas",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zmDyNndYOsg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
       "id": "I-0fQE93ykw",
       "title": "Dudas en la Fiscalía sobre la imputación de Sánchez: antes debe declarar Leire, Cerdán y Dolset",
       "source": "ESdiario TV",
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/I-0fQE93ykw",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "MtnLlk_yK-g",
+      "title": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MtnLlk_yK-g",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "Qx4rbnplXlk",
+      "title": "Armengol reivindica el legado de Sánchez tras ser respaldada por el Comité federal del PSOE #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Qx4rbnplXlk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cZeUR3GVqzg",
+      "title": "Hinrichtung des Fort-Hood-Attentäters darf volstreckt werden #forthood #usa #tagesschau #nachrichten",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cZeUR3GVqzg",
+      "publishedAt": "2026-12-05T11:51:22.000Z",
+      "durationSeconds": 21
     },
     {
       "id": "vI9H5bWFH2c",
@@ -89,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
       "publishedAt": "2026-12-05T02:03:45.000Z",
       "durationSeconds": 65
+    },
+    {
+      "id": "OMFZ9-n4jLA",
+      "title": "Un avion largue des tracts appelant à l’indépendance du peuple cubain au-dessus de La Havane",
+      "source": "BFMTV",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OMFZ9-n4jLA",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
     },
     {
       "id": "UZuHU49EN4Y",
@@ -2548,6 +2596,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5fFiZNUpGAk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "UlQ-D_7YMYQ",
+      "title": "The Gambia’s Unusual Elections: Voting with Glass Marbles",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UlQ-D_7YMYQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "n6jswDQZZuY",
+      "title": "Cuba Condemns Airspace Violation After Leaflets Dropped Over Havana",
+      "source": "Al Jazeera English",
+      "category": "Ciencia",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/n6jswDQZZuY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ei36xzktdiA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wsE4Hhz3U74",
-      "title": "World’s largest wildlife crossing officially opens in California",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wsE4Hhz3U74",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Bb2yiw22PNw",
-      "title": "Haiti, giornalisti sequestrati per ore da una gang. L'inviata del Tg1: «Hanno sparato per fermarci»",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Bb2yiw22PNw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V3NoZdydTNc",
-      "title": "Ali Rabeh est l'invité du 8.30 Franceinfo",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V3NoZdydTNc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j3PxLo962mQ",
-      "title": "Parcel thefts are driving people to extreme measures. #Delivery #Theft #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j3PxLo962mQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D4I6HwmAbvQ",
-      "title": "Macron devuelve a Guayana los restos de seis indígenas exhibidos en los \"zoos humanos\"",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D4I6HwmAbvQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pKEuqs-1GpQ",
-      "title": "Jared Kushner sues over book about his Middle East ties",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pKEuqs-1GpQ",
       "publishedAt": null,
       "durationSeconds": null
     }
