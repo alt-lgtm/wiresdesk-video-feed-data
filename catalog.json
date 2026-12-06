@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T09:30:23.485Z",
-  "totalArchiveVideos": 7710,
+  "generatedAt": "2026-12-06T10:00:13.303Z",
+  "totalArchiveVideos": 7714,
   "count": 500,
   "videos": [
     {
@@ -1939,15 +1939,51 @@
       "durationSeconds": null
     },
     {
-      "id": "uXuUxOn35Uc",
-      "title": "Should TikTok be part of the curriculum for English GCSE?",
-      "source": "The Telegraph",
+      "id": "M2SuLmpc7xA",
+      "title": "Bez koszulki po zamarzniętym Morskim oku #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M2SuLmpc7xA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "H1h7av-NhdY",
+      "title": "La UE dice que los ataques rusos en Ucrania podrían ser crímenes de guerra tras matar a 4 personas",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H1h7av-NhdY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6GMQaxUiy0k",
+      "title": "“Un avant-bras est une ligne de dessin pour moi” explique le chorégraphe Sadek Berrabah",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6GMQaxUiy0k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wER-m5NUwKk",
+      "title": "BBC speaks to journalist who witnessed Fort Hood execution by firing squad. #BBCNews",
+      "source": "BBC News",
       "category": "Actualidad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uXuUxOn35Uc",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/wER-m5NUwKk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oVx3tx37vHc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "apl_jPIJC84",
-      "title": "Is the government doing enough to support UK defence industry?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/apl_jPIJC84",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vnMjFWAx-jc",
-      "title": "El asesinato de un menor recuerda que Colombia no es un lugar seguro para los niños #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vnMjFWAx-jc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rAZhKCr-DQU",
-      "title": "Should war photographers intervene?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rAZhKCr-DQU",
       "publishedAt": null,
       "durationSeconds": null
     }
