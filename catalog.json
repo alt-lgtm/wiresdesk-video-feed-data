@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T06:25:31.301Z",
-  "totalArchiveVideos": 7680,
+  "generatedAt": "2026-12-06T07:00:18.181Z",
+  "totalArchiveVideos": 7682,
   "count": 500,
   "videos": [
     {
@@ -2191,27 +2191,27 @@
       "durationSeconds": null
     },
     {
-      "id": "J9EmpHMgxjc",
-      "title": "Violences conjugales : difficile accès à la justice pour les victimes",
-      "source": "Franceinfo",
+      "id": "gezYLyKTvcc",
+      "title": "Les images des pluies torrentielles aux Açores au Portugal qui ont fait au moins cinq blessés",
+      "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J9EmpHMgxjc",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/gezYLyKTvcc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "xOVmvnFEP94",
-      "title": "PP y VOX enfocan hacia el futuro: claves de su relación",
-      "source": "ESdiario TV",
+      "id": "a6rnZWeSmk4",
+      "title": "Russell T Davies on turning TV hit It's A Sin into dance show",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xOVmvnFEP94",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/a6rnZWeSmk4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
