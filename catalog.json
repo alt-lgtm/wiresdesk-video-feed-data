@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T21:34:48.229Z",
-  "totalArchiveVideos": 7881,
+  "generatedAt": "2026-12-06T22:00:15.661Z",
+  "totalArchiveVideos": 7889,
   "count": 500,
   "videos": [
     {
@@ -91,6 +91,18 @@
       "durationSeconds": null
     },
     {
+      "id": "vAHMxxd5DYY",
+      "title": "Nidal Hasan dies by firing squad",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vAHMxxd5DYY",
+      "publishedAt": "2026-12-06T21:49:10.000Z",
+      "durationSeconds": 106
+    },
+    {
       "id": "hhViDs7SAgg",
       "title": "'You never come to terms with something like this': Bondi Beach attack one year on",
       "source": "Sky News",
@@ -149,6 +161,42 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "xcrhC8R2CFg",
+      "title": "Imagens mostram destruição após ataque aéreo israelense contra apartamento em Gaza",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xcrhC8R2CFg",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "BYhw5QWQHqA",
+      "title": "Macacos transitam por fiação elétrica e registro alerta para riscos à fauna urbana",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BYhw5QWQHqA",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "pz-C4KppYL4",
+      "title": "'Maybe advertising's the way forward': What people think about BBC licence fee",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pz-C4KppYL4",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "R5hSTfChTYg",
@@ -1135,18 +1183,6 @@
       "durationSeconds": null
     },
     {
-      "id": "KX9nFQldUqo",
-      "title": "Un juez dictó prisión preventiva oficiosa a Michelle N, alcaldesa de Valle de Bravo, por extorsión",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KX9nFQldUqo",
-      "publishedAt": "2026-12-04T23:20:23.000Z",
-      "durationSeconds": 41
-    },
-    {
       "id": "c3ZgeX68Ry4",
       "title": "Banquet du Canon français: la CRS8 déployée à Vannes pour encadrer l'événement",
       "source": "BFMTV",
@@ -1519,51 +1555,51 @@
       "durationSeconds": null
     },
     {
-      "id": "QPy3neVLA1A",
-      "title": "Bloquean Insurgentes Sur por desabasto de medicinas en INP",
-      "source": "Azteca Noticias",
+      "id": "frhk5GnBuUQ",
+      "title": "La juventud libertaria realizó un acto en Rosario y participó Milei",
+      "source": "LA NACION",
       "category": "Actualidad",
-      "country": "mx",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QPy3neVLA1A",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/frhk5GnBuUQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "nBs3SYScLac",
-      "title": "Corpo é encontrado nos escombros de hipermercado que pegou fogo em Belo Horizonte",
-      "source": "GloboNews",
-      "category": "Economía",
+      "id": "r8cQC5kUp_Y",
+      "title": "Seca causada pelo El Niño: Rio Branco apresenta nível baixo e pode ser atravessado a pé em Roraima",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nBs3SYScLac",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/r8cQC5kUp_Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "1fl9gfpRna0",
-      "title": "JAVIER MILEI insiste en negociar en separado del Mercosur #shorts",
-      "source": "EL PAÍS",
+      "id": "OYE4B-lC3nY",
+      "title": "Lobo-guará vira atração turística com visitas noturnas a igreja em MG; veja registro",
+      "source": "CNN Brasil",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1fl9gfpRna0",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/OYE4B-lC3nY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "n7UqeJCDosc",
-      "title": "What is ARTEX and why is the AI-powered hacking tool such a threat?",
-      "source": "ABC News",
-      "category": "Actualidad",
+      "id": "gWO336yTak4",
+      "title": "GOP senators raise questions about Lutnick’s role in Nvidia scandal",
+      "source": "CNN",
+      "category": "Economía",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n7UqeJCDosc",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/gWO336yTak4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/tByadiup_0g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gbMJpN6vmNY",
-      "title": "U.S. fighter jet goes down near Strait of Hormuz; pilot reportedly rescued",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gbMJpN6vmNY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SbrLaupkcUw",
-      "title": "Melania Trump and West Wing at odds over Oleshky ceasefire",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SbrLaupkcUw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8vjbjHUa0y8",
-      "title": "Iran hosts ECO summit as it looks to offset US blockade",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8vjbjHUa0y8",
       "publishedAt": null,
       "durationSeconds": null
     }
