@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T02:03:15.087Z",
-  "totalArchiveVideos": 7662,
+  "generatedAt": "2026-12-06T02:22:23.021Z",
+  "totalArchiveVideos": 7665,
   "count": 500,
   "videos": [
     {
@@ -2320,6 +2320,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Kg-5CrGI0hk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "IjZDjCrG_cI",
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IjZDjCrG_cI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xk4rgEeMLdQ",
+      "title": "‘AI Emma’ faces criticism for ‘digital blackface’",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xk4rgEeMLdQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jqiyRQ3htig",
+      "title": "The 2026 CNN Hero of the Year is ...",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jqiyRQ3htig",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jqfFpw9LxV8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jQPynOqG32g",
-      "title": "🎄 Los elfos vuelven a las casas por Navidad🤔 Pero, ¿Llegarán a todas este año?",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jQPynOqG32g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aIcGRn3lXB8",
-      "title": "El informe de la UCO sobre Sánchez se podía haber conocido antes de las elecciones, \"Sin tregua\"",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aIcGRn3lXB8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KCICsCWgcgA",
-      "title": "🎬 Zendaya applauds Denis Villeneuve's directing on 'Dune' finale",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KCICsCWgcgA",
       "publishedAt": null,
       "durationSeconds": null
     }
