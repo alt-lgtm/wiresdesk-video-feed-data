@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T23:03:02.197Z",
-  "totalArchiveVideos": 7900,
+  "generatedAt": "2026-12-06T23:30:18.938Z",
+  "totalArchiveVideos": 7903,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,42 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "xb9JbNSOU0o",
+      "title": "Palmeiras vence o Grêmio por 2 a 1 e conquista o penta da Copa do Brasil",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xb9JbNSOU0o",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "Fpfi-2hmggs",
+      "title": "Irã libera carteira de moto para mulheres, mas exige uso do véu até com capacete",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fpfi-2hmggs",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "r0z10Io8_9g",
+      "title": "Tatuador que descia rio boiando fica perdido em mangue, é internado e encerra desafio no ES",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r0z10Io8_9g",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "RhyfigOLuhE",
@@ -1515,30 +1551,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IT6xbucS4bY",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "qMu-mQpwrv0",
-      "title": "Trump: Pilot of F-16 that went down is in ‘great shape’",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qMu-mQpwrv0",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "k3mzV6o0Q8s",
-      "title": "Lawmakers question Jensen Huang’s security clearance",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/k3mzV6o0Q8s",
       "publishedAt": "2026-12-04",
       "durationSeconds": null
     },
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EZPGm6_msio",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_1EyAEtPssI",
-      "title": "Bracing for the execution of her son’s murderer",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_1EyAEtPssI",
       "publishedAt": null,
       "durationSeconds": null
     }
