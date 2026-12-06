@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T11:30:15.092Z",
-  "totalArchiveVideos": 7722,
+  "generatedAt": "2026-12-06T12:00:08.778Z",
+  "totalArchiveVideos": 7727,
   "count": 500,
   "videos": [
     {
@@ -19,18 +19,6 @@
       "durationSeconds": null
     },
     {
-      "id": "r5-i1KlMd88",
-      "title": "Christine Lagarde, nueva presidenta del Foro Económico Mundial",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r5-i1KlMd88",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
       "id": "NxQi3YxSF6U",
       "title": "Un Comité Federal del PSOE de tregua que ha aprobado por unanimidad la nueva gestora #shorts",
       "source": "EL PAÍS",
@@ -40,6 +28,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NxQi3YxSF6U",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "r5-i1KlMd88",
+      "title": "Christine Lagarde, nueva presidenta del Foro Económico Mundial",
+      "source": "Euronews en español",
+      "category": "Política",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r5-i1KlMd88",
+      "publishedAt": "2026-12-05",
       "durationSeconds": null
     },
     {
@@ -1819,27 +1819,63 @@
       "durationSeconds": null
     },
     {
-      "id": "27bAFxrxpkU",
-      "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni • FRANCE 24",
-      "source": "France 24",
+      "id": "OVguBZSKy6w",
+      "title": "Business Secretary on 'hyperbolic' AI concerns",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/27bAFxrxpkU",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/OVguBZSKy6w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "2g-rOCTAejk",
-      "title": "Washington judge blocks transgender athlete ban",
-      "source": "ABC News",
+      "id": "HowHAlWMi1Q",
+      "title": "Así se celebra la comunidad judía húngara el inicio de Janucá",
+      "source": "Euronews en español",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HowHAlWMi1Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XHsKUbWMR2Q",
+      "title": "🏆 Se celebra en Barakaldo el campeonato de España de cubo de Rubik #Antena3Noticias",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XHsKUbWMR2Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OHxz25pABAo",
+      "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2g-rOCTAejk",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/OHxz25pABAo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CMw05RUjmHQ",
+      "title": "Who would rescue France if a debt crisis hits? | The Dip Podcast",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/CMw05RUjmHQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/i6Cv2mtYlQg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qn7dVS1z32o",
-      "title": "El juez Portillo y Agustín Martínez dan las claves del futuro de Sánchez tras el informe de la UCO",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qn7dVS1z32o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "daUtMMSBIEE",
-      "title": "AMOR REAL | ¡Keily demuestra que la lealtad también se demuestra con acciones!",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/daUtMMSBIEE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oVx3tx37vHc",
-      "title": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oVx3tx37vHc",
       "publishedAt": null,
       "durationSeconds": null
     }
