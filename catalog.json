@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T17:03:26.238Z",
-  "totalArchiveVideos": 7815,
+  "generatedAt": "2026-12-06T17:30:15.651Z",
+  "totalArchiveVideos": 7821,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,78 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "4ctSuXrqxS4",
+      "title": "“Tenemos que alzar la voz desde jóvenes por un mejor México”: Así fue la marcha en defensa del INE",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4ctSuXrqxS4",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "YTGwZrClPbc",
+      "title": "Líbano: Hezbollah promete manter protestos contra governo por tempo indeterminado",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YTGwZrClPbc",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "G2XCHDay0WE",
+      "title": "Helicóptero com três pessoas cai no interior de São Paulo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G2XCHDay0WE",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "D7yjIkobm3g",
+      "title": "\"Le capitalisme algorithmique\"",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D7yjIkobm3g",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "H4PNrEtOD3k",
+      "title": "Schumer says mission to defeat Trump delayed retirement",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H4PNrEtOD3k",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "K1_k5QO_AQU",
+      "title": "🔴 Sánchez y Feijóo han acordado en verse para terminar de concretar el traspaso de poderes",
+      "source": "Antena 3 Noticias",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K1_k5QO_AQU",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "nToHufd2FUE",
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/suiuYxCY0Fg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WbgmUSjfRjw",
-      "title": "TREN INTEROCEÁNICO | Sigue pasando factura: Pérdidas millonarias y sin fecha para pasajeros",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WbgmUSjfRjw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UP5SbnOEnQE",
-      "title": "TAXÍMETRO MÁGICO | Exhiben a taxista tranza con el taxímetro alterado",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UP5SbnOEnQE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "75Wb38y08W4",
-      "title": "Detienen a maestro por crimen de Miguel Ángel, chef asesinado en Xalapa",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/75Wb38y08W4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jODB72dp9uw",
-      "title": "La UE aumenta sus exportaciones de pesticidas prohibidos pese a su promesa de vetarlas",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jODB72dp9uw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lPM2XsEt_tQ",
-      "title": "Veja os destaques do #g1em1minuto desta sexta-feira, 4 de dezembro #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lPM2XsEt_tQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JylrG3iWq8g",
-      "title": "Marbles, bells and metal drums: How The Gambia votes | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JylrG3iWq8g",
       "publishedAt": null,
       "durationSeconds": null
     }
