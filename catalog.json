@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T02:22:23.021Z",
-  "totalArchiveVideos": 7665,
+  "generatedAt": "2026-12-06T03:00:12.086Z",
+  "totalArchiveVideos": 7670,
   "count": 500,
   "videos": [
     {
@@ -2320,6 +2320,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Kg-5CrGI0hk",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "IubJbXEgC64",
+      "title": "🚒 Incendio en Santa María Insurgentes deja a un bombero intoxicado y un lesionado",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IubJbXEgC64",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "w5SdRfAqtds",
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’ | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/w5SdRfAqtds",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-xDkdu5Y-Zw",
+      "title": "'I forgive him but I don't respect him': Fort Hood shooting victims speak after execution",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-xDkdu5Y-Zw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Ev1AW0BxC6Y",
+      "title": "Miley Cyrus accepts CNN Hero Legacy Award for Dolly Parton",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ev1AW0BxC6Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UbigPMYc1qs",
+      "title": "US has 'more of a stake' in ending Yemen war, says ex-envoy Tim Lenderking",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UbigPMYc1qs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sSEkcDD6j0s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DJLD9VtPdP4",
-      "title": "Crowd cheers on lifelong 49ers fan proposing at game",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DJLD9VtPdP4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FB9Oaf4dtXw",
-      "title": "Why John Wayne’s name was removed from Orange County Airport",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FB9Oaf4dtXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qR7l8kZS0Tg",
-      "title": "Flooding in Gaza leaves 5-year-old boy dead, thousands of displaced families impacted",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qR7l8kZS0Tg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ju9qs1DbFk8",
-      "title": "A grieving mom on Thanksgiving pretends ‘everything’s okay’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ju9qs1DbFk8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jqfFpw9LxV8",
-      "title": "🌧️ El tiempo para el puente #Meteo #ElTiempo",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jqfFpw9LxV8",
       "publishedAt": null,
       "durationSeconds": null
     }
