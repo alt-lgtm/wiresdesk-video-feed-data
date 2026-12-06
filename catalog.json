@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T00:28:08.960Z",
-  "totalArchiveVideos": 7656,
+  "generatedAt": "2026-12-06T00:34:14.143Z",
+  "totalArchiveVideos": 7657,
   "count": 500,
   "videos": [
     {
@@ -2383,15 +2383,15 @@
       "durationSeconds": null
     },
     {
-      "id": "uZMnmXGrFs8",
-      "title": "Page se pronuncia sobre el informe de la UCO de Sánchez:  \"Hay que confiar\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
+      "id": "ShfrNskG7RI",
+      "title": "German MP Rottgen says Europe must strengthen Ukraine to reach a political settlement",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uZMnmXGrFs8",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/ShfrNskG7RI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
