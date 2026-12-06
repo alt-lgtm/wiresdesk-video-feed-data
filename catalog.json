@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T00:34:14.143Z",
-  "totalArchiveVideos": 7657,
+  "generatedAt": "2026-12-06T01:29:18.323Z",
+  "totalArchiveVideos": 7660,
   "count": 500,
   "videos": [
     {
@@ -545,18 +545,6 @@
       "url": "https://www.youtube.com/shorts/qNG55fJmT6U",
       "publishedAt": "2026-12-04T16:16:35.000Z",
       "durationSeconds": 28
-    },
-    {
-      "id": "NbBik8pW4to",
-      "title": "Brasil é o 3º país que mais ganhou bilionários segundo banco suíço",
-      "source": "GloboNews",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NbBik8pW4to",
-      "publishedAt": "2026-12-04T15:59:30.000Z",
-      "durationSeconds": 119
     },
     {
       "id": "c3ZgeX68Ry4",
@@ -2359,27 +2347,39 @@
       "durationSeconds": null
     },
     {
-      "id": "r3w6RFRnnYo",
-      "title": "Lula critica países que querem flexibilizar regras do Mercosul #g1 #shorts",
+      "id": "nB--RpLe01s",
+      "title": "Estudante da UFRJ relata agressões durante assalto no Fundão e diz ter medo #shorts #g1",
       "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r3w6RFRnnYo",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/nB--RpLe01s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "taFqNC08oTQ",
-      "title": "Ayuso y la delegada del Gobierno en Madrid se reconcilian por el Día de la Constitución #Ayuso",
-      "source": "El Mundo",
+      "id": "iIwU1FOGMo4",
+      "title": "Trump references Nov. 3 election, as if it never happened",
+      "source": "CNN",
       "category": "Política",
-      "country": "es",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/taFqNC08oTQ",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/iIwU1FOGMo4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qsSqim5lLPM",
+      "title": "COP31 ends without joint declaration. What’s next?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qsSqim5lLPM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
