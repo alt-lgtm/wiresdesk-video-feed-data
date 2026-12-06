@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T10:28:13.711Z",
-  "totalArchiveVideos": 7719,
+  "generatedAt": "2026-12-06T11:00:45.171Z",
+  "totalArchiveVideos": 7720,
   "count": 500,
   "videos": [
     {
@@ -1867,15 +1867,15 @@
       "durationSeconds": null
     },
     {
-      "id": "RuMMji_cG64",
-      "title": "Le Canon français à Vannes: \"Ce qui se joue demain, c'est le vivre ensemble\", juge Laurent Nuñez",
-      "source": "BFMTV",
+      "id": "ouQzj7tQ_uE",
+      "title": "🏚️ En Cataluña más de la mitad de las viviendas fueron construidas hace al menos 50 años",
+      "source": "Antena 3 Noticias",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RuMMji_cG64",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/ouQzj7tQ_uE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
