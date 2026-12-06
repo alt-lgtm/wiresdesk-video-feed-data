@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T20:00:28.509Z",
-  "totalArchiveVideos": 7857,
+  "generatedAt": "2026-12-06T20:31:57.602Z",
+  "totalArchiveVideos": 7863,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,66 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "5FTxYNlGpp8",
+      "title": "Devon Henry talks new documentary, '14th'",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5FTxYNlGpp8",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "NKwmv5i7kBQ",
+      "title": "Temporal deixa 5 feridos em evento de Fórmula Truck no RS #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NKwmv5i7kBQ",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "ypecGqdcOx0",
+      "title": "La lectura del poema 'Gacela del amor imprevisto' de Lorca, en su casa de verano en Granada #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ypecGqdcOx0",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "yvTPNisaU-s",
+      "title": "Dog enjoys 'zoomies' across fresh Utah snow",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yvTPNisaU-s",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "eyjJVl-E6-Y",
+      "title": "'Huge disrespect': Man Utd protester reacts to Glazer comments",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eyjJVl-E6-Y",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "hw6AQh4BOwM",
@@ -967,18 +1027,6 @@
       "durationSeconds": 35
     },
     {
-      "id": "HRx7ZfMGXd4",
-      "title": "Why the far-right and Trump will work with Spain's new PM",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HRx7ZfMGXd4",
-      "publishedAt": "2026-12-04T22:25:09.000Z",
-      "durationSeconds": 98
-    },
-    {
       "id": "c3ZgeX68Ry4",
       "title": "Banquet du Canon français: la CRS8 déployée à Vannes pour encadrer l'événement",
       "source": "BFMTV",
@@ -1483,51 +1531,15 @@
       "durationSeconds": null
     },
     {
-      "id": "LuSu0k7rCW8",
-      "title": "El divertido video de Tini Stoessel con sus amigas en su despedida de soltera",
-      "source": "LA NACION",
+      "id": "WvPyWf0FKdk",
+      "title": "Lyon s'illumine avec 27 oeuvres pour la Fête des Lumières",
+      "source": "Franceinfo",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LuSu0k7rCW8",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "Kk89qoAvDTo",
-      "title": "Mercosur: Milei llegó a Uruguay y fue recibido por el presidente Yamandú Orsi",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kk89qoAvDTo",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "qYT7S2wefho",
-      "title": "Caso Valeria Márquez: lo que reveló la Fiscalía de Jalisco sobre su feminicidio",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qYT7S2wefho",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "ft7WA4TkW2I",
-      "title": "Milhas aéreas: valem viagens, torradeiras e agora fazem parte da herança. Você sabe usar os pontos?",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ft7WA4TkW2I",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/WvPyWf0FKdk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/40ZI-Ub_O8g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MogkLrk_s6g",
-      "title": "College student accidentally creates a trendy sweatshirt",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MogkLrk_s6g",
       "publishedAt": null,
       "durationSeconds": null
     }
