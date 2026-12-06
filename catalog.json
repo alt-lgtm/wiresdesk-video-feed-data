@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T05:16:24.644Z",
-  "totalArchiveVideos": 7677,
+  "generatedAt": "2026-12-06T06:01:24.466Z",
+  "totalArchiveVideos": 7679,
   "count": 500,
   "videos": [
     {
@@ -2227,27 +2227,27 @@
       "durationSeconds": null
     },
     {
-      "id": "LTn7Vb6oPqA",
-      "title": "Valdo Cruz diz que Lula fez uma fala 'muito dura' em cúpula do Mercosul",
-      "source": "GloboNews",
+      "id": "GaXUfpdj0w8",
+      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LTn7Vb6oPqA",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/GaXUfpdj0w8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "WeOxUwqiHhM",
-      "title": "Le militant écologiste et pro-palestinien Andreas Malm interpellé à Paris",
-      "source": "BFMTV",
+      "id": "7PGLa5HpjGM",
+      "title": "Octopus: A disappearing delicacy? | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WeOxUwqiHhM",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/7PGLa5HpjGM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
