@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T04:30:13.160Z",
-  "totalArchiveVideos": 7675,
+  "generatedAt": "2026-12-06T05:16:24.644Z",
+  "totalArchiveVideos": 7677,
   "count": 500,
   "videos": [
     {
@@ -2251,27 +2251,27 @@
       "durationSeconds": null
     },
     {
-      "id": "jkcA563NAuE",
-      "title": "Deux bébés lionceaux blancs au Pakistan",
+      "id": "z4H2xYUR_5c",
+      "title": "Gaz lacrymogène : le contenu d'une grenade dévoilé",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jkcA563NAuE",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/z4H2xYUR_5c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "dJIWjf-sts8",
-      "title": "Les data centers créent-ils véritablement des emplois ?",
-      "source": "Le Monde",
+      "id": "F3hFQFofBGM",
+      "title": "A lifeline for some, a privacy nightmare for others | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dJIWjf-sts8",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/F3hFQFofBGM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
