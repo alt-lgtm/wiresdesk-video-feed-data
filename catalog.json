@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T12:31:17.791Z",
-  "totalArchiveVideos": 7733,
+  "generatedAt": "2026-12-06T13:02:49.854Z",
+  "totalArchiveVideos": 7738,
   "count": 500,
   "videos": [
     {
@@ -1768,6 +1768,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/hF2FAHPXlaA",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "D_8pjUGeyjM",
+      "title": "EUA: Nidal Hasan executado por fuzilamento na base de Fort Hood",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D_8pjUGeyjM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tYUyvzXZyqg",
+      "title": "Neuer DNA-Test nach Sexualstraftaten #DNA #Belgien #News #tagesschau",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tYUyvzXZyqg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "y_ZimL9pioY",
+      "title": "SÁNCHEZ y FEIJÓO se saludan en el acto del DÍA de la CONSTITUCIÓN: \"Nos vemos en unos días\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Salud",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y_ZimL9pioY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3Udg16MSddc",
+      "title": "Sánchez y Feijóo se saludan tras los actos en el Congreso por el Día de la Constitución #Sánchez",
+      "source": "El Mundo",
+      "category": "Salud",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3Udg16MSddc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_01ao5bGMxk",
+      "title": "Bondi Beach attack victims remember one year on",
+      "source": "Sky News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_01ao5bGMxk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PJACYA6CRzY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FexUdsgo218",
-      "title": "Inside Katara Traditional Dhow Festival in Doha: A celebration of Gulf seafaring traditions",
-      "source": "Al Jazeera English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FexUdsgo218",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JjnwbXMjh9k",
-      "title": "Buque Med EMRE entra al puerto de Cartagena #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JjnwbXMjh9k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZxaSbzmRzR8",
-      "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZxaSbzmRzR8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GiAm2rAiN9E",
-      "title": "Lula advierte a Milei: los pactos unilaterales cruzan la \"línea roja\"",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GiAm2rAiN9E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_wlIrXGsr-4",
-      "title": "World's largest wildlife crossing opens in California. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_wlIrXGsr-4",
       "publishedAt": null,
       "durationSeconds": null
     }
