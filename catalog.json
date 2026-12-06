@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T00:01:57.794Z",
-  "totalArchiveVideos": 7654,
+  "generatedAt": "2026-12-06T00:28:08.960Z",
+  "totalArchiveVideos": 7656,
   "count": 500,
   "videos": [
     {
@@ -2395,15 +2395,27 @@
       "durationSeconds": null
     },
     {
-      "id": "WKSCJhIOnM4",
-      "title": "🛂 Huelga de personal de seguridad en el aeropuerto del Prat (Barcelona)",
-      "source": "Antena 3 Noticias",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
+      "id": "Elvs6Y5h8Zk",
+      "title": "The Gambia counts marbles by hand as Barrow seeks third term in presidential vote",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WKSCJhIOnM4",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/Elvs6Y5h8Zk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nO5mc7LiPfM",
+      "title": "Cars swept away as floods devastate Portugal’s Azores | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nO5mc7LiPfM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/KCICsCWgcgA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9DDVT2hYlE8",
-      "title": "🤔 ¿Sabías que el ‘Efecto espectador’ podría condicionarte a la hora auxiliar a alguien en la calle?",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9DDVT2hYlE8",
       "publishedAt": null,
       "durationSeconds": null
     }
