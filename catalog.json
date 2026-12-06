@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T08:30:30.046Z",
-  "totalArchiveVideos": 7700,
+  "generatedAt": "2026-12-06T09:00:27.119Z",
+  "totalArchiveVideos": 7703,
   "count": 500,
   "videos": [
     {
@@ -2011,39 +2011,39 @@
       "durationSeconds": null
     },
     {
-      "id": "zgqqw9FT7KI",
-      "title": "President Trump answers reporters' questions on Nvidia CEO testimony",
-      "source": "ABC News",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zgqqw9FT7KI",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "M4-F8UcvWr8",
-      "title": "Felipe VI remata a Sánchez y Cintora, Gonzalo Miró y Marta Flich pendientes de su futuro en TVE",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M4-F8UcvWr8",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "HagsRQ2mr2A",
-      "title": "Criança de 2 anos é resgatada de piscina 15 dias após cirurgia no coração",
-      "source": "CNN Brasil",
+      "id": "gzP-x3_TZ-4",
+      "title": "\"Nigdy nie narzekaj\". Nadia Murad w rozmowie z Anitą Werner #tvn24",
+      "source": "TVN24",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "pl",
+      "lang": "pl",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HagsRQ2mr2A",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/gzP-x3_TZ-4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rlEYpRgEZHc",
+      "title": "La ville de Lyon s'illumine pour la Fête des Lumières",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rlEYpRgEZHc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jLVXCHzbB3w",
+      "title": "Andrea Presti: il parallelismo tra il bodybuilding e disturbo alimentare",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jLVXCHzbB3w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
