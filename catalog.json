@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T22:31:21.291Z",
-  "totalArchiveVideos": 7895,
+  "generatedAt": "2026-12-06T23:03:02.197Z",
+  "totalArchiveVideos": 7900,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,42 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "RhyfigOLuhE",
+      "title": "MÉXICO SALE A las calles para exigir un INE autónomo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RhyfigOLuhE",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "OZheTxgSY5A",
+      "title": "Irã anuncia que vai iniciar os procedimentos para que as mulheres possam pilotar motos #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OZheTxgSY5A",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "CJZPOIV4QJU",
+      "title": "Gambia: Präsidentenwahl mit Murmeln #Nachrichten #tagesschau #gambia #murmeln #wahl",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CJZPOIV4QJU",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "kbRjI1GJUPE",
@@ -1507,51 +1543,27 @@
       "durationSeconds": null
     },
     {
-      "id": "z944qUULyK0",
-      "title": "Un hombre y dos mujeres cayeron a un socavón de seis metros al hundirse una acera en Turquía",
-      "source": "Azteca Noticias",
+      "id": "UrnVpeXGROI",
+      "title": "Idoso é cercado, agredido e derrubado na rua durante roubo no interior de SP #shorts",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z944qUULyK0",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/UrnVpeXGROI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "E_fA1l5m1R8",
-      "title": "PRI, PAN Y PRD levantan paro en el INE y esto es lo que piensa la presidenta sobre sus declaraciones",
-      "source": "Milenio",
+      "id": "GHSgfDEHuAc",
+      "title": "Eisenkot tells Israel’s president he is ready to form a government. #BBCNews",
+      "source": "BBC News",
       "category": "Política",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E_fA1l5m1R8",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "iIPgaCwGy7E",
-      "title": "Moment man saves unconscious motorcyclist from oncoming train | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
-      "country": "global",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iIPgaCwGy7E",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "KQz9K0HChuI",
-      "title": "Trump praises Lutnick, invites him onstage amid scrutiny over ties to Nvidia",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KQz9K0HChuI",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/GHSgfDEHuAc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_1EyAEtPssI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J8_jwRVkGVU",
-      "title": "Planalto confirma Roger Waters e 6 artistas brasileiros que se apresentarão na posse de Lula",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J8_jwRVkGVU",
       "publishedAt": null,
       "durationSeconds": null
     }
