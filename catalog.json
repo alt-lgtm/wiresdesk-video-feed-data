@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T14:00:04.999Z",
-  "totalArchiveVideos": 7757,
+  "generatedAt": "2026-12-06T14:31:16.581Z",
+  "totalArchiveVideos": 7766,
   "count": 500,
   "videos": [
     {
@@ -55,15 +55,15 @@
       "durationSeconds": null
     },
     {
-      "id": "MtnLlk_yK-g",
-      "title": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento",
-      "source": "Euronews en español",
+      "id": "BgRntZAik1o",
+      "title": "Strage di Fort Hood: Nidal Hasan è stato giustiziato, 13 militari volontari lo hanno fucilato",
+      "source": "RaiNews",
       "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MtnLlk_yK-g",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/BgRntZAik1o",
+      "publishedAt": "2026-12-06",
       "durationSeconds": null
     },
     {
@@ -88,6 +88,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/hb7Q_b0Bi6E",
       "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Tes5lsqX2t4",
+      "title": "Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
+      "publishedAt": "2026-12-06T13:58:46.000Z",
+      "durationSeconds": 49
+    },
+    {
+      "id": "UNMS0WHgvco",
+      "title": "Italia, altri due bronzi: Curtis nei 50 sl e Cerasuolo nei 50 rana",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UNMS0WHgvco",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "jQ7j9ZqpRN4",
+      "title": "Turquie: trois personnes tombent après l'effondrement d'un trottoir",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jQ7j9ZqpRN4",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "Rn_r_0adBTY",
+      "title": "Sánchez afirma que el futuro Gobierno “encuentra un país mucho mejor” que el que el recibió",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Rn_r_0adBTY",
+      "publishedAt": "2026-12-06",
       "durationSeconds": null
     },
     {
@@ -171,6 +219,18 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OMFZ9-n4jLA",
+      "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "MtnLlk_yK-g",
+      "title": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MtnLlk_yK-g",
       "publishedAt": "2026-12-05",
       "durationSeconds": null
     },
@@ -1543,63 +1603,51 @@
       "durationSeconds": null
     },
     {
-      "id": "D_uKASw3Drg",
-      "title": "Fórum de Doha 2026 debate crises globais e impacto da guerra do Irão no Golfo e Médio Oriente",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/D_uKASw3Drg",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "MvzPBDrbisU",
-      "title": "¿Quién tomó el lugar de ‘El Jardinero’? Las pistas de la DEA sobre ‘La Fresa’",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MvzPBDrbisU",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "Uv3r2wssYig",
-      "title": "França: homenagem nacional às vítimas do atentado racista de Trappes no Palácio Nacional Les...",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Uv3r2wssYig",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "QusgNZkYpY0",
-      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QusgNZkYpY0",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "z95_8wFJPl0",
-      "title": "Et si on votait dès 16 ans ?",
-      "source": "Franceinfo",
+      "id": "GDGmeepC7UU",
+      "title": "Airbnb : enquête sur des milliers d'annonces illégales",
+      "source": "Le Monde",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z95_8wFJPl0",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/GDGmeepC7UU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wRiMoVfOmx0",
+      "title": "GOP senator says party is unlikely to win back majority in 2028 if it doesn’t change its ways",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wRiMoVfOmx0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EKQRGZ0RNoA",
+      "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EKQRGZ0RNoA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4IAauip2WUY",
+      "title": "Former envoy to Yemen says US should be more involved",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4IAauip2WUY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TjVWL3L3uDs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sCY6fLqLOxo",
-      "title": "SOLOVINO | Guardia Nacional adopta a un perrito que perseguía la patrulla",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sCY6fLqLOxo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7yEibYjXXDA",
-      "title": "Lula diz que Mercosul virou 'foco de insegurança' diante de tarifaço dos EUA #shorts #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7yEibYjXXDA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Gkeo0sVKX4s",
-      "title": "Lula lê cartaz por ministra negra no STF, mas diz que não é necessário ter pressa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Gkeo0sVKX4s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JkicbB9o0do",
-      "title": "Zatory na SOR-ach. Plaga złamań po gołoledzi",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JkicbB9o0do",
       "publishedAt": null,
       "durationSeconds": null
     }
