@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T18:31:32.897Z",
-  "totalArchiveVideos": 7838,
+  "generatedAt": "2026-12-06T19:03:00.265Z",
+  "totalArchiveVideos": 7847,
   "count": 500,
   "videos": [
     {
@@ -91,6 +91,18 @@
       "durationSeconds": null
     },
     {
+      "id": "uY8GaFNr3lk",
+      "title": "Pope Leo XIV expresses ‘solidarity’ with people in Gaza, condemns Ukraine attacks",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uY8GaFNr3lk",
+      "publishedAt": "2026-12-06T18:45:18.000Z",
+      "durationSeconds": 81
+    },
+    {
       "id": "QMXjDCuiqYM",
       "title": "Prato Nevoso: una bimba va sull'altalena nonostante un terribile incendio alle sue spalle",
       "source": "RaiNews",
@@ -125,6 +137,54 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "AP88VJ1P-6M",
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AP88VJ1P-6M",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "Bdw-ArXJjxo",
+      "title": "Judeus da Hungria festejam o Hanukkah, a festa tradicional de fim de ano",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bdw-ArXJjxo",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "c97tHArhYQw",
+      "title": "Natacha Polony possible ministre de Marine Le Pen? “Je ne suis pas à vendre”, répond la candidate",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c97tHArhYQw",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "oxrkMJSTZ2A",
+      "title": "Mexico's forensic crisis: Missing son identified nine years too late",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oxrkMJSTZ2A",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "3yRsq7PP5Yw",
@@ -859,18 +919,6 @@
       "durationSeconds": 98
     },
     {
-      "id": "BebHsmmTEH8",
-      "title": "Eric Kim wants you to trust professionals",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BebHsmmTEH8",
-      "publishedAt": "2026-12-04T21:59:17.000Z",
-      "durationSeconds": 91
-    },
-    {
       "id": "dRUQZXOomlI",
       "title": "No Mercosul, Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
       "source": "CNN Brasil",
@@ -1447,75 +1495,51 @@
       "durationSeconds": null
     },
     {
-      "id": "GQ1WOA8kayE",
-      "title": "Lula cita Putin, Xi e Trump e diz que nenhum líder ajudará América do Sul",
-      "source": "CNN Brasil",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GQ1WOA8kayE",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "yUH6L1mpCM0",
-      "title": "Milei pede apoio regional em fala sobre soberania argentina nas Malvinas",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yUH6L1mpCM0",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "GekRLsz8xV4",
-      "title": "CUBA: Un video desde el avión que sobrevoló LA HABANA y repartió panfletos #shorts",
-      "source": "EL PAÍS",
-      "category": "Ciencia",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GekRLsz8xV4",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "k20XK1Rg29M",
-      "title": "U.S. Coast Guard seizes cocaine worth over $144 in 72 hours",
+      "id": "bN7kTLdtjsI",
+      "title": "Jensen Huang set to return to Capitol Hill for more questions",
       "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/k20XK1Rg29M",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/bN7kTLdtjsI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "otaMW92Ol4E",
-      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza | AJ #shorts",
-      "source": "Al Jazeera English",
+      "id": "TgI11-o2jLE",
+      "title": "Schumer previews his final speech from Senate floor in 2028",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TgI11-o2jLE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "v4MRaw5ZYXU",
+      "title": "Europe has 'no intention' of blockading Kaliningrad, French FM says",
+      "source": "Euronews English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/otaMW92Ol4E",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/v4MRaw5ZYXU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "pnC3_2f0Wy0",
-      "title": "STF tem 2 votos para para extinguir ação que pede 2º turno para governo do RJ #shorts #g1",
-      "source": "g1",
+      "id": "1wbbuIDgooI",
+      "title": "Paris: l'avenue Lamoricière, figure de la colonisation algérienne, sera rebaptisée Malik Oussekine",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pnC3_2f0Wy0",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/1wbbuIDgooI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/c-IVuviGcKE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "q3hDUaht5qA",
-      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/q3hDUaht5qA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2L4wW6skz8Y",
-      "title": "Why John Bolton’s decades of public service couldn’t keep him out of prison",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2L4wW6skz8Y",
       "publishedAt": null,
       "durationSeconds": null
     }
