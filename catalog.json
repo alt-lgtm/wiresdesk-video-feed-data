@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-05T23:30:17.392Z",
-  "totalArchiveVideos": 7649,
+  "generatedAt": "2026-12-06T00:01:57.794Z",
+  "totalArchiveVideos": 7654,
   "count": 500,
   "videos": [
     {
@@ -2404,6 +2404,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WKSCJhIOnM4",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "yomL3tmpbao",
+      "title": "Tesla's €3 billion Cybercab bet has one huge problem | DW News",
+      "source": "DW News",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yomL3tmpbao",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Mx8XzPOCqtA",
+      "title": "Brooklyn chef dies after NYC subway attack",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Mx8XzPOCqtA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "G_PklqjWgiQ",
+      "title": "'Closure': Fort Hood survivor on killer's execution",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G_PklqjWgiQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IAObfkwGPeg",
+      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IAObfkwGPeg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "d3ZdbbUHXPc",
+      "title": "Bethlehem Christmas tree lights up during troubled times | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/d3ZdbbUHXPc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9DDVT2hYlE8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XvKxeZkSv9o",
-      "title": "🎅 Más de 450 figuras de Papá Noel llenan la casa de una vecina de Oleiros (A Coruña)",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XvKxeZkSv9o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5z3yd2S2M3w",
-      "title": "Powerful storms take aim at both coasts",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5z3yd2S2M3w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aZYhgeEeXuE",
-      "title": "German couple decorate 650 Christmas trees in their home",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aZYhgeEeXuE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9GscgkYDfXU",
-      "title": "La imaputción de Pedro Sánchez planea sobre la Audiencia Nacional: estos son los tiempos",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9GscgkYDfXU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LJwaaTR9kf0",
-      "title": "Milei: \"Cuando coincidan las prioridades, iremos juntos. Cuando no, cada país elegirá su camino\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LJwaaTR9kf0",
       "publishedAt": null,
       "durationSeconds": null
     }
