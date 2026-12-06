@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T03:28:02.966Z",
-  "totalArchiveVideos": 7671,
+  "generatedAt": "2026-12-06T04:30:13.160Z",
+  "totalArchiveVideos": 7675,
   "count": 500,
   "videos": [
     {
@@ -533,18 +533,6 @@
       "url": "https://www.youtube.com/shorts/aIZKW_MwuDc",
       "publishedAt": "2026-12-04T17:00:12.000Z",
       "durationSeconds": 41
-    },
-    {
-      "id": "qNG55fJmT6U",
-      "title": "Trump says he will 'take a look' at Epstein bill passed by Congress",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qNG55fJmT6U",
-      "publishedAt": "2026-12-04T16:16:35.000Z",
-      "durationSeconds": 28
     },
     {
       "id": "c3ZgeX68Ry4",
@@ -2287,39 +2275,51 @@
       "durationSeconds": null
     },
     {
-      "id": "KYiasiUlsR0",
-      "title": "U.S. unexpectedly lost jobs in November, Bureau of Labor Statistics report shows",
-      "source": "ABC News",
+      "id": "r8_0ywrzQbw",
+      "title": "Más de 110 organizaciones marcharán en CDMX por un INE independiente",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KYiasiUlsR0",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "V28M_j7jfaY",
-      "title": "U.S. economy lost jobs in November in blow to labor market",
-      "source": "NBC News",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V28M_j7jfaY",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "Kg-5CrGI0hk",
-      "title": "Begoña Gómez recibe un revés judicial: la jueza tumba su denuncia contra el PP",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
+      "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kg-5CrGI0hk",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/r8_0ywrzQbw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "r5Hv59yoeUI",
+      "title": "🎄 ¿Pusiste cuernos de reno a tu coche? Podrías recibir una multa",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r5Hv59yoeUI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mRyf91w5FeM",
+      "title": "Fort Hood Shooter Is Executed by Firing Squad",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mRyf91w5FeM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nYhwFGs60DY",
+      "title": "La Unesco declara Patrimonio Inmaterial los quesos de las Cícladas",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nYhwFGs60DY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
