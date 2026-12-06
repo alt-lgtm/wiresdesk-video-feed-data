@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T19:30:19.452Z",
-  "totalArchiveVideos": 7851,
+  "generatedAt": "2026-12-06T20:00:28.509Z",
+  "totalArchiveVideos": 7857,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,54 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "hw6AQh4BOwM",
+      "title": "Exabrupto. Marcela Pagano expresó su deseo de que Milei no logre terminar su mandato",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hw6AQh4BOwM",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "D3XbswaqV9Q",
+      "title": "Wanda Nara y Maxi López se reunieron para la graduación de su hijo Valentino",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D3XbswaqV9Q",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "4xt40hK0USE",
+      "title": "Paris : une canalisation rompt impactant des milliers de foyers privés d'eau et affectant le RER",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4xt40hK0USE",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "Btyk7GZvSQY",
+      "title": "CIA director: Iran to run out of oil revenue by end of month",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Btyk7GZvSQY",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "4s9VLWIsc0M",
@@ -1480,6 +1528,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ft7WA4TkW2I",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "1sIR-DB62WE",
+      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1sIR-DB62WE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UBZKF_8oJeU",
+      "title": "Gimena Accardi subió un video en una playa de México con Seven Kayne",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UBZKF_8oJeU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MogkLrk_s6g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nIuhgINtZRU",
-      "title": "Former NPR host plans medically assisted death after cancer diagnosis",
-      "source": "ABC News",
-      "category": "Salud",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nIuhgINtZRU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OepN7-pPNOI",
-      "title": "Spotify gave us an Audio Twin and an age. We have thoughts",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OepN7-pPNOI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c0HhHbZKvXI",
-      "title": "'We are asking for water to drink': a mother's story from Pakistan's drought-hit Sindh",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c0HhHbZKvXI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NzXym042lPs",
-      "title": "Philippines' VP Sara Duterte testified for first time in impeachment trial",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NzXym042lPs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MpoUTkY7-9g",
-      "title": "Sinkhole opens up on busy sidewalk in northern Turkey",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MpoUTkY7-9g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BS7uwNFEDTg",
-      "title": "La Chine présente son premier robot militaire humanoïde",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BS7uwNFEDTg",
       "publishedAt": null,
       "durationSeconds": null
     }
