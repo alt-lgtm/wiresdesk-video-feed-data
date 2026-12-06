@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T01:29:18.323Z",
-  "totalArchiveVideos": 7660,
+  "generatedAt": "2026-12-06T02:03:15.087Z",
+  "totalArchiveVideos": 7662,
   "count": 500,
   "videos": [
     {
@@ -2323,27 +2323,27 @@
       "durationSeconds": null
     },
     {
-      "id": "Dh3gGfxgtZg",
-      "title": "🟣 La sociedad asturiana se vuelca con los tres hijos de la mujer asesinada por su marido en Llanes",
-      "source": "Antena 3 Noticias",
+      "id": "7I4Bc2rAFME",
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dh3gGfxgtZg",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/7I4Bc2rAFME",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "grhQq8gy9TI",
-      "title": "Milei habló en la Cumbre del Mercosur de Malvinas e invitó al respaldo a los demás países",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "id": "BQG8SM0uCcU",
+      "title": "More than 500 migrants rescued off Canary Islands | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/grhQq8gy9TI",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/BQG8SM0uCcU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
