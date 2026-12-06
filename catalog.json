@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T19:03:00.265Z",
-  "totalArchiveVideos": 7847,
+  "generatedAt": "2026-12-06T19:30:19.452Z",
+  "totalArchiveVideos": 7851,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,18 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "4s9VLWIsc0M",
+      "title": "In den USA gibt es eine Schule, die Weihnachtsmänner aus aller Welt ausbildet",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4s9VLWIsc0M",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "AP88VJ1P-6M",
@@ -919,18 +931,6 @@
       "durationSeconds": 98
     },
     {
-      "id": "dRUQZXOomlI",
-      "title": "No Mercosul, Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
-      "source": "CNN Brasil",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dRUQZXOomlI",
-      "publishedAt": "2026-12-04T21:55:51.000Z",
-      "durationSeconds": 32
-    },
-    {
       "id": "c3ZgeX68Ry4",
       "title": "Banquet du Canon français: la CRS8 déployée à Vannes pour encadrer l'événement",
       "source": "BFMTV",
@@ -1483,15 +1483,39 @@
       "durationSeconds": null
     },
     {
-      "id": "hTdNkcg2Qqg",
-      "title": "Lula: Brasil decidiu negociar sozinho com outros países",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "4Ik3wWaFP2Y",
+      "title": "Schumer says grandchildren inspired effort to take back Senate",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hTdNkcg2Qqg",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/4Ik3wWaFP2Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2RZnf5xblpo",
+      "title": "The Details That Make ‘Widow’s Bay’ Great TV",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2RZnf5xblpo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hE9XcDIzfOc",
+      "title": "“À cause de Parkinson, on ne peut pas compter sur moi” - Morten Harket, chanteur du groupe a-ah",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hE9XcDIzfOc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BS7uwNFEDTg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wGr6uM0e998",
-      "title": "Le militant Andreas Malm arrêté puis expulsé vers la Suède",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wGr6uM0e998",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c-IVuviGcKE",
-      "title": "Scenes as New York teen lands full scholarship with Ivy League university. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c-IVuviGcKE",
       "publishedAt": null,
       "durationSeconds": null
     }
