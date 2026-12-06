@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T22:00:15.661Z",
-  "totalArchiveVideos": 7889,
+  "generatedAt": "2026-12-06T22:31:21.291Z",
+  "totalArchiveVideos": 7895,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "kbRjI1GJUPE",
+      "title": "Senator speaks to CNN about retirement announcement",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kbRjI1GJUPE",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "xcrhC8R2CFg",
@@ -1543,15 +1555,63 @@
       "durationSeconds": null
     },
     {
-      "id": "nkHNhE0OEtU",
-      "title": "Un bombero quedó envuelto en llamas mientras combatía un incendio en un edificio de Kazajistán",
-      "source": "Azteca Noticias",
+      "id": "fPm-QMFKDdc",
+      "title": "Bombeiros enfrentam lamaçal para atender gestante e fazem parto às pressas em Itu (SP) #shorts",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nkHNhE0OEtU",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/fPm-QMFKDdc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CFmFRXpuMqY",
+      "title": "The moment that inspired Taylor Swift’s Toy Story 5 song",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CFmFRXpuMqY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uq1mJgmTq0c",
+      "title": "Estonian PM on whether the Trump administration is united in dealing with Putin",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uq1mJgmTq0c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FUU_pjAMcXI",
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FUU_pjAMcXI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FWxPy5jRoZQ",
+      "title": "Man punches a 1-year-old girl in a Brooklyn shopping center",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FWxPy5jRoZQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/J8_jwRVkGVU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V4TUli1_vhg",
-      "title": "Anvisa deu autorizações a farmácia de canetas emagrecedoras antes de local ficar pronto #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V4TUli1_vhg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LuokSGnv72k",
-      "title": "ICE officer shoots person in San Antonio, police say",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LuokSGnv72k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4IRD0qowJi8",
-      "title": "#AstroNoticias | La Luna, Venus y Espiga formarán un triángulo en el cielo",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4IRD0qowJi8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pTn4Yspale0",
-      "title": "Man rushes at Chris Hemsworth during 'Avengers' premiere",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pTn4Yspale0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tByadiup_0g",
-      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tByadiup_0g",
       "publishedAt": null,
       "durationSeconds": null
     }
