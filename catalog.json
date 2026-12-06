@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T14:31:16.581Z",
-  "totalArchiveVideos": 7766,
+  "generatedAt": "2026-12-06T15:00:11.110Z",
+  "totalArchiveVideos": 7770,
   "count": 500,
   "videos": [
     {
@@ -16,6 +16,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oKpTXBCjSb4",
       "publishedAt": "2026-12-05",
+      "durationSeconds": null
+    },
+    {
+      "id": "TRfdM7CBKm8",
+      "title": "Nidal Hasan executed in the US | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TRfdM7CBKm8",
+      "publishedAt": "2026-12-06",
       "durationSeconds": null
     },
     {
@@ -52,18 +64,6 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1pafpHs-PlE",
       "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BgRntZAik1o",
-      "title": "Strage di Fort Hood: Nidal Hasan è stato giustiziato, 13 militari volontari lo hanno fucilato",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BgRntZAik1o",
-      "publishedAt": "2026-12-06",
       "durationSeconds": null
     },
     {
@@ -111,6 +111,18 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UNMS0WHgvco",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "BgRntZAik1o",
+      "title": "Strage di Fort Hood: Nidal Hasan è stato giustiziato, 13 militari volontari lo hanno fucilato",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BgRntZAik1o",
       "publishedAt": "2026-12-06",
       "durationSeconds": null
     },
@@ -1600,6 +1612,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/izWkZTT5axg",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "SfZXIUmj5uo",
+      "title": "How Schumer’s retirement could impact AOC’s calculus on political ambitions",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SfZXIUmj5uo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VVmwzpnG3ug",
+      "title": "STF forma maioria para declarar Lei da Dosimetria constitucional",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VVmwzpnG3ug",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NuPjr8gWdVk",
+      "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NuPjr8gWdVk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kqpZ_3gOQ48",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WIbepIbSaFE",
-      "title": "El sup aclara si Pérez Dolset estuvo con Sánchez en Moncloa",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WIbepIbSaFE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xJLhmzjYdQM",
-      "title": "John Bolton sentenced to six months in prison",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xJLhmzjYdQM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YQ-rKQg-F2w",
-      "title": "Incendio en Malvinas Argentinas: el impacto en el barrio",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YQ-rKQg-F2w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TjVWL3L3uDs",
-      "title": "CONTRA LA DICTADURA | Mensajes contra la dictadura de Cuba desde una avioneta",
-      "source": "Azteca Noticias",
-      "category": "Ciencia",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TjVWL3L3uDs",
       "publishedAt": null,
       "durationSeconds": null
     }
