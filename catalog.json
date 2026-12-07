@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-06T23:30:18.938Z",
-  "totalArchiveVideos": 7903,
+  "generatedAt": "2026-12-07T00:00:15.480Z",
+  "totalArchiveVideos": 7909,
   "count": 500,
   "videos": [
     {
@@ -91,6 +91,18 @@
       "durationSeconds": null
     },
     {
+      "id": "bPgUqUFg_yY",
+      "title": "Fighting erupts between rival forces in Somalia | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bPgUqUFg_yY",
+      "publishedAt": "2026-12-06T23:35:02.000Z",
+      "durationSeconds": 60
+    },
+    {
       "id": "vAHMxxd5DYY",
       "title": "Nidal Hasan dies by firing squad",
       "source": "ABC News",
@@ -161,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "Z40B_XtCZO8",
+      "title": "MÉXICO SALE A las calles para exigir un INE autónomo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z40B_XtCZO8",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "xb9JbNSOU0o",
@@ -1531,27 +1555,51 @@
       "durationSeconds": null
     },
     {
-      "id": "OqBOyNsFYOQ",
-      "title": "Man shot by ICE in San Antonio in critical condition",
+      "id": "vob1NzlYoG8",
+      "title": "Hail crashes into Oklahoma swimming pool",
       "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OqBOyNsFYOQ",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/vob1NzlYoG8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "IT6xbucS4bY",
-      "title": "Trump tries to move AI focus away from Nvidia scandal",
+      "id": "KwPp5vue09E",
+      "title": "Israel: Netanyahu ousted by rivals in momentous political downfall",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KwPp5vue09E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3yPmB9I8OsU",
+      "title": "Media witness describes Nidal Hasan’s firing squad execution",
       "source": "CNN",
-      "category": "Economía",
+      "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IT6xbucS4bY",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/3yPmB9I8OsU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RIumZT4gSL8",
+      "title": "Which teams topped the College Football Playoff bracket?",
+      "source": "Associated Press",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RIumZT4gSL8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nMAxEvTFLac",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4Y2K3dXaVcQ",
-      "title": "What's to become of Warren Buffett's billions? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4Y2K3dXaVcQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Jcdrx-hpYEM",
-      "title": "Plane drops leaflets in Cuba calling for free elections",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Jcdrx-hpYEM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "24ioCXkeK5E",
-      "title": "Huge crowds join Sadr-called prayer in Baghdad demanding reform and an end to corruption",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/24ioCXkeK5E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EZPGm6_msio",
-      "title": "Cuatro policías municipales de Ecatepec fueron detenidos por presunto secuestro exprés agravado",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EZPGm6_msio",
       "publishedAt": null,
       "durationSeconds": null
     }
