@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T10:30:28.626Z",
-  "totalArchiveVideos": 7989,
+  "generatedAt": "2026-12-07T11:02:11.039Z",
+  "totalArchiveVideos": 7998,
   "count": 500,
   "videos": [
     {
@@ -55,18 +55,6 @@
       "durationSeconds": null
     },
     {
-      "id": "7tudDxOSTV8",
-      "title": "🌹 Francina Armengol, presidenta de la gestora del PSOE: \"Un gracias enorme a Pedro Sánchez\" 🏛️🇪🇸",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7tudDxOSTV8",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
       "id": "hb7Q_b0Bi6E",
       "title": "Como será o 1º fuzilamento nos EUA desde a 2ª Guerra Mundial #shorts #g1",
       "source": "g1",
@@ -77,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/hb7Q_b0Bi6E",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "n4NXoFienZg",
+      "title": "How did investigators profile the Gilgo Beach killer? | 20/20 Recap",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/n4NXoFienZg",
+      "publishedAt": "2026-12-07T11:00:20.000Z",
+      "durationSeconds": 78
+    },
+    {
+      "id": "DpFaym1i8O8",
+      "title": "Empezar en la ganadería, en La Comentada | RTVE Noticias",
+      "source": "RTVE Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DpFaym1i8O8",
+      "publishedAt": "2026-12-07T11:00:18.000Z",
+      "durationSeconds": 69
     },
     {
       "id": "RVM7fhSKJII",
@@ -101,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "apoTJTUG3Z0",
+      "title": "À 28 ans, elle meurt d'embolie pulmonaire après plus d'une heure d'attente au téléphone avec le SAMU",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/apoTJTUG3Z0",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "nt7GqN67H7E",
+      "title": "Ocean Infinity retoma en el océano Índico la búsqueda del vuelo MH370 de Malaysia Airlines",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nt7GqN67H7E",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "TSX-gJOpg6g",
@@ -1291,18 +1327,6 @@
       "durationSeconds": null
     },
     {
-      "id": "cZeUR3GVqzg",
-      "title": "Hinrichtung des Fort-Hood-Attentäters darf volstreckt werden #forthood #usa #tagesschau #nachrichten",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cZeUR3GVqzg",
-      "publishedAt": "2026-12-05T11:51:22.000Z",
-      "durationSeconds": 21
-    },
-    {
       "id": "bDXp1V3WKOA",
       "title": "Les participants au banquet du Canon français rassemblés tandis qu'une manifestation est en cours",
       "source": "BFMTV",
@@ -1315,27 +1339,63 @@
       "durationSeconds": null
     },
     {
-      "id": "gRjxvYfIdTk",
-      "title": "\"Mechanizm jest dokładnie ten sam\"",
-      "source": "TVN24",
+      "id": "zfXajSYG-CU",
+      "title": "💥 Toda la VERDAD del caso Begoña Gómez",
+      "source": "El Confidencial",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gRjxvYfIdTk",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/zfXajSYG-CU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "OMFZ9-n4jLA",
-      "title": "Un avion largue des tracts appelant à l’indépendance du peuple cubain au-dessus de La Havane",
-      "source": "BFMTV",
-      "category": "Ciencia",
+      "id": "7dPvj4ku3rY",
+      "title": "Meet the Azerbaijani weavers behind Trump's viral silk carpet",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7dPvj4ku3rY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5r8NIxcTiFw",
+      "title": "Lanz+Precht über Job-Krise bei Akademikern: Zerstört KI sichere Karrieren? | #lanz #precht #genz",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5r8NIxcTiFw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AihMNWJJZG8",
+      "title": "Rescatados tres menores perdidos en La Maliciosa",
+      "source": "EL PAÍS",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AihMNWJJZG8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SwYFtmRn5N8",
+      "title": "Afrique du Sud : le sort des réfugiés en suspens • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OMFZ9-n4jLA",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/SwYFtmRn5N8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3_ME1iHwPTA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tiRNRYJrIVY",
-      "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tiRNRYJrIVY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XBTm8EOrRSU",
-      "title": "Cuba denuncia violação do espaço aéreo após avião lançar panfletos sobre Havana",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XBTm8EOrRSU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N6_gsG23N9s",
-      "title": "The real woman behind a viral AI chatbot explains why she did it. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N6_gsG23N9s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5C59Vq-Sq7M",
-      "title": "MI6 chief gives 'catastrophic' AI warning and calls for 'hotline' with China",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5C59Vq-Sq7M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-6728ROpKqA",
-      "title": "‘The public needs to know which voting records are AI’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-6728ROpKqA",
       "publishedAt": null,
       "durationSeconds": null
     }
