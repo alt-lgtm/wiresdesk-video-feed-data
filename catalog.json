@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T13:31:21.447Z",
-  "totalArchiveVideos": 8071,
+  "generatedAt": "2026-12-07T14:00:29.393Z",
+  "totalArchiveVideos": 8080,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/1pafpHs-PlE",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "27NIbzu2NgU",
+      "title": "Nad Morskie Oko wraca spór o konie. Materiał \"Faktów\" TVN",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/27NIbzu2NgU",
+      "publishedAt": "2026-12-07T14:00:10.000Z",
+      "durationSeconds": 74
     },
     {
       "id": "Sz-tkDtq7hg",
@@ -173,6 +185,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "FKWW2zJUQiw",
+      "title": "'Friendly fire' behind F-16 shootdown",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FKWW2zJUQiw",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "DhDDy3VWk1c",
+      "title": "Teen pulls off mid-air bike swap during backflip",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DhDDy3VWk1c",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "zSSzP3P3h28",
@@ -1780,6 +1816,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Rn_r_0adBTY",
       "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "L96mlc1EU24",
+      "title": "Kyiv lights Christmas tree amid Russian attacks",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L96mlc1EU24",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "M_1uevobXtg",
+      "title": "China flaunts military hardware in biggest air show | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M_1uevobXtg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "H4oNwkob9Yg",
+      "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H4oNwkob9Yg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4hOeS9co6sA",
+      "title": "New York: un homme recherché après avoir frappé une fillette d'un an dans un centre commercial",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4hOeS9co6sA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TYMw3bA1d5E",
+      "title": "Notre Dame inaugura seis nuevas vidrieras contemporáneas",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TYMw3bA1d5E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CkfoAlu0QcA",
+      "title": "Zelensky says Russia trying to push UK, France out of peace process",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CkfoAlu0QcA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5895,114 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xhG4TqLUHbE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "55SwW-LyaOs",
-      "title": "Wenn die Förderung wegbricht: Warum Sachsens Schulen FSJler brauchen | #fsj #freiwilligendienst",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/55SwW-LyaOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GT3HBS_dfT0",
-      "title": "How to stay active and boost your mood to beat 'winter blues'",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GT3HBS_dfT0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pmPNGSBEWRM",
-      "title": "NFL, Players Union launch review into Jalen Hurts’ blood clot diagnosis",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pmPNGSBEWRM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KELckGnkue8",
-      "title": "Here’s why Americans are super defensive about chain restaurants",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KELckGnkue8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Z1TP_FqgzIA",
-      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z1TP_FqgzIA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qXKhNB3Qo1o",
-      "title": "Embarcação não tripulada resgata piloto de F-16 dos EUA no Estreito de Ormuz",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qXKhNB3Qo1o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mbnVQrgDsBE",
-      "title": "Mélenchon au Havre",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mbnVQrgDsBE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tM_HQ9hlZ8E",
-      "title": "🔴 Francina Armengol ha reivindicado el liderazgo femenino y ha pedido unidad #Antena3Noticias",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tM_HQ9hlZ8E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JFfj_rouV7M",
-      "title": "Un F-16 de EE.UU. cae en el estrecho de Ormuz y un dron naval ayuda a rescatar al piloto ileso",
-      "source": "Euronews en español",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JFfj_rouV7M",
       "publishedAt": null,
       "durationSeconds": null
     }
