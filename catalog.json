@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T00:30:27.093Z",
-  "totalArchiveVideos": 7914,
+  "generatedAt": "2026-12-07T00:37:26.680Z",
+  "totalArchiveVideos": 7915,
   "count": 500,
   "videos": [
     {
@@ -1552,6 +1552,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1x2AJEXWZog",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "lkuupvOIB98",
+      "title": "Cincinnati remembers Fiona the hippo",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lkuupvOIB98",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ol4HNvMozZg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3wgN5AuIvAc",
-      "title": "Pentagon keeps details on Fort Hood shooter execution under wraps",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3wgN5AuIvAc",
       "publishedAt": null,
       "durationSeconds": null
     }
