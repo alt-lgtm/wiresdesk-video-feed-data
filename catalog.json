@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T02:04:51.127Z",
-  "totalArchiveVideos": 7926,
+  "generatedAt": "2026-12-07T02:30:13.856Z",
+  "totalArchiveVideos": 7929,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "4kwc1XIpumc",
+      "title": "New Yorkers rally for justice after deadly attack on subway",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4kwc1XIpumc",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "bPX96dgz2Sg",
@@ -1516,6 +1528,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Lm3C1WQmJUY",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "syMXFuQDUyY",
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/syMXFuQDUyY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qm9YDxZZoUw",
+      "title": "Ukrainian women in Kyiv find joy without waiting for the war to end",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qm9YDxZZoUw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IHF1qKtBnXI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lNskOwGkVwc",
-      "title": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lNskOwGkVwc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pC5ekW3FzvQ",
-      "title": "Gen Alpha puppeteer keeps wayang alive | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pC5ekW3FzvQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "a4c7XakMOD4",
-      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a4c7XakMOD4",
       "publishedAt": null,
       "durationSeconds": null
     }
