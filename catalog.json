@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T05:39:39.811Z",
-  "totalArchiveVideos": 7941,
+  "generatedAt": "2026-12-07T06:16:28.695Z",
+  "totalArchiveVideos": 7944,
   "count": 500,
   "videos": [
     {
@@ -1531,27 +1531,39 @@
       "durationSeconds": null
     },
     {
-      "id": "kAIaRwsqQlM",
-      "title": "Pakistan steps into Gulf power games  | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
+      "id": "2NW0S-LzKU0",
+      "title": "Malaysia sends migrants back to war-torn Myanmar | #AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kAIaRwsqQlM",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/2NW0S-LzKU0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "27w1BBqNlJQ",
-      "title": "Man shot by ICE officer after traffic stop in San Antonio",
+      "id": "5_SudWMO3fk",
+      "title": "CDC issues alert on surging measles cases in the U.S.",
       "source": "NBC News",
-      "category": "Actualidad",
+      "category": "Salud",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/27w1BBqNlJQ",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/5_SudWMO3fk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0MJZoZBy1vc",
+      "title": "Why are energy bills about to rise for millions of households? #BBCPanorama",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0MJZoZBy1vc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0xRhj0gkKpI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x_e91HCLzd8",
-      "title": "#ElMundoEn3 | Una avioneta que lanzó panfletos sobre La Habana aterrizó de emergencia en Florida",
-      "source": "Azteca Noticias",
-      "category": "Ciencia",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x_e91HCLzd8",
       "publishedAt": null,
       "durationSeconds": null
     }
