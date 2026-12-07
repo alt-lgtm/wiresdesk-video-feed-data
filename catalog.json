@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T07:58:13.569Z",
-  "totalArchiveVideos": 7957,
+  "generatedAt": "2026-12-07T08:30:18.223Z",
+  "totalArchiveVideos": 7961,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "Csj9n3owfTg",
+      "title": "Israel: líder da oposição Gadi Eisenkot diz ter apoio para governo minoritário",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Csj9n3owfTg",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "bPgUqUFg_yY",
@@ -1435,39 +1447,39 @@
       "durationSeconds": null
     },
     {
-      "id": "uIdD7TL9jmc",
-      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uIdD7TL9jmc",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
-      "id": "UOWqBlb8ybM",
-      "title": "The woman who killed the paedophile who sexually assaulted her sons",
-      "source": "The Telegraph",
+      "id": "SbV9PxychP8",
+      "title": "This AI wearable hides inside your mouth | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UOWqBlb8ybM",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/SbV9PxychP8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "-PRIY0wBeXI",
-      "title": "\"Je pense que ce sera moi\", Bruno Retailleau",
+      "id": "vPnLW4fcj88",
+      "title": "Pakistan drought puts Tharparkar’s children at risk of malnutrition",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vPnLW4fcj88",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "S_S_jd9P1ps",
+      "title": "L'OM et l'OGC Nice condamnent les propos racistes d'un salarié niçois",
       "source": "Franceinfo",
-      "category": "Actualidad",
+      "category": "Economía",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-PRIY0wBeXI",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/S_S_jd9P1ps",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Nr_FYk_VpvU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3Q8C7qOsaKU",
-      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3Q8C7qOsaKU",
       "publishedAt": null,
       "durationSeconds": null
     }
