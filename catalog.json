@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T01:33:16.574Z",
-  "totalArchiveVideos": 7920,
+  "generatedAt": "2026-12-07T02:04:51.127Z",
+  "totalArchiveVideos": 7926,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,42 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "bPX96dgz2Sg",
+      "title": "Zelensky: Trump e Xi Jinping podem acabar com a guerra imediatamente; tudo se resume a dinheiro",
+      "source": "GloboNews",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bPX96dgz2Sg",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "_1ntS0TjuGs",
+      "title": "É importante que Lula veja mais do que ouviu de Putin ou viu na mídia, diz Zelensky",
+      "source": "GloboNews",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_1ntS0TjuGs",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "iu0S0nzdDYc",
+      "title": "Tornadoes hit southern US | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iu0S0nzdDYc",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "EOOuaAh__SI",
@@ -1087,30 +1123,6 @@
       "durationSeconds": 149
     },
     {
-      "id": "-nDgB64AkKc",
-      "title": "NYT Reporter: Nvidia’s ‘weak oversight’ admission signals major shift",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-nDgB64AkKc",
-      "publishedAt": "2026-12-05T02:55:51.000Z",
-      "durationSeconds": 91
-    },
-    {
-      "id": "CWbWeCfBHnw",
-      "title": "Man charges at Chris Hemsworth during \"Avengers\" event in Australia",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CWbWeCfBHnw",
-      "publishedAt": "2026-12-05T02:03:45.000Z",
-      "durationSeconds": 65
-    },
-    {
       "id": "bDXp1V3WKOA",
       "title": "Les participants au banquet du Canon français rassemblés tandis qu'une manifestation est en cours",
       "source": "BFMTV",
@@ -1507,39 +1519,39 @@
       "durationSeconds": null
     },
     {
-      "id": "t6rWrnEdQTs",
-      "title": "Deadly blast at Russian nuclear site outside Moscow",
-      "source": "ABC News",
+      "id": "wdsmMIskwqs",
+      "title": "Tornado leaves trail of destruction in Arkansas",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/t6rWrnEdQTs",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/wdsmMIskwqs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "dA5gyA6qD_0",
-      "title": "Man shot by ICE in San Antonio rushed to hospital: Police",
-      "source": "ABC News",
-      "category": "Salud",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dA5gyA6qD_0",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "S_aYdV84r5g",
-      "title": "Una osa y sus crías sorprendieron a un grupo de albañiles en Monterrey durante su hora de comida",
+      "id": "ejz3EflcaLQ",
+      "title": "El Niño está cambiando el invierno en Estados Unidos",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S_aYdV84r5g",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/ejz3EflcaLQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Fhuv9TBULy0",
+      "title": "Zelensky: Se os cidadãos não tivessem defendido o país, hoje a Ucrânia estaria totalmente destruída",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fhuv9TBULy0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/a4c7XakMOD4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5wPgk3sUhgE",
-      "title": "Influencer who rafted down LA River during storm detained by ICE",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5wPgk3sUhgE",
       "publishedAt": null,
       "durationSeconds": null
     }
