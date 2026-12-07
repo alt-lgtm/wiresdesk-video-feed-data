@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T07:00:18.837Z",
-  "totalArchiveVideos": 7947,
+  "generatedAt": "2026-12-07T07:30:23.153Z",
+  "totalArchiveVideos": 7955,
   "count": 500,
   "videos": [
     {
@@ -91,6 +91,18 @@
       "durationSeconds": null
     },
     {
+      "id": "-D9XvHpeAuI",
+      "title": "Reabre mundo gelado da Recirquel com artistas de seis países",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
+      "publishedAt": "2026-12-07T07:07:29.000Z",
+      "durationSeconds": 121
+    },
+    {
       "id": "bPgUqUFg_yY",
       "title": "Fighting erupts between rival forces in Somalia | DW News",
       "source": "DW News",
@@ -173,6 +185,30 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "uMG0km-D9m0",
+      "title": "How Sri Lanka's Gen Z protests united a generation | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uMG0km-D9m0",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "TTf68AccWJU",
+      "title": "U.S. F-16 brought down by ‘incorrect targeting,’ CENTCOM says",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TTf68AccWJU",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "MlHy46AjIVc",
@@ -1447,63 +1483,63 @@
       "durationSeconds": null
     },
     {
-      "id": "c3ZgeX68Ry4",
-      "title": "Banquet du Canon français: la CRS8 déployée à Vannes pour encadrer l'événement",
-      "source": "BFMTV",
+      "id": "Q8AoXgm-MvQ",
+      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Q8AoXgm-MvQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nysmYWDAwDo",
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nysmYWDAwDo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QY1WhqQBtak",
+      "title": "Israël : le centriste Eisenkot annonce pouvoir former un gouvernement",
+      "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c3ZgeX68Ry4",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/QY1WhqQBtak",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Zr6Huu_1sXc",
-      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "id": "U23ksA9jHEo",
+      "title": "How AI and technology in warfare is threatening world peace | The Art of Negotiation #shorts",
       "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Zr6Huu_1sXc",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/U23ksA9jHEo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "-KSPJhmyqWU",
-      "title": "Bangladesh Faces Fresh Unrest Amid Hasina’s Return Plans",
-      "source": "Al Jazeera English",
+      "id": "jY4X5p7ouY4",
+      "title": "La France compte-t-elle beaucoup de data centers ?",
+      "source": "Le Monde",
       "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-KSPJhmyqWU",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "90qUcscQ51Y",
-      "title": "Harriet Harman: 'There's a whiff of the BBC old boys' network'",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/90qUcscQ51Y",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "yNsZ64b3Og8",
-      "title": "No phones allowed at Phoebe Bridgers concerts",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yNsZ64b3Og8",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/jY4X5p7ouY4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yuwRPMBpTek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4ZhrwmxGa6w",
-      "title": "Ehrenamtliche Tierheimhelfer #tiere #tagesschau #nachrichten #tierheim #ehrenamt",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4ZhrwmxGa6w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DqovulyjTpk",
-      "title": "Trump renames forest, mountain peak after John Wayne",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DqovulyjTpk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0xRhj0gkKpI",
-      "title": "Inside Myanmar's air war",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0xRhj0gkKpI",
       "publishedAt": null,
       "durationSeconds": null
     }
