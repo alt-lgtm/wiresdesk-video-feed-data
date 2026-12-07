@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T00:37:26.680Z",
-  "totalArchiveVideos": 7915,
+  "generatedAt": "2026-12-07T01:33:16.574Z",
+  "totalArchiveVideos": 7920,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,42 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "EOOuaAh__SI",
+      "title": "Milei participó de un acto en Rosario ante la juventud libertaria",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EOOuaAh__SI",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "oiSS9kPHe3w",
+      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oiSS9kPHe3w",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "pn_fH0vD2ls",
+      "title": "Eisenkot says he’s formed a government to oust Netanyahu",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pn_fH0vD2ls",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "aenkjyRiKFo",
@@ -1507,51 +1543,27 @@
       "durationSeconds": null
     },
     {
-      "id": "h5fshLy5wfg",
-      "title": "Análise: Lula decreta o fim simbólico do Mercosul | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/h5fshLy5wfg",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "g5s-pyV0GJE",
-      "title": "ICC hears testimony linking ex-Philippines president to death squads | AJ #shorts",
+      "id": "gHK4jsr1P6Y",
+      "title": "Eisenkot wants to be different from Netanyahu | #AJ shorts",
       "source": "Al Jazeera English",
-      "category": "Política",
+      "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/g5s-pyV0GJE",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/gHK4jsr1P6Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "VZ-Q1Q3r_40",
-      "title": "Sidewalk collapse swallows unsuspecting pedestrians",
-      "source": "ABC News",
+      "id": "5b-xZW_E3vM",
+      "title": "Context as Eisenkot says he has formed a new government in Israel | AJ Shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VZ-Q1Q3r_40",
-      "publishedAt": "2026-12-04",
-      "durationSeconds": null
-    },
-    {
-      "id": "1x2AJEXWZog",
-      "title": "The Key Moment of Jensen Huang’s Hearing",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1x2AJEXWZog",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/shorts/5b-xZW_E3vM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5wPgk3sUhgE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ol4HNvMozZg",
-      "title": "King Charles hosts AI summit as tech giants sign up to 'Dumfries House Principles'",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ol4HNvMozZg",
       "publishedAt": null,
       "durationSeconds": null
     }
