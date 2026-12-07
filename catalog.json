@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T08:30:18.223Z",
-  "totalArchiveVideos": 7961,
+  "generatedAt": "2026-12-07T09:00:18.419Z",
+  "totalArchiveVideos": 7966,
   "count": 500,
   "videos": [
     {
@@ -40,18 +40,6 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NxQi3YxSF6U",
       "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r5-i1KlMd88",
-      "title": "Christine Lagarde, nueva presidenta del Foro Económico Mundial",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r5-i1KlMd88",
-      "publishedAt": "2026-12-05",
       "durationSeconds": null
     },
     {
@@ -101,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "JDGZzOcFL-Y",
+      "title": "Équateur: cinq enfants meurent dans un glissement de terrain après des inondations",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JDGZzOcFL-Y",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "Lgbau1NMv40",
+      "title": "Francia niega que Europa quiera bloquear Kaliningrado y reafirma su apoyo a los países bálticos",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Lgbau1NMv40",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "Csj9n3owfTg",
@@ -1435,15 +1447,39 @@
       "durationSeconds": null
     },
     {
-      "id": "yWzQ99hhtLE",
-      "title": "Téléthon: le témoignage d'Armand, premier bébé-bulle guéri grâce à la thérapie génique il y a 25 ans",
-      "source": "BFMTV",
+      "id": "u7Ho9SNSyZQ",
+      "title": "‘Eisenkot’s new government will be more stable than people think’ | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yWzQ99hhtLE",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/u7Ho9SNSyZQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NPtR14QZEXw",
+      "title": "U.S. forces disable a commercial tanker off Iran",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NPtR14QZEXw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "B3awqUzfSXw",
+      "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B3awqUzfSXw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_K7wT6swVa8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vETvyiRfy2s",
-      "title": "Christine Lagarde elected as head of World Economic Forum",
-      "source": "Euronews English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vETvyiRfy2s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6Wnra1bOGcQ",
-      "title": "Hollywood Faces Crisis as California Moves to Save the Global Film Capital",
-      "source": "Al Jazeera English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6Wnra1bOGcQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Nr_FYk_VpvU",
-      "title": "Julie Martinez, élue d'opposition PS de Clichy-la-Garenne, hospitalisée après une agression",
-      "source": "BFMTV",
-      "category": "Salud",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nr_FYk_VpvU",
       "publishedAt": null,
       "durationSeconds": null
     }
