@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T09:29:06.983Z",
-  "totalArchiveVideos": 7974,
+  "generatedAt": "2026-12-07T10:00:25.208Z",
+  "totalArchiveVideos": 7981,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "Wc1zLs6FzAo",
+      "title": "Les arnaques à la voiture fantôme se multiplient",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wc1zLs6FzAo",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "JDGZzOcFL-Y",
@@ -1351,51 +1363,75 @@
       "durationSeconds": null
     },
     {
-      "id": "mmZnj-yyqyw",
-      "title": "How drones superpowers are killing civilians with impunity",
-      "source": "The Guardian",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mmZnj-yyqyw",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
-      "id": "vtah_jg2f5A",
-      "title": "#YaTDijo... Raffaella Carrà 🔷 \"Con los inmigrantes y los muros vamos a la locura”",
-      "source": "RTVE Noticias",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vtah_jg2f5A",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
-      "id": "9TsJbad9HNg",
-      "title": "Sentencian a 6 meses de prisión a John Bolton por manejo indebido de información clasificada",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9TsJbad9HNg",
-      "publishedAt": "2026-12-05",
-      "durationSeconds": null
-    },
-    {
-      "id": "rLsxnqZEcxA",
-      "title": "\"C'est entre la gêne et le génie\": Paul de Saint-Sernin cultive le décalage sur scène et dans la vie",
+      "id": "91cW80hpf6w",
+      "title": "Un salarié de l'OGC Nice se filme en tenant des propos racistes en marge du match OM-Nice",
       "source": "BFMTV",
-      "category": "Actualidad",
+      "category": "Economía",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rLsxnqZEcxA",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/91cW80hpf6w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5GFkqam7i_s",
+      "title": "Driver loses control of bus in Turkiye and veers off road | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5GFkqam7i_s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rAq4sgU--h0",
+      "title": "German president Steinmeier visits Holocaust memorial, warns Jews face growing threats",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rAq4sgU--h0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VjEYtERNmIE",
+      "title": "Le Pen speaks in Rome as Europe's conservatives weigh their next move",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VjEYtERNmIE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cGw4Mfthu-U",
+      "title": "Billions vs Brexit: UK MPs clash over Burnham’s new EU deal",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cGw4Mfthu-U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ArmsrTD3f1w",
+      "title": "Heavy rain triggers a deadly mudslide in rural Ecuador",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ArmsrTD3f1w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/n6jswDQZZuY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QEEkADkKjaE",
-      "title": "⚖️ ¿Acabará Pedro Sánchez imputado por el 'caso Cloacas'? 🏛️🇪🇸",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QEEkADkKjaE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_cvfHHo48l4",
-      "title": "The Lion: le auto di King Cars  utilizzate per scopi criminali",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_cvfHHo48l4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LOsthqj3Dnk",
-      "title": "Gaza families face winter storms in fragile, flooded tents",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LOsthqj3Dnk",
       "publishedAt": null,
       "durationSeconds": null
     }
