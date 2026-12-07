@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T03:28:19.435Z",
-  "totalArchiveVideos": 7933,
+  "generatedAt": "2026-12-07T04:00:26.706Z",
+  "totalArchiveVideos": 7936,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,30 @@
       "url": "https://www.youtube.com/shorts/Tes5lsqX2t4",
       "publishedAt": "2026-12-06T13:58:46.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "tWXmHUCGBhE",
+      "title": "'Elves' rappel from children's hospital in Florida",
+      "source": "ABC News",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tWXmHUCGBhE",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "zMowH5JACEk",
+      "title": "New White House press secretary says Trump wants a ‘fighter’ in the briefing room",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zMowH5JACEk",
+      "publishedAt": "2026-12-06",
+      "durationSeconds": null
     },
     {
       "id": "gNmqj6dGEV0",
@@ -1516,6 +1540,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yPzE0kmpRbc",
       "publishedAt": "2026-12-04",
+      "durationSeconds": null
+    },
+    {
+      "id": "JJCR97bQOBg",
+      "title": "US admits F-16 shot down by ‘friendly fire’ | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JJCR97bQOBg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ogjYTOZuym4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0KN6JTKtERA",
-      "title": "The Gambia's marble voting: how a 1950s system still decides presidents",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0KN6JTKtERA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9_dTanPYUds",
-      "title": "Mystery plane drops 'freedom' leaflets over Havana | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9_dTanPYUds",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BwbG1bZazd8",
-      "title": "Milhares de pessoas celebram festa de Santa Bárbara e Iansã em Salvador",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BwbG1bZazd8",
       "publishedAt": null,
       "durationSeconds": null
     }
