@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T07:30:23.153Z",
-  "totalArchiveVideos": 7955,
+  "generatedAt": "2026-12-07T07:58:13.569Z",
+  "totalArchiveVideos": 7957,
   "count": 500,
   "videos": [
     {
@@ -1471,15 +1471,27 @@
       "durationSeconds": null
     },
     {
-      "id": "ZJz7UTYyldA",
-      "title": "Argentina: explosão em fábrica química da PECOM provoca derrame no Atlântico",
-      "source": "Euronews Português",
+      "id": "sWM_4Fd_T-g",
+      "title": "US military attacks LPG tanker in Gulf of Oman | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZJz7UTYyldA",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/sWM_4Fd_T-g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QJqveWyHg3o",
+      "title": "Eisenkot anuncia que ha formado Gobierno y apunta a una mayoría sin Netanyahu",
+      "source": "Euronews en español",
+      "category": "Política",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QJqveWyHg3o",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3Q8C7qOsaKU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yuwRPMBpTek",
-      "title": "'Maybe he was hit... but he's in great shape': Trump on F-16 pilot",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yuwRPMBpTek",
       "publishedAt": null,
       "durationSeconds": null
     }
