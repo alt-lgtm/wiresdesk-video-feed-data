@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T18:30:18.368Z",
-  "totalArchiveVideos": 8198,
+  "generatedAt": "2026-12-07T19:00:18.871Z",
+  "totalArchiveVideos": 8206,
   "count": 500,
   "videos": [
     {
@@ -233,6 +233,66 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "zAyi2b7bzdQ",
+      "title": "Fallece Delia Casanova, actriz de 'Cadenas de amargura'",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zAyi2b7bzdQ",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "j3hMZ0KTq0M",
+      "title": "SpaceX e Tesla encerram negociações de fusão avaliada em 3,4 biliões de dólares",
+      "source": "Euronews Português",
+      "category": "Tecnología",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/j3hMZ0KTq0M",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "VuQaJN63MMw",
+      "title": "Anvisa afasta Daniel Pereira do comando da fiscalização após denúncias #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VuQaJN63MMw",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "xow3UQLuLFU",
+      "title": "BOLIVIA: Un comando armado irrumpe en una clínica boliviana para liberar a un capo brasileño",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xow3UQLuLFU",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "eb5h1haQmV8",
+      "title": "¿En qué consiste el círculo de Canter y cómo permite acotar la zona de búsqueda de un sospechoso?",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eb5h1haQmV8",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "icQbWVKX5Sk",
@@ -2512,6 +2572,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Rn_r_0adBTY",
       "publishedAt": "2026-12-06",
+      "durationSeconds": null
+    },
+    {
+      "id": "G6a29JtOFiA",
+      "title": "Las imágenes del robo violento a una farmacia de Camarma de Esteruelas (Madrid) en 2024 #Robo",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G6a29JtOFiA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wHgyEXiCI-U",
+      "title": "Is Germany's Ukraine consensus cracking? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wHgyEXiCI-U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tzfv1t2rRrg",
+      "title": "What’s the endgame for Manchester City and the Premier League?",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tzfv1t2rRrg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MdjNpwvkZx4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "arkGSNUXVHA",
-      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/arkGSNUXVHA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N59E5yzyMcs",
-      "title": "Schluss mit Anwohnerparken: Was hinter dem Landauer Modell steckt | #parken #landau #verkehr #zdf",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N59E5yzyMcs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "54myZ1uigUY",
-      "title": "Michael Stipe (R.E.M.) sobre el carácter político de su música: \"Es estremecedor ahora\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/54myZ1uigUY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gzP-x3_TZ-4",
-      "title": "\"Nigdy nie narzekaj\". Nadia Murad w rozmowie z Anitą Werner #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gzP-x3_TZ-4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rlEYpRgEZHc",
-      "title": "La ville de Lyon s'illumine pour la Fête des Lumières",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rlEYpRgEZHc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jLVXCHzbB3w",
-      "title": "Andrea Presti: il parallelismo tra il bodybuilding e disturbo alimentare",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jLVXCHzbB3w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r70kjjjLH7w",
-      "title": "Mark Carney recibirá el Premio Carlomagno por estrechar los lazos entre Canadá y la UE",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r70kjjjLH7w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "S6MF_0krXh0",
-      "title": "\"Znikające\"  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S6MF_0krXh0",
       "publishedAt": null,
       "durationSeconds": null
     }
