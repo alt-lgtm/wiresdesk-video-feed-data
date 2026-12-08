@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T23:00:25.134Z",
-  "totalArchiveVideos": 8812,
+  "generatedAt": "2026-12-08T23:30:21.734Z",
+  "totalArchiveVideos": 8820,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "Ks_8ub-7qlY",
+      "title": "Senado adia votação de projeto que prevê punição a bancos por recusar atendimento a políticos",
+      "source": "GloboNews",
+      "category": "Economía",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ks_8ub-7qlY",
+      "publishedAt": "2026-12-08T23:14:46.000Z",
+      "durationSeconds": 110
     },
     {
       "id": "yIM-T8F1btg",
@@ -197,6 +209,30 @@
       "url": "https://www.youtube.com/shorts/ok3KOgP6FKU",
       "publishedAt": "2026-12-08T02:17:29.000Z",
       "durationSeconds": 85
+    },
+    {
+      "id": "WjjUe8Zgx_k",
+      "title": "¿QUIÉN LA ACOMPAÑABA? Colaborador de Andrea Chávez es acusado de delincuencia organizada",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WjjUe8Zgx_k",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZosuBRubQqc",
+      "title": "Why Israel’s Emerging Government Appears Fragile",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZosuBRubQqc",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "tnyff39fuXw",
@@ -1855,18 +1891,6 @@
       "durationSeconds": null
     },
     {
-      "id": "tQ1fPPXhPJU",
-      "title": "Man City verdict is deeply awkward for Andy Burnham",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tQ1fPPXhPJU",
-      "publishedAt": "2026-12-07T22:26:45.000Z",
-      "durationSeconds": 77
-    },
-    {
       "id": "bCS4khBRFLk",
       "title": "PIDIÓ LICENCIA REPENTINA | Alcaldesa de Malinalco se ausenta tras el Operativo Enjambre",
       "source": "Azteca Noticias",
@@ -2383,87 +2407,63 @@
       "durationSeconds": null
     },
     {
-      "id": "yVeHP-WaoCw",
-      "title": "CRECEN LOS RUMORES | ¿Taylor Swift y Travis Kelce serán papás?",
-      "source": "Azteca Noticias",
+      "id": "lU9pboYjucg",
+      "title": "Merz calls AfD government a \"profound turning point\" for Germany | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yVeHP-WaoCw",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/lU9pboYjucg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "_qNU9876ppc",
-      "title": "¿Regresa la alerta por Covid-19?",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_qNU9876ppc",
-      "publishedAt": "2026-12-07",
-      "durationSeconds": null
-    },
-    {
-      "id": "EPEPozXUQ1s",
-      "title": "Mulher morre após carro ser arrastado para rio",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EPEPozXUQ1s",
-      "publishedAt": "2026-12-07",
-      "durationSeconds": null
-    },
-    {
-      "id": "4xtX4s2vVbM",
-      "title": "Elefante se agita e persegue público durante tradicional procissão budista no Sri Lanka",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4xtX4s2vVbM",
-      "publishedAt": "2026-12-07",
-      "durationSeconds": null
-    },
-    {
-      "id": "2nvWqh35Rqw",
-      "title": "Immigration: Sarah Knafo appelle à ne pas faire passer la France pour \"un eldorado\"",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2nvWqh35Rqw",
-      "publishedAt": "2026-12-07",
-      "durationSeconds": null
-    },
-    {
-      "id": "7j1p1tqnde8",
-      "title": "Veteran receives mortgage-free home thanks to 'Homes for our Troops'",
+      "id": "Bsj8oklOLcI",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "source": "ABC News",
-      "category": "Actualidad",
+      "category": "Política",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7j1p1tqnde8",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/Bsj8oklOLcI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "snxIpzg7ovU",
-      "title": "Parking lot crumples in Atlanta flood",
+      "id": "zvpdMToz4Nc",
+      "title": "'Shakespeare spelt things wrong!': Morpurgo on spelling tests",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zvpdMToz4Nc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "L6zmlzWzfww",
+      "title": "Microsoft calls for most extreme AI regulations yet",
       "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/snxIpzg7ovU",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/L6zmlzWzfww",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oTu_TD6PGZg",
+      "title": "Germans hold nationwide protests after election of far-right state premier",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oTu_TD6PGZg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
