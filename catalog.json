@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T09:00:25.960Z",
-  "totalArchiveVideos": 8448,
+  "generatedAt": "2026-12-08T09:22:27.087Z",
+  "totalArchiveVideos": 8453,
   "count": 500,
   "videos": [
     {
@@ -2683,15 +2683,63 @@
       "durationSeconds": null
     },
     {
-      "id": "TTf68AccWJU",
-      "title": "U.S. F-16 brought down by ‘incorrect targeting,’ CENTCOM says",
-      "source": "NBC News",
+      "id": "_RkKZumC1Ws",
+      "title": "Wall Street extends trading hours in appeal to international investors | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TTf68AccWJU",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/_RkKZumC1Ws",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jsfwRu5lnBk",
+      "title": "Les vols de fromage se multiplient en Europe",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jsfwRu5lnBk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "x-QQ39FYUA0",
+      "title": "La Nasa dévoile les premières images de son nouveau télescope",
+      "source": "Franceinfo",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x-QQ39FYUA0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VoOd7TOoUG0",
+      "title": "The Lasting Impacts of Gukurahundi #TrueCrimeReports #Shorts #Podcast",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/VoOd7TOoUG0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pFTj7D4LsYM",
+      "title": "El juez Villegas avisa a Sánchez: \"La maquinaria de la Justicia ya está en marcha\"",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pFTj7D4LsYM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QJqveWyHg3o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Q8AoXgm-MvQ",
-      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q8AoXgm-MvQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nysmYWDAwDo",
-      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nysmYWDAwDo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QY1WhqQBtak",
-      "title": "Israël : le centriste Eisenkot annonce pouvoir former un gouvernement",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QY1WhqQBtak",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "U23ksA9jHEo",
-      "title": "How AI and technology in warfare is threatening world peace | The Art of Negotiation #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U23ksA9jHEo",
       "publishedAt": null,
       "durationSeconds": null
     }
