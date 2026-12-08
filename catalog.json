@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T12:30:24.034Z",
-  "totalArchiveVideos": 8514,
+  "generatedAt": "2026-12-08T13:00:06.047Z",
+  "totalArchiveVideos": 8523,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/ok3KOgP6FKU",
       "publishedAt": "2026-12-08T02:17:29.000Z",
       "durationSeconds": 85
+    },
+    {
+      "id": "jb_3hBaMm50",
+      "title": "Exclusivo: petróleo russo chegou à UE após embargo e gerou 500 milhões de euros para Moscovo,...",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jb_3hBaMm50",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "oIo-xOC_3JI",
+      "title": "44 Stimmen im Landtag: Siegmund neuer Ministerpräsident in Sachsen-Anhalt | #ulrichsiegmund  #afd",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oIo-xOC_3JI",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "OE9LffaKvvU",
@@ -667,30 +691,6 @@
       "durationSeconds": 61
     },
     {
-      "id": "Cvy7QCtpPcY",
-      "title": "Santas brave icy Baltic waters in pre-Christmas dip",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Cvy7QCtpPcY",
-      "publishedAt": "2026-12-07T12:00:10.000Z",
-      "durationSeconds": 26
-    },
-    {
-      "id": "WHMEI2tQnEI",
-      "title": "Présidentielle 2027 : tous gaulistes ou presque !",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WHMEI2tQnEI",
-      "publishedAt": "2026-12-07T11:58:26.000Z",
-      "durationSeconds": 123
-    },
-    {
       "id": "VHu6peaCR_Q",
       "title": "Temporal nos Açores deixa prejuízo de vários milhões de euros",
       "source": "Euronews Português",
@@ -701,18 +701,6 @@
       "url": "https://www.youtube.com/shorts/VHu6peaCR_Q",
       "publishedAt": "2026-12-07T11:56:24.000Z",
       "durationSeconds": 61
-    },
-    {
-      "id": "yAWzD9tERBc",
-      "title": "Árvore de grande porte cai em cima de escola na Zona Leste de SP #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yAWzD9tERBc",
-      "publishedAt": "2026-12-07T11:51:47.000Z",
-      "durationSeconds": 140
     },
     {
       "id": "X8jR3ecqobU",
@@ -2827,51 +2815,87 @@
       "durationSeconds": null
     },
     {
-      "id": "gWmbauMoAhs",
-      "title": "Marina Franceschini: validação da Lei da Dosimetria é aceno ao Congresso",
-      "source": "GloboNews",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
+      "id": "Ggz425CsdKI",
+      "title": "Con Francisco y Prevost: el video que se viralizó en medio de la disputa entre Milei y la UCA",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gWmbauMoAhs",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/Ggz425CsdKI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "yjWJRm0DPTk",
-      "title": "LIGNE ROUGE - Menacée parce qu’elle est femme de policier, elle dort avec des couteaux",
+      "id": "iWY_Cy3uxJg",
+      "title": "What happens when a jet engine swallows ice?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iWY_Cy3uxJg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2qY6nqEofrw",
+      "title": "NASA’s new telescope captures 300 million stars in an image like never before | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Ciencia",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2qY6nqEofrw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6f3gH6tgpHI",
+      "title": "Mort de Margaux: son compagnon remis en liberté, une information judiciaire ouverte",
       "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yjWJRm0DPTk",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/6f3gH6tgpHI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "TeMcYcrye4I",
-      "title": "Freiwillige Helfer im Sport: Was passiert, wenn Ehrenamt wegbricht? | #ehrenamt #sportverein #shorts",
-      "source": "ZDFheute",
+      "id": "2vKTU8ZTAII",
+      "title": "SpaceX and Tesla end merger talks over valuation dispute",
+      "source": "Reuters",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2vKTU8ZTAII",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oyN2sauMMhY",
+      "title": "Residents sue xAI over data center",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oyN2sauMMhY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0DlRs2jo03o",
+      "title": "Siegmund ist Ministerpräsident",
+      "source": "Tagesschau",
       "category": "Actualidad",
       "country": "de",
       "lang": "de",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TeMcYcrye4I",
-      "publishedAt": "2026-12-07",
-      "durationSeconds": null
-    },
-    {
-      "id": "XGj0HWM2Hgo",
-      "title": "Brazil hosts classical music concert for dogs",
-      "source": "ABC News",
-      "category": "Cultura",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XGj0HWM2Hgo",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/0DlRs2jo03o",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oz2QBZUH7zs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d_KbSQTFV5k",
-      "title": "Sudanese potter finds his way back to work after war destroys his livelihood",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d_KbSQTFV5k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bGFjFxU_YPg",
-      "title": "Will India and Bangladesh renew the Ganges Water Treaty? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bGFjFxU_YPg",
       "publishedAt": null,
       "durationSeconds": null
     }
