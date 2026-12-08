@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T04:00:30.376Z",
-  "totalArchiveVideos": 8412,
+  "generatedAt": "2026-12-08T04:10:26.624Z",
+  "totalArchiveVideos": 8413,
   "count": 500,
   "videos": [
     {
@@ -2719,15 +2719,15 @@
       "durationSeconds": null
     },
     {
-      "id": "-xmn3fQfBwk",
-      "title": "Milei: \"Nunca volvieron mejores, vuelven para ser peores y más chorros\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "id": "VJ0QdLC6DDs",
+      "title": "New York subway teens face murder over Chinese immigrant death | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-xmn3fQfBwk",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/VJ0QdLC6DDs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
