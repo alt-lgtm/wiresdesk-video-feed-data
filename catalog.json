@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T04:10:26.624Z",
-  "totalArchiveVideos": 8413,
+  "generatedAt": "2026-12-08T05:00:23.722Z",
+  "totalArchiveVideos": 8415,
   "count": 500,
   "videos": [
     {
@@ -317,6 +317,18 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "7KOciFXBzAs",
+      "title": "Detienen en Ciudad Juárez a exbombero y colaborador ligado a Morena por tráfico de personas",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7KOciFXBzAs",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "l1pRCSeK3L4",
@@ -2707,15 +2719,15 @@
       "durationSeconds": null
     },
     {
-      "id": "aenkjyRiKFo",
-      "title": "Inseguridad sin fin: es conductor de aplicaciones, sufrió un asalto y trabaja con chaleco antibalas",
-      "source": "LA NACION",
+      "id": "GCayCqmOyDY",
+      "title": "At least 24 tornadoes struck the South, injuring dozens",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aenkjyRiKFo",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/GCayCqmOyDY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5b-xZW_E3vM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lkuupvOIB98",
-      "title": "Cincinnati remembers Fiona the hippo",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lkuupvOIB98",
       "publishedAt": null,
       "durationSeconds": null
     }
