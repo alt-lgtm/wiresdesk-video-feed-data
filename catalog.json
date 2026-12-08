@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T00:30:09.056Z",
-  "totalArchiveVideos": 8357,
+  "generatedAt": "2026-12-08T01:00:23.552Z",
+  "totalArchiveVideos": 8361,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "aGDKY2WmkNw",
+      "title": "Em vídeo, Cleitinho diz querer o irmão gêmeo em pasta anticorrupção",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aGDKY2WmkNw",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "GVdmI_KFRyE",
+      "title": "Lily Rabe on returning to broadway for 'Other Desert Cities'",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GVdmI_KFRyE",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "ZcGxFawPnJw",
@@ -2827,39 +2851,27 @@
       "durationSeconds": null
     },
     {
-      "id": "ypecGqdcOx0",
-      "title": "La lectura del poema 'Gacela del amor imprevisto' de Lorca, en su casa de verano en Granada #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ypecGqdcOx0",
-      "publishedAt": "2026-12-06",
-      "durationSeconds": null
-    },
-    {
-      "id": "yvTPNisaU-s",
-      "title": "Dog enjoys 'zoomies' across fresh Utah snow",
-      "source": "ABC News",
-      "category": "Actualidad",
+      "id": "10ISdehdXCE",
+      "title": "Where Americans found consensus in midterm elections",
+      "source": "NBC News",
+      "category": "Política",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yvTPNisaU-s",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/10ISdehdXCE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "eyjJVl-E6-Y",
-      "title": "'Huge disrespect': Man Utd protester reacts to Glazer comments",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
+      "id": "LI9CvdwNXCc",
+      "title": "Two teens in connection to death of Brooklyn immigrant chef face murder charges",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eyjJVl-E6-Y",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/LI9CvdwNXCc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lJIY8jsOLkY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WvPyWf0FKdk",
-      "title": "Lyon s'illumine avec 27 oeuvres pour la Fête des Lumières",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WvPyWf0FKdk",
       "publishedAt": null,
       "durationSeconds": null
     }
