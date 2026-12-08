@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T06:27:15.014Z",
-  "totalArchiveVideos": 8425,
+  "generatedAt": "2026-12-08T06:57:17.294Z",
+  "totalArchiveVideos": 8429,
   "count": 500,
   "videos": [
     {
@@ -2683,27 +2683,51 @@
       "durationSeconds": null
     },
     {
-      "id": "4kwc1XIpumc",
-      "title": "New Yorkers rally for justice after deadly attack on subway",
-      "source": "NBC News",
+      "id": "ffedeYYu7bw",
+      "title": "\"I find your comment quite unsavoury\"",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ffedeYYu7bw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zibW7nAC59U",
+      "title": "Hernández de Cos supera su primer examen para presidir el BCE",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zibW7nAC59U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Qw7qBXXc_mY",
+      "title": "Lawyer says mother of chef killed in NYC has not been informed of his death",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4kwc1XIpumc",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/Qw7qBXXc_mY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "bPX96dgz2Sg",
-      "title": "Zelensky: Trump e Xi Jinping podem acabar com a guerra imediatamente; tudo se resume a dinheiro",
-      "source": "GloboNews",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
+      "id": "D6wphAyiWWM",
+      "title": "Australian man arrested on suspicion of spying for China | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bPX96dgz2Sg",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/D6wphAyiWWM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/AM9MvPbXUHQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "syMXFuQDUyY",
-      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/syMXFuQDUyY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qm9YDxZZoUw",
-      "title": "Ukrainian women in Kyiv find joy without waiting for the war to end",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qm9YDxZZoUw",
       "publishedAt": null,
       "durationSeconds": null
     }
