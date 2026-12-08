@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T03:22:23.324Z",
-  "totalArchiveVideos": 8407,
+  "generatedAt": "2026-12-08T04:00:30.376Z",
+  "totalArchiveVideos": 8412,
   "count": 500,
   "videos": [
+    {
+      "id": "KyhmEizJLLs",
+      "title": "Seguridad y salud: Así queda la gira de Claudia Sheinbaum en Sinaloa",
+      "source": "Milenio",
+      "category": "Salud",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KyhmEizJLLs",
+      "publishedAt": "2026-12-08T04:00:08.000Z",
+      "durationSeconds": 32
+    },
     {
       "id": "ok3KOgP6FKU",
       "title": "Driver intentionally crashes pickup truck into San Antonio elementary school",
@@ -2515,18 +2527,6 @@
       "durationSeconds": null
     },
     {
-      "id": "bPgUqUFg_yY",
-      "title": "Fighting erupts between rival forces in Somalia | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bPgUqUFg_yY",
-      "publishedAt": "2026-12-06T23:35:02.000Z",
-      "durationSeconds": 60
-    },
-    {
       "id": "uMG0km-D9m0",
       "title": "How Sri Lanka's Gen Z protests united a generation | DW News",
       "source": "DW News",
@@ -2731,27 +2731,51 @@
       "durationSeconds": null
     },
     {
-      "id": "l20o1z98yDk",
-      "title": "Mobile home overturned after tornado hits Arkansas town",
-      "source": "ABC News",
+      "id": "Au_3M1isxqQ",
+      "title": "French billionaire slapped before corruption trial | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l20o1z98yDk",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/Au_3M1isxqQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Z40B_XtCZO8",
-      "title": "MÉXICO SALE A las calles para exigir un INE autónomo",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "id": "nhvwTWDbuNk",
+      "title": "Trump defends using TikTok money for DC arch",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z40B_XtCZO8",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/nhvwTWDbuNk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IDOVykMYi7U",
+      "title": "Trump calls for ‘retribution’ for NYC chef’s subway death",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IDOVykMYi7U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BH_a0a9AYtM",
+      "title": "Trump defends using TikTok funds for D.C. projects",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BH_a0a9AYtM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lkuupvOIB98",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6niG-gOdoCM",
-      "title": "CENTCOM suspects friendly fire in US F-16 crash near Strait of Hormuz",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6niG-gOdoCM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3_RWXlAin_8",
-      "title": "Gadi Eisenkot announces new Israeli government",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3_RWXlAin_8",
       "publishedAt": null,
       "durationSeconds": null
     }
