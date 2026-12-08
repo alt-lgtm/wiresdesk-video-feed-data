@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T06:57:17.294Z",
-  "totalArchiveVideos": 8429,
+  "generatedAt": "2026-12-08T07:31:45.719Z",
+  "totalArchiveVideos": 8434,
   "count": 500,
   "videos": [
     {
@@ -317,6 +317,18 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "gEcLHkjYuUU",
+      "title": "Nasa: les premières images du télescope Roman",
+      "source": "BFMTV",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gEcLHkjYuUU",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "5NirPTPlejQ",
@@ -2671,15 +2683,51 @@
       "durationSeconds": null
     },
     {
-      "id": "gNmqj6dGEV0",
-      "title": "El golpe al bolsillo en estas fiestas decembrinas",
-      "source": "Azteca Noticias",
+      "id": "esPHZAojZmk",
+      "title": "Boat catches fire and explodes",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gNmqj6dGEV0",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/esPHZAojZmk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qm3CqsybfcA",
+      "title": "NYC subway riders question safety after fatal station attack",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qm3CqsybfcA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_DxGlMndh30",
+      "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_DxGlMndh30",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SMhpAcsHrwg",
+      "title": "Une influenceuse française arrêtée au Kazakhstan après une altercation",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SMhpAcsHrwg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/i3NqiRkr5m4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JJCR97bQOBg",
-      "title": "US admits F-16 shot down by ‘friendly fire’ | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JJCR97bQOBg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "h8gNN0NZWV8",
-      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/h8gNN0NZWV8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xyKC69iDMYo",
-      "title": "Powerful storm and tornadoes hit southern U.S. states",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xyKC69iDMYo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AM9MvPbXUHQ",
-      "title": "American detained by Israel, US Embassy refused to help",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AM9MvPbXUHQ",
       "publishedAt": null,
       "durationSeconds": null
     }
