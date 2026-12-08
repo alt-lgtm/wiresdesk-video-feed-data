@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T07:31:45.719Z",
-  "totalArchiveVideos": 8434,
+  "generatedAt": "2026-12-08T08:00:12.456Z",
+  "totalArchiveVideos": 8437,
   "count": 500,
   "videos": [
     {
@@ -317,6 +317,18 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "j91ViMO6JAk",
+      "title": "Hommage mit Kameraugen: Banksys Abschied von Michael Caine | #banksy #shorts #zdfheute",
+      "source": "ZDFheute",
+      "category": "Economía",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/j91ViMO6JAk",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "gEcLHkjYuUU",
@@ -2659,27 +2671,27 @@
       "durationSeconds": null
     },
     {
-      "id": "tWXmHUCGBhE",
-      "title": "'Elves' rappel from children's hospital in Florida",
-      "source": "ABC News",
+      "id": "MkIXlVx_qLI",
+      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Salud",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tWXmHUCGBhE",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/MkIXlVx_qLI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "zMowH5JACEk",
-      "title": "New White House press secretary says Trump wants a ‘fighter’ in the briefing room",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
+      "id": "J43PPlLJVCA",
+      "title": "Dame Karen Pierce tells Cathy Newman that nobody asked her view on Lord Mandelson's appointment.",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zMowH5JACEk",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/J43PPlLJVCA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Glxnk4939UQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "i3NqiRkr5m4",
-      "title": "Nueve meses, mil mundos: Parir y nacer en un planeta desigual",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/i3NqiRkr5m4",
       "publishedAt": null,
       "durationSeconds": null
     }
