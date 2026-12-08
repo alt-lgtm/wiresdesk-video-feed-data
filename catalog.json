@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T05:30:27.668Z",
-  "totalArchiveVideos": 8419,
+  "generatedAt": "2026-12-08T06:00:27.558Z",
+  "totalArchiveVideos": 8423,
   "count": 500,
   "videos": [
     {
@@ -317,6 +317,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "5NirPTPlejQ",
+      "title": "Trump demands ‘retribution’ over fatal subway attack | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5NirPTPlejQ",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZaR-DvOiRHE",
+      "title": "Pod of false killer whales makes rare sighting",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZaR-DvOiRHE",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "AL-0scqtJ8E",
@@ -2707,15 +2731,27 @@
       "durationSeconds": null
     },
     {
-      "id": "EOOuaAh__SI",
-      "title": "Milei participó de un acto en Rosario ante la juventud libertaria",
-      "source": "LA NACION",
+      "id": "8etbYb_z8bc",
+      "title": "Alleged fatal attacker of NYC chef could face only 18 months in jail",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EOOuaAh__SI",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/8etbYb_z8bc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NqIisvrMOms",
+      "title": "Australian police arrest man accused of spying for China",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NqIisvrMOms",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qm9YDxZZoUw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wdsmMIskwqs",
-      "title": "Tornado leaves trail of destruction in Arkansas",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wdsmMIskwqs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ejz3EflcaLQ",
-      "title": "El Niño está cambiando el invierno en Estados Unidos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ejz3EflcaLQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Fhuv9TBULy0",
-      "title": "Zelensky: Se os cidadãos não tivessem defendido o país, hoje a Ucrânia estaria totalmente destruída",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fhuv9TBULy0",
       "publishedAt": null,
       "durationSeconds": null
     }
