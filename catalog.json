@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T01:30:23.062Z",
-  "totalArchiveVideos": 8370,
+  "generatedAt": "2026-12-08T02:00:02.891Z",
+  "totalArchiveVideos": 8377,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,42 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "9harLEDRcyw",
+      "title": "EXIGEN SU DETENCIÓN | Exdirector de la DEA pide actuar contra Rubén Rocha Moya",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9harLEDRcyw",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "DM53hKfJBnQ",
+      "title": "¿DÓNDE ESTÁ MARLENE? | Alcaldesa de Malinalco pide licencia tras el Operativo Enjambre",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DM53hKfJBnQ",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "MmiyGk_qRZI",
+      "title": "Delaware site selected for Biden Presidential center",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MmiyGk_qRZI",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "mJhbJ50mQU4",
@@ -2383,18 +2419,6 @@
       "durationSeconds": 106
     },
     {
-      "id": "hhViDs7SAgg",
-      "title": "'You never come to terms with something like this': Bondi Beach attack one year on",
-      "source": "Sky News",
-      "category": "Cultura",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hhViDs7SAgg",
-      "publishedAt": "2026-12-06T21:30:01.000Z",
-      "durationSeconds": 128
-    },
-    {
       "id": "uMG0km-D9m0",
       "title": "How Sri Lanka's Gen Z protests united a generation | DW News",
       "source": "DW News",
@@ -2791,27 +2815,51 @@
       "durationSeconds": null
     },
     {
-      "id": "zypHDu6eSqE",
-      "title": "Parla la figlia di una vittima del rogo ThyssenKrupp a Torino",
-      "source": "RaiNews",
+      "id": "NTkvAqap4KI",
+      "title": "Americans expect to spend over $1,000 on holiday season this year",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zypHDu6eSqE",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/NTkvAqap4KI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "s7aMJPG29EM",
-      "title": "Eisenkot announces new government in Israel",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
+      "id": "Ak7gE2dFEF0",
+      "title": "New York trial attorney Arthur Aidala on the D train murder of Jie Cai \"Jacky\" Liang",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/s7aMJPG29EM",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/Ak7gE2dFEF0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "X37IR1IrtM0",
+      "title": "‘You can’t hate’: Kennedy on how Congress tests his faith",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/X37IR1IrtM0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jkmLJdG9E7Y",
+      "title": "Knicks owner gifts Trump an NBA championship ring and jersey — without the players",
+      "source": "CNN",
+      "category": "Deportes",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jkmLJdG9E7Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gWO336yTak4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nf75lkYUoAk",
-      "title": "Zelensky's warning to the UK: 'Russia hates you' | Exclusive Interview",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nf75lkYUoAk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9oW2iTxvBFk",
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9oW2iTxvBFk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ayIt2T6f8ag",
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ayIt2T6f8ag",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YZXGTvi_O-g",
-      "title": "Torture and abuse in Israeli prisons",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YZXGTvi_O-g",
       "publishedAt": null,
       "durationSeconds": null
     }
