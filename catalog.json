@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-07T23:30:29.238Z",
-  "totalArchiveVideos": 8346,
+  "generatedAt": "2026-12-08T00:01:54.069Z",
+  "totalArchiveVideos": 8352,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "5uUsjuqBbuA",
+      "title": "Condamnation d'Éric Zemmour: \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo (Reconquête)",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5uUsjuqBbuA",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "ylqus7G_9OQ",
+      "title": "Michael Jordan donated $20 million to the NBA Players Legacy Fund",
+      "source": "ABC News",
+      "category": "Deportes",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ylqus7G_9OQ",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "f8ei0of1dPI",
@@ -2275,18 +2299,6 @@
       "durationSeconds": 128
     },
     {
-      "id": "uY8GaFNr3lk",
-      "title": "Pope Leo XIV expresses ‘solidarity’ with people in Gaza, condemns Ukraine attacks",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uY8GaFNr3lk",
-      "publishedAt": "2026-12-06T18:45:18.000Z",
-      "durationSeconds": 81
-    },
-    {
       "id": "uMG0km-D9m0",
       "title": "How Sri Lanka's Gen Z protests united a generation | DW News",
       "source": "DW News",
@@ -2875,15 +2887,51 @@
       "durationSeconds": null
     },
     {
-      "id": "4s9VLWIsc0M",
-      "title": "In den USA gibt es eine Schule, die Weihnachtsmänner aus aller Welt ausbildet",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "id": "cpk1Y29OKdk",
+      "title": "Trump impressed by David Foster: ‘I can’t even get one Nobel Prize’",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4s9VLWIsc0M",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/cpk1Y29OKdk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "m8IE95sWeCo",
+      "title": "\"Un principe immoral\": Sarah Knafo, eurodéputée Reconquête, souhaite abolir les droits de succession",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m8IE95sWeCo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LB_5D2dhdOU",
+      "title": "Police officer suggests punctuation change to avoid terrorism arrest",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LB_5D2dhdOU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "D001moH28IE",
+      "title": "Wall Street enters a new era of 23-hour stock trading",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D001moH28IE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1sIR-DB62WE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UBZKF_8oJeU",
-      "title": "Gimena Accardi subió un video en una playa de México con Seven Kayne",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UBZKF_8oJeU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4Ik3wWaFP2Y",
-      "title": "Schumer says grandchildren inspired effort to take back Senate",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4Ik3wWaFP2Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2RZnf5xblpo",
-      "title": "The Details That Make ‘Widow’s Bay’ Great TV",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2RZnf5xblpo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hE9XcDIzfOc",
-      "title": "“À cause de Parkinson, on ne peut pas compter sur moi” - Morten Harket, chanteur du groupe a-ah",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hE9XcDIzfOc",
       "publishedAt": null,
       "durationSeconds": null
     }
