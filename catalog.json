@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T00:01:54.069Z",
-  "totalArchiveVideos": 8352,
+  "generatedAt": "2026-12-08T00:30:09.056Z",
+  "totalArchiveVideos": 8357,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,30 @@
       "url": "https://www.youtube.com/shorts/-D9XvHpeAuI",
       "publishedAt": "2026-12-07T07:07:29.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "ZcGxFawPnJw",
+      "title": "EUA ameaçam cortar ajuda à Ucrânia e retirar tropas da Europa em caso de 'shutdown' #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZcGxFawPnJw",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "lCDQTrMMZtE",
+      "title": "Demonstrators across US call for justice after deadly NYC subway attack",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lCDQTrMMZtE",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": null
     },
     {
       "id": "5uUsjuqBbuA",
@@ -2839,51 +2863,39 @@
       "durationSeconds": null
     },
     {
-      "id": "hw6AQh4BOwM",
-      "title": "Exabrupto. Marcela Pagano expresó su deseo de que Milei no logre terminar su mandato",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hw6AQh4BOwM",
-      "publishedAt": "2026-12-06",
-      "durationSeconds": null
-    },
-    {
-      "id": "D3XbswaqV9Q",
-      "title": "Wanda Nara y Maxi López se reunieron para la graduación de su hijo Valentino",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D3XbswaqV9Q",
-      "publishedAt": "2026-12-06",
-      "durationSeconds": null
-    },
-    {
-      "id": "4xt40hK0USE",
-      "title": "Paris : une canalisation rompt impactant des milliers de foyers privés d'eau et affectant le RER",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4xt40hK0USE",
-      "publishedAt": "2026-12-06",
-      "durationSeconds": null
-    },
-    {
-      "id": "Btyk7GZvSQY",
-      "title": "CIA director: Iran to run out of oil revenue by end of month",
-      "source": "NBC News",
+      "id": "h_e6UWzEFYM",
+      "title": "Who Is Gadi Eisenkot?",
+      "source": "The New York Times",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Btyk7GZvSQY",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/h_e6UWzEFYM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WW5qGfx2p1E",
+      "title": "Vecinos de Texas alzan la voz ante la expansión de SpaceX",
+      "source": "Milenio",
+      "category": "Ciencia",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WW5qGfx2p1E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "umvxdtpkhqI",
+      "title": "Vance says he told Huang he wasn’t under investigation prior to CEO reinstatement",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/umvxdtpkhqI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WvPyWf0FKdk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1sIR-DB62WE",
-      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1sIR-DB62WE",
       "publishedAt": null,
       "durationSeconds": null
     }
