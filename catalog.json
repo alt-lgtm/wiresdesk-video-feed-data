@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T08:00:12.456Z",
-  "totalArchiveVideos": 8437,
+  "generatedAt": "2026-12-08T08:30:18.073Z",
+  "totalArchiveVideos": 8442,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,30 @@
       "url": "https://www.youtube.com/shorts/ok3KOgP6FKU",
       "publishedAt": "2026-12-08T02:17:29.000Z",
       "durationSeconds": 85
+    },
+    {
+      "id": "FSs1pkWDhC4",
+      "title": "NASA : les premières images du cosmos capturées par le nouveau télescope Roman",
+      "source": "Le Monde",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FSs1pkWDhC4",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "FErAHIjFR6o",
+      "title": "Weltkulturerbe: In der Türkei gehen jedes Jahr Menschen mit ihrem Vieh auf Wanderschaft",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FErAHIjFR6o",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "tQ1fPPXhPJU",
@@ -2647,27 +2671,39 @@
       "durationSeconds": null
     },
     {
-      "id": "VjChYg-PGLM",
-      "title": "Guerre au Soudan : la difficile survie des déplacés",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VjChYg-PGLM",
-      "publishedAt": "2026-12-06",
-      "durationSeconds": null
-    },
-    {
-      "id": "_XmOcrbL5Nc",
-      "title": "Five children killed by a landslide in Ecuador | DW News",
-      "source": "DW News",
+      "id": "f7g01hGqqMQ",
+      "title": "Mourners hold vigil for 'Jacky' Liang",
+      "source": "Reuters",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_XmOcrbL5Nc",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/f7g01hGqqMQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Xm_5hC0GDCg",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Xm_5hC0GDCg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UcQqvIROnJs",
+      "title": "Trump condiciona la ayuda a Ucrania a un posible cierre de Gobierno",
+      "source": "Euronews en español",
+      "category": "Política",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UcQqvIROnJs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5_SudWMO3fk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0MJZoZBy1vc",
-      "title": "Why are energy bills about to rise for millions of households? #BBCPanorama",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0MJZoZBy1vc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vg-2DxDCKuc",
-      "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vg-2DxDCKuc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Glxnk4939UQ",
-      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Glxnk4939UQ",
       "publishedAt": null,
       "durationSeconds": null
     }
