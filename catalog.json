@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T03:02:27.129Z",
-  "totalArchiveVideos": 8402,
+  "generatedAt": "2026-12-08T03:22:23.324Z",
+  "totalArchiveVideos": 8407,
   "count": 500,
   "videos": [
     {
@@ -2755,15 +2755,63 @@
       "durationSeconds": null
     },
     {
-      "id": "xb9JbNSOU0o",
-      "title": "Palmeiras vence o Grêmio por 2 a 1 e conquista o penta da Copa do Brasil",
-      "source": "GloboNews",
+      "id": "72L2TYojOxM",
+      "title": "LO DEJARON ENCERRADO | Asaltantes encierran a repartidor en caja refrigerada en Puebla",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/72L2TYojOxM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qEJcYbT4gL4",
+      "title": "MÉXICO LA ENAMORA | Dua Lipa sorprende con su regreso a la CDMX",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qEJcYbT4gL4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "z9IWFnIgfQ8",
+      "title": "Kennedy Center Honors moves to Capital One Arena",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z9IWFnIgfQ8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_kK_9U3x5bY",
+      "title": "Waack: Lula promete acerto fiscal sem atacar as grandes contas",
+      "source": "CNN Brasil",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xb9JbNSOU0o",
-      "publishedAt": "2026-12-06",
+      "url": "https://www.youtube.com/shorts/_kK_9U3x5bY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "M2Jvo-S5Wjc",
+      "title": "Snubs and surprises from this year's Golden Globe nominations. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M2Jvo-S5Wjc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3_RWXlAin_8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vob1NzlYoG8",
-      "title": "Hail crashes into Oklahoma swimming pool",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vob1NzlYoG8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KwPp5vue09E",
-      "title": "Israel: Netanyahu ousted by rivals in momentous political downfall",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KwPp5vue09E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3yPmB9I8OsU",
-      "title": "Media witness describes Nidal Hasan’s firing squad execution",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3yPmB9I8OsU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RIumZT4gSL8",
-      "title": "Which teams topped the College Football Playoff bracket?",
-      "source": "Associated Press",
-      "category": "Deportes",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RIumZT4gSL8",
       "publishedAt": null,
       "durationSeconds": null
     }
