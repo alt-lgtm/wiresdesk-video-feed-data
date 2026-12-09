@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T00:00:26.515Z",
-  "totalArchiveVideos": 8831,
+  "generatedAt": "2026-12-09T00:30:18.273Z",
+  "totalArchiveVideos": 8837,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "k7TtWT2AN1U",
+      "title": "The Far Right Takes Power in a German State, a First Since World War II",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k7TtWT2AN1U",
+      "publishedAt": "2026-12-09T00:25:27.000Z",
+      "durationSeconds": 72
     },
     {
       "id": "6c6ZrqDrC4s",
@@ -221,6 +233,30 @@
       "url": "https://www.youtube.com/shorts/ok3KOgP6FKU",
       "publishedAt": "2026-12-08T02:17:29.000Z",
       "durationSeconds": 85
+    },
+    {
+      "id": "xSxgSVpzVMQ",
+      "title": "¿Deportación o libertad condicional? La duda tras el caso de Lyle",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xSxgSVpzVMQ",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "jKFsh5--fbE",
+      "title": "Vídeo mostra momento em que Vinícius Drumond é morto no Rio de Janeiro",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jKFsh5--fbE",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "2PbDS8kel6w",
@@ -2383,27 +2419,39 @@
       "durationSeconds": null
     },
     {
-      "id": "2u459ixcsuc",
-      "title": "Menos presentes, mais pagamento de dívidas: pesquisa revela planos dos brasileiros para o 13º",
-      "source": "GloboNews",
+      "id": "3eTLSwteidA",
+      "title": "Sudan’s hunger crisis forces thousands from their homes in Darfur",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2u459ixcsuc",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/3eTLSwteidA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "BMEchN2Wqz0",
-      "title": "Ataques hacker na Ásia fazem fábricas pararem produção",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "avgvEug6HZI",
+      "title": "Armed men raid medical clinic in attempt to free crime boss",
+      "source": "CNN",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BMEchN2Wqz0",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/avgvEug6HZI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wOerTMocRpg",
+      "title": "ELON MUSK considera que la SÚPER INTELIGENCIA superará a los humanos #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wOerTMocRpg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8RBXtXrx7to",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hKjsntToF-M",
-      "title": "17-year-old indicted on murder charges in chef’s NYC subway beating death",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hKjsntToF-M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YKtw1F8thBo",
-      "title": "Senator Murphy says he will leave rehab weeks after stroke",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YKtw1F8thBo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "umJTydWpBKk",
-      "title": "Trump entrega medallas a los galardonados de los 'Kennedy Center Honors' 2026",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/umJTydWpBKk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "U0BG0cIvO34",
-      "title": "Behind NYC's Holiday Windows at Macy's",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U0BG0cIvO34",
       "publishedAt": null,
       "durationSeconds": null
     }
