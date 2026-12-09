@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T06:10:25.910Z",
-  "totalArchiveVideos": 8910,
+  "generatedAt": "2026-12-09T07:00:19.944Z",
+  "totalArchiveVideos": 8915,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "2S0ndpIWiCM",
+      "title": "Homelessness almost bankrupted this seaside town. Now it's fighting back",
+      "source": "Sky News",
+      "category": "Economía",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2S0ndpIWiCM",
+      "publishedAt": "2026-12-09T06:57:15.000Z",
+      "durationSeconds": 93
     },
     {
       "id": "OMnOprZrH2c",
@@ -307,16 +319,16 @@
       "durationSeconds": 60
     },
     {
-      "id": "KyhmEizJLLs",
-      "title": "Seguridad y salud: Así queda la gira de Claudia Sheinbaum en Sinaloa",
-      "source": "Milenio",
-      "category": "Salud",
-      "country": "mx",
-      "lang": "es",
+      "id": "q0MGFjEfm9k",
+      "title": "Grinch and Mrs Claus pass by commuter on motorcycle",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KyhmEizJLLs",
-      "publishedAt": "2026-12-08T04:00:08.000Z",
-      "durationSeconds": 32
+      "url": "https://www.youtube.com/shorts/q0MGFjEfm9k",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "65f1sxd0ilE",
@@ -2239,15 +2251,39 @@
       "durationSeconds": null
     },
     {
-      "id": "7KOciFXBzAs",
-      "title": "Detienen en Ciudad Juárez a exbombero y colaborador ligado a Morena por tráfico de personas",
-      "source": "Azteca Noticias",
+      "id": "hbbuvt_FpAs",
+      "title": "AfD al Governo: è caduto il muro del nazismo",
+      "source": "Fanpage.it",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7KOciFXBzAs",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/hbbuvt_FpAs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "22qjGoCtUQk",
+      "title": "Nancy Pelosi reflects on historic career as she leaves Congress",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/22qjGoCtUQk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vWSIZ2O2vQc",
+      "title": "ICE plans to deploy controversial ‘zap-gloves’ next year",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vWSIZ2O2vQc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yWsTFKZny9M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GCayCqmOyDY",
-      "title": "At least 24 tornadoes struck the South, injuring dozens",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GCayCqmOyDY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VJ0QdLC6DDs",
-      "title": "New York subway teens face murder over Chinese immigrant death | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VJ0QdLC6DDs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Au_3M1isxqQ",
-      "title": "French billionaire slapped before corruption trial | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Au_3M1isxqQ",
       "publishedAt": null,
       "durationSeconds": null
     }
