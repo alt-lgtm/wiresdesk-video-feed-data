@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T23:00:18.506Z",
-  "totalArchiveVideos": 9381,
+  "generatedAt": "2026-12-09T23:30:19.785Z",
+  "totalArchiveVideos": 9389,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "6EFwpRplxPU",
+      "title": "Chuva causa alagamento e prejuízos na Zona Sul de São Paulo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6EFwpRplxPU",
+      "publishedAt": "2026-12-09T23:05:59.000Z",
+      "durationSeconds": 79
     },
     {
       "id": "2pfiv9aWldE",
@@ -883,16 +895,16 @@
       "durationSeconds": 50
     },
     {
-      "id": "bmI_bwMfx5Q",
-      "title": "Hora H completa um ano no ar",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "sg6NR838klg",
+      "title": "LA FE INQUEBRANTABLE: Recuperó su salud y volvió para agradecer a la Virgen",
+      "source": "Azteca Noticias",
+      "category": "Salud",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bmI_bwMfx5Q",
-      "publishedAt": "2026-12-09T03:18:20.000Z",
-      "durationSeconds": 137
+      "url": "https://www.youtube.com/shorts/sg6NR838klg",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "0vcTt7mhbw8",
@@ -1852,6 +1864,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-fnKci-5jsY",
       "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "klZJRYS1EPU",
+      "title": "Supreme Court hears case on one of Trump’s most controversial immigration policies",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/klZJRYS1EPU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "J4dn5BwOIcI",
+      "title": "Suspect arrested after throwing burning liquid at deputy",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J4dn5BwOIcI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "i9A6dmyz0XA",
+      "title": "Kai Cenat signs $125 million Amazon deal",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/i9A6dmyz0XA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oEHzPfLaUgo",
+      "title": "Por qué Gran Bretaña tiene la mejor historiografía mundial y el caso de Malvinas",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oEHzPfLaUgo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Bu3ifb_M6Ks",
+      "title": "Claudia Sheinbaum hace una comparación entre su periodo y el de Calderón",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bu3ifb_M6Ks",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bns7_Tze8TQ",
+      "title": "The hunt is on for an escaped tiger in India",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bns7_Tze8TQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rcYNG8JOq5M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JOZrSZqEAdw",
-      "title": "Hezbollah supporters clash with Lebanese security forces",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JOZrSZqEAdw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8JLvlQtqgJY",
-      "title": "Mamdani lanza campaña para subir impuestos a los ricos en Nuevo York #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8JLvlQtqgJY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PFRnNIYpy0I",
-      "title": "Rodrigo Santoro fala sobre legado de Frank Miller: 'Muito grato por ter feito parte desse universo'",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PFRnNIYpy0I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X8FHhnFZrZE",
-      "title": "What Pelosi's farewell means for a changing Congress",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X8FHhnFZrZE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D300sG0lM7M",
-      "title": "Mamdani refutes 3 arguments against taxing the rich",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D300sG0lM7M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1c5A9QhZ-sc",
-      "title": "¿UNA AUTOCRACIA MODERNA? La concentración del poder de Morena mediante mecanismos democráticos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1c5A9QhZ-sc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MXg8Da0HEvs",
-      "title": "¿APOYOS POR VOTOS? Así es el condicionamiento de los programas sociales",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MXg8Da0HEvs",
       "publishedAt": null,
       "durationSeconds": null
     }
