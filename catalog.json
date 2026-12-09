@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T02:30:22.199Z",
-  "totalArchiveVideos": 8877,
+  "generatedAt": "2026-12-09T02:49:18.402Z",
+  "totalArchiveVideos": 8879,
   "count": 500,
   "videos": [
     {
@@ -2320,6 +2320,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RbPMseMUiyc",
       "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "zRwgodZo2Uk",
+      "title": "Supreme Court wrestles with one of Trump’s top election security priorities",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zRwgodZo2Uk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "I5AJ8ijbPwE",
+      "title": "Lawmakers hold moment of silence on House Floor for Brooklyn chef killed in subway attack",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I5AJ8ijbPwE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pAk8hdmfnXA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Sm5FrW3t5zg",
-      "title": "Charges against teen in subway attack upgraded to murder",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Sm5FrW3t5zg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aP4AjYaJRDw",
-      "title": "Rep. Escobar: Bipartisan immigration reform is ‘possible’",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aP4AjYaJRDw",
       "publishedAt": null,
       "durationSeconds": null
     }
