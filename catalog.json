@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T06:00:19.054Z",
-  "totalArchiveVideos": 8906,
+  "generatedAt": "2026-12-09T06:10:25.910Z",
+  "totalArchiveVideos": 8910,
   "count": 500,
   "videos": [
     {
@@ -2248,6 +2248,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7KOciFXBzAs",
       "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "9NrovhD4a0s",
+      "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9NrovhD4a0s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VJUnQagLh8Q",
+      "title": "Mamdani unveils plan to tax the super rich | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VJUnQagLh8Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PBbl4i3xZvo",
+      "title": "Krzysztof Brejza ujawnia, jak prokuratura PiS łączyła polowanie na niego z inwigilacją dziennikarzy",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PBbl4i3xZvo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "d4TxBvXpd58",
+      "title": "Trump’s combative communications director to leave White House",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/d4TxBvXpd58",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Au_3M1isxqQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nhvwTWDbuNk",
-      "title": "Trump defends using TikTok money for DC arch",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nhvwTWDbuNk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IDOVykMYi7U",
-      "title": "Trump calls for ‘retribution’ for NYC chef’s subway death",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IDOVykMYi7U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BH_a0a9AYtM",
-      "title": "Trump defends using TikTok funds for D.C. projects",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BH_a0a9AYtM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "72L2TYojOxM",
-      "title": "LO DEJARON ENCERRADO | Asaltantes encierran a repartidor en caja refrigerada en Puebla",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/72L2TYojOxM",
       "publishedAt": null,
       "durationSeconds": null
     }
