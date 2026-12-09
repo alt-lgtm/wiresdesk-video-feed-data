@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-08T23:30:21.734Z",
-  "totalArchiveVideos": 8820,
+  "generatedAt": "2026-12-09T00:00:26.515Z",
+  "totalArchiveVideos": 8831,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "6c6ZrqDrC4s",
+      "title": "Le me*rtre qui choque les Etats-Unis",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6c6ZrqDrC4s",
+      "publishedAt": "2026-12-08T23:35:47.000Z",
+      "durationSeconds": 147
     },
     {
       "id": "Ks_8ub-7qlY",
@@ -209,6 +221,42 @@
       "url": "https://www.youtube.com/shorts/ok3KOgP6FKU",
       "publishedAt": "2026-12-08T02:17:29.000Z",
       "durationSeconds": 85
+    },
+    {
+      "id": "2PbDS8kel6w",
+      "title": "La presidenta defiende el trabajo de la Secretaría Anticorrupción y Buen Gobierno",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2PbDS8kel6w",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "uQMWGGLZ060",
+      "title": "'Simplificar licenciamento ambiental não significa reduzir proteção', dizem juristas em livro #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uQMWGGLZ060",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "werpcWs5SaE",
+      "title": "Bobcat and cub spotted crossing underneath New York highway",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/werpcWs5SaE",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "WjjUe8Zgx_k",
@@ -1891,30 +1939,6 @@
       "durationSeconds": null
     },
     {
-      "id": "bCS4khBRFLk",
-      "title": "PIDIÓ LICENCIA REPENTINA | Alcaldesa de Malinalco se ausenta tras el Operativo Enjambre",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bCS4khBRFLk",
-      "publishedAt": "2026-12-07T22:14:06.000Z",
-      "durationSeconds": 72
-    },
-    {
-      "id": "atxy0xdu5Aw",
-      "title": "“Pra Não Dizer que Não Falei das Flores” virou símbolo de resistência à ditadura militar",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/atxy0xdu5Aw",
-      "publishedAt": "2026-12-07T22:09:11.000Z",
-      "durationSeconds": 102
-    },
-    {
       "id": "j91ViMO6JAk",
       "title": "Hommage mit Kameraugen: Banksys Abschied von Michael Caine | #banksy #shorts #zdfheute",
       "source": "ZDFheute",
@@ -2383,27 +2407,87 @@
       "durationSeconds": null
     },
     {
-      "id": "NzbZ_4WvPlQ",
-      "title": "Ataque russo atinge área com árvore de Natal e deixa crianças feridas na Ucrânia",
+      "id": "LJJ7KJ4Zewc",
+      "title": "Astronaut shares spinning dreidel from space for Hanukkah",
+      "source": "NBC News",
+      "category": "Ciencia",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LJJ7KJ4Zewc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qTvhJJytCmY",
+      "title": "Schumer praises Rep. Ocasio-Cortez after she announced her run for Senate Democratic leadership",
+      "source": "Associated Press",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qTvhJJytCmY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "COnR6AC4Bzw",
+      "title": "U.K. announces ban on social media for kids under 16",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/COnR6AC4Bzw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DwzUrw0nkuA",
+      "title": "Normalistas inician jornada de manifestaciones a 15 años del asesinato de dos estudiantes",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DwzUrw0nkuA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SVOiBh-srE4",
+      "title": "How AOC went from party disruptor to Senate hopeful",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SVOiBh-srE4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lp1UH3jyzyQ",
+      "title": "Análise: sob a ressaca do ajuste, pacote desagrada setores e bancadas | CNN Brasil",
       "source": "CNN Brasil",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NzbZ_4WvPlQ",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/lp1UH3jyzyQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "3INRWvEwWok",
-      "title": "The kid from ‘The Ring’ interrogated Jensen Huang at closed-door interview",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
+      "id": "atxF5etHvpU",
+      "title": "EU to unveil China trade package with ‘kill switch’ to counter economic coercion",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3INRWvEwWok",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/atxF5etHvpU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/U0BG0cIvO34",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5Szd0FVU-XU",
-      "title": "Paul Anka corrects Trump on name of his iconic song",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5Szd0FVU-XU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "chL0mi7-Amw",
-      "title": "UK pledges more missiles for Ukraine as Zelenskyy seeks air defence",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/chL0mi7-Amw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6ma5OBrZCmg",
-      "title": "UK social media ban for under-16s will start on 26 May. #SocialMediaBan #UK #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6ma5OBrZCmg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BW77y0DoYC4",
-      "title": "Israelis uncertain over Eisenkot's 'emergency government'  | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BW77y0DoYC4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V879GtmW1uE",
-      "title": "Drone footage captures damage from tornado in Arkansas",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V879GtmW1uE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x4qiKpHnJ8s",
-      "title": "¡SE ACABA EL PLAZO! | Esta es la fecha límite para renovar tu INE",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x4qiKpHnJ8s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "11FHqOOpNWs",
-      "title": "‘The Odyssey’ and ‘Beef’ lead Golden Globe nominations",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/11FHqOOpNWs",
       "publishedAt": null,
       "durationSeconds": null
     }
