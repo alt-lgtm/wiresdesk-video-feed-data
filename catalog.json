@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T07:30:18.746Z",
-  "totalArchiveVideos": 8926,
+  "generatedAt": "2026-12-09T08:00:27.416Z",
+  "totalArchiveVideos": 8931,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "InEh1olwK3c",
+      "title": "Smoke seen rising near tower in Riyadh after suspected Houthi attack",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/InEh1olwK3c",
+      "publishedAt": "2026-12-09T07:59:11.000Z",
+      "durationSeconds": 22
     },
     {
       "id": "GP6Uzcz4gsw",
@@ -329,6 +341,18 @@
       "url": "https://www.youtube.com/shorts/BJFkffu5uDw",
       "publishedAt": "2026-12-08T10:15:11.000Z",
       "durationSeconds": 60
+    },
+    {
+      "id": "M53bdciXrqQ",
+      "title": "British Palestinian filmmaker dedicates Best British Short award to children of Gaza | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M53bdciXrqQ",
+      "publishedAt": "2026-12-08",
+      "durationSeconds": null
     },
     {
       "id": "ahGdw9hi0gM",
@@ -2236,6 +2260,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gEcLHkjYuUU",
       "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "atsSMYHbIZc",
+      "title": "Missile seen heading towards central Riyadh",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/atsSMYHbIZc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "G8F32WhfD1g",
+      "title": "Neige: dans les Vosges, les premiers flocons sont tombés en plaines",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G8F32WhfD1g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JTLsGCKemm0",
+      "title": "Is Nigel Farage’s friendship with Donald Trump hurting women’s perception of the Reform party?",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JTLsGCKemm0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qm3CqsybfcA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_DxGlMndh30",
-      "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_DxGlMndh30",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SMhpAcsHrwg",
-      "title": "Une influenceuse française arrêtée au Kazakhstan après une altercation",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SMhpAcsHrwg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ffedeYYu7bw",
-      "title": "\"I find your comment quite unsavoury\"",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ffedeYYu7bw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zibW7nAC59U",
-      "title": "Hernández de Cos supera su primer examen para presidir el BCE",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zibW7nAC59U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Qw7qBXXc_mY",
-      "title": "Lawyer says mother of chef killed in NYC has not been informed of his death",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Qw7qBXXc_mY",
       "publishedAt": null,
       "durationSeconds": null
     }
