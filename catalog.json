@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T08:00:27.416Z",
-  "totalArchiveVideos": 8931,
+  "generatedAt": "2026-12-09T08:30:25.967Z",
+  "totalArchiveVideos": 8936,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,30 @@
       "url": "https://www.youtube.com/shorts/k7TtWT2AN1U",
       "publishedAt": "2026-12-09T00:25:27.000Z",
       "durationSeconds": 72
+    },
+    {
+      "id": "mexyhSx9vmo",
+      "title": "Toulouse : une soirée électro annulée sous la pression de la communauté catholique",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mexyhSx9vmo",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "OuWMAlYNVj0",
+      "title": "Rebeldes hutíes atacan el emblemático rascacielos Kingdom Center de Riad",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OuWMAlYNVj0",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "6c6ZrqDrC4s",
@@ -2251,15 +2275,39 @@
       "durationSeconds": null
     },
     {
-      "id": "gEcLHkjYuUU",
-      "title": "Nasa: les premières images du télescope Roman",
-      "source": "BFMTV",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
+      "id": "KFxNo6YJRfo",
+      "title": "Al menos 150 personas buscaron 10.000 dólares en Bitcoin entre bolsas de basura en Miami #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gEcLHkjYuUU",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/KFxNo6YJRfo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3jmwTxeKb-0",
+      "title": "Rescatan a nueve bisontes europeos en un pantano en Polonia #shorts",
+      "source": "EL PAÍS",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3jmwTxeKb-0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4VdvRAW8oY4",
+      "title": "Maquillaje hecho con algas marinas: la innovación brasileña que busca transformar la cosmética",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4VdvRAW8oY4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UcQqvIROnJs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MkIXlVx_qLI",
-      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MkIXlVx_qLI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J43PPlLJVCA",
-      "title": "Dame Karen Pierce tells Cathy Newman that nobody asked her view on Lord Mandelson's appointment.",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J43PPlLJVCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "esPHZAojZmk",
-      "title": "Boat catches fire and explodes",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/esPHZAojZmk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qm3CqsybfcA",
-      "title": "NYC subway riders question safety after fatal station attack",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qm3CqsybfcA",
       "publishedAt": null,
       "durationSeconds": null
     }
