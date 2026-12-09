@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T02:49:18.402Z",
-  "totalArchiveVideos": 8879,
+  "generatedAt": "2026-12-09T03:30:18.385Z",
+  "totalArchiveVideos": 8883,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "bmI_bwMfx5Q",
+      "title": "Hora H completa um ano no ar",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bmI_bwMfx5Q",
+      "publishedAt": "2026-12-09T03:18:20.000Z",
+      "durationSeconds": 137
     },
     {
       "id": "HXBubGKnIcI",
@@ -2320,6 +2332,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RbPMseMUiyc",
       "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "MXg8Da0HEvs",
+      "title": "¿APOYOS POR VOTOS? Así es el condicionamiento de los programas sociales",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MXg8Da0HEvs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ynvyDAFIjUM",
+      "title": "Sheinbaum asertiva ante el nuevo salario mínimo para 2027",
+      "source": "Milenio",
+      "category": "Economía",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ynvyDAFIjUM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LbAh0gVNs_Q",
+      "title": "AOC explains her decision not to run for president in 2028",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LbAh0gVNs_Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EQjBRE1d7xE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jHJB_3ECB70",
-      "title": "NASA unveils stunning first images from Roman telescope",
-      "source": "CNN",
-      "category": "Ciencia",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jHJB_3ECB70",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3zZIl0fFmV4",
-      "title": "Chef Marcus Samuelsson on ICE’s effect on food industry",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3zZIl0fFmV4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZfFAEbFgpgE",
-      "title": "System that spawned tornadoes in the South bring high winds to the Northeast",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZfFAEbFgpgE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pAk8hdmfnXA",
-      "title": "Prison murder escapee swaps outfits with 15-year-old daughter",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pAk8hdmfnXA",
       "publishedAt": null,
       "durationSeconds": null
     }
