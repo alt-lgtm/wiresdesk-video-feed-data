@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T03:49:19.189Z",
-  "totalArchiveVideos": 8885,
+  "generatedAt": "2026-12-09T04:26:17.986Z",
+  "totalArchiveVideos": 8887,
   "count": 500,
   "videos": [
     {
@@ -2323,15 +2323,27 @@
       "durationSeconds": null
     },
     {
-      "id": "RbPMseMUiyc",
-      "title": "👓 Marvel stars assemble for 'Avengers: Doomsday' event",
-      "source": "Reuters",
+      "id": "PFRnNIYpy0I",
+      "title": "Rodrigo Santoro fala sobre legado de Frank Miller: 'Muito grato por ter feito parte desse universo'",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "global",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PFRnNIYpy0I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "X8FHhnFZrZE",
+      "title": "What Pelosi's farewell means for a changing Congress",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RbPMseMUiyc",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/shorts/X8FHhnFZrZE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/F7_XpgU8nb4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9ZYaDfSjXTk",
-      "title": "Reports of up to 100 killed in southern Somalia  | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9ZYaDfSjXTk",
       "publishedAt": null,
       "durationSeconds": null
     }
