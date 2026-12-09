@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T15:30:18.883Z",
-  "totalArchiveVideos": 9139,
+  "generatedAt": "2026-12-09T16:00:27.179Z",
+  "totalArchiveVideos": 9148,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/Q1HvyKWlazY",
       "publishedAt": null,
       "durationSeconds": null
+    },
+    {
+      "id": "GwadVI5UfJU",
+      "title": "Vídeo mostra ataque que matou prefeito de Rio Bonito durante caminhada",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GwadVI5UfJU",
+      "publishedAt": "2026-12-09T15:43:03.000Z",
+      "durationSeconds": 54
     },
     {
       "id": "Ce_izJNx9jA",
@@ -485,6 +497,18 @@
       "url": "https://www.youtube.com/shorts/k7TtWT2AN1U",
       "publishedAt": "2026-12-09T00:25:27.000Z",
       "durationSeconds": 72
+    },
+    {
+      "id": "FGHsE1OJwGo",
+      "title": "Sánchez planea indultar a García Ortiz, el fiscal condenado: posible pero inmoral",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FGHsE1OJwGo",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "iJgoxMz57Ok",
@@ -1924,6 +1948,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/h-wWimbn6Vw",
       "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "GD44rhKNkCA",
+      "title": "Netflix co-CEO: AI can’t replace the human part of storytelling",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GD44rhKNkCA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xoLzQtw0ugg",
+      "title": "Ni una credencial en el Congreso tras los recursos de VOX sobre el voto CERA",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xoLzQtw0ugg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DW2X0t0ZTww",
+      "title": "🗳️ Acusan a PP y Vox de «irresponsabilidad» por dudar del voto CERA",
+      "source": "El Confidencial",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DW2X0t0ZTww",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lEWLObGKueA",
+      "title": "Netflix co-CEO is pushing for federal film and TV tax credit",
+      "source": "NBC News",
+      "category": "Cultura",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lEWLObGKueA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_K53-gqhmQg",
+      "title": "Santarém (PA) registra 1ª morte por fumaça de queimadas #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_K53-gqhmQg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_qUWiwr7y1A",
+      "title": "Red flag or green flag? How to spot a dating app scammer",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_qUWiwr7y1A",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LAlfoZCAjbw",
+      "title": "Qatar sets Guinness World Record with community-built sculpture",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LAlfoZCAjbw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5895,114 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nlq0gEzBQeg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7ehmK3a4hhA",
-      "title": "House committees release 183-page transcript of interview with Nvidia lawyer",
-      "source": "ABC News",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7ehmK3a4hhA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OWH05ivBM-Q",
-      "title": "Turkish coal mine evacuation after explosion",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OWH05ivBM-Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "m04Zh7Gv-wY",
-      "title": "Ruby Franke's children describe abuse they say they were subjected to by their mother",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/m04Zh7Gv-wY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ACH_psm5ia8",
-      "title": "Clashes as far right party elected to govern German state",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ACH_psm5ia8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PaKXYJE55mE",
-      "title": "Japan’s prime minister defends hair and makeup campaign expenses",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PaKXYJE55mE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "W_0vQH8Xmdg",
-      "title": "Día de la Virgen en Luján: la patrona de la Argentina recibe a miles de fieles",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W_0vQH8Xmdg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Xf-8mac2mc8",
-      "title": "Un conductor dio positivo en un control de alcoholemia y discutió al aire con una periodista de LN+",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xf-8mac2mc8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Adb6hQOtrYA",
-      "title": "AOC says she's running for US Senate in 2028, passing on presidential run",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Adb6hQOtrYA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6eLV4wTm42w",
-      "title": "Kenya : La Haute Cour annule un accord de santé signé avec les États-Unis • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6eLV4wTm42w",
       "publishedAt": null,
       "durationSeconds": null
     }
