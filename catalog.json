@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T03:30:18.385Z",
-  "totalArchiveVideos": 8883,
+  "generatedAt": "2026-12-09T03:49:19.189Z",
+  "totalArchiveVideos": 8885,
   "count": 500,
   "videos": [
     {
@@ -2332,6 +2332,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RbPMseMUiyc",
       "publishedAt": "2026-12-07",
+      "durationSeconds": null
+    },
+    {
+      "id": "D300sG0lM7M",
+      "title": "Mamdani refutes 3 arguments against taxing the rich",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D300sG0lM7M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1c5A9QhZ-sc",
+      "title": "¿UNA AUTOCRACIA MODERNA? La concentración del poder de Morena mediante mecanismos democráticos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1c5A9QhZ-sc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9ZYaDfSjXTk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NN4T5S8jLNQ",
-      "title": "Comandadas por Elon Musk, Tesla e SpaceX desistem de fusão que criaria grupo avaliado em US$ 3 tri",
-      "source": "GloboNews",
-      "category": "Tecnología",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NN4T5S8jLNQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EQjBRE1d7xE",
-      "title": "'O governo anda em círculos e não enfrenta o nó da questão', diz Daniel Sousa sobre o ajuste fiscal",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EQjBRE1d7xE",
       "publishedAt": null,
       "durationSeconds": null
     }
