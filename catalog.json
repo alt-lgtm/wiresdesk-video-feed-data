@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T02:00:18.123Z",
-  "totalArchiveVideos": 9422,
+  "generatedAt": "2026-12-10T02:30:19.745Z",
+  "totalArchiveVideos": 9429,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "CIr8-Ttaui4",
+      "title": "Waack: Relatório da PF aumenta a pressão sobre o Supremo | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CIr8-Ttaui4",
+      "publishedAt": "2026-12-10T02:13:28.000Z",
+      "durationSeconds": 111
     },
     {
       "id": "hykr0dhEll0",
@@ -979,16 +991,16 @@
       "durationSeconds": 22
     },
     {
-      "id": "GP6Uzcz4gsw",
-      "title": "Ucrânia: ataque russo a Vinnytsia mata três pessoas e fere outras 13",
-      "source": "Euronews Português",
+      "id": "E5r-MUWPSi4",
+      "title": "ECUADOR BAJO AGUA: Desbordamiento de ríos obliga a familias a abandonar sus hogares",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GP6Uzcz4gsw",
-      "publishedAt": "2026-12-09T07:15:13.000Z",
-      "durationSeconds": 80
+      "url": "https://www.youtube.com/shorts/E5r-MUWPSi4",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "Zuy6KGg9eTU",
@@ -1939,27 +1951,63 @@
       "durationSeconds": null
     },
     {
-      "id": "ahGdw9hi0gM",
-      "title": "Estados Unidos acusam CEO ligado à Megaspeed de conspirar para desviar chips da Nvidia para a China",
-      "source": "Euronews Português",
-      "category": "Economía",
-      "country": "pt",
-      "lang": "pt",
+      "id": "6ooV-ns8byI",
+      "title": "Republican Massie and Democrat Khanna encourage each other to run for president",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ahGdw9hi0gM",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/6ooV-ns8byI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "-Sh25fTWhLw",
-      "title": "Arabie saoudite: 13 blessés après une frappe houthiste sur un gratte-ciel de Riyad",
-      "source": "BFMTV",
+      "id": "xPQ0WoqtVIc",
+      "title": "e tried lobster salad at center of Nicky Hilton controversy",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Sh25fTWhLw",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/xPQ0WoqtVIc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lopyiiCIXAA",
+      "title": "‘Best vote I ever took’: Sen. Cassidy reflects on vote to convict Trump",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lopyiiCIXAA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OXk8OEbTL-I",
+      "title": "60 días sin ver el sol: la realidad de los habitantes en Groenlandia ❄️🌑",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OXk8OEbTL-I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NDpkgjd9Pqk",
+      "title": "¿Cómo viaja Claudia Sheinbaum por México?",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NDpkgjd9Pqk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4VdvRAW8oY4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "atsSMYHbIZc",
-      "title": "Missile seen heading towards central Riyadh",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/atsSMYHbIZc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "G8F32WhfD1g",
-      "title": "Neige: dans les Vosges, les premiers flocons sont tombés en plaines",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/G8F32WhfD1g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JTLsGCKemm0",
-      "title": "Is Nigel Farage’s friendship with Donald Trump hurting women’s perception of the Reform party?",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JTLsGCKemm0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZFoK87xS2SE",
-      "title": "Ce que l'on sait de la mort de Margaux Tinel",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZFoK87xS2SE",
       "publishedAt": null,
       "durationSeconds": null
     }
