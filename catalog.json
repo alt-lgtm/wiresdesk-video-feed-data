@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T06:00:17.774Z",
-  "totalArchiveVideos": 9476,
+  "generatedAt": "2026-12-10T06:30:25.081Z",
+  "totalArchiveVideos": 9481,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "OgXFK25UuEY",
+      "title": "Verkehrswachten bieten spezielle Sicherheitstrainings für E-Scooter an",
+      "source": "Tagesschau",
+      "category": "Sociedad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OgXFK25UuEY",
+      "publishedAt": "2026-12-10T06:19:35.000Z",
+      "durationSeconds": 51
+    },
+    {
+      "id": "2V8lQD0Zaps",
+      "title": "Zagrożenia ze strony AI #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2V8lQD0Zaps",
+      "publishedAt": "2026-12-10T06:00:16.000Z",
+      "durationSeconds": 97
     },
     {
       "id": "BM7V49-aqd0",
@@ -1003,6 +1027,18 @@
       "durationSeconds": 120
     },
     {
+      "id": "3gxZMtoq0HQ",
+      "title": "'They said I stole £36,000': Post Office Scandal",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3gxZMtoq0HQ",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
       "id": "DbORb_zAT44",
       "title": "LAS ALERTAS IGNORADAS: Morena respaldó la reelección de Michelle Núñez pese a señalamientos",
       "source": "Azteca Noticias",
@@ -1948,6 +1984,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y_sAoQVdfiU",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "mdlx_dH-A6E",
+      "title": "Rechter Angriff auf Europa | auslandsjournal – der Podcast | #trumpeffekt",
+      "source": "ZDFheute",
+      "category": "Política",
+      "country": "de",
+      "lang": "de",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/mdlx_dH-A6E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eUSOuQ3fmiI",
+      "title": "¿Hasta dónde llegará la Operación Enjambre y quiénes deberán rendir cuentas?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eUSOuQ3fmiI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Bsvgc-kzqZc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2tYGjKnQld0",
-      "title": "Arabie saoudite : le Kingdom Center endommagé par une frappe houthie • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2tYGjKnQld0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IiJMvj45tYQ",
-      "title": "Motta diz estar ‘disposto’ a discutir corte de emendas; Guimarães considera proposta ‘insuficiente’",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IiJMvj45tYQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gN9qEwkecJw",
-      "title": "SP: técnica de enfermagem é morta a tiros por funcionária da limpeza dentro de hospital",
-      "source": "GloboNews",
-      "category": "Salud",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gN9qEwkecJw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5vWIPdRMcsY",
-      "title": "Sus padres la vistieron como a un niño para que pudiera disfrutar de la libertad negada a las niñas",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5vWIPdRMcsY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CWmBL3rg60M",
-      "title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CWmBL3rg60M",
       "publishedAt": null,
       "durationSeconds": null
     }
