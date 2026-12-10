@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T06:30:25.081Z",
-  "totalArchiveVideos": 9481,
+  "generatedAt": "2026-12-10T07:00:17.794Z",
+  "totalArchiveVideos": 9485,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "LGcSN4neZXs",
+      "title": "\"Meno tasse ai ricchi, più tagli ai poveri\": la politica delle destre europee",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LGcSN4neZXs",
+      "publishedAt": "2026-12-10T06:53:14.000Z",
+      "durationSeconds": 92
     },
     {
       "id": "OgXFK25UuEY",
@@ -1015,16 +1027,16 @@
       "durationSeconds": 18
     },
     {
-      "id": "2n92B9vrMrU",
-      "title": "Por que romper com Bolsonaro também é um risco para Nikolas?",
-      "source": "g1",
+      "id": "suDbB3tHeSM",
+      "title": "União Europeia propõe acabar com aves em gaiolas em 12 anos e com morte de pintos macho em cinco",
+      "source": "Euronews Português",
       "category": "Actualidad",
-      "country": "br",
+      "country": "pt",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2n92B9vrMrU",
-      "publishedAt": "2026-12-09T10:58:04.000Z",
-      "durationSeconds": 120
+      "url": "https://www.youtube.com/shorts/suDbB3tHeSM",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "3gxZMtoq0HQ",
@@ -1984,6 +1996,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y_sAoQVdfiU",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "r2ZOuaFddEo",
+      "title": "Cyberattacks against Australia’s retailers expand | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r2ZOuaFddEo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qyg1tmhRiHc",
+      "title": "Pies lub kot odwiedzi pacjenta w hospicjum #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qyg1tmhRiHc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/bMUnlCjf9Cs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l4D-5GaZYKA",
-      "title": "Bodycam footage shows suspect light fire, burning a deputy",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l4D-5GaZYKA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B51z9AVLos0",
-      "title": "Microsoft warns AI is ‘slipping out of control’ as UK outlines response",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B51z9AVLos0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Bsvgc-kzqZc",
-      "title": "Can the EU Commission regulate European football ?",
-      "source": "Euronews English",
-      "category": "Deportes",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Bsvgc-kzqZc",
       "publishedAt": null,
       "durationSeconds": null
     }
