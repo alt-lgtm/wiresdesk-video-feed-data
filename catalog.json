@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T00:30:18.033Z",
-  "totalArchiveVideos": 9401,
+  "generatedAt": "2026-12-10T01:00:17.821Z",
+  "totalArchiveVideos": 9408,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,42 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "EXy1ARSH3Js",
+      "title": "New study links food coloring additives to increased cardiovascular risks",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EXy1ARSH3Js",
+      "publishedAt": "2026-12-10T00:55:15.000Z",
+      "durationSeconds": 27
+    },
+    {
+      "id": "CGOV-eB2VfU",
+      "title": "Enrique Shaw: el empresario argentino que está cada vez más cerca de convertirse en santo",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CGOV-eB2VfU",
+      "publishedAt": "2026-12-10T00:53:20.000Z",
+      "durationSeconds": 101
+    },
+    {
+      "id": "Tw8bUysd0Bc",
+      "title": "Pet cat shares sweet moment with young deer",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Tw8bUysd0Bc",
+      "publishedAt": "2026-12-10T00:38:32.000Z",
+      "durationSeconds": 74
     },
     {
       "id": "HjQzzdymGd4",
@@ -917,6 +953,18 @@
       "url": "https://www.youtube.com/shorts/2S0ndpIWiCM",
       "publishedAt": "2026-12-09T06:57:15.000Z",
       "durationSeconds": 93
+    },
+    {
+      "id": "QU44PyUGjm8",
+      "title": "Israeli opposition leader Eisenkot faces Knesset vote on Thursday",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QU44PyUGjm8",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "xgnbe7j2Qlw",
@@ -1879,15 +1927,39 @@
       "durationSeconds": null
     },
     {
-      "id": "65f1sxd0ilE",
-      "title": "Agencias y asociaciones de periodistas respaldan a Tv Azteca tras actos vandálicos",
+      "id": "ydIO12MbLJ8",
+      "title": "GOLPE AL CJNG: Estados Unidos sanciona a 34 personas y entidades vinculadas al cártel",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/65f1sxd0ilE",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/ydIO12MbLJ8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rjJHrQrFmjE",
+      "title": "Serbia’s students pick medical doctor as PM candidate | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Salud",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rjJHrQrFmjE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EHrGAUswc9E",
+      "title": "Rare twin cyclones ride the equator",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EHrGAUswc9E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VJUnQagLh8Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PBbl4i3xZvo",
-      "title": "Krzysztof Brejza ujawnia, jak prokuratura PiS łączyła polowanie na niego z inwigilacją dziennikarzy",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PBbl4i3xZvo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d4TxBvXpd58",
-      "title": "Trump’s combative communications director to leave White House",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d4TxBvXpd58",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gsW2GbIqW0k",
-      "title": "Trump and Epstein share snow globe in New York",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gsW2GbIqW0k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ho-5ryC0sAw",
-      "title": "Mamdani rejects 3 arguments against taxing the rich",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ho-5ryC0sAw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ye-L3jYOwEw",
-      "title": "TRAGEDIA BAJO TIERRA: Explosión en mina de Turquía deja un trabajador muerto",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ye-L3jYOwEw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "C8yVwlRM5Hw",
-      "title": "Boxing clever with the chessboxers of London",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/C8yVwlRM5Hw",
       "publishedAt": null,
       "durationSeconds": null
     }
