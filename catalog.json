@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-09T23:30:19.785Z",
-  "totalArchiveVideos": 9389,
+  "generatedAt": "2026-12-10T00:00:18.184Z",
+  "totalArchiveVideos": 9395,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "ypEvPXrA9kg",
+      "title": "¿CORRUPCIÓN O COMPLICIDAD? Señalan a regidora por presuntos nexos con el crimen",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ypEvPXrA9kg",
+      "publishedAt": "2026-12-09T23:45:32.000Z",
+      "durationSeconds": 48
     },
     {
       "id": "6EFwpRplxPU",
@@ -1864,6 +1876,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-fnKci-5jsY",
       "publishedAt": "2026-12-08",
+      "durationSeconds": null
+    },
+    {
+      "id": "GtpcxA3Z-oQ",
+      "title": "Sargento da PM é perseguido e morto a tiros no Rio",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GtpcxA3Z-oQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9OD3B20N56g",
+      "title": "The lobster salad that got everyone talking",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9OD3B20N56g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KMSwRPQKykU",
+      "title": "Wait, another flying ship?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KMSwRPQKykU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VFLSgLGTHpE",
+      "title": "MZMDANI más policías no bastan para garantizar la seguridad en el METRO #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VFLSgLGTHpE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DKwFTnXG4gs",
+      "title": "BAD BUNNY ESTALLA: Critica a Trump por utilizar su música para celebrar deportaciones",
+      "source": "Azteca Noticias",
+      "category": "Cultura",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DKwFTnXG4gs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CcN5f8tQZ2U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jXY6xnaoFIQ",
-      "title": "Al habla con Warkentin: La ganadora del Premio Planeta, Isabel Allende",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jXY6xnaoFIQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rVlkEqR0ULo",
-      "title": "Nancy Pelosi bids farewell to the House",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rVlkEqR0ULo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ooYz8zcR8Us",
-      "title": "Police in California use drones to stop porch pirates",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ooYz8zcR8Us",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r8hxOu7KR9g",
-      "title": "La desaparición de Carlos Emilio Galván llegó hasta la ONU",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r8hxOu7KR9g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "20Y7-VE1wCA",
-      "title": "Así transportamos los árboles de Navidad en México",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/20Y7-VE1wCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rcYNG8JOq5M",
-      "title": "Una bola de nieve gigante con Trump y Epstein sorprende en Nueva York",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rcYNG8JOq5M",
       "publishedAt": null,
       "durationSeconds": null
     }
