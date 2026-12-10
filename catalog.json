@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T03:57:18.242Z",
-  "totalArchiveVideos": 9451,
+  "generatedAt": "2026-12-10T04:30:27.137Z",
+  "totalArchiveVideos": 9454,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "-mD7i4r5Qr4",
+      "title": "Trump touts Israel ties at White House Hanukkah party",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-mD7i4r5Qr4",
+      "publishedAt": "2026-12-10T04:29:12.000Z",
+      "durationSeconds": 49
     },
     {
       "id": "0WuqBUZUGqw",
@@ -1948,6 +1960,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Tnny2Ek5WyI",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "dH8N6JvgnRo",
+      "title": "Colombia’s president says drone missed him but killed a woman | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dH8N6JvgnRo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Iw-K7d3e-_k",
+      "title": "Suspects pose as Amazon workers in New Jersey home robbery",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Iw-K7d3e-_k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mt3ZXDgN0HY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D_QDMLubpOY",
-      "title": "Enten: 'Donald Trump is at his weakest point by far.'",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D_QDMLubpOY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rNwkuAu2r9Q",
-      "title": "Reino Unido prohibirá algunas redes sociales a menores de 16 años a partir de mayo de 2027",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rNwkuAu2r9Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NUuPemqYK80",
-      "title": "Probamos la tirolina más larga de toda América",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NUuPemqYK80",
       "publishedAt": null,
       "durationSeconds": null
     }
