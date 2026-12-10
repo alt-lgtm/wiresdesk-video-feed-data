@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T07:30:18.145Z",
-  "totalArchiveVideos": 9493,
+  "generatedAt": "2026-12-10T07:59:18.157Z",
+  "totalArchiveVideos": 9498,
   "count": 500,
   "videos": [
     {
@@ -1039,18 +1039,6 @@
       "durationSeconds": 95
     },
     {
-      "id": "pSOhZkxlszo",
-      "title": "Un important incendie s'est déclaré au centre aquatique Camille Muffat à Rosny-sous-Bois",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pSOhZkxlszo",
-      "publishedAt": "2026-12-09T11:17:46.000Z",
-      "durationSeconds": 18
-    },
-    {
       "id": "suDbB3tHeSM",
       "title": "União Europeia propõe acabar com aves em gaiolas em 12 anos e com morte de pintos macho em cinco",
       "source": "Euronews Português",
@@ -1975,51 +1963,63 @@
       "durationSeconds": null
     },
     {
-      "id": "jGSejoGDTdw",
-      "title": "Un incendie ravage le centre aquatique Camille-Muffat à Rosny-sous-Bois",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jGSejoGDTdw",
-      "publishedAt": "2026-12-09",
-      "durationSeconds": null
-    },
-    {
-      "id": "N_X0Ua2JXJ0",
-      "title": "La reacción de Messi tras ver su muñeco Ken, un homenaje de Barbie a su carrera",
+      "id": "b0mXJGn38hE",
+      "title": "Al menos 20 heridos, 4 de ellos niños, en este ataque ruso contra un centro comercial en Ucrania",
       "source": "El Mundo",
       "category": "Actualidad",
       "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N_X0Ua2JXJ0",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/b0mXJGn38hE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "DPjTAYee7H0",
-      "title": "Cheat Sheet: Will the BBC licence fee be added to every home's council tax?",
+      "id": "GVyJl85-ES4",
+      "title": "Eisenkot’s minority government set for confidence vote",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GVyJl85-ES4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "awsR2zFRSoE",
+      "title": "Scientists 'genuinely shocked' at 2027 temperature forecasts",
       "source": "Sky News",
       "category": "Actualidad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DPjTAYee7H0",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/awsR2zFRSoE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "y_sAoQVdfiU",
-      "title": "La pista de hielo de Városliget, en Budapest, cumple 100 años",
+      "id": "kwf2olpusMI",
+      "title": "Bruselas plantea acabar con las aves enjauladas y con el sacrificio de pollitos macho",
       "source": "Euronews en español",
       "category": "Actualidad",
       "country": "global",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/y_sAoQVdfiU",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/kwf2olpusMI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RN86S3zV56c",
+      "title": "Jean-Luc Mélenchon se défend après des révélations de Mediapart sur des posts antisémites partagés",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RN86S3zV56c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
