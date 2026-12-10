@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T11:30:17.925Z",
-  "totalArchiveVideos": 9552,
+  "generatedAt": "2026-12-10T12:00:17.912Z",
+  "totalArchiveVideos": 9559,
   "count": 500,
   "videos": [
     {
@@ -317,6 +317,42 @@
       "url": "https://www.youtube.com/shorts/ZY_kARqK5O4",
       "publishedAt": "2026-12-10T00:18:54.000Z",
       "durationSeconds": 39
+    },
+    {
+      "id": "2rLQ42FE0_M",
+      "title": "Parlamento de Israel vota para formar novo governo e pode encerrar 'Era Netanyahu' #g1 #shorts",
+      "source": "g1",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2rLQ42FE0_M",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "YIUJ42n0rQ0",
+      "title": "Sito Miñanco, narcotraficante gallego, vuelve a ser detenido. #narcotrafico #detenciones #galicia",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YIUJ42n0rQ0",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "Q0yuOkGVVfc",
+      "title": "Could Andy Burnham's links to Manchester City be problematic?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Q0yuOkGVVfc",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "Q8jjrNGiRz4",
@@ -1960,6 +1996,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/tUrxUAaey5E",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "VPbQvJtsGzU",
+      "title": "Burning roof collapses on firefighters tackling blaze",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VPbQvJtsGzU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sj3JZHiemAo",
+      "title": "Milei quitó la placa de ingreso al BCRA; hay 416 casos en observación por sarampión en Neuquén",
+      "source": "LA NACION",
+      "category": "Salud",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sj3JZHiemAo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BgIxsB_vF7k",
+      "title": "Republicans take key step to avoid shutdown amid party infighting",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BgIxsB_vF7k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kMtmuTEgCU0",
+      "title": "Turner Prize shines spotlight on Middlesbrough's creative revival",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kMtmuTEgCU0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-VYOp16k-y0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QQ3QMz5Tldg",
-      "title": "7-Octobre: Gadi Eisenkot annonce une commission d'enquête dès sa prise de fonction",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QQ3QMz5Tldg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WL5GIJFxCd4",
-      "title": "Moderado y carismático por fuera, pero con un discurso radical por dentro. Así es Ulrich Siegmund",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WL5GIJFxCd4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BlQQfF0e7Hg",
-      "title": "La Reina Camilla cumplirá 80años en 2027 #reinacamilla #queencamilla #80años",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BlQQfF0e7Hg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Fff8pat7N98",
-      "title": "Houthi attack on Saudi skyscraper injures at least 13",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fff8pat7N98",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cOYYERO4Vh0",
-      "title": "Tenso traspaso de poderes, posible indulto a García Ortiz y Pedraz aplaza la decisión sobre Sánchez",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cOYYERO4Vh0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MBo8nIG5aNY",
-      "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’ | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MBo8nIG5aNY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NIoMU-eAd50",
-      "title": "Repórteres Sem Fronteiras alerta: jornalistas continuam a ser mortos e intimidados",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NIoMU-eAd50",
       "publishedAt": null,
       "durationSeconds": null
     }
