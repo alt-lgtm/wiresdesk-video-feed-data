@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T07:59:18.157Z",
-  "totalArchiveVideos": 9498,
+  "generatedAt": "2026-12-10T08:30:25.689Z",
+  "totalArchiveVideos": 9504,
   "count": 500,
   "videos": [
     {
@@ -293,6 +293,18 @@
       "url": "https://www.youtube.com/shorts/ZY_kARqK5O4",
       "publishedAt": "2026-12-10T00:18:54.000Z",
       "durationSeconds": 39
+    },
+    {
+      "id": "y9cpKrf3vBs",
+      "title": "El bosque de Gironda se reconstruye tras el megaincendio",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y9cpKrf3vBs",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "ypEvPXrA9kg",
@@ -1025,18 +1037,6 @@
       "url": "https://www.youtube.com/shorts/YUAbVo5VmX4",
       "publishedAt": "2026-12-09T11:46:00.000Z",
       "durationSeconds": 48
-    },
-    {
-      "id": "bf5zhwEip8g",
-      "title": "'Six seven', Claude, Haaland: os assuntos que bombaram no Google em 2026 #g1 #shortz",
-      "source": "g1",
-      "category": "Tecnología",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bf5zhwEip8g",
-      "publishedAt": "2026-12-09T11:26:32.000Z",
-      "durationSeconds": 95
     },
     {
       "id": "suDbB3tHeSM",
@@ -1939,27 +1939,63 @@
       "durationSeconds": null
     },
     {
-      "id": "slRjajXy5xg",
-      "title": "Quem manda no PL: Valdemar ou o bolsonarismo?",
-      "source": "g1",
+      "id": "kXprYwH-Xtg",
+      "title": "Un belén en Granada, que recrea los accidentes en Adamuz y Urda, genera polémica y críticas #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/slRjajXy5xg",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/kXprYwH-Xtg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "dHxr5QrzP8Q",
-      "title": "Belve, Lino Guanciale: \"Ecco tutti i miei riti scaramantici\"",
-      "source": "RaiNews",
+      "id": "4stM2VSLDvE",
+      "title": "Crocodiles found at alleged gang property in Ecuador",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dHxr5QrzP8Q",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/4stM2VSLDvE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Ecw5Fy7kAyM",
+      "title": "De la Espriella sale ileso de un atentado: \"Les espera cárcel o tumba, prefiero lo segundo\"",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ecw5Fy7kAyM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "d5dNy4irJMk",
+      "title": "Las madres solteras también existen, por Aida Bao en 'NOTAS DE VOZ EN LA TERRAZA' #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/d5dNy4irJMk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IP3xpQ3MP7c",
+      "title": "Quelles recherches ont marqué l'année 2026 ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IP3xpQ3MP7c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5PsSebbPcGk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VGTrGZIWwxg",
-      "title": "New Yorkers react after teen is indicted on murder charges in chef's fatal subway beating.",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VGTrGZIWwxg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KmeNe3bk42Q",
-      "title": "Alleh tiene nuevo disco y nosotros, un España VS  Venezuela #alleh #musica",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KmeNe3bk42Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OWiVa_dgPjk",
-      "title": "🕯️🍎 ¿Sabías que los primeros árboles de Navidad se decoraban con manzanas y velas de verdad?",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OWiVa_dgPjk",
       "publishedAt": null,
       "durationSeconds": null
     }
