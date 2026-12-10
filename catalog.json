@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T10:29:18.127Z",
-  "totalArchiveVideos": 9532,
+  "generatedAt": "2026-12-10T11:00:18.319Z",
+  "totalArchiveVideos": 9537,
   "count": 500,
   "videos": [
     {
@@ -305,6 +305,18 @@
       "url": "https://www.youtube.com/shorts/ZY_kARqK5O4",
       "publishedAt": "2026-12-10T00:18:54.000Z",
       "durationSeconds": 39
+    },
+    {
+      "id": "vXgchGxjGXw",
+      "title": "Discours aux Armées : L'IA ouvre un \"nouvel âge\" de la guerre pour Emmanuel Macron",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vXgchGxjGXw",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "ViBMzwBPm4c",
@@ -1876,6 +1888,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MDKwWj5Y-vA",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "m-euR6_6Td0",
+      "title": "EU agrees on deal to create a digital version of the euro",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m-euR6_6Td0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bWqVq_1t2qs",
+      "title": "Odznaczenia za akcję ratowania żubrów #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bWqVq_1t2qs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6bSzOtqan5E",
+      "title": "Kaliningrad : Vladimir Poutine s'exprime",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6bSzOtqan5E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "E7YnmEgBcT4",
+      "title": "MEP: EU has created a 'long war by hesitating in supporting Ukraine'",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/E7YnmEgBcT4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gbfbEIuDHXE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PIQLJRRo8Vc",
-      "title": "Trump and Epstein depicted holding hands in giant snow globe",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PIQLJRRo8Vc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fhvDTX2WQz0",
-      "title": "Daniel Alves é absolvido pelo Supremo Tribunal da Espanha em caso de estupro",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fhvDTX2WQz0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Zusv1boEkXg",
-      "title": "Le Liban rouvre des routes bloquées par les partisans du Hezbollah •",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Zusv1boEkXg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DHcDeH8WvP4",
-      "title": "Tuerie au Canada: OpenAI et ChatGPT accusés d'avoir ignoré les signaux d'alerte",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DHcDeH8WvP4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Gek1NPGI-Aw",
-      "title": "Une tour de Riyad attaquée par les houthis",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Gek1NPGI-Aw",
       "publishedAt": null,
       "durationSeconds": null
     }
