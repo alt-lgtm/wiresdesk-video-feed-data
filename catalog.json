@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T08:30:25.689Z",
-  "totalArchiveVideos": 9504,
+  "generatedAt": "2026-12-10T08:58:18.126Z",
+  "totalArchiveVideos": 9508,
   "count": 500,
   "videos": [
     {
@@ -1936,6 +1936,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Pi2JRYUV72o",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "3w8UX4aRX5o",
+      "title": "Aste da record: 5 milioni per l’abito di Lady Diana, 13 per Michael Jackson",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3w8UX4aRX5o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sCRtgXE9my8",
+      "title": "Colonnato di San Pietro: la cena di Natale per le persone senza fissa dimora",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sCRtgXE9my8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Cca96azTVy4",
+      "title": "Les interpellations se poursuivent deux mois après les pillages en marge du 17 octobre",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Cca96azTVy4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s2albJ0cw6Q",
+      "title": "Nvidia slashes Huang's pay to $1 amid probes",
+      "source": "Reuters",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s2albJ0cw6Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6a1-NvpAhZ0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "odZJxOoWWdE",
-      "title": "Ebola en RDC : plus d'un mois sans nouveaux cas dans quatre provinces • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/odZJxOoWWdE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LWE5E05vrhs",
-      "title": "Mum blames son's accidental overdose death on ChatGPT. #ChatGPT #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LWE5E05vrhs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M8Qh_zvVtAg",
-      "title": "Cameroun : Maurice Kamto candidat aux législatives de février 2027 • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M8Qh_zvVtAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5PsSebbPcGk",
-      "title": "EU presents first common tourism policy in Athens and signs UN Tourism cooperation agreement",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5PsSebbPcGk",
       "publishedAt": null,
       "durationSeconds": null
     }
