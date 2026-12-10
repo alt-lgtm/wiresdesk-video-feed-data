@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T01:30:19.826Z",
-  "totalArchiveVideos": 9413,
+  "generatedAt": "2026-12-10T02:00:18.123Z",
+  "totalArchiveVideos": 9422,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,42 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "hykr0dhEll0",
+      "title": "Ohio shooting suspect claims self-defense, lawyer says",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hykr0dhEll0",
+      "publishedAt": "2026-12-10T01:58:47.000Z",
+      "durationSeconds": 95
+    },
+    {
+      "id": "j6a1HdEvmKc",
+      "title": "Preço do carro usado derrete de novo nas lojas | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/j6a1HdEvmKc",
+      "publishedAt": "2026-12-10T01:51:52.000Z",
+      "durationSeconds": 106
+    },
+    {
+      "id": "0fyRl1amZ74",
+      "title": "Robert Pattinson jokes about 'job stealing' memes",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0fyRl1amZ74",
+      "publishedAt": "2026-12-10T01:46:54.000Z",
+      "durationSeconds": 25
     },
     {
       "id": "S0wLSh_Uiqo",
@@ -955,16 +991,16 @@
       "durationSeconds": 80
     },
     {
-      "id": "2S0ndpIWiCM",
-      "title": "Homelessness almost bankrupted this seaside town. Now it's fighting back",
-      "source": "Sky News",
-      "category": "Economía",
-      "country": "gb",
+      "id": "Zuy6KGg9eTU",
+      "title": "Jackpot winner in Illinois is $781 million richer",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2S0ndpIWiCM",
-      "publishedAt": "2026-12-09T06:57:15.000Z",
-      "durationSeconds": 93
+      "url": "https://www.youtube.com/shorts/Zuy6KGg9eTU",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "QU44PyUGjm8",
@@ -1927,15 +1963,63 @@
       "durationSeconds": null
     },
     {
-      "id": "q0MGFjEfm9k",
-      "title": "Grinch and Mrs Claus pass by commuter on motorcycle",
+      "id": "VPQpPRZuAS4",
+      "title": "Dolly Parton's \"9 to 5\" among 25 films selected for preservation",
+      "source": "ABC News",
+      "category": "Cultura",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VPQpPRZuAS4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VocPXZxBL6Q",
+      "title": "Winston Duke teases ‘we should wait for more information’ for ‘Avengers: Doomsday’",
       "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/q0MGFjEfm9k",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/VocPXZxBL6Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DO9p8_dAk-0",
+      "title": "Iran shuts government offices nationwide amid fuel shortages",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DO9p8_dAk-0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9pfCNs-Zb28",
+      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9pfCNs-Zb28",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "H4WR2uii22g",
+      "title": "Did Trump’s Fed pressure campaign backfire?",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H4WR2uii22g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZFoK87xS2SE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7ZOVgdKY4-g",
-      "title": "Merz zu Siegmund-Wahl: \"Es bringt unsere Demokratie nicht um\" | #merz #afd #siegmund #sachsenanhalt",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7ZOVgdKY4-g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dtjQ6orXSM8",
-      "title": "EE.UU. acusa a un ejecutivo de Megaspeed de desviar a China servidores con chips de Nvidia",
-      "source": "Euronews en español",
-      "category": "Economía",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dtjQ6orXSM8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4Mi5jyfh7dc",
-      "title": "Eisenkot vows to establish October 7 inquiry commission | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4Mi5jyfh7dc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JuBc_OQlM_g",
-      "title": "SCOTUS to hear arguments over Trump administration’s third-country deportation policy",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JuBc_OQlM_g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qs-6V304V_A",
-      "title": "Hospital damaged in Yemen as Saudi-led coalition steps up airstrikes",
-      "source": "CNN",
-      "category": "Salud",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qs-6V304V_A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QCHxBKN4DQI",
-      "title": "Are social justice campaigns mostly performative, or are critics hoping to kill movements?",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QCHxBKN4DQI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xBtXhzfHwEo",
-      "title": "Videoanálisis | Instrucciones para una marcha fallida #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/xBtXhzfHwEo",
       "publishedAt": null,
       "durationSeconds": null
     }
