@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T05:00:18.088Z",
-  "totalArchiveVideos": 9460,
+  "generatedAt": "2026-12-10T05:30:17.912Z",
+  "totalArchiveVideos": 9465,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "dDI0Njn21ew",
+      "title": "Asaltan con disparos una pizzería en Metepec y son detenidos",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dDI0Njn21ew",
+      "publishedAt": "2026-12-10T05:25:19.000Z",
+      "durationSeconds": 55
+    },
+    {
+      "id": "Z9Gv1S8zJfQ",
+      "title": "Câmeras mostram execução de prefeito em ciclovia na Região Metropolitana do Rio",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z9Gv1S8zJfQ",
+      "publishedAt": "2026-12-10T05:07:38.000Z",
+      "durationSeconds": 176
     },
     {
       "id": "-mD7i4r5Qr4",
@@ -955,18 +979,6 @@
       "durationSeconds": 12
     },
     {
-      "id": "xv6Cv_n5p54",
-      "title": "Misleading #StudyTok videos BANNED. #Revision #School #Exams #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xv6Cv_n5p54",
-      "publishedAt": "2026-12-09T10:26:04.000Z",
-      "durationSeconds": 83
-    },
-    {
       "id": "eyjLGL9kqhQ",
       "title": "Polémica instalación de una bola de Navidad gigante con Trump y Epstein dentro en pleno Times Square",
       "source": "El Mundo",
@@ -989,6 +1001,18 @@
       "url": "https://www.youtube.com/shorts/snl5KJSoW78",
       "publishedAt": "2026-12-09T10:22:11.000Z",
       "durationSeconds": 19
+    },
+    {
+      "id": "w-uXZzcu2fY",
+      "title": "¿Quién merece la medalla a la corrupción?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/w-uXZzcu2fY",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "8fTqjp4kjAY",
@@ -1936,6 +1960,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SWmkbiaZsm4",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "3d_eNXgmVsI",
+      "title": "La Kuma Academy à Taïwan",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3d_eNXgmVsI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R-W4PEAs1do",
+      "title": "Braun już Kaczyńskiemu niestraszny. Co na to reszta PiS? [Podcast polityczny]",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/R-W4PEAs1do",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zLguzGzkNF8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MHdd34TnfXE",
-      "title": "Thousands protest AfD's historic rise to power in German state | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MHdd34TnfXE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Dm-HHgHeamo",
-      "title": "Displaced Palestinians battle floods in Gaza",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dm-HHgHeamo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DJOzMUjDr8U",
-      "title": "AfD-Regierung in Sachsen-Anhalt: Wer die neuen Minister sind | #siegmund #sachsenanhalt #afd",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DJOzMUjDr8U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JITf_iKpIVI",
-      "title": "Ron Dekel, Präsident der Jüdischen Studierendenunion, im Interview mit den tagesthemen",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JITf_iKpIVI",
       "publishedAt": null,
       "durationSeconds": null
     }
