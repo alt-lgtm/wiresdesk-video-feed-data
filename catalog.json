@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T10:00:17.924Z",
-  "totalArchiveVideos": 9526,
+  "generatedAt": "2026-12-10T10:29:18.127Z",
+  "totalArchiveVideos": 9532,
   "count": 500,
   "videos": [
     {
@@ -1015,42 +1015,6 @@
       "durationSeconds": 176
     },
     {
-      "id": "2R6U3Tr-X_g",
-      "title": "Nos colamos en ‘Gustoo’, el proyecto gastronómico del cocinero Aldo Sebastiánelli #gustoo",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2R6U3Tr-X_g",
-      "publishedAt": "2026-12-09T12:27:43.000Z",
-      "durationSeconds": 104
-    },
-    {
-      "id": "4vDnbxYBOV0",
-      "title": "Sundermeyer: „Ideologie der Nichtgleichwertigkeit“ in Siegmunds Kabinett #afd #maischberger",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4vDnbxYBOV0",
-      "publishedAt": "2026-12-09T12:09:22.000Z",
-      "durationSeconds": 56
-    },
-    {
-      "id": "f1q52vo2JK0",
-      "title": "Hablamos con @carlomaranon una de las triunfadoras de la noche en los Premios Ídolo",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f1q52vo2JK0",
-      "publishedAt": "2026-12-09T12:09:03.000Z",
-      "durationSeconds": 85
-    },
-    {
       "id": "suDbB3tHeSM",
       "title": "União Europeia propõe acabar com aves em gaiolas em 12 anos e com morte de pintos macho em cinco",
       "source": "Euronews Português",
@@ -1912,6 +1876,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MDKwWj5Y-vA",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "tBH17ceW_d4",
+      "title": "Milei desmonta el cartel del Banco Central de la República Argentina #shorts",
+      "source": "EL PAÍS",
+      "category": "Economía",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tBH17ceW_d4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KLztCbBliUQ",
+      "title": "Feijóo y Abascal avanzan y golpe de Vox en el recuento del voto exterior en busca de fraude",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KLztCbBliUQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R2ZQUeMBbtc",
+      "title": "Câmara Municipal de São Paulo aprova pagamento de penduricalhos para procuradores",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R2ZQUeMBbtc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3A2uAwv_VKE",
+      "title": "Mondial, JO, Iran… Google dévoile les sujets les plus recherchés en 2026",
+      "source": "BFMTV",
+      "category": "Tecnología",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3A2uAwv_VKE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UmnjIu7m5ms",
+      "title": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UmnjIu7m5ms",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5Lrhmi-XUNM",
+      "title": "UK social media ban: child protection or surveillance?",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5Lrhmi-XUNM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Gek1NPGI-Aw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9IV3G_CJaf0",
-      "title": "She used to be a dental surgeon. Now she helps restore faces of war.",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9IV3G_CJaf0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P9PNLepdBFc",
-      "title": "¿Cuál es la ‘Fuente de Energía’ de Estopa? #estopa #barryb #musica",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P9PNLepdBFc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IwGXTvVVEVY",
-      "title": "¿Colaboración o un fin de semana en Los Roques? Alleh nos saca de dudas @alleh",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IwGXTvVVEVY",
       "publishedAt": null,
       "durationSeconds": null
     }
