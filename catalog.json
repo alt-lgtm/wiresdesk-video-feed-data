@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T00:00:18.184Z",
-  "totalArchiveVideos": 9395,
+  "generatedAt": "2026-12-10T00:30:18.033Z",
+  "totalArchiveVideos": 9401,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "HjQzzdymGd4",
+      "title": "Mudança nas regras dos vapes gera críticas e impasse na Câmara; 'Inaceitável', diz pneumologista",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HjQzzdymGd4",
+      "publishedAt": "2026-12-10T00:22:47.000Z",
+      "durationSeconds": 72
+    },
+    {
+      "id": "ZY_kARqK5O4",
+      "title": "Girl and her pony win hearts online with screen-free farm life",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZY_kARqK5O4",
+      "publishedAt": "2026-12-10T00:18:54.000Z",
+      "durationSeconds": 39
     },
     {
       "id": "ypEvPXrA9kg",
@@ -895,16 +919,16 @@
       "durationSeconds": 93
     },
     {
-      "id": "OMnOprZrH2c",
-      "title": "¿QUIÉN LE AVISÓ? El Mayito Flaco habría escapado antes del operativo federal",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "id": "xgnbe7j2Qlw",
+      "title": "Sen. Cassidy says vote to convict Trump in impeachment trial was ‘best vote I ever took in my life’",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OMnOprZrH2c",
-      "publishedAt": "2026-12-09T05:27:19.000Z",
-      "durationSeconds": 50
+      "url": "https://www.youtube.com/shorts/xgnbe7j2Qlw",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "sg6NR838klg",
@@ -1867,15 +1891,39 @@
       "durationSeconds": null
     },
     {
-      "id": "-fnKci-5jsY",
-      "title": "JUSTICIA POR MANO PROPIA:Vecinos amarran a un presunto ladrón en Tepic, Nayarit",
+      "id": "u8a76bWWQo4",
+      "title": "¿QUÉ RELACIÓN TENÍAN? Exhiben presunta imagen de alcaldesa con líder de Los Ardillos",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-fnKci-5jsY",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/shorts/u8a76bWWQo4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PwaVWu4Nf9c",
+      "title": "Así celebran el inicio de la Navidad en Guatemala",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PwaVWu4Nf9c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NMVkwKt1ugc",
+      "title": "Blanche: Patel’s Russia trip was for ‘cybersecurity’ matters",
+      "source": "NBC News",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NMVkwKt1ugc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/C8yVwlRM5Hw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "k1VkHjXzqOs",
-      "title": "Musk says AI is surpassing human intelligence",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/k1VkHjXzqOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rb770MW-JwU",
-      "title": "Mamdani calls out Elon Musk at a ’Tax the Rich’ rally",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rb770MW-JwU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AuBT9wEbfBY",
-      "title": "L'Europe va observer Mercure !",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AuBT9wEbfBY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CcN5f8tQZ2U",
-      "title": "Al habla con Warkentin: Isabel Allende: “He vuelto a sentir el temor de los años ochenta”",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CcN5f8tQZ2U",
       "publishedAt": null,
       "durationSeconds": null
     }
