@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T07:00:17.794Z",
-  "totalArchiveVideos": 9485,
+  "generatedAt": "2026-12-10T07:30:18.145Z",
+  "totalArchiveVideos": 9493,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "L8cuaXZTxp8",
+      "title": "Calais, deux salariés jugés pour harc*lement",
+      "source": "Franceinfo",
+      "category": "Economía",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L8cuaXZTxp8",
+      "publishedAt": "2026-12-10T07:21:47.000Z",
+      "durationSeconds": 53
+    },
+    {
+      "id": "Z2V3hmZPjLw",
+      "title": "German pilots fly F-35s for the first time | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z2V3hmZPjLw",
+      "publishedAt": "2026-12-10T07:11:41.000Z",
+      "durationSeconds": 117
     },
     {
       "id": "LGcSN4neZXs",
@@ -1996,6 +2020,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y_sAoQVdfiU",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "M-wuRJf9i6Q",
+      "title": "The hospital forced into corridor care as flu surges",
+      "source": "Sky News",
+      "category": "Salud",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M-wuRJf9i6Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tbe_DNX8TDY",
+      "title": "Mountain lion spotted in Colorado apartment stairwell",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tbe_DNX8TDY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iEZITXxM5wM",
+      "title": "Bondi attack witness marks anniversary",
+      "source": "Reuters",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iEZITXxM5wM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WVi8ottZAn8",
+      "title": "Au moins 8 morts et plusieurs dizaines de blessés après une attaque de drones ukrainiens en Russie",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WVi8ottZAn8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Xnf6mdWtjD0",
+      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Xnf6mdWtjD0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ii5BtZKZUHs",
+      "title": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
+      "source": "BBC News",
+      "category": "Economía",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ii5BtZKZUHs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OWiVa_dgPjk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "97mvjrGDOqk",
-      "title": "Offensive chess commentary sparks backlash",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/97mvjrGDOqk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_lqS32hah6Q",
-      "title": "Journalists continue to be killed, held hostage and intimidated, warns press freedom body",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_lqS32hah6Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lVV01cGhL5o",
-      "title": "How can Europe realise its AI potential?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lVV01cGhL5o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bXpQ5O3OW9c",
-      "title": "Cartão-postal de Riad é atingido em suposto ataque dos Houthis | CNN BRASIL",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bXpQ5O3OW9c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KW1w6qoYgu0",
-      "title": "Pendant quatre ans, un ancien steward s’est fait passer pour un pilote afin de voyager gratuitement",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KW1w6qoYgu0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y7u1ncZR3ug",
-      "title": "Columnas de humo sobre el Kingdom Center tras un ataque hutí en Riad #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y7u1ncZR3ug",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NGUbsgidre0",
-      "title": "Aiza, la pequeña que lucha contra una enfermedad rara y sueña con salvar vidas #cutislaxa",
-      "source": "El Mundo",
-      "category": "Salud",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NGUbsgidre0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bMUnlCjf9Cs",
-      "title": "Have drones made tanks obsolete? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bMUnlCjf9Cs",
       "publishedAt": null,
       "durationSeconds": null
     }
