@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T04:30:27.137Z",
-  "totalArchiveVideos": 9454,
+  "generatedAt": "2026-12-10T05:00:18.088Z",
+  "totalArchiveVideos": 9460,
   "count": 500,
   "videos": [
     {
@@ -991,28 +991,16 @@
       "durationSeconds": 19
     },
     {
-      "id": "uu4-apG90xE",
-      "title": "Síria dois anos após queda de Assad: liberdade enfrenta crise económica e reconstrução",
-      "source": "Euronews Português",
+      "id": "8fTqjp4kjAY",
+      "title": "SIETE MILLONES DESPUÉS: El vestido de la venganza de Lady Di rompe récords",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uu4-apG90xE",
-      "publishedAt": "2026-12-09T09:43:15.000Z",
-      "durationSeconds": 84
-    },
-    {
-      "id": "XSDV8hnj548",
-      "title": "L'epico salvataggio di nove bisonti bloccati nel fango di una palude polacca",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XSDV8hnj548",
-      "publishedAt": "2026-12-09T09:41:27.000Z",
-      "durationSeconds": 53
+      "url": "https://www.youtube.com/shorts/8fTqjp4kjAY",
+      "publishedAt": "2026-12-09",
+      "durationSeconds": null
     },
     {
       "id": "cpNTHJor4fo",
@@ -1951,15 +1939,63 @@
       "durationSeconds": null
     },
     {
-      "id": "Tnny2Ek5WyI",
-      "title": "Niezwykłe nagranie z Turcji. Uwolnienie 60 górników po wybuchu w kopalni  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "id": "P-OaN43mBsU",
+      "title": "Bolivia deports crime boss to Brazil after failed rescue attempt | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Tnny2Ek5WyI",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/P-OaN43mBsU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LfFmz0E3ld4",
+      "title": "Mountain lion spotted hanging out on staircase of Colorado home",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LfFmz0E3ld4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Qn8lQsmFwNI",
+      "title": "NO VOLVIERON A CASA: Hallan sin vida a tres jóvenes desaparecidos de Hidalgo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Qn8lQsmFwNI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZVnq-GsKSGA",
+      "title": "Vladimir Putin Q&A: Russians want to know when the Ukraine war will end",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZVnq-GsKSGA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TfPyheEnXI0",
+      "title": "Florida man killed after driver crashes while fleeing ICE",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TfPyheEnXI0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/JITf_iKpIVI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "84B-Zj9TRW8",
-      "title": "Gukurahundi Survivors Seek Justice and Truth #TrueCrimeReports #Shorts #Podcast",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/84B-Zj9TRW8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VFAj9Vf-vWw",
-      "title": "⚖️ Prisión para Sito Miñanco tras caer con 5 toneladas de cocaína",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VFAj9Vf-vWw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mt3ZXDgN0HY",
-      "title": "Le dernier discours de Nancy Pelosi, figure emblématique du Parti démocrate",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mt3ZXDgN0HY",
       "publishedAt": null,
       "durationSeconds": null
     }
