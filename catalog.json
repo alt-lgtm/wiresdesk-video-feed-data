@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T22:30:17.860Z",
-  "totalArchiveVideos": 9913,
+  "generatedAt": "2026-12-10T23:00:17.862Z",
+  "totalArchiveVideos": 9922,
   "count": 500,
   "videos": [
     {
@@ -391,40 +391,52 @@
       "durationSeconds": 111
     },
     {
-      "id": "hykr0dhEll0",
-      "title": "Ohio shooting suspect claims self-defense, lawyer says",
-      "source": "NBC News",
-      "category": "Actualidad",
+      "id": "dD9E5LKMy7E",
+      "title": "Nvidia CEO Jensen Huang departs Capitol Hill after closed-door testimony",
+      "source": "ABC News",
+      "category": "Economía",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hykr0dhEll0",
-      "publishedAt": "2026-12-10T01:58:47.000Z",
-      "durationSeconds": 95
+      "url": "https://www.youtube.com/shorts/dD9E5LKMy7E",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
-      "id": "j6a1HdEvmKc",
-      "title": "Preço do carro usado derrete de novo nas lojas | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j6a1HdEvmKc",
-      "publishedAt": "2026-12-10T01:51:52.000Z",
-      "durationSeconds": 106
-    },
-    {
-      "id": "0fyRl1amZ74",
-      "title": "Robert Pattinson jokes about 'job stealing' memes",
+      "id": "BAjkTAT6qdU",
+      "title": "Curious bears snoop around California home, chow down on dog food",
       "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0fyRl1amZ74",
-      "publishedAt": "2026-12-10T01:46:54.000Z",
-      "durationSeconds": 25
+      "url": "https://www.youtube.com/shorts/BAjkTAT6qdU",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "KyNqfMbxujI",
+      "title": "Here’s what the streets look like after Netanyahu was ousted",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KyNqfMbxujI",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "X-utC9VDi3A",
+      "title": "We Solved a $300 Million Mystery About Trump’s Projects",
+      "source": "The New York Times",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/X-utC9VDi3A",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "i0FHEbMKp7s",
@@ -2071,15 +2083,63 @@
       "durationSeconds": null
     },
     {
-      "id": "Zuy6KGg9eTU",
-      "title": "Jackpot winner in Illinois is $781 million richer",
-      "source": "ABC News",
+      "id": "zTr23wC8Erk",
+      "title": "Lutnick and Blanche abruptly summon reporters to mic but only take 2 questions",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Zuy6KGg9eTU",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/zTr23wC8Erk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "v3ErM7kSHRE",
+      "title": "Rep. Fallon says Huang hearing left him 'sick to his stomach'",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/v3ErM7kSHRE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MRmixHUxrOs",
+      "title": "\"Grâce à ces cotisations et à ces charges, il y a pleins de gens qui ont tenu\", déclare Isabelle",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MRmixHUxrOs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uK9BrU6FPiY",
+      "title": "Accor Arena: Vald enflamme le concert d'Orelsan",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uK9BrU6FPiY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7PpHEV_i9MI",
+      "title": "Mangione supporters say case spotlights the need for healthcare reform",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7PpHEV_i9MI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NDpkgjd9Pqk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VPQpPRZuAS4",
-      "title": "Dolly Parton's \"9 to 5\" among 25 films selected for preservation",
-      "source": "ABC News",
-      "category": "Cultura",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VPQpPRZuAS4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VocPXZxBL6Q",
-      "title": "Winston Duke teases ‘we should wait for more information’ for ‘Avengers: Doomsday’",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VocPXZxBL6Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DO9p8_dAk-0",
-      "title": "Iran shuts government offices nationwide amid fuel shortages",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DO9p8_dAk-0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9pfCNs-Zb28",
-      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9pfCNs-Zb28",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H4WR2uii22g",
-      "title": "Did Trump’s Fed pressure campaign backfire?",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H4WR2uii22g",
       "publishedAt": null,
       "durationSeconds": null
     }
