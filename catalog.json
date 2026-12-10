@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T09:30:20.968Z",
-  "totalArchiveVideos": 9518,
+  "generatedAt": "2026-12-10T10:00:17.924Z",
+  "totalArchiveVideos": 9526,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/9PNvWedcSKQ",
       "publishedAt": "2026-12-09",
       "durationSeconds": null
+    },
+    {
+      "id": "KddHOiNEXRY",
+      "title": "El PSOE intenta pasar página de Sánchez, pero la justicia corre más deprisa y las cloacas apestan",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KddHOiNEXRY",
+      "publishedAt": "2026-12-10T09:50:51.000Z",
+      "durationSeconds": 134
     },
     {
       "id": "L8cuaXZTxp8",
@@ -293,6 +305,30 @@
       "url": "https://www.youtube.com/shorts/ZY_kARqK5O4",
       "publishedAt": "2026-12-10T00:18:54.000Z",
       "durationSeconds": 39
+    },
+    {
+      "id": "ViBMzwBPm4c",
+      "title": "En Colombie, deux attaques de drone, font plusieurs morts et au moins 13 blessés",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ViBMzwBPm4c",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZEDossVzAFg",
+      "title": "Vladimir Poutine assure que la Russie n'a \"aucun intérêt à attaquer l'Europe\"",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZEDossVzAFg",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "IXdktZdZ4AA",
@@ -1876,6 +1912,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MDKwWj5Y-vA",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "I3E21dv5cqo",
+      "title": "Russia strikes another mall in Ukraine",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I3E21dv5cqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jXhJmdZHfao",
+      "title": "Ecuador, coccodrilli nel centro di tortura dei narcos arrestati dalla Polizia",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jXhJmdZHfao",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NAhqF2tBoOs",
+      "title": "Courtois analiza la victoria del Real Madrid en Londres y lanza un mensaje sobre Vinícius y Mbappé",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NAhqF2tBoOs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "j1ehRW_IDU0",
+      "title": "Feijóo y Sánchez: traspaso de poderes con máxima tensión | Contrapunto Javier López",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/j1ehRW_IDU0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lfUMD0i-MYQ",
+      "title": "Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lfUMD0i-MYQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IwGXTvVVEVY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8swzlk9COzs",
-      "title": "Google Maps relabels landmarks after John Wayne",
-      "source": "ABC News",
-      "category": "Tecnología",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8swzlk9COzs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HvYPyaORbaI",
-      "title": "Ministers 'weighing up' funding BBC with cost of living",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HvYPyaORbaI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "G53cpCIcTAQ",
-      "title": "DRC struggles to contain escalating violence in its eastern provinces",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/G53cpCIcTAQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SvZpVn0Z2YQ",
-      "title": "Armed men storm clinic in bid to free crime boss",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SvZpVn0Z2YQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kZa2auUMnAo",
-      "title": "Tears and cheers as Germany reacts to AfD taking power in Saxony-Anhalt",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kZa2auUMnAo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EndubUsb_z0",
-      "title": "Tigre que já matou 2 pessoas foge de zoológico na Índia #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EndubUsb_z0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j0Qq_I0Eiv8",
-      "title": "Pillola rosa: così ti insegnano a essere una donna sottomessa",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j0Qq_I0Eiv8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2YFheReq6cw",
-      "title": "Aux États-Unis, un homme fonce dans une école pour dénoncer des faits d'agressions sexuelles",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2YFheReq6cw",
       "publishedAt": null,
       "durationSeconds": null
     }
