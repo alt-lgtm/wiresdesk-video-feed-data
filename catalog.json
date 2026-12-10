@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T03:30:17.892Z",
-  "totalArchiveVideos": 9447,
+  "generatedAt": "2026-12-10T03:57:18.242Z",
+  "totalArchiveVideos": 9451,
   "count": 500,
   "videos": [
     {
@@ -1951,15 +1951,51 @@
       "durationSeconds": null
     },
     {
-      "id": "LPiyvK79plU",
-      "title": "Les IA parlent entre elles et personne ne comprend",
-      "source": "Franceinfo",
+      "id": "XV4HU1X0aos",
+      "title": "Family drops D4vd wrongful death lawsuit",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LPiyvK79plU",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/XV4HU1X0aos",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lTFlMIxcSDk",
+      "title": "Marco Rubio defends Trump’s foreign policy at year-end press conference",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lTFlMIxcSDk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XM5VhCI3wEE",
+      "title": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira #g1 #shorts #g1sãopaulo",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XM5VhCI3wEE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kgPQupWuXp8",
+      "title": "Beasley pleads guilty in NBA gambling case",
+      "source": "Reuters",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kgPQupWuXp8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NUuPemqYK80",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cCLYjTgf_LQ",
-      "title": "AfD logra su primer estado federado",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cCLYjTgf_LQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6hmqdpKey0A",
-      "title": "🇦🇷 Messi se convierte en muñeco Ken oficial de Barbie",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6hmqdpKey0A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wecuCelvEjA",
-      "title": "Il 2026 degli italiani raccontato dalle ricerche su Google",
-      "source": "RaiNews",
-      "category": "Tecnología",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wecuCelvEjA",
       "publishedAt": null,
       "durationSeconds": null
     }
