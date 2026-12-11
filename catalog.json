@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T02:30:27.082Z",
-  "totalArchiveVideos": 9982,
+  "generatedAt": "2026-12-11T03:00:17.945Z",
+  "totalArchiveVideos": 9986,
   "count": 500,
   "videos": [
     {
@@ -271,16 +271,16 @@
       "durationSeconds": 117
     },
     {
-      "id": "LGcSN4neZXs",
-      "title": "\"Meno tasse ai ricchi, più tagli ai poveri\": la politica delle destre europee",
-      "source": "Fanpage.it",
+      "id": "SQ4ybypDA9k",
+      "title": "Câmara aprova texto-base da PEC do ajuste fiscal; votação dos destaques fica para sexta #g1",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LGcSN4neZXs",
-      "publishedAt": "2026-12-10T06:53:14.000Z",
-      "durationSeconds": 92
+      "url": "https://www.youtube.com/shorts/SQ4ybypDA9k",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "cR6K660NNzE",
@@ -2131,15 +2131,39 @@
       "durationSeconds": null
     },
     {
-      "id": "suDbB3tHeSM",
-      "title": "União Europeia propõe acabar com aves em gaiolas em 12 anos e com morte de pintos macho em cinco",
-      "source": "Euronews Português",
+      "id": "M-OEuCqiumA",
+      "title": "Netanyahu is out. So what’s next for Palestinians? | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pt",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M-OEuCqiumA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ynPTjxoyoMQ",
+      "title": "Vereadores aprovam taxa para turistas no Rio; proposta segue para sanção do prefeito #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/suDbB3tHeSM",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/ynPTjxoyoMQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oHDkAVPIedo",
+      "title": "Inside Kyiv’s night of intense Russian barrages",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oHDkAVPIedo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Xnf6mdWtjD0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ii5BtZKZUHs",
-      "title": "What Jensen Huang’s $1 Nvidia salary actually means. #BBCNews",
-      "source": "BBC News",
-      "category": "Economía",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ii5BtZKZUHs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r2ZOuaFddEo",
-      "title": "Cyberattacks against Australia’s retailers expand | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Tecnología",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r2ZOuaFddEo",
       "publishedAt": null,
       "durationSeconds": null
     }
