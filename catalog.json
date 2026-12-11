@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-10T23:30:27.840Z",
-  "totalArchiveVideos": 9932,
+  "generatedAt": "2026-12-11T00:00:17.768Z",
+  "totalArchiveVideos": 9941,
   "count": 500,
   "videos": [
     {
@@ -367,28 +367,28 @@
       "durationSeconds": 49
     },
     {
-      "id": "0WuqBUZUGqw",
-      "title": "DETRÁS DEL LUJO Las redes de fentanilo en las zonas más exclusivas de EU",
+      "id": "TvHtAvJ6Omk",
+      "title": "CALOR SIN PRECEDENTES: ¿Por qué 2027 podría ser el año más caliente?",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0WuqBUZUGqw",
-      "publishedAt": "2026-12-10T02:56:29.000Z",
-      "durationSeconds": 50
+      "url": "https://www.youtube.com/shorts/TvHtAvJ6Omk",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
-      "id": "56fW7vTXM8M",
-      "title": "MÉXICO NO CUMPLE: Marco Rubio cuestiona los esfuerzos para combatir al narcotráfico",
-      "source": "Azteca Noticias",
+      "id": "4pNhtYrmY68",
+      "title": "Next year’s hottest destination will be … everywhere",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/56fW7vTXM8M",
-      "publishedAt": "2026-12-10T02:50:55.000Z",
-      "durationSeconds": 27
+      "url": "https://www.youtube.com/shorts/4pNhtYrmY68",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "j_x95dHTCWk",
@@ -2107,15 +2107,87 @@
       "durationSeconds": null
     },
     {
-      "id": "8Kl4aZdw5-4",
-      "title": "CDMX ENTRE CONTAMINACIÓN: Así luce la capital durante el tercer día de contingencia",
+      "id": "4xdnvwsDznc",
+      "title": "Signal President on NVIDIA CEO Jensen Huang's Return to Capitol Hill",
+      "source": "ABC News",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4xdnvwsDznc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OGLvcuFBhjo",
+      "title": "More than 47,200 acres of federal land being considered for AI data centers",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OGLvcuFBhjo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vZrE2djyYvo",
+      "title": "Lebanon's PM postpones cabinet meeting as Hezbollah supporters block roads",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vZrE2djyYvo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fWWux0vC6i4",
+      "title": "Raging floods deluge parts of northeast Afghanistan | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fWWux0vC6i4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gy_9FJSOg5s",
+      "title": "Entran a cárceles para buscar a sus familiares desaparecidos",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8Kl4aZdw5-4",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/gy_9FJSOg5s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AHTll70OHTA",
+      "title": "Trump awarded honorary FBI agent title despite felony convictions",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AHTll70OHTA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WQXKMDIXGdw",
+      "title": "Don McLean, singer of ‘American Pie’ dies at 81",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WQXKMDIXGdw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WluQ55ea-mA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UPm1vmgYOeY",
-      "title": "American Airlines landing aborted over high winds in Massachusetts",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UPm1vmgYOeY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MR-sEXsbq7o",
-      "title": "US Federal Reserve raises interest rates in final meeting of the year",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MR-sEXsbq7o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fSy3gynhyMo",
-      "title": "¿QUIÉN ARMA AL NARCO? El negocio internacional detrás de las armas pesadas",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fSy3gynhyMo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8H4qCkv5SjA",
-      "title": "Câmara rejeita legalização de vapes após resistência de partidos; entenda #g1 #notícias #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8H4qCkv5SjA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VODEzPFZWsk",
-      "title": "Vapes, bancos e investimentos: veja o que prevê o texto-base do ajuste fiscal aprovado na Câmara",
-      "source": "GloboNews",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VODEzPFZWsk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "454z5E074Ks",
-      "title": "Padovani: Governo segue estratégia de negar o problema fiscal",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/454z5E074Ks",
       "publishedAt": null,
       "durationSeconds": null
     }
