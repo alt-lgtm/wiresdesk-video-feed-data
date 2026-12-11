@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T07:30:27.048Z",
-  "totalArchiveVideos": 10023,
+  "generatedAt": "2026-12-11T07:55:17.986Z",
+  "totalArchiveVideos": 10025,
   "count": 500,
   "videos": [
     {
@@ -245,18 +245,6 @@
       "url": "https://www.youtube.com/shorts/JKdD4PHgQ-k",
       "publishedAt": "2026-12-10T11:18:30.000Z",
       "durationSeconds": 85
-    },
-    {
-      "id": "KddHOiNEXRY",
-      "title": "El PSOE intenta pasar página de Sánchez, pero la justicia corre más deprisa y las cloacas apestan",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KddHOiNEXRY",
-      "publishedAt": "2026-12-10T09:50:51.000Z",
-      "durationSeconds": 134
     },
     {
       "id": "ilL8GzBcAVE",
@@ -2263,15 +2251,27 @@
       "durationSeconds": null
     },
     {
-      "id": "ZEDossVzAFg",
-      "title": "Vladimir Poutine assure que la Russie n'a \"aucun intérêt à attaquer l'Europe\"",
+      "id": "OOb9xgBQKs4",
+      "title": "2027, le baromètre des réseaux: Marine Le Pen, Jean-Luc Mélenchon et David Lisnard en tête",
       "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZEDossVzAFg",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/OOb9xgBQKs4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "G6rKCGRuM8w",
+      "title": "Donald Trump a été nommé \"agent spécial du FBI\"",
+      "source": "Franceinfo",
+      "category": "Política",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G6rKCGRuM8w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
