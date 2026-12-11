@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T22:30:17.702Z",
-  "totalArchiveVideos": 10432,
+  "generatedAt": "2026-12-11T23:00:17.939Z",
+  "totalArchiveVideos": 10436,
   "count": 500,
   "videos": [
     {
@@ -197,6 +197,18 @@
       "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
       "publishedAt": "2026-12-11T01:13:59.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "cb6W7-rFeoo",
+      "title": "Voluntários realizam casamento para atender sonho de noiva entrar com avô em tratamento #shorts #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cb6W7-rFeoo",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "nyD1A52yGSQ",
@@ -1972,6 +1984,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4pNhtYrmY68",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "KHUn1GGRHDw",
+      "title": "Lionel Messi is now a Barbie Ken Doll",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KHUn1GGRHDw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AOZ7B9xoaYA",
+      "title": "\"Guerra do Putin saiu pela culatra\", diz Vitelio Brustolin",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AOZ7B9xoaYA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R-nb5jTRT3U",
+      "title": "Ukraine : une trêve pendant les fêtes ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R-nb5jTRT3U",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vZrE2djyYvo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fWWux0vC6i4",
-      "title": "Raging floods deluge parts of northeast Afghanistan | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fWWux0vC6i4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gy_9FJSOg5s",
-      "title": "Entran a cárceles para buscar a sus familiares desaparecidos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gy_9FJSOg5s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AHTll70OHTA",
-      "title": "Trump awarded honorary FBI agent title despite felony convictions",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AHTll70OHTA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WQXKMDIXGdw",
-      "title": "Don McLean, singer of ‘American Pie’ dies at 81",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WQXKMDIXGdw",
       "publishedAt": null,
       "durationSeconds": null
     }
