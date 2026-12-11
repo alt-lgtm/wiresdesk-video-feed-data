@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T01:00:26.983Z",
-  "totalArchiveVideos": 9960,
+  "generatedAt": "2026-12-11T01:30:17.726Z",
+  "totalArchiveVideos": 9964,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/bpdSRjt0N9g",
       "publishedAt": "2026-12-10",
       "durationSeconds": null
+    },
+    {
+      "id": "jbfErhDtDZ8",
+      "title": "Movistar Arena: Ángela Torres cantó sus mejores hits e hizo bailar a todo su público",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
+      "publishedAt": "2026-12-11T01:13:59.000Z",
+      "durationSeconds": 51
     },
     {
       "id": "JBbrk5qik74",
@@ -331,28 +343,16 @@
       "durationSeconds": 175
     },
     {
-      "id": "dDI0Njn21ew",
-      "title": "Asaltan con disparos una pizzería en Metepec y son detenidos",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dDI0Njn21ew",
-      "publishedAt": "2026-12-10T05:25:19.000Z",
-      "durationSeconds": 55
-    },
-    {
-      "id": "Z9Gv1S8zJfQ",
-      "title": "Câmeras mostram execução de prefeito em ciclovia na Região Metropolitana do Rio",
-      "source": "GloboNews",
+      "id": "TZgZ01pH8C0",
+      "title": "#FATOOUFAKE - Vídeo mostra afegã chorando após ter nome excluído de documentos oficiais? #g1 #shorts",
+      "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z9Gv1S8zJfQ",
-      "publishedAt": "2026-12-10T05:07:38.000Z",
-      "durationSeconds": 176
+      "url": "https://www.youtube.com/shorts/TZgZ01pH8C0",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "la5BLVhCxvY",
@@ -2152,6 +2152,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/w-uXZzcu2fY",
       "publishedAt": "2026-12-09",
+      "durationSeconds": null
+    },
+    {
+      "id": "Pl9hbT-Q9qU",
+      "title": "Remembering the legacy of American singer-songwriter Don McLean",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Pl9hbT-Q9qU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "U2QbIxd4ILQ",
+      "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U2QbIxd4ILQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BQk0I_dbBi8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3d_eNXgmVsI",
-      "title": "La Kuma Academy à Taïwan",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3d_eNXgmVsI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R-W4PEAs1do",
-      "title": "Braun już Kaczyńskiemu niestraszny. Co na to reszta PiS? [Podcast polityczny]",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/R-W4PEAs1do",
       "publishedAt": null,
       "durationSeconds": null
     }
