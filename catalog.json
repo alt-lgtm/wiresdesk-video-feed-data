@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T07:00:17.690Z",
-  "totalArchiveVideos": 10017,
+  "generatedAt": "2026-12-11T07:30:27.048Z",
+  "totalArchiveVideos": 10023,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,30 @@
       "url": "https://www.youtube.com/shorts/KddHOiNEXRY",
       "publishedAt": "2026-12-10T09:50:51.000Z",
       "durationSeconds": 134
+    },
+    {
+      "id": "ilL8GzBcAVE",
+      "title": "New York City Mayor Zohran Mamdani hosts his first mayoral Hanukkah reception",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ilL8GzBcAVE",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "7c6HmoQrbP0",
+      "title": "Is the UK sending chips to China despite the US clampdown on smuggling routes?",
+      "source": "Sky News",
+      "category": "Tecnología",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7c6HmoQrbP0",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "GiJRFFZM1SY",
@@ -2251,15 +2275,51 @@
       "durationSeconds": null
     },
     {
-      "id": "IXdktZdZ4AA",
-      "title": "Messages antisémites repérés par Mediapart de J-L Mélenchon",
+      "id": "qZAcXVvT6OU",
+      "title": "Mort de Valentin à Nîmes: ce que les suspects ont dit aux enquêteurs",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qZAcXVvT6OU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pTAA3tU_2NQ",
+      "title": "Merz on Putin saying Russia has 'significantly more weapons than NATO' | DW News",
+      "source": "DW News",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pTAA3tU_2NQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zIFs3vLj9pM",
+      "title": "Couple says they were targeted in HSI raid for immigration activism",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zIFs3vLj9pM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "L0Stg68NnJY",
+      "title": "'ex-instituteur Gilles Delignac condamné à 20 ans de prison pour agr*ssions s3xuelles",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IXdktZdZ4AA",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/L0Stg68NnJY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5Lrhmi-XUNM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "I3E21dv5cqo",
-      "title": "Russia strikes another mall in Ukraine",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/I3E21dv5cqo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jXhJmdZHfao",
-      "title": "Ecuador, coccodrilli nel centro di tortura dei narcos arrestati dalla Polizia",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jXhJmdZHfao",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NAhqF2tBoOs",
-      "title": "Courtois analiza la victoria del Real Madrid en Londres y lanza un mensaje sobre Vinícius y Mbappé",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NAhqF2tBoOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j1ehRW_IDU0",
-      "title": "Feijóo y Sánchez: traspaso de poderes con máxima tensión | Contrapunto Javier López",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/j1ehRW_IDU0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lfUMD0i-MYQ",
-      "title": "Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lfUMD0i-MYQ",
       "publishedAt": null,
       "durationSeconds": null
     }
