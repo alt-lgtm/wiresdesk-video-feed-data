@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T04:30:17.698Z",
-  "totalArchiveVideos": 9997,
+  "generatedAt": "2026-12-11T05:00:18.085Z",
+  "totalArchiveVideos": 10002,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,42 @@
       "url": "https://www.youtube.com/shorts/KddHOiNEXRY",
       "publishedAt": "2026-12-10T09:50:51.000Z",
       "durationSeconds": 134
+    },
+    {
+      "id": "wVkduLL_bE8",
+      "title": "¿Pirotecnia y mascotas? El peligro real que sufren los perros",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wVkduLL_bE8",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "dJq7KASq1ck",
+      "title": "Can Eisenkot match Netanyahu’s closeness to Trump? | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dJq7KASq1ck",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "sWHHMJXjUA0",
+      "title": "Zoo Atlanta to launch pandacam for their giant pandas",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sWHHMJXjUA0",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "iTcZudF5Z7w",
@@ -2176,6 +2212,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y9cpKrf3vBs",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "Bav6zdIoRbU",
+      "title": "Nutribullets recalled over reports of cuts and burns",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bav6zdIoRbU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rdZM9ViQIng",
+      "title": "Liang ‘Jacky’ Jie Cai honored with vigil in New York City",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rdZM9ViQIng",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kXprYwH-Xtg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4stM2VSLDvE",
-      "title": "Crocodiles found at alleged gang property in Ecuador",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4stM2VSLDvE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ecw5Fy7kAyM",
-      "title": "De la Espriella sale ileso de un atentado: \"Les espera cárcel o tumba, prefiero lo segundo\"",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ecw5Fy7kAyM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d5dNy4irJMk",
-      "title": "Las madres solteras también existen, por Aida Bao en 'NOTAS DE VOZ EN LA TERRAZA' #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d5dNy4irJMk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IP3xpQ3MP7c",
-      "title": "Quelles recherches ont marqué l'année 2026 ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IP3xpQ3MP7c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b0mXJGn38hE",
-      "title": "Al menos 20 heridos, 4 de ellos niños, en este ataque ruso contra un centro comercial en Ucrania",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b0mXJGn38hE",
       "publishedAt": null,
       "durationSeconds": null
     }
