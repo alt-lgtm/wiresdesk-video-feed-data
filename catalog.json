@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T02:00:17.973Z",
-  "totalArchiveVideos": 9976,
+  "generatedAt": "2026-12-11T02:30:27.082Z",
+  "totalArchiveVideos": 9982,
   "count": 500,
   "videos": [
     {
@@ -283,28 +283,28 @@
       "durationSeconds": 92
     },
     {
-      "id": "OgXFK25UuEY",
-      "title": "Verkehrswachten bieten spezielle Sicherheitstrainings für E-Scooter an",
-      "source": "Tagesschau",
-      "category": "Sociedad",
-      "country": "de",
-      "lang": "de",
+      "id": "cR6K660NNzE",
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister | DW News",
+      "source": "DW News",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OgXFK25UuEY",
-      "publishedAt": "2026-12-10T06:19:35.000Z",
-      "durationSeconds": 51
+      "url": "https://www.youtube.com/shorts/cR6K660NNzE",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
-      "id": "2V8lQD0Zaps",
-      "title": "Zagrożenia ze strony AI #tvn24",
-      "source": "TVN24",
+      "id": "lv4RmRkggd8",
+      "title": "Inside Rep. Tim Burchett’s 15-minute Christmas party on Capitol Hill",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2V8lQD0Zaps",
-      "publishedAt": "2026-12-10T06:00:16.000Z",
-      "durationSeconds": 97
+      "url": "https://www.youtube.com/shorts/lv4RmRkggd8",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "ilMUWajETHg",
@@ -2143,15 +2143,51 @@
       "durationSeconds": null
     },
     {
-      "id": "3gxZMtoq0HQ",
-      "title": "'They said I stole £36,000': Post Office Scandal",
-      "source": "Sky News",
+      "id": "9H_w9zQXqoQ",
+      "title": "Fachin devolve caso Master para a relatoria de André Mendonça | CNN Brasil",
+      "source": "CNN Brasil",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9H_w9zQXqoQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "frCq9GMxD1U",
+      "title": "Dem who grilled Nvidia CEO in closed-door hearing warns of 'extraordinary scandal'",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3gxZMtoq0HQ",
-      "publishedAt": "2026-12-09",
+      "url": "https://www.youtube.com/shorts/frCq9GMxD1U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "khX5Tbu7wJI",
+      "title": "College student brings awareness to missing and murdered Black women",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/khX5Tbu7wJI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VNg7B3RcRUs",
+      "title": "Iraq's National Museum reopens in Baghdad after two-year renovation",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VNg7B3RcRUs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/r2ZOuaFddEo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qyg1tmhRiHc",
-      "title": "Pies lub kot odwiedzi pacjenta w hospicjum #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qyg1tmhRiHc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mdlx_dH-A6E",
-      "title": "Rechter Angriff auf Europa | auslandsjournal – der Podcast | #trumpeffekt",
-      "source": "ZDFheute",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/mdlx_dH-A6E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eUSOuQ3fmiI",
-      "title": "¿Hasta dónde llegará la Operación Enjambre y quiénes deberán rendir cuentas?",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eUSOuQ3fmiI",
       "publishedAt": null,
       "durationSeconds": null
     }
