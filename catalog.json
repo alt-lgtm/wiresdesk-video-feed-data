@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T06:00:26.959Z",
-  "totalArchiveVideos": 10011,
+  "generatedAt": "2026-12-11T06:30:18.012Z",
+  "totalArchiveVideos": 10014,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,18 @@
       "url": "https://www.youtube.com/shorts/KddHOiNEXRY",
       "publishedAt": "2026-12-10T09:50:51.000Z",
       "durationSeconds": 134
+    },
+    {
+      "id": "-pS7f4yJAuA",
+      "title": "L'examen du pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-pS7f4yJAuA",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "pocfXpS2DO8",
@@ -2224,6 +2236,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3TKmuwBlB5o",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "x6dM6Ax3jyY",
+      "title": "Nicky Hilton apologizes for comments on nanny’s salad order",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x6dM6Ax3jyY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "A2cO1ZxKBxg",
+      "title": "Israelis celebrate Eisenkot's ousting of Netanyahu | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A2cO1ZxKBxg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4aPWE9NMSqM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4LY84Yzya_0",
-      "title": "Displaced women in Yemen face mounting challenges amid ongoing war",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4LY84Yzya_0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pOF1yDVr26c",
-      "title": "'He might die': Fears grow for American detained in Japan",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pOF1yDVr26c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "i2fKQhjS2NY",
-      "title": "Russian strike on shopping center in northern Ukraine | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/i2fKQhjS2NY",
       "publishedAt": null,
       "durationSeconds": null
     }
