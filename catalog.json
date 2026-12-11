@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T07:55:17.986Z",
-  "totalArchiveVideos": 10025,
+  "generatedAt": "2026-12-11T08:30:17.798Z",
+  "totalArchiveVideos": 10033,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,30 @@
       "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
       "publishedAt": "2026-12-11T01:13:59.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "tmOxoCFZ0zM",
+      "title": "\"GTA VI\" sacré jeu vidéo de l'année",
+      "source": "Franceinfo",
+      "category": "Cultura",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tmOxoCFZ0zM",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "FsqCl4GNf1c",
+      "title": "Polémica por el nuevo programa del youtuber MrBeast grabado dentro del Coliseo de Roma",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FsqCl4GNf1c",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "JBbrk5qik74",
@@ -2239,15 +2263,75 @@
       "durationSeconds": null
     },
     {
-      "id": "ViBMzwBPm4c",
-      "title": "En Colombie, deux attaques de drone, font plusieurs morts et au moins 13 blessés",
-      "source": "BFMTV",
+      "id": "yAOngGAafak",
+      "title": "Israelis harass Palestinian journalist during live report outside Knesset",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yAOngGAafak",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_c78RGK8GP0",
+      "title": "1360 loups recensés : sont-ils trop nombreux ?",
+      "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ViBMzwBPm4c",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/_c78RGK8GP0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DGzPyplWQQg",
+      "title": "Hundreds paddle out at Bondi for anniversary",
+      "source": "Reuters",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DGzPyplWQQg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xdeA82QjQ20",
+      "title": "Could the BBC licence row hurt Andy Burnham politically?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xdeA82QjQ20",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0SxoPcuKl5k",
+      "title": "Álex Grijelmo: \"Con 12 años corregía mis amigos por Burgos\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0SxoPcuKl5k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xYgCnLdcnuY",
+      "title": "Justice: 'We made more music for GTA 6 than we did as a band over 25 years'. #GTA6 #BBCNews",
+      "source": "BBC News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xYgCnLdcnuY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6bSzOtqan5E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E7YnmEgBcT4",
-      "title": "MEP: EU has created a 'long war by hesitating in supporting Ukraine'",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E7YnmEgBcT4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tBH17ceW_d4",
-      "title": "Milei desmonta el cartel del Banco Central de la República Argentina #shorts",
-      "source": "EL PAÍS",
-      "category": "Economía",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tBH17ceW_d4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KLztCbBliUQ",
-      "title": "Feijóo y Abascal avanzan y golpe de Vox en el recuento del voto exterior en busca de fraude",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KLztCbBliUQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R2ZQUeMBbtc",
-      "title": "Câmara Municipal de São Paulo aprova pagamento de penduricalhos para procuradores",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R2ZQUeMBbtc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3A2uAwv_VKE",
-      "title": "Mondial, JO, Iran… Google dévoile les sujets les plus recherchés en 2026",
-      "source": "BFMTV",
-      "category": "Tecnología",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3A2uAwv_VKE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UmnjIu7m5ms",
-      "title": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UmnjIu7m5ms",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5Lrhmi-XUNM",
-      "title": "UK social media ban: child protection or surveillance?",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5Lrhmi-XUNM",
       "publishedAt": null,
       "durationSeconds": null
     }
