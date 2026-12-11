@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T03:21:18.014Z",
-  "totalArchiveVideos": 9989,
+  "generatedAt": "2026-12-11T04:00:27.010Z",
+  "totalArchiveVideos": 9991,
   "count": 500,
   "videos": [
     {
@@ -269,6 +269,18 @@
       "url": "https://www.youtube.com/shorts/Z2V3hmZPjLw",
       "publishedAt": "2026-12-10T07:11:41.000Z",
       "durationSeconds": 117
+    },
+    {
+      "id": "ERt_9fqWXqo",
+      "title": "LA FE ILUMINA: Así luce la Basílica de Guadalupe desde las alturas",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ERt_9fqWXqo",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "SQ4ybypDA9k",
@@ -2128,6 +2140,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y9cpKrf3vBs",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "yH3rg6V8uPY",
+      "title": "Peru’s gold miners protest as Congress moves to scrap mining registry",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yH3rg6V8uPY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RN86S3zV56c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M-wuRJf9i6Q",
-      "title": "The hospital forced into corridor care as flu surges",
-      "source": "Sky News",
-      "category": "Salud",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M-wuRJf9i6Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tbe_DNX8TDY",
-      "title": "Mountain lion spotted in Colorado apartment stairwell",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tbe_DNX8TDY",
       "publishedAt": null,
       "durationSeconds": null
     }
