@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T22:00:20.465Z",
-  "totalArchiveVideos": 10426,
+  "generatedAt": "2026-12-11T22:30:17.702Z",
+  "totalArchiveVideos": 10432,
   "count": 500,
   "videos": [
     {
@@ -197,6 +197,18 @@
       "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
       "publishedAt": "2026-12-11T01:13:59.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "nyD1A52yGSQ",
+      "title": "Sanremo 77, tra i Big: Ghali, California, Tananai, Emma Nolde, Settembre e Jalisse",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nyD1A52yGSQ",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "DrH1yXP5V1o",
@@ -1519,18 +1531,6 @@
       "durationSeconds": null
     },
     {
-      "id": "JBbrk5qik74",
-      "title": "Vladimir Poutine semble oublier les paroles de l'hymne russe en live",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JBbrk5qik74",
-      "publishedAt": "2026-12-10T23:21:06.000Z",
-      "durationSeconds": 31
-    },
-    {
       "id": "ilL8GzBcAVE",
       "title": "New York City Mayor Zohran Mamdani hosts his first mayoral Hanukkah reception",
       "source": "Associated Press",
@@ -1975,51 +1975,63 @@
       "durationSeconds": null
     },
     {
-      "id": "j_x95dHTCWk",
-      "title": "GOLPE AL CÁRTEL: Aseguran 14 vehículos vinculados a los Beltrán Leyva",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j_x95dHTCWk",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "2zqGugG96QU",
-      "title": "LA FE AMENAZADA: Peregrinos de Puebla sufren agresión a balazos en la CDMX",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2zqGugG96QU",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "2jY62DKEPxQ",
-      "title": "EU dice que México es territorio del crimen organizado y Sheinbaum responde",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2jY62DKEPxQ",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "yhyz9bewv_E",
-      "title": "New York’s juvenile offender law faces scrutiny after deadly subway attack",
-      "source": "ABC News",
+      "id": "DnKX52H8tYo",
+      "title": "Punch, Japan’s Lonely Monkey, Has Died",
+      "source": "The New York Times",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yhyz9bewv_E",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/DnKX52H8tYo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EquANIBL9yc",
+      "title": "Man inside Milwaukee Islamic Center describes hearing gunshots",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EquANIBL9yc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yiK20IQ2bqU",
+      "title": "Sanremo77, tra i big Annalisa, Alfa, Fresh Mula, Paola e Chiara, Sarah Toscano",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yiK20IQ2bqU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CJMu6Iu6Z64",
+      "title": "Milwaukee police responding to shooting at Islamic center",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CJMu6Iu6Z64",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vuF_uDp490s",
+      "title": "Marche blanche pour Valentin",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vuF_uDp490s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WQXKMDIXGdw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xVZDpbhckSo",
-      "title": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
-      "source": "CNN Brasil",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xVZDpbhckSo",
       "publishedAt": null,
       "durationSeconds": null
     }
