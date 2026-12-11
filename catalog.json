@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T04:00:27.010Z",
-  "totalArchiveVideos": 9991,
+  "generatedAt": "2026-12-11T04:30:17.698Z",
+  "totalArchiveVideos": 9997,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/bpdSRjt0N9g",
       "publishedAt": "2026-12-10",
       "durationSeconds": null
+    },
+    {
+      "id": "qQbGamDWJXA",
+      "title": "Israel: governo Eisenkot terá 10 ministras e reunirá opositores de Netanyahu",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qQbGamDWJXA",
+      "publishedAt": "2026-12-11T04:08:26.000Z",
+      "durationSeconds": 60
     },
     {
       "id": "jbfErhDtDZ8",
@@ -247,28 +259,52 @@
       "durationSeconds": 134
     },
     {
-      "id": "L8cuaXZTxp8",
-      "title": "Calais, deux salariés jugés pour harc*lement",
-      "source": "Franceinfo",
-      "category": "Economía",
-      "country": "fr",
-      "lang": "fr",
+      "id": "iTcZudF5Z7w",
+      "title": "Israel trocou premiê, mas não necessariamente a política de segurança, analisa professor",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L8cuaXZTxp8",
-      "publishedAt": "2026-12-10T07:21:47.000Z",
-      "durationSeconds": 53
+      "url": "https://www.youtube.com/shorts/iTcZudF5Z7w",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
-      "id": "Z2V3hmZPjLw",
-      "title": "German pilots fly F-35s for the first time | DW News",
-      "source": "DW News",
+      "id": "Kq4lTV8JrHE",
+      "title": "TABASCO BAJO AGUA: Familias pierden sus pertenencias tras las intensas lluvias",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z2V3hmZPjLw",
-      "publishedAt": "2026-12-10T07:11:41.000Z",
-      "durationSeconds": 117
+      "url": "https://www.youtube.com/shorts/Kq4lTV8JrHE",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "nwHXqpaKSuE",
+      "title": "Protestos ampliam tensão entre governo do Líbano e Hezbollah",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nwHXqpaKSuE",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "x1bz97wzNiE",
+      "title": "Waack: Eisenkot herda um país fraturado por Netanyahu | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x1bz97wzNiE",
+      "publishedAt": "2026-12-10",
+      "durationSeconds": null
     },
     {
       "id": "ERt_9fqWXqo",
@@ -2140,6 +2176,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y9cpKrf3vBs",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "1VXuMqWKKh8",
+      "title": "'We all want to save more lives': Green politician on organ donation reform | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1VXuMqWKKh8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/b0mXJGn38hE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GVyJl85-ES4",
-      "title": "Eisenkot’s minority government set for confidence vote",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GVyJl85-ES4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "awsR2zFRSoE",
-      "title": "Scientists 'genuinely shocked' at 2027 temperature forecasts",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/awsR2zFRSoE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kwf2olpusMI",
-      "title": "Bruselas plantea acabar con las aves enjauladas y con el sacrificio de pollitos macho",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kwf2olpusMI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RN86S3zV56c",
-      "title": "Jean-Luc Mélenchon se défend après des révélations de Mediapart sur des posts antisémites partagés",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RN86S3zV56c",
       "publishedAt": null,
       "durationSeconds": null
     }
