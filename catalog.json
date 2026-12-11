@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T03:00:17.945Z",
-  "totalArchiveVideos": 9986,
+  "generatedAt": "2026-12-11T03:21:18.014Z",
+  "totalArchiveVideos": 9989,
   "count": 500,
   "videos": [
     {
@@ -2128,6 +2128,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y9cpKrf3vBs",
       "publishedAt": "2026-12-10",
+      "durationSeconds": null
+    },
+    {
+      "id": "8T-RQ5Wfy3g",
+      "title": "Government websites down amid cybersecurity incidents",
+      "source": "NBC News",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8T-RQ5Wfy3g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fik1p-kntYc",
+      "title": "Sin avances: la dolorosa espera por justicia para Paola",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fik1p-kntYc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-Wp0SXaTMAg",
+      "title": "Deputado estadual eleito e o pai vereador são presos por receptação",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-Wp0SXaTMAg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/tbe_DNX8TDY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iEZITXxM5wM",
-      "title": "Bondi attack witness marks anniversary",
-      "source": "Reuters",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iEZITXxM5wM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WVi8ottZAn8",
-      "title": "Au moins 8 morts et plusieurs dizaines de blessés après une attaque de drones ukrainiens en Russie",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WVi8ottZAn8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Xnf6mdWtjD0",
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xnf6mdWtjD0",
       "publishedAt": null,
       "durationSeconds": null
     }
