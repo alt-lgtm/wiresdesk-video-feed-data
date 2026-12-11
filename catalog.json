@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T09:30:18.113Z",
-  "totalArchiveVideos": 10046,
+  "generatedAt": "2026-12-11T09:56:17.754Z",
+  "totalArchiveVideos": 10053,
   "count": 500,
   "videos": [
     {
@@ -305,18 +305,6 @@
       "url": "https://www.youtube.com/shorts/9aA2Iu9RIJQ",
       "publishedAt": "2026-12-10T14:00:02.000Z",
       "durationSeconds": 74
-    },
-    {
-      "id": "JKdD4PHgQ-k",
-      "title": "Supersalários e penduricalhos pressionam o controle dos gastos no Judiciário",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JKdD4PHgQ-k",
-      "publishedAt": "2026-12-10T11:18:30.000Z",
-      "durationSeconds": 85
     },
     {
       "id": "ilL8GzBcAVE",
@@ -2227,63 +2215,87 @@
       "durationSeconds": null
     },
     {
-      "id": "Q8jjrNGiRz4",
-      "title": "Flu cases in hospital at highest level since pandemic",
-      "source": "Sky News",
-      "category": "Salud",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q8jjrNGiRz4",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "VWuf6fcS1sI",
-      "title": "Jean-Yves Le Drian",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VWuf6fcS1sI",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "UdRJjI4HfTQ",
-      "title": "Zimbabwe's Campaign of Terror #TrueCrimeReports #Shorts #Podcast",
-      "source": "Al Jazeera English",
+      "id": "ZW5SIX77IPs",
+      "title": "Punch the monkey has died, zoo says",
+      "source": "Reuters",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/UdRJjI4HfTQ",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "wsC2wKrNSjc",
-      "title": "GCHQ release 'spy puzzles' for Christmas",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wsC2wKrNSjc",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/ZW5SIX77IPs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "oHSaaTjfOmo",
-      "title": "Sánchez y Feijóo se verán las caras, Ayuso lo peta y García Ortiz a la espera de indulto",
+      "id": "-Hg0JfgqpTQ",
+      "title": "El bloque de Netanyahu protesta al anticipar su derrota en la Knesset #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-Hg0JfgqpTQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1_JA2JDmlg4",
+      "title": "El relevo de Sánchez por Feijóo altera los planes de Bruselas y da la vuelta al mundo",
       "source": "ESdiario TV",
       "category": "Política",
       "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oHSaaTjfOmo",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/1_JA2JDmlg4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3J5a4IdCnOQ",
+      "title": "Passports and visa applications of global figures seemingly exposed in security breach. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3J5a4IdCnOQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LLIQMmhQka8",
+      "title": "Congolese Artists Showcase a Different Side of Their Country at the Dakar Biennale",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LLIQMmhQka8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CEx5F-lbl1I",
+      "title": "Israël: Gadi Eisenkot prête serment et devient Premier ministre",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CEx5F-lbl1I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gkXgwJN2TTg",
+      "title": "Droht Deutschland die Wasserkrise? I auslandsjournal GlobalPolitiX #klimawandel #wasser",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gkXgwJN2TTg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BgIxsB_vF7k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kMtmuTEgCU0",
-      "title": "Turner Prize shines spotlight on Middlesbrough's creative revival",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kMtmuTEgCU0",
       "publishedAt": null,
       "durationSeconds": null
     }
