@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-11T09:00:17.964Z",
-  "totalArchiveVideos": 10038,
+  "generatedAt": "2026-12-11T09:30:18.113Z",
+  "totalArchiveVideos": 10046,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
       "publishedAt": "2026-12-11T01:13:59.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "ZanW3WKJCCg",
+      "title": "El nuevo primer ministro de Israel jura su cargo en una hostil sesión y reune a su gobierno",
+      "source": "El Mundo",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZanW3WKJCCg",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "wmtKDiBuVe8",
@@ -2275,15 +2287,87 @@
       "durationSeconds": null
     },
     {
-      "id": "tYBF5lreJHc",
-      "title": "Una pancarta frente al Parlamento Europeo exige \"libertad para Chipre\"",
+      "id": "_YDmQlJITUc",
+      "title": "PP y Vox a toda máquina hacia la Investidura de Feijóo: ¿Será Abascal vicepresidente?",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_YDmQlJITUc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yxruJSukwUA",
+      "title": "Meghan Markle's father Thomas denies child porn possession",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yxruJSukwUA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ASCtrqOFI8s",
+      "title": "Should a European prime minister speak English?",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ASCtrqOFI8s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R_uhhSiGbgA",
+      "title": "GTA 6's Manni L Perez wins best performance at Game Awards. #GTA6 #BBCNews",
+      "source": "BBC News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R_uhhSiGbgA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EcbZYwttTzE",
+      "title": "Game Awards : les images du triomphe de « GTA  VI » aux Oscars du jeu vidéo",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EcbZYwttTzE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nVJhmfEM2_E",
+      "title": "Euronews Culture's Film of the Week: 'NAZA' - the award-winning documentary Israel doesn't want...",
+      "source": "Euronews English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nVJhmfEM2_E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kctbe0cnp4w",
+      "title": "Nuevo terremoto en Caracas alarma a los vecinos",
       "source": "Euronews en español",
-      "category": "Tecnología",
+      "category": "Actualidad",
       "country": "global",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tYBF5lreJHc",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/kctbe0cnp4w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kMtmuTEgCU0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "13wJeAwD4zU",
-      "title": "Nigéria : la commission électorale teste son dispositif technologique • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/13wJeAwD4zU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l9J8X2ldJJw",
-      "title": "Geheime Wahlen für Abgeordnete abschaffen? | #Lanz #AfD #Siegmund #GeheimeWahl",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l9J8X2ldJJw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mTwouI21dZU",
-      "title": "MEP questions EU's 2030 goal: 'Is the Russian government so stupid?'",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mTwouI21dZU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rba8I4bVsNI",
-      "title": "Governo precisa mostrar mais, mas mercado também exagera",
-      "source": "g1",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rba8I4bVsNI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "41Q68ZDNA5g",
-      "title": "Californian firefighters rescue pets from a house fire",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/41Q68ZDNA5g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3V3914L4o5E",
-      "title": "Liban : \"Le Monde\" au cœur des manifestations du Hezbollah à Beyrouth",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3V3914L4o5E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yo4wGooG3Qo",
-      "title": "Former US security adviser Bolton sentenced to six months in prison",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yo4wGooG3Qo",
       "publishedAt": null,
       "durationSeconds": null
     }
