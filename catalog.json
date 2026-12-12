@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T06:40:17.680Z",
-  "totalArchiveVideos": 10519,
+  "generatedAt": "2026-12-12T07:19:17.710Z",
+  "totalArchiveVideos": 10523,
   "count": 500,
   "videos": [
     {
@@ -1795,27 +1795,51 @@
       "durationSeconds": null
     },
     {
-      "id": "ilL8GzBcAVE",
-      "title": "New York City Mayor Zohran Mamdani hosts his first mayoral Hanukkah reception",
-      "source": "Associated Press",
+      "id": "cIK5WURcwX0",
+      "title": "Paris: un bébé de 7 mois laissé seul deux heures dans une crèche après la fermeture",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cIK5WURcwX0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6iaLGDR5wTg",
+      "title": "Les emballages plastiques des fruits et légumes en forte hausse",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6iaLGDR5wTg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JES1voWlUds",
+      "title": "Carles Puigdemont deja su casa en Waterloo antes de tomar su vuelo a Barcelona #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JES1voWlUds",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5SMJuhBA-Io",
+      "title": "Real-life ‘Up’ house lifts off in California with 600+ balloons",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ilL8GzBcAVE",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "7c6HmoQrbP0",
-      "title": "Is the UK sending chips to China despite the US clampdown on smuggling routes?",
-      "source": "Sky News",
-      "category": "Tecnología",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7c6HmoQrbP0",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/5SMJuhBA-Io",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/G6rKCGRuM8w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qZAcXVvT6OU",
-      "title": "Mort de Valentin à Nîmes: ce que les suspects ont dit aux enquêteurs",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qZAcXVvT6OU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pTAA3tU_2NQ",
-      "title": "Merz on Putin saying Russia has 'significantly more weapons than NATO' | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pTAA3tU_2NQ",
       "publishedAt": null,
       "durationSeconds": null
     }
