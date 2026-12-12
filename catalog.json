@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T00:00:18.018Z",
-  "totalArchiveVideos": 10457,
+  "generatedAt": "2026-12-12T00:30:17.625Z",
+  "totalArchiveVideos": 10464,
   "count": 500,
   "videos": [
     {
@@ -211,16 +211,16 @@
       "durationSeconds": 60
     },
     {
-      "id": "jbfErhDtDZ8",
-      "title": "Movistar Arena: Ángela Torres cantó sus mejores hits e hizo bailar a todo su público",
-      "source": "LA NACION",
+      "id": "5x03yS84lyE",
+      "title": "Familia de Puebla adopta a perrito peregrino que los acompañó en su caminata a la Basílica",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "ar",
+      "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jbfErhDtDZ8",
-      "publishedAt": "2026-12-11T01:13:59.000Z",
-      "durationSeconds": 51
+      "url": "https://www.youtube.com/shorts/5x03yS84lyE",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "yZfX4D8Kbj0",
@@ -1939,51 +1939,75 @@
       "durationSeconds": null
     },
     {
-      "id": "TZgZ01pH8C0",
-      "title": "#FATOOUFAKE - Vídeo mostra afegã chorando após ter nome excluído de documentos oficiais? #g1 #shorts",
+      "id": "LKHR7A3SH2w",
+      "title": "Cinco dos resgatados do naufrágio de barco pesqueiro no RS já tiveram alta #g1 #shorts",
       "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TZgZ01pH8C0",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/LKHR7A3SH2w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "la5BLVhCxvY",
-      "title": "Busca el perdón de sus padres: el emotivo relato de una peregrina",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/la5BLVhCxvY",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "91jNUiRtqfE",
-      "title": "Sheinbaum destaca unidad con Chihuahua tras intervención de agentes de EU",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/91jNUiRtqfE",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "R6u7l4i0XOY",
-      "title": "Fachin devolve caso Master ao ministro André Mendonça #g1 #g1política #notícias #shorts",
+      "id": "kPXLzlyInrQ",
+      "title": "PGR pede mais tempo para a implementação da escala 5x2 #g1 #shorts",
       "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R6u7l4i0XOY",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/kPXLzlyInrQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "utK-c5m8dPA",
+      "title": "Sanremo 77, a sorpresa i big in gara saranno 25: ecco tutti i nomi",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/utK-c5m8dPA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2_8OiIzP7DY",
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’ | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2_8OiIzP7DY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gV6z2BPUiqo",
+      "title": "Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gV6z2BPUiqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QbMA0YFZDmE",
+      "title": "Tips for greener holidays, from Christmas trees to gift wrap",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QbMA0YFZDmE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Z0A0O-nV9EU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Pl9hbT-Q9qU",
-      "title": "Remembering the legacy of American singer-songwriter Don McLean",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Pl9hbT-Q9qU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "U2QbIxd4ILQ",
-      "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U2QbIxd4ILQ",
       "publishedAt": null,
       "durationSeconds": null
     }
