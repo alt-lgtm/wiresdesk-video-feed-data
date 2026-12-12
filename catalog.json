@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T03:16:17.949Z",
-  "totalArchiveVideos": 10496,
+  "generatedAt": "2026-12-12T04:00:17.887Z",
+  "totalArchiveVideos": 10501,
   "count": 500,
   "videos": [
     {
@@ -199,16 +199,28 @@
       "durationSeconds": 76
     },
     {
-      "id": "qQbGamDWJXA",
-      "title": "Israel: governo Eisenkot terá 10 ministras e reunirá opositores de Netanyahu",
-      "source": "GloboNews",
+      "id": "hN2vmAo_lPU",
+      "title": "Cientos de perritos son abandonados cada año en las inmediaciones de la Basílica de Guadalupe",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qQbGamDWJXA",
-      "publishedAt": "2026-12-11T04:08:26.000Z",
-      "durationSeconds": 60
+      "url": "https://www.youtube.com/shorts/hN2vmAo_lPU",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "im4cZxHnlhU",
+      "title": "EU presiona exilio en Cuba, trámite digital de pasaporte y Francia elimina el deber conyugal",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/im4cZxHnlhU",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "7s_hQd6ZfVo",
@@ -1843,27 +1855,39 @@
       "durationSeconds": null
     },
     {
-      "id": "dJq7KASq1ck",
-      "title": "Can Eisenkot match Netanyahu’s closeness to Trump? | AJ #shorts",
+      "id": "OcAIvi_6j60",
+      "title": "Vecinos se enfrentan con la GN por presuntamente asesinar a un hombre en Cuernavaca",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OcAIvi_6j60",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UP-8HeNqw14",
+      "title": "US Senate passes funding bill to avoid shutdown as Democrats target Iran war funding",
       "source": "Al Jazeera English",
       "category": "Política",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dJq7KASq1ck",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/UP-8HeNqw14",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "sWHHMJXjUA0",
-      "title": "Zoo Atlanta to launch pandacam for their giant pandas",
-      "source": "NBC News",
-      "category": "Actualidad",
+      "id": "p3b7H0TvBYs",
+      "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+      "source": "CNN",
+      "category": "Tecnología",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sWHHMJXjUA0",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/p3b7H0TvBYs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cTNt-01GZg0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Bav6zdIoRbU",
-      "title": "Nutribullets recalled over reports of cuts and burns",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Bav6zdIoRbU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rdZM9ViQIng",
-      "title": "Liang ‘Jacky’ Jie Cai honored with vigil in New York City",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rdZM9ViQIng",
       "publishedAt": null,
       "durationSeconds": null
     }
