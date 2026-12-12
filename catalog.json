@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T01:00:27.357Z",
-  "totalArchiveVideos": 10476,
+  "generatedAt": "2026-12-12T01:30:17.628Z",
+  "totalArchiveVideos": 10483,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,42 @@
       "url": "https://www.youtube.com/shorts/qQbGamDWJXA",
       "publishedAt": "2026-12-11T04:08:26.000Z",
       "durationSeconds": 60
+    },
+    {
+      "id": "4xj8gWga25c",
+      "title": "Palmeiras finaliza preparação para encarar o Mamelodi Sundowns pela Copa Intercontinental #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4xj8gWga25c",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "3yk_3fmqaaw",
+      "title": "Hope and doubt in Gaza as Eisenkot replaces Netanyahu | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3yk_3fmqaaw",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "4FKyQFr2D0c",
+      "title": "Punch the Monkey mourned around the world",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4FKyQFr2D0c",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "NtxalQlGw44",
@@ -1879,27 +1915,51 @@
       "durationSeconds": null
     },
     {
-      "id": "cR6K660NNzE",
-      "title": "Gadi Eisenkot becomes Israel’s new prime minister | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cR6K660NNzE",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "lv4RmRkggd8",
-      "title": "Inside Rep. Tim Burchett’s 15-minute Christmas party on Capitol Hill",
-      "source": "CNN",
-      "category": "Actualidad",
+      "id": "iZgwEG9Y4U8",
+      "title": "Former USWNT player: Brazil World Cup won’t be a ‘vacation’",
+      "source": "NBC News",
+      "category": "Deportes",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lv4RmRkggd8",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/iZgwEG9Y4U8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "N7xm6knX5eY",
+      "title": "Como são os 'óculos inteligentes', que preocupam o Reino Unido por invasão de privacidade #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N7xm6knX5eY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hzZzl3nI1lM",
+      "title": "5x2: nova jornada desafia o setor de gastronomia | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hzZzl3nI1lM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tCBuIeTQ_jw",
+      "title": "BUKELE difunde videos de ATAQUES con DRONES contra presuntos PANDILLEROS #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tCBuIeTQ_jw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ynPTjxoyoMQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oHDkAVPIedo",
-      "title": "Inside Kyiv’s night of intense Russian barrages",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oHDkAVPIedo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9H_w9zQXqoQ",
-      "title": "Fachin devolve caso Master para a relatoria de André Mendonça | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9H_w9zQXqoQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "frCq9GMxD1U",
-      "title": "Dem who grilled Nvidia CEO in closed-door hearing warns of 'extraordinary scandal'",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/frCq9GMxD1U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "khX5Tbu7wJI",
-      "title": "College student brings awareness to missing and murdered Black women",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/khX5Tbu7wJI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VNg7B3RcRUs",
-      "title": "Iraq's National Museum reopens in Baghdad after two-year renovation",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VNg7B3RcRUs",
       "publishedAt": null,
       "durationSeconds": null
     }
