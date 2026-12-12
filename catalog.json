@@ -2,10 +2,34 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T10:20:17.840Z",
-  "totalArchiveVideos": 10554,
+  "generatedAt": "2026-12-12T11:00:27.527Z",
+  "totalArchiveVideos": 10559,
   "count": 500,
   "videos": [
+    {
+      "id": "5US1zAoXdLo",
+      "title": "Une fusillade devant une mosquée à Milwaukee aux États-Unis, fait deux morts dont l'assaillant",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5US1zAoXdLo",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "zuPC6u8_7Xk",
+      "title": "#YaTDijo... Rafael Alberti 🔷 \"Picasso era de todo menos un pedante\"",
+      "source": "RTVE Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zuPC6u8_7Xk",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
     {
       "id": "sKEfxJZdRh0",
       "title": "Explosionen in serbischer Sprengstofffabrik",
@@ -1792,6 +1816,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qswlNlUe3mI",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "mlg1srDN7pA",
+      "title": "Explosões em complexo industrial na Sérvia deixam mortos e feridos #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mlg1srDN7pA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lm9_b-kEX5c",
+      "title": "¡Así se vivió la espectacular lluvia de peluches del Betis en La Cartuja!",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lm9_b-kEX5c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vJO2sBx1x_k",
+      "title": "'The idea that I don't face up to these things is just wrong', says UK PM. #AndyBurnham #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vJO2sBx1x_k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GjhunVUa9LE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lx8agrub5BI",
-      "title": "Was ändert sich bei der Pflege?",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lx8agrub5BI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZcPsDl6ZUTw",
-      "title": "Muere Punch, el mono japonés que abrazaba un peluche y que enterneció a todo el mundo",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZcPsDl6ZUTw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xsYf86piMXs",
-      "title": "Cayetana Álvarez de Toledo señala a iván Redondo: no tiene tierra donde esconderse",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xsYf86piMXs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ha07q7BY-wc",
-      "title": "Fallece 'Punch' el macaco japonés más viral de internet #shorts",
-      "source": "EL PAÍS",
-      "category": "Tecnología",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ha07q7BY-wc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ghx8t1XYJuw",
-      "title": "Eisenkot releva a Netanyahu al frente de Israel",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ghx8t1XYJuw",
       "publishedAt": null,
       "durationSeconds": null
     }
