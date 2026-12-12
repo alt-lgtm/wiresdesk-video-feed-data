@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T11:00:27.527Z",
-  "totalArchiveVideos": 10559,
+  "generatedAt": "2026-12-12T11:30:17.913Z",
+  "totalArchiveVideos": 10563,
   "count": 500,
   "videos": [
+    {
+      "id": "DZ-g67WQDaE",
+      "title": "Krupówki nie będą zabytkiem. \"Fakty\" TVN",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DZ-g67WQDaE",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
     {
       "id": "5US1zAoXdLo",
       "title": "Une fusillade devant une mosquée à Milwaukee aux États-Unis, fait deux morts dont l'assaillant",
@@ -269,30 +281,6 @@
       "url": "https://www.youtube.com/shorts/ZzLlxpelwh4",
       "publishedAt": "2026-12-11T11:43:12.000Z",
       "durationSeconds": 28
-    },
-    {
-      "id": "hEUtLIJD7hA",
-      "title": "🫁 El Hospital La Paz realiza el trasplante bipulmonar más joven de la historia",
-      "source": "El Confidencial",
-      "category": "Salud",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hEUtLIJD7hA",
-      "publishedAt": "2026-12-11T10:26:10.000Z",
-      "durationSeconds": 67
-    },
-    {
-      "id": "WYbYteDfWsE",
-      "title": "343 000 personnes sont sans domicile en France en 2025",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WYbYteDfWsE",
-      "publishedAt": "2026-12-11T10:05:27.000Z",
-      "durationSeconds": 76
     },
     {
       "id": "47dPRZy6HEM",
@@ -1807,15 +1795,39 @@
       "durationSeconds": null
     },
     {
-      "id": "qswlNlUe3mI",
-      "title": "Chipre: acordo para dois novos pontos de passagem após reunião em Nova Iorque",
-      "source": "Euronews Português",
-      "category": "Tecnología",
-      "country": "pt",
-      "lang": "pt",
+      "id": "yZGvIiGZ9w4",
+      "title": "Major explosion in Serbia: Over 700 hundred are injured",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qswlNlUe3mI",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/yZGvIiGZ9w4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gK3USCWv-CQ",
+      "title": "Hervé Novelli, invité du 8.30 franceinfo",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gK3USCWv-CQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NDOVh-eHweE",
+      "title": "Nach Siegmund-Wahl: Hessens Innenminister über Polizei-Zusammenarbeit mit Sachsen-Anhalt | #afd #cdu",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NDOVh-eHweE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Oc2OOVekzb8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GjhunVUa9LE",
-      "title": "Nvidia's embattled CEO Jensen Huang faces tough shouted questions",
-      "source": "Euronews English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GjhunVUa9LE",
       "publishedAt": null,
       "durationSeconds": null
     }
