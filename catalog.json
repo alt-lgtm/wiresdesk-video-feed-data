@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T01:30:17.628Z",
-  "totalArchiveVideos": 10483,
+  "generatedAt": "2026-12-12T02:00:26.997Z",
+  "totalArchiveVideos": 10488,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/qQbGamDWJXA",
       "publishedAt": "2026-12-11T04:08:26.000Z",
       "durationSeconds": 60
+    },
+    {
+      "id": "RKuDpGVnHwQ",
+      "title": "Subastan el icónico vestido de la venganza de Lady Di",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RKuDpGVnHwQ",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "4xj8gWga25c",
@@ -1903,15 +1915,51 @@
       "durationSeconds": null
     },
     {
-      "id": "SQ4ybypDA9k",
-      "title": "Câmara aprova texto-base da PEC do ajuste fiscal; votação dos destaques fica para sexta #g1",
-      "source": "g1",
+      "id": "64UF4QUhjGo",
+      "title": "Key hearing for teen connected in fatal attack on Brooklyn chef delayed",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SQ4ybypDA9k",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/64UF4QUhjGo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QtaA7rxjUmo",
+      "title": "PERROS PEREGRINOS son VÍCTIMAS del abandono en la BASÍLICA #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QtaA7rxjUmo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GhonMkynzIU",
+      "title": "Police: Islamic center shooting suspect is 19-year-old man",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GhonMkynzIU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TastyWBsUeo",
+      "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TastyWBsUeo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8T-RQ5Wfy3g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fik1p-kntYc",
-      "title": "Sin avances: la dolorosa espera por justicia para Paola",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fik1p-kntYc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-Wp0SXaTMAg",
-      "title": "Deputado estadual eleito e o pai vereador são presos por receptação",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Wp0SXaTMAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M-OEuCqiumA",
-      "title": "Netanyahu is out. So what’s next for Palestinians? | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M-OEuCqiumA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ynPTjxoyoMQ",
-      "title": "Vereadores aprovam taxa para turistas no Rio; proposta segue para sanção do prefeito #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ynPTjxoyoMQ",
       "publishedAt": null,
       "durationSeconds": null
     }
