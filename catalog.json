@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T05:00:26.979Z",
-  "totalArchiveVideos": 10509,
+  "generatedAt": "2026-12-12T05:30:17.670Z",
+  "totalArchiveVideos": 10514,
   "count": 500,
   "videos": [
     {
@@ -197,6 +197,18 @@
       "url": "https://www.youtube.com/shorts/WYbYteDfWsE",
       "publishedAt": "2026-12-11T10:05:27.000Z",
       "durationSeconds": 76
+    },
+    {
+      "id": "47dPRZy6HEM",
+      "title": "Senado dos EUA aprova projeto de financiamento que evita shutdown",
+      "source": "GloboNews",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/47dPRZy6HEM",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "Wxj8KtYaWM4",
@@ -1843,27 +1855,51 @@
       "durationSeconds": null
     },
     {
-      "id": "-pS7f4yJAuA",
-      "title": "L'examen du pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-pS7f4yJAuA",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "pocfXpS2DO8",
-      "title": "Hundreds of motorcyclists parade through Paris for charity",
-      "source": "ABC News",
+      "id": "EdtL_nrW7w4",
+      "title": "Pope Leo meets George Clooney ahead of Christmas concert",
+      "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pocfXpS2DO8",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/EdtL_nrW7w4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "L7U9DlG6nZ4",
+      "title": "‘Targeted Attack’ on a Milwaukee Mosque Leaves One Man Dead",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L7U9DlG6nZ4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iT84F7AAeYo",
+      "title": "Muslim leaders respond to Milwaukee shooting",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iT84F7AAeYo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OH95z-pGs8w",
+      "title": "La truite française star des repas de fêtes",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OH95z-pGs8w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/L0Stg68NnJY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x6dM6Ax3jyY",
-      "title": "Nicky Hilton apologizes for comments on nanny’s salad order",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x6dM6Ax3jyY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "A2cO1ZxKBxg",
-      "title": "Israelis celebrate Eisenkot's ousting of Netanyahu | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/A2cO1ZxKBxg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r1Ms3lD9DXA",
-      "title": "Valle de Bravo nombra a Marian Yunuén Jaimes nueva alcaldesa tras detención de Michelle Núñez",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r1Ms3lD9DXA",
       "publishedAt": null,
       "durationSeconds": null
     }
