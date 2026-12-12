@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T04:29:17.924Z",
-  "totalArchiveVideos": 10506,
+  "generatedAt": "2026-12-12T05:00:26.979Z",
+  "totalArchiveVideos": 10509,
   "count": 500,
   "videos": [
     {
@@ -197,6 +197,42 @@
       "url": "https://www.youtube.com/shorts/WYbYteDfWsE",
       "publishedAt": "2026-12-11T10:05:27.000Z",
       "durationSeconds": 76
+    },
+    {
+      "id": "Wxj8KtYaWM4",
+      "title": "Asociaciones instalan carpas en la Basílica para rescatar a perritos abandonados tras peregrinación",
+      "source": "Azteca Noticias",
+      "category": "Sociedad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wxj8KtYaWM4",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "mp13UTgGd0Q",
+      "title": "Gunman wearing swastika kills one outside US mosque | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mp13UTgGd0Q",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "zoaB1EU5tqg",
+      "title": "Texas firefighters rescue goat from 40-foot well",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zoaB1EU5tqg",
+      "publishedAt": "2026-12-11",
+      "durationSeconds": null
     },
     {
       "id": "hN2vmAo_lPU",
@@ -1827,18 +1863,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pocfXpS2DO8",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "yEjvjgNvwFY",
-      "title": "MÉXICO ESTÁ PAGANDO: Trump asegura que los aranceles financian el muro fronterizo",
-      "source": "Azteca Noticias",
-      "category": "Economía",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yEjvjgNvwFY",
       "publishedAt": "2026-12-10",
       "durationSeconds": null
     },
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/r1Ms3lD9DXA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Gehyj520E_4",
-      "title": "Procura-se Hulk: suspeito de ligação com o PCC é alvo de operação contra lavagem de dinheiro em SP",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Gehyj520E_4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n-WYNPQyZt0",
-      "title": "TERROR EN PUEBLA: Sujetos armados amenazan y asaltan a dos trabajadoras",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n-WYNPQyZt0",
       "publishedAt": null,
       "durationSeconds": null
     }
