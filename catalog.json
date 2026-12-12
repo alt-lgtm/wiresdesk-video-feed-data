@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T22:30:17.647Z",
-  "totalArchiveVideos": 10737,
+  "generatedAt": "2026-12-12T22:51:17.704Z",
+  "totalArchiveVideos": 10741,
   "count": 500,
   "videos": [
     {
@@ -1744,6 +1744,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2-qn22gFaVQ",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "581V8JL6kxY",
+      "title": "Officers help rescue dog from frigid water in New Jersey",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/581V8JL6kxY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FtmUbQMyeO8",
+      "title": "Rallies held across the country demand justice for Jacky Liang",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FtmUbQMyeO8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "K03LJ9Dxb-4",
+      "title": "Can Germany still ban the AfD? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K03LJ9Dxb-4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CzgXs3gYUIs",
+      "title": "Serbia declares three days of mourning after explosives factory blasts kill at least 11",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CzgXs3gYUIs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/j-fnocKQuFg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Eb9dM2gHhFg",
-      "title": "Javier Milei en Mar del Plata: \"El InJuve no era más que una ratonera kichnerista llena de ñoquis\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Eb9dM2gHhFg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TaZzXf3bDm8",
-      "title": "Why Gen-Z is pretend shopping",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TaZzXf3bDm8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JHgN7umfoR0",
-      "title": "India brings in elephant to hunt for escaped tiger",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JHgN7umfoR0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JcOBgqqaTeQ",
-      "title": "Nativity scene re-creating Spain train crashes sparks controversy",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JcOBgqqaTeQ",
       "publishedAt": null,
       "durationSeconds": null
     }
