@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T04:00:17.887Z",
-  "totalArchiveVideos": 10501,
+  "generatedAt": "2026-12-12T04:29:17.924Z",
+  "totalArchiveVideos": 10506,
   "count": 500,
   "videos": [
     {
@@ -1843,15 +1843,63 @@
       "durationSeconds": null
     },
     {
-      "id": "wVkduLL_bE8",
-      "title": "¿Pirotecnia y mascotas? El peligro real que sufren los perros",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
+      "id": "NWH106XLMQA",
+      "title": "El senado de ESTADOS UNIDOS aprueba fondos para evitar un CIERRE federal #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wVkduLL_bE8",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/NWH106XLMQA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Mr5bplPYpgk",
+      "title": "Paraguay storm: At least 13 dead and thousands displaced as river rises around capital Asuncion",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Mr5bplPYpgk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u7GhUFYISCU",
+      "title": "MAMDANI pide el fin al GENOCIDIO en Gaza #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u7GhUFYISCU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TJZDvTsWvkU",
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TJZDvTsWvkU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zKhk5l1OOz8",
+      "title": "‘Up’ inspired home takes off into the California sky",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zKhk5l1OOz8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/n-WYNPQyZt0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UZ8rskxcv3Q",
-      "title": "Eisenkot becomes Israel's prime minister",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UZ8rskxcv3Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l4dvWC_QP-o",
-      "title": "President Trump is now an FBI Special Agent. What does that mean? #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l4dvWC_QP-o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3PPKrsY37no",
-      "title": "La cuisine centrale des cantines",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3PPKrsY37no",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cTNt-01GZg0",
-      "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cTNt-01GZg0",
       "publishedAt": null,
       "durationSeconds": null
     }
