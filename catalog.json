@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T19:30:26.943Z",
-  "totalArchiveVideos": 10705,
+  "generatedAt": "2026-12-12T19:51:47.699Z",
+  "totalArchiveVideos": 10707,
   "count": 500,
   "videos": [
     {
@@ -677,18 +677,6 @@
       "url": "https://www.youtube.com/shorts/7CdSBNc0aEI",
       "publishedAt": "2026-12-11T16:50:07.000Z",
       "durationSeconds": 80
-    },
-    {
-      "id": "gA4BcMuCg6Y",
-      "title": "Sánchez tenía preparada su jugarreta desde hace días: el intento de perjudicar a Feijóo",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gA4BcMuCg6Y",
-      "publishedAt": "2026-12-11T14:50:38.000Z",
-      "durationSeconds": 176
     },
     {
       "id": "47dPRZy6HEM",
@@ -1735,15 +1723,27 @@
       "durationSeconds": null
     },
     {
-      "id": "xGY9bnz4YaE",
-      "title": "Netanyahu vows to bring down Israel's new government",
-      "source": "Reuters",
+      "id": "yQScZhxSyOs",
+      "title": "Protests across Germany call for constitutional review of AfD",
+      "source": "Euronews English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xGY9bnz4YaE",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/yQScZhxSyOs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "U9s6GoGWgu0",
+      "title": "Paris protesters demand French news channel CNews be taken off air | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U9s6GoGWgu0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
