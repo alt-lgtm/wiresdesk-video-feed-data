@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T18:00:27.010Z",
-  "totalArchiveVideos": 10689,
+  "generatedAt": "2026-12-12T18:30:17.948Z",
+  "totalArchiveVideos": 10690,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "x64rOn3QuQg",
+      "title": "PF investiga fraudes de R$ 600 milhões em licitações do Dnit para rodovias",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x64rOn3QuQg",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "RNV7RVl-GNc",
@@ -653,18 +665,6 @@
       "url": "https://www.youtube.com/shorts/gA4BcMuCg6Y",
       "publishedAt": "2026-12-11T14:50:38.000Z",
       "durationSeconds": 176
-    },
-    {
-      "id": "vjeqGXd5qR0",
-      "title": "Le froid ça rend malade, mais...",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vjeqGXd5qR0",
-      "publishedAt": "2026-12-11T14:00:34.000Z",
-      "durationSeconds": 118
     },
     {
       "id": "47dPRZy6HEM",
