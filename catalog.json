@@ -2,10 +2,34 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T13:22:17.690Z",
-  "totalArchiveVideos": 10606,
+  "generatedAt": "2026-12-12T14:00:17.988Z",
+  "totalArchiveVideos": 10611,
   "count": 500,
   "videos": [
+    {
+      "id": "_GfJpOiJu4s",
+      "title": "Périscolaire : les raisons d'un scandale",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_GfJpOiJu4s",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "Guftn44divk",
+      "title": "Puigdemont pide reactivar el independentismo: \"Existe, tenemos que volver a ponerla en marcha\"",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Guftn44divk",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
     {
       "id": "lh2QaYTDkOQ",
       "title": "‘A busca da excelência também passa por erros’, destaca CEO da Cielo",
@@ -1840,6 +1864,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NKXt7AP9Lg4",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "JrYaQEO2yVM",
+      "title": "Au zoo de Beauval, les visiteurs font leurs adieux aux pandas qui s'apprêtent à partir pour la Chine",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JrYaQEO2yVM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QhMmsNvvFFc",
+      "title": "Dogs receive Christmas blessing at Dublin cathedral's annual carol service",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QhMmsNvvFFc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pcKB-dZ7Sck",
+      "title": "At least eleven killed, more than 1,300 injured in Serbian factory blast",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pcKB-dZ7Sck",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jkOQXGJNubA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wUwd30cqVT8",
-      "title": "PLFSS 2027 : les deux motions de censure rejetées, un nouveau 49.3 déclenché",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wUwd30cqVT8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6pfzkLYJ-ak",
-      "title": "Florida executes 80-year-old man convicted of killing seven-year-old girl in 1998",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6pfzkLYJ-ak",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ArwXA3XemQA",
-      "title": "¿Ha cambiado tanto la vida de una generación a otra? #cambiogeneracional #terceraedad #juventud",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ArwXA3XemQA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jbl4pLOjgCA",
-      "title": "Grand Theft Auto VI has become a hit at a retirement home in France",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jbl4pLOjgCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HL_ZTv2YIjs",
-      "title": "How should the BBC be funded? #BBC #Government #TVLicence #News #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HL_ZTv2YIjs",
       "publishedAt": null,
       "durationSeconds": null
     }
