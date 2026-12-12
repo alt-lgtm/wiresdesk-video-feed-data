@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T07:19:17.710Z",
-  "totalArchiveVideos": 10523,
+  "generatedAt": "2026-12-12T07:52:17.730Z",
+  "totalArchiveVideos": 10525,
   "count": 500,
   "videos": [
     {
@@ -1792,6 +1792,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FsqCl4GNf1c",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "06wkx3q1IiU",
+      "title": "Bélgica: corte de árvores de Natal ajuda a proteger reserva natural",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/06wkx3q1IiU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5yJ4NqmE20A",
+      "title": "Powerful explosion in Serbian factory injures many",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5yJ4NqmE20A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xYgCnLdcnuY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OOb9xgBQKs4",
-      "title": "2027, le baromètre des réseaux: Marine Le Pen, Jean-Luc Mélenchon et David Lisnard en tête",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OOb9xgBQKs4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "G6rKCGRuM8w",
-      "title": "Donald Trump a été nommé \"agent spécial du FBI\"",
-      "source": "Franceinfo",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/G6rKCGRuM8w",
       "publishedAt": null,
       "durationSeconds": null
     }
