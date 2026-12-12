@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T10:00:17.894Z",
-  "totalArchiveVideos": 10550,
+  "generatedAt": "2026-12-12T10:20:17.840Z",
+  "totalArchiveVideos": 10554,
   "count": 500,
   "videos": [
     {
@@ -1792,6 +1792,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qswlNlUe3mI",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "vmktxM_SWYY",
+      "title": "Le jackpot de l'EuroMillions a été remporté en France",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vmktxM_SWYY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Gfz6foTyORo",
+      "title": "La ruta atlántica hacia España marca un récord mensual de inmigrantes",
+      "source": "Euronews en español",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Gfz6foTyORo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "f9NPLHKjTv8",
+      "title": "El polémico Belén de Granada que recrea las tragedias ferroviarias y acaba entre críticas",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f9NPLHKjTv8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CgyhuDlWwwQ",
+      "title": "How to survive and thrive in winter. #Weather #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CgyhuDlWwwQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ghx8t1XYJuw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tsBbQEYFMXk",
-      "title": "In Israele il nuovo governo di Gadi Eisenkot ha ottenuto la fiducia",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tsBbQEYFMXk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZW5SIX77IPs",
-      "title": "Punch the monkey has died, zoo says",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZW5SIX77IPs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-Hg0JfgqpTQ",
-      "title": "El bloque de Netanyahu protesta al anticipar su derrota en la Knesset #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Hg0JfgqpTQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1_JA2JDmlg4",
-      "title": "El relevo de Sánchez por Feijóo altera los planes de Bruselas y da la vuelta al mundo",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1_JA2JDmlg4",
       "publishedAt": null,
       "durationSeconds": null
     }
