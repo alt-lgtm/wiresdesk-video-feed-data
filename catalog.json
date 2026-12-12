@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T16:30:17.626Z",
-  "totalArchiveVideos": 10662,
+  "generatedAt": "2026-12-12T17:00:17.702Z",
+  "totalArchiveVideos": 10669,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,30 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "B1kVBMAT55E",
+      "title": "Plusieurs morts dans une explosion en Serbie",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B1kVBMAT55E",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "mB2tICRyOWo",
+      "title": "UK is defenceless against Russian attack, says Ukraine’s drone mastermind",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mB2tICRyOWo",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "y4F2QcCyp70",
@@ -1807,15 +1831,63 @@
       "durationSeconds": null
     },
     {
-      "id": "K896wnQD4SE",
-      "title": "Punch, el macaco que conquistó internet",
-      "source": "Euronews en español",
-      "category": "Tecnología",
+      "id": "FCEKVEGtP20",
+      "title": "Myanmar nationals returned from Malaysia despite risks of persecution | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
       "country": "global",
-      "lang": "es",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K896wnQD4SE",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/FCEKVEGtP20",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4jQtHqUJlrI",
+      "title": "Bondinho do Pão de Açúcar, no Rio, é eleito melhor teleférico do mundo",
+      "source": "GloboNews",
+      "category": "Cultura",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4jQtHqUJlrI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "B2OlKNbMq9Y",
+      "title": "Fãs lamentam morte de macaquinho Punch em zoológico no Japão",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B2OlKNbMq9Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nLfOQIOQpCU",
+      "title": "Belgique : le Premier ministre conservateur démissionne",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nLfOQIOQpCU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9NG2HusBtBA",
+      "title": "G20 at Trump's Doral golf resort: Stress testing allegiance? | DW News",
+      "source": "DW News",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9NG2HusBtBA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/XChVwdylR8U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MKbZuX-yZMY",
-      "title": "Esto del cielo en Galicia no es una lluvia de estrellas, son restos de un cohete",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MKbZuX-yZMY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MWufAMfJ0s4",
-      "title": "Kenya : un projet transforme les déchets plastiques en pièces d'échecs • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MWufAMfJ0s4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WaxKjQ8IgXc",
-      "title": "Paco núñez pone contra las cuerdas a Page a costa de josé Bono y tecnove",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WaxKjQ8IgXc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j_F2dJADkl8",
-      "title": "Paco núñez pone contra las cuerdas a Page a costa de josé Bono y tecnove",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j_F2dJADkl8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HzSCeJBY3Vg",
-      "title": "Five killed and seven injured in Russian strike on Zaporizhzhia",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HzSCeJBY3Vg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0gH-KmNJ6iI",
-      "title": "Lady Gaga confirmed as new villain in The Witcher 4. #TheWitcher4 #TheGameAwards2026 #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0gH-KmNJ6iI",
       "publishedAt": null,
       "durationSeconds": null
     }
