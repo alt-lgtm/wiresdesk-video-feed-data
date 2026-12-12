@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T21:00:17.886Z",
-  "totalArchiveVideos": 10721,
+  "generatedAt": "2026-12-12T21:30:27.001Z",
+  "totalArchiveVideos": 10727,
   "count": 500,
   "videos": [
+    {
+      "id": "dIbeAd0hXAE",
+      "title": "Conte tira fuori l'IA di FdI: \"Vi smentisce sul Superbonus\". Donzelli sale sul palco: \"Leggi fino in",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dIbeAd0hXAE",
+      "publishedAt": "2026-12-12T21:15:51.000Z",
+      "durationSeconds": 134
+    },
     {
       "id": "JVBq8jlh53E",
       "title": "'This is a difficult and sad day' - Serbia's acting president",
@@ -53,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "-CGYcynYnz4",
+      "title": "Incidentes entre los hinchas y la policía en la previa de la final entre River y Rosario Central",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-CGYcynYnz4",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "24oMOR7Ns7o",
+      "title": "Brutal accidente en la México-Cuernavaca: arrollan a dos personas que esperaban el camión",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/24oMOR7Ns7o",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "wIzNRrwfoWY",
@@ -1732,6 +1768,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/X-ObTDY16yg",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "SwwJTSJScGs",
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SwwJTSJScGs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2yFf-skKjAo",
+      "title": "Isabelle Autissier : comment protéger la planète ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2yFf-skKjAo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9ivYb_nXLNw",
+      "title": "What happens to forests after wildfires? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9ivYb_nXLNw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/XXhJFMpYhvY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZGAlzeEUWsU",
-      "title": "This AI bear shouts at French politicians. Except one: David Lisnard",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZGAlzeEUWsU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SXyP2sBZGwM",
-      "title": "15 tripulantes de barco de pesca desaparecidos no RS; 10 foram resgatados com vida",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SXyP2sBZGwM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ny4MdjHDePc",
-      "title": "URGENTE: Câmara aprova financiamento privado de campanha eleitoral sem limites",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ny4MdjHDePc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "so3PWAV42GU",
-      "title": "What’s next for Netanyahu after losing power in Israel? | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/so3PWAV42GU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yKqidD3D0SM",
-      "title": "Elefantes ficam ilhados após passagem de ciclone no Sri Lanka",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yKqidD3D0SM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EBCv2NNkT6k",
-      "title": "Odszedł Punch. Do końca był ze swoją przytulanką...  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EBCv2NNkT6k",
       "publishedAt": null,
       "durationSeconds": null
     }
