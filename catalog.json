@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T05:30:17.670Z",
-  "totalArchiveVideos": 10514,
+  "generatedAt": "2026-12-12T06:22:17.715Z",
+  "totalArchiveVideos": 10518,
   "count": 500,
   "videos": [
     {
@@ -1819,39 +1819,51 @@
       "durationSeconds": null
     },
     {
-      "id": "GiJRFFZM1SY",
-      "title": "Israele, Eisenkot premier: finisce l’era Netanyahu",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "id": "On0hYOkB3jg",
+      "title": "Mit 82 zockt Jacqueline GTA VI im Seniorenheim #tagesschau #nachrichten #gta #oma",
+      "source": "Tagesschau",
+      "category": "Cultura",
+      "country": "de",
+      "lang": "de",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GiJRFFZM1SY",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/On0hYOkB3jg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "UOnLusRvSDo",
-      "title": "Sept tonnes de cocaïne saisies par la marine française aux Antilles",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UOnLusRvSDo",
-      "publishedAt": "2026-12-10",
-      "durationSeconds": null
-    },
-    {
-      "id": "EqcS13Fho_s",
-      "title": "Netanyahu ousted as Eisenkot wins Knesset vote",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
+      "id": "sNy2XbSyULY",
+      "title": "Gaza Meningitis Outbreak: Hospitals Struggle to Cope with Rising Cases",
+      "source": "Al Jazeera English",
+      "category": "Salud",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EqcS13Fho_s",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/shorts/sNy2XbSyULY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HJALmRFejmc",
+      "title": "El complicado futuro de marius borg: el hijo de mette Marit pone contra las cuerdas al rey noruego",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HJALmRFejmc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_KMihgk99zE",
+      "title": "Buscan a exalcaldesa de Malinalco, Edomex por presuntos nexos con La Nueva Familia Michoacana.",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_KMihgk99zE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zIFs3vLj9pM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L0Stg68NnJY",
-      "title": "'ex-instituteur Gilles Delignac condamné à 20 ans de prison pour agr*ssions s3xuelles",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L0Stg68NnJY",
       "publishedAt": null,
       "durationSeconds": null
     }
