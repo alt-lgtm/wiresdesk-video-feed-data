@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T19:00:17.878Z",
-  "totalArchiveVideos": 10697,
+  "generatedAt": "2026-12-12T19:30:26.943Z",
+  "totalArchiveVideos": 10705,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "bpSWnpMifJw",
+      "title": "Syrian activist returns to Sednaya prison where he was detained | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bpSWnpMifJw",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "huL5xPTcIkA",
@@ -1732,6 +1744,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xGY9bnz4YaE",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "Dt5RRBziNM4",
+      "title": "Un goûter spécial en l'honneur des jumelles pandas du zoo de Beauval avant leur départ",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dt5RRBziNM4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CZZkslW8E8Q",
+      "title": "Leïla Bekhti dans Le monde d'Élodie",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CZZkslW8E8Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "shfX1xdF_qI",
+      "title": "Man killed in Islamic center attack was volunteering",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/shfX1xdF_qI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HMvQ7Dgfyco",
+      "title": "Carnival Cruise Line agrees to $10 million pollution settlement",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HMvQ7Dgfyco",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dpw2UyIqJa8",
+      "title": "Why Amanda Seyfried Didn’t Like Billy Evans",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dpw2UyIqJa8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Zd57brBIUNs",
+      "title": "‘Targeted attack’: Milwaukee mosque shooter posted White nationalist views online",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zd57brBIUNs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "U7AVC8dt_jw",
+      "title": "🎭 Broadway's 'Mix and Master' spins tale of Bronx record shop's fate",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U7AVC8dt_jw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8LT0NQau7IA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zzP_h9RGuZ4",
-      "title": "Kyiv car explosion: Ukraine says investigation launched into ‘terrorist attack’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zzP_h9RGuZ4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tVfGUlRPnrY",
-      "title": "Ukrainian general among four killed after car explodes in Kyiv city centre, reports say",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tVfGUlRPnrY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dOz363cwIVU",
-      "title": "Punch the monkey, famous for cuddling a stuffie, dies at 1",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dOz363cwIVU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LmLfWsfKQ3k",
-      "title": "Empresário denuncia indícios de que dono de laboratório fez norma da Anvisa sobre emagrecedores",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LmLfWsfKQ3k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PiB7pCzPWv8",
-      "title": "🔝 📰 #TopNews | ¿Vais a hacer el amigo invisible esta Navidad?",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PiB7pCzPWv8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H7CYrKKSqek",
-      "title": "Torino, aperta la cattedrale dei libri: la sala lettura più grande d'Europa",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H7CYrKKSqek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gI0dyJXkcpA",
-      "title": "‘The era of colonial domination is over’ says Ghana’s president",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gI0dyJXkcpA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jjn2aIP6P-8",
-      "title": "Nasa: l'Italie chargée de construire une \"maison\" sur la Lune",
-      "source": "BFMTV",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jjn2aIP6P-8",
       "publishedAt": null,
       "durationSeconds": null
     }
