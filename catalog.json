@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T22:00:17.859Z",
-  "totalArchiveVideos": 10733,
+  "generatedAt": "2026-12-12T22:30:17.647Z",
+  "totalArchiveVideos": 10737,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "UYqQbU4tQAI",
+      "title": "Passeio beneficente reúne quase mil Papais Noéis no centro de Londres",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UYqQbU4tQAI",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "LszLSHLO27M",
@@ -1732,6 +1744,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2-qn22gFaVQ",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "UPLH8mWZ_jQ",
+      "title": "Rallies held across the country demand justice for Jacky Liang",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UPLH8mWZ_jQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oTbnpHUBDLQ",
+      "title": "German couple sets record with 650 Christmas trees in their home",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oTbnpHUBDLQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_vcBbaLb3GE",
+      "title": "¿Y LAS CÚPULAS? Operación Enjambre y los cuestionamientos al gobierno de Delfina Gómez",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_vcBbaLb3GE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/JcOBgqqaTeQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JP-PxEbWclM",
-      "title": "Morre Punch, macaco que foi \"adotado\" por orangotango de pelúcia | CNN BRASIL",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JP-PxEbWclM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CrGODY2D8rM",
-      "title": "Les sommets enneigés du pic Tiantan, en Chine",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CrGODY2D8rM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8-vUgqBqMa4",
-      "title": "Denuncian TORTURAS y falta de ALIMENTOS en megacárcel de COSTA RICA #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8-vUgqBqMa4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "02Be-hpqvSg",
-      "title": "Machtwechsel in Israel: Eisenkot löst Netanjahu ab | #israel #netanjahu #eisenkot",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/02Be-hpqvSg",
       "publishedAt": null,
       "durationSeconds": null
     }
