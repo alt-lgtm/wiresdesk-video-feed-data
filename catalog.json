@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T19:51:47.699Z",
-  "totalArchiveVideos": 10707,
+  "generatedAt": "2026-12-12T20:18:17.656Z",
+  "totalArchiveVideos": 10712,
   "count": 500,
   "videos": [
     {
@@ -1687,39 +1687,63 @@
       "durationSeconds": null
     },
     {
-      "id": "9yWmxfueytI",
-      "title": "TANIA LARIOS | Nuevo choque en el Congreso por destrozos en TV Azteca",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9yWmxfueytI",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "TXGH68OYrIM",
-      "title": "Ninguém constrói algo grandioso sozinho: a visão de Liderança do CEO da Cielo",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TXGH68OYrIM",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "d29QFiFn_Y4",
-      "title": "Le père de Valentin, tué à Nîmes, s’adresse au meurtrier: “Vous avez condamné notre fils”",
-      "source": "BFMTV",
+      "id": "uzZAcDMvdEw",
+      "title": "Jean-Luc Mélenchon reçoit un accueil chaleureux aux Antilles",
+      "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d29QFiFn_Y4",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/uzZAcDMvdEw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "O_mP50AsCac",
+      "title": "Intense battles underway in southern Yemen",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/O_mP50AsCac",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TcMPc8xSpNQ",
+      "title": "PMOS Periods: What’s Really Happening?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TcMPc8xSpNQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QuIeh4cs19M",
+      "title": "Is AI exposing crypto's deeper problems? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QuIeh4cs19M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gZRcGHggs54",
+      "title": "Adam Hamawy on why Israel and RFK Jr should be held accountable by Democrats",
+      "source": "The Guardian",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gZRcGHggs54",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FFtb71A1vRY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EGcifEhvkX8",
-      "title": "#YaTDigo: Performance protesta",
-      "source": "RTVE Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EGcifEhvkX8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8LT0NQau7IA",
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8LT0NQau7IA",
       "publishedAt": null,
       "durationSeconds": null
     }
