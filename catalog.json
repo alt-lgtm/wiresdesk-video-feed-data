@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T08:49:57.047Z",
-  "totalArchiveVideos": 10538,
+  "generatedAt": "2026-12-12T09:28:27.010Z",
+  "totalArchiveVideos": 10542,
   "count": 500,
   "videos": [
     {
@@ -1792,6 +1792,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZanW3WKJCCg",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "y8T11C_gRrc",
+      "title": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y8T11C_gRrc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9yCr0h7V6dI",
+      "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9yCr0h7V6dI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FufNrkIuKFk",
+      "title": "Sammeklage gegen Vodafone: Rund 200 Euro Geld zurück?  #tagesschau #nachrichten #vodafone #klage",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FufNrkIuKFk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OdR5-HHJRC4",
+      "title": "La respuesta de Ayuso al escrache durante la presentación de «Íntimo»",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OdR5-HHJRC4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ASCtrqOFI8s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R_uhhSiGbgA",
-      "title": "GTA 6's Manni L Perez wins best performance at Game Awards. #GTA6 #BBCNews",
-      "source": "BBC News",
-      "category": "Cultura",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R_uhhSiGbgA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EcbZYwttTzE",
-      "title": "Game Awards : les images du triomphe de « GTA  VI » aux Oscars du jeu vidéo",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EcbZYwttTzE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nVJhmfEM2_E",
-      "title": "Euronews Culture's Film of the Week: 'NAZA' - the award-winning documentary Israel doesn't want...",
-      "source": "Euronews English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nVJhmfEM2_E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kctbe0cnp4w",
-      "title": "Nuevo terremoto en Caracas alarma a los vecinos",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kctbe0cnp4w",
       "publishedAt": null,
       "durationSeconds": null
     }
