@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T23:00:17.943Z",
-  "totalArchiveVideos": 10989,
+  "generatedAt": "2026-12-13T23:30:17.846Z",
+  "totalArchiveVideos": 10996,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "ckEWvIIN5tk",
+      "title": "Flávio Dino antecipa voto e defende início da escala 5x2 na quarta-feira (16)",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ckEWvIIN5tk",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "i2dPK0f-YLU",
@@ -1507,15 +1519,75 @@
       "durationSeconds": null
     },
     {
-      "id": "7s_hQd6ZfVo",
-      "title": "Armed individual 'saved hundreds of lives' at Milwaukee mosque, chief says",
-      "source": "CNN",
+      "id": "d-w-L3mMJAs",
+      "title": "Canadian woman covers Christmas trees in Hot Wheels cars",
+      "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7s_hQd6ZfVo",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/d-w-L3mMJAs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Xl13TR9tcm0",
+      "title": "Coyotes play on ice in Lake Tahoe",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Xl13TR9tcm0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2zBk9aIzM1s",
+      "title": "Smoking car rolls backwards into high-speed traffic",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2zBk9aIzM1s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tKzj9CWC5EU",
+      "title": "Bruno Braquehais, le photographe de la Commune • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tKzj9CWC5EU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BGp7VbXbHi8",
+      "title": "Llegada de Sheinbaum a la Cumbre del G20 en Miami #shorts",
+      "source": "EL PAÍS",
+      "category": "Deportes",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BGp7VbXbHi8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fi5Cd8vqSPU",
+      "title": "Agente obligado a renunciar tras usar una pistola eléctrica y detener a una mujer de 70 años",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fi5Cd8vqSPU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/p3b7H0TvBYs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sPzk0hsTq78",
-      "title": "Maryland declares State of Emergency over cyberattacks",
-      "source": "Al Jazeera English",
-      "category": "Tecnología",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sPzk0hsTq78",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V8Ehh_6UaLM",
-      "title": "Zelenskyy backs Trump's holiday ceasefire proposal as Trump says Putin agreed to truce",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V8Ehh_6UaLM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "04VdBo2EzHs",
-      "title": "Senate passes funding bill to avoid government shutdown",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/04VdBo2EzHs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M2RGnVERbeg",
-      "title": "Russian strikes on buses in Zaporizhzhia kill at least 25 | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M2RGnVERbeg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MoH_zIwG0JU",
-      "title": "Group gathers down the street from Milwaukee Islamic center to pray during sunset",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MoH_zIwG0JU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3QzuCz-Bm14",
-      "title": "Análise: Dino articula revide a Mendonça no caso Master | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3QzuCz-Bm14",
       "publishedAt": null,
       "durationSeconds": null
     }
