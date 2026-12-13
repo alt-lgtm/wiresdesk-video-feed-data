@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T22:00:17.563Z",
-  "totalArchiveVideos": 10984,
+  "generatedAt": "2026-12-13T22:18:17.880Z",
+  "totalArchiveVideos": 10985,
   "count": 500,
   "videos": [
     {
@@ -1504,6 +1504,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RKuDpGVnHwQ",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "yzTq6c8ARk0",
+      "title": "Rouler en Belgique va devenir payant",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yzTq6c8ARk0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QtaA7rxjUmo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GhonMkynzIU",
-      "title": "Police: Islamic center shooting suspect is 19-year-old man",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GhonMkynzIU",
       "publishedAt": null,
       "durationSeconds": null
     }
