@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T07:25:17.902Z",
-  "totalArchiveVideos": 10785,
+  "generatedAt": "2026-12-13T08:00:18.263Z",
+  "totalArchiveVideos": 10786,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "rRBiHcZ_o30",
+      "title": "Mayenne: en cinq ans, ils ont eu quatre paires de jumeaux",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rRBiHcZ_o30",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "uy2RVITdCSQ",
@@ -893,18 +905,6 @@
       "url": "https://www.youtube.com/shorts/B5XQrYKKYI4",
       "publishedAt": "2026-12-11T17:20:01.000Z",
       "durationSeconds": 21
-    },
-    {
-      "id": "OYiXUQqmIac",
-      "title": "Kriminelle Ausländer abschieben: Was gilt aber für Höckes Pressesprecher? | #lanz #afd #weidel",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OYiXUQqmIac",
-      "publishedAt": "2026-12-11T17:00:08.000Z",
-      "durationSeconds": 98
     },
     {
       "id": "47dPRZy6HEM",
