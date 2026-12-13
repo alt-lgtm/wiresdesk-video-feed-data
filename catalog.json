@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T19:30:17.800Z",
-  "totalArchiveVideos": 10957,
+  "generatedAt": "2026-12-13T20:00:27.416Z",
+  "totalArchiveVideos": 10965,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "Gq6ko0Qs7dQ",
+      "title": "Agostina Hein y el mayor sacrificio que tiene que hacer: \"Se hace insostenible\"",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Gq6ko0Qs7dQ",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "3qJ6WULKADk",
@@ -1507,15 +1519,87 @@
       "durationSeconds": null
     },
     {
-      "id": "5x03yS84lyE",
-      "title": "Familia de Puebla adopta a perrito peregrino que los acompañó en su caminata a la Basílica",
-      "source": "Azteca Noticias",
+      "id": "zuVC8zJTkF4",
+      "title": "Epstein Connected Dozens of Men to Women He Abused",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zuVC8zJTkF4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aD4PUTKAWg4",
+      "title": "Los 18 argentinos deportados por ICE se reencontraron con sus familias en Ezeiza",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aD4PUTKAWg4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "V_pxCGRXO9I",
+      "title": "El elenco de The Office se reunió 13 años después y emocionó a los fanáticos",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/V_pxCGRXO9I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_MU9Hpe6Jrg",
+      "title": "Giran orden de aprehensión contra alcaldesa de Malinalco, Marlen 'N'",
+      "source": "Milenio",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5x03yS84lyE",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/_MU9Hpe6Jrg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oFgHASDxw6k",
+      "title": "Barco que naufragou no litoral gaúcho já havia afundado há 17 anos em SC",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oFgHASDxw6k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mg2UTAtCtKI",
+      "title": "🔴 Rescatan una neumática con 73 inmigrantes tras ocho días sin llegadas a Canarias",
+      "source": "Antena 3 Noticias",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mg2UTAtCtKI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DeE_xfi_jJ0",
+      "title": "The media pile-onon Peace Prize winner Navi Pillay | The Listening Post #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DeE_xfi_jJ0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4nK_bYsfEA4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DbPwg-bQmG0",
-      "title": "Crowd chants for Mussolini’s great-grandson at soccer match",
-      "source": "NBC News",
-      "category": "Deportes",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DbPwg-bQmG0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LKHR7A3SH2w",
-      "title": "Cinco dos resgatados do naufrágio de barco pesqueiro no RS já tiveram alta #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LKHR7A3SH2w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kPXLzlyInrQ",
-      "title": "PGR pede mais tempo para a implementação da escala 5x2 #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kPXLzlyInrQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "utK-c5m8dPA",
-      "title": "Sanremo 77, a sorpresa i big in gara saranno 25: ecco tutti i nomi",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/utK-c5m8dPA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2_8OiIzP7DY",
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’ | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2_8OiIzP7DY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gV6z2BPUiqo",
-      "title": "Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gV6z2BPUiqo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QbMA0YFZDmE",
-      "title": "Tips for greener holidays, from Christmas trees to gift wrap",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QbMA0YFZDmE",
       "publishedAt": null,
       "durationSeconds": null
     }
