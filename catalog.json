@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T03:00:17.576Z",
-  "totalArchiveVideos": 10764,
+  "generatedAt": "2026-12-13T03:30:26.969Z",
+  "totalArchiveVideos": 10766,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "dVc2OxeiCSI",
+      "title": "Ohio State receiver Jeremiah Smith wins 2026 Heisman Trophy",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dVc2OxeiCSI",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "ngMYxTOqUS0",
@@ -1723,27 +1735,15 @@
       "durationSeconds": null
     },
     {
-      "id": "RgRy2U0QSMs",
-      "title": "Nowy zwiastun, Lady Gaga i ulica Geralta z Rivii. Czyli szał wokół Wiedźmina 4 #tvn24",
-      "source": "TVN24",
+      "id": "6xALWn2u0V4",
+      "title": "Vance warns against the rise of socialism in US",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RgRy2U0QSMs",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "donmFqPgr3g",
-      "title": "Average ChatGPT query uses one-fifth teaspoon of water, OpenAI says",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/donmFqPgr3g",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/6xALWn2u0V4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
