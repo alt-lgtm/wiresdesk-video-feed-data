@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T03:30:26.969Z",
-  "totalArchiveVideos": 10766,
+  "generatedAt": "2026-12-13T04:00:17.828Z",
+  "totalArchiveVideos": 10768,
   "count": 500,
   "videos": [
+    {
+      "id": "0p90b1B3BLo",
+      "title": "Israelis rally for and against new government | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
+      "publishedAt": "2026-12-13T03:56:24.000Z",
+      "durationSeconds": 51
+    },
     {
       "id": "dIbeAd0hXAE",
       "title": "Conte tira fuori l'IA di FdI: \"Vi smentisce sul Superbonus\". Donzelli sale sul palco: \"Leggi fino in",
@@ -857,18 +869,6 @@
       "url": "https://www.youtube.com/shorts/OYiXUQqmIac",
       "publishedAt": "2026-12-11T17:00:08.000Z",
       "durationSeconds": 98
-    },
-    {
-      "id": "7CdSBNc0aEI",
-      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7CdSBNc0aEI",
-      "publishedAt": "2026-12-11T16:50:07.000Z",
-      "durationSeconds": 80
     },
     {
       "id": "47dPRZy6HEM",
@@ -1723,15 +1723,15 @@
       "durationSeconds": null
     },
     {
-      "id": "Ltw6cBID6sY",
-      "title": "A volta da extrema direita na Alemanha",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "PKcKt9CZBmo",
+      "title": "Steve Kornacki signs off after the final election night of 2026",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ltw6cBID6sY",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/PKcKt9CZBmo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
