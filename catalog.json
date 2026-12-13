@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T18:00:18.061Z",
-  "totalArchiveVideos": 10938,
+  "generatedAt": "2026-12-13T18:30:26.875Z",
+  "totalArchiveVideos": 10944,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "jkK2bMc1n9c",
+      "title": "Un laser vert traverse le ciel parisien",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jkK2bMc1n9c",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "Br_gVgQ30I4",
+      "title": "House inspired by 'Up' takes flight in Southern California",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Br_gVgQ30I4",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "h7mMDTcSH7Y",
@@ -1552,6 +1576,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/O65PsOtN4n8",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "o1sT4_JubKg",
+      "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/o1sT4_JubKg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8EYuGjer7kw",
+      "title": "GOP Sen. Cassidy rejects Vance’s populism as fix for affordability",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8EYuGjer7kw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vzN5m7A0ZUM",
+      "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vzN5m7A0ZUM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6vUmEGJWdIY",
+      "title": "¿Sabotaje o accidente? Serbia busca respuestas tras las devastadoras explosiones en una fábrica",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6vUmEGJWdIY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1TuyBaqF1EQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8Vg9QhRe6IU",
-      "title": "Police give details of deadly shooting at Islamic center in Milwaukee",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8Vg9QhRe6IU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pUcRwE7TKOo",
-      "title": "Two dead, including gunman, following Milwaukee shooting",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pUcRwE7TKOo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "taP2KpQTzX0",
-      "title": "Shooter kills 1, injures another at Milwaukee mosque",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/taP2KpQTzX0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2tBv_5rCeMQ",
-      "title": "AOC’s Senate run brings fresh messages to a sticky note wall of support",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2tBv_5rCeMQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3ugYkC-QpiI",
-      "title": "Caso Jeff Machado: produtor é condenado a 44 anos de prisão por assassinato e mais crimes #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3ugYkC-QpiI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jpyJfI5xhYk",
-      "title": "What we know about the Milwaukee mosque shooting",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jpyJfI5xhYk",
       "publishedAt": null,
       "durationSeconds": null
     }
