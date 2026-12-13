@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T05:30:17.795Z",
-  "totalArchiveVideos": 10773,
+  "generatedAt": "2026-12-13T05:34:26.898Z",
+  "totalArchiveVideos": 10774,
   "count": 500,
   "videos": [
     {
@@ -1684,6 +1684,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TNufPDujlR4",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "J3vWQtvuIpE",
+      "title": "Protests in Italy call for Meloni’s resignation over high cost of living | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J3vWQtvuIpE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IYts13ELKlE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BEWU4S0Mfmk",
-      "title": "Punch the monkey dies aged one. #Japan #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BEWU4S0Mfmk",
       "publishedAt": null,
       "durationSeconds": null
     }
