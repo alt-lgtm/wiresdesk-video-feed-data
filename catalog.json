@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T09:48:17.667Z",
-  "totalArchiveVideos": 10807,
+  "generatedAt": "2026-12-13T10:30:17.762Z",
+  "totalArchiveVideos": 10813,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "8IlwwTMLUj8",
+      "title": "De Lisboa a Roma, protestos contra o custo de vida e falta de habitação voltam às ruas",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8IlwwTMLUj8",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "6dDCljd1fZc",
@@ -1591,15 +1603,63 @@
       "durationSeconds": null
     },
     {
-      "id": "tqX7A96IdVs",
-      "title": "Tennessee town picks fried bologna sandwich to lead Christmas parade",
-      "source": "ABC News",
+      "id": "1fq5SW4FeQU",
+      "title": "Imágenes de dron muestran las manifestaciones a favor y en contra del Gobierno de Gadi Eisenkot",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1fq5SW4FeQU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mu5rT3TkbU0",
+      "title": "Escaped tiger captured after eight-day hunt in India",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tqX7A96IdVs",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/mu5rT3TkbU0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qb5L0sE-CZw",
+      "title": "Taniec jak z \"To właśnie miłość\" #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qb5L0sE-CZw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "asaSVlwVyYM",
+      "title": "'Piles of mattresses' as donations pour in for Serbia blast victims. #Baric #Serbia #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/asaSVlwVyYM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MNqhxWAnZpA",
+      "title": "Noemi Bocchi replica alle critiche su Totti in puntata: \"Era lì per me\"",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MNqhxWAnZpA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1_ICdj29GIY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SstEuccRQyA",
-      "title": "AfD-Verbotsverfahren: Warum Hubig jetzt Tempo macht | #AfD #Hubig #Prüfverfahren #illner",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SstEuccRQyA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qBM9C2sX_Fc",
-      "title": "Meet the paediatric nurse fighting to save malnourished children amid shortages",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qBM9C2sX_Fc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aP700iV-CeU",
-      "title": "Israel has a new government: What will be Eisenkot's priorities?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aP700iV-CeU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bji548-Khj4",
-      "title": "El PSOE desconfía de la mano derecha de Sánchez: ¿Una revancha contra el PP desde Moncloa?",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bji548-Khj4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QGkz3JRo8A8",
-      "title": "Russian strikes on Zaporizhzhia, southern Ukraine, kills 25 people, local officials say. #BBCNews",
-      "source": "BBC News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QGkz3JRo8A8",
       "publishedAt": null,
       "durationSeconds": null
     }
