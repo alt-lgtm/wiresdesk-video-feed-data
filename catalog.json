@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T22:18:17.880Z",
-  "totalArchiveVideos": 10985,
+  "generatedAt": "2026-12-13T23:00:17.943Z",
+  "totalArchiveVideos": 10989,
   "count": 500,
   "videos": [
+    {
+      "id": "xQMm4Q_bU4E",
+      "title": "Pope Leo announces first batch of cardinals",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xQMm4Q_bU4E",
+      "publishedAt": "2026-12-13T22:59:50.000Z",
+      "durationSeconds": 88
+    },
     {
       "id": "Qm4XPuzLKMI",
       "title": "No tocan a Duarte ni a Taddei porque operaron el poder y las elecciones",
@@ -77,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "i2dPK0f-YLU",
+      "title": "Saudi-backed Yemeni government forces clash with Houthis in Taiz | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/i2dPK0f-YLU",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "704oPARzRpU",
@@ -1495,15 +1519,27 @@
       "durationSeconds": null
     },
     {
-      "id": "RKuDpGVnHwQ",
-      "title": "Subastan el icónico vestido de la venganza de Lady Di",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
+      "id": "Q_4ruVigbP8",
+      "title": "Un avión acrobático se estrelló e incendió durante una exhibición en Santa Teresita",
+      "source": "LA NACION",
+      "category": "Ciencia",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RKuDpGVnHwQ",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/Q_4ruVigbP8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6qNX_IezKAg",
+      "title": "US measles outbreak: Health workers battle to vaccinate Amish community",
+      "source": "Al Jazeera English",
+      "category": "Salud",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6qNX_IezKAg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3QzuCz-Bm14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2Kf31onOC9k",
-      "title": "Un pasajero golpeó y amenazó a un chofer de taxi por app en Polanco tras pedirle no fumar",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2Kf31onOC9k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "64UF4QUhjGo",
-      "title": "Key hearing for teen connected in fatal attack on Brooklyn chef delayed",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/64UF4QUhjGo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QtaA7rxjUmo",
-      "title": "PERROS PEREGRINOS son VÍCTIMAS del abandono en la BASÍLICA #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QtaA7rxjUmo",
       "publishedAt": null,
       "durationSeconds": null
     }
