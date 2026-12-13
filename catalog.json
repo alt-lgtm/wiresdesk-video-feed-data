@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T04:09:26.891Z",
-  "totalArchiveVideos": 10770,
+  "generatedAt": "2026-12-13T05:00:17.730Z",
+  "totalArchiveVideos": 10771,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "7D_jg7Uyovk",
+      "title": "Child chess prodigy in the making? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7D_jg7Uyovk",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "dVc2OxeiCSI",
@@ -1683,18 +1695,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/038fcW7mnvE",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "uStHM7-DoJM",
-      "title": "🇮🇱 Fin de la era Netanyahu: el exjefe del Ejército Gadi Eisenkot, nuevo primer ministro de Israel 🏛️",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uStHM7-DoJM",
       "publishedAt": "2026-12-11",
       "durationSeconds": null
     },
