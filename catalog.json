@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T08:56:26.110Z",
-  "totalArchiveVideos": 10794,
+  "generatedAt": "2026-12-13T09:30:26.923Z",
+  "totalArchiveVideos": 10802,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "6dDCljd1fZc",
+      "title": "Krieg nachspielen: In den USA sind „Reenactments“ ein beliebtes Hobby #usa #tagesschau",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6dDCljd1fZc",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "5eAazSlJ6wk",
+      "title": "Ousted Netanyahu minister clashes with police during ‘death to Arabs’ protests",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5eAazSlJ6wk",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "dIbeAd0hXAE",
@@ -1612,6 +1636,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/tdqpt7_yfNU",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "Zxfv3JQXmpc",
+      "title": "\"Dune 3\": Zendaya évoque la difficulté de tourner en plein désert",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zxfv3JQXmpc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pAIH99iVKXg",
+      "title": "Isar Aerospace: Raketenproduktion im großen Stil | #weltraum #raumfahrt #spacex #musk",
+      "source": "ZDFheute",
+      "category": "Ciencia",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pAIH99iVKXg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7Lm1NKh030M",
+      "title": "De Lisboa a Roma, las protestas por la vivienda y el coste de vida vuelven a las calles",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7Lm1NKh030M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PS_SHq_QPzA",
+      "title": "Teen female driver targeting Formula 1 history | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PS_SHq_QPzA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BC5qxPnfZcg",
+      "title": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BC5qxPnfZcg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "e098RR4eCO0",
+      "title": "Protestas en más de 40 ciudades alemanas piden al Tribunal Constitucional revisar a la AfD",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e098RR4eCO0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/g-NtaX9EPw4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_cNNvSLlgc0",
-      "title": "Rysunki przedszkolaków jako iluminacje świąteczne w Czechach 🤩  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_cNNvSLlgc0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gN-QbCuamzo",
-      "title": "Meloni in Parlamento su bilancio UE e Ucraina",
-      "source": "Fanpage.it",
-      "category": "Política",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gN-QbCuamzo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TQEYJUQfcDY",
-      "title": "Chi vincerebbe le elezioni se si votasse oggi?",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TQEYJUQfcDY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TU5c55shgf8",
-      "title": "➡️ Jornada de puertas abiertas en el Congreso y los ciudadanos piden más unidad y menos crispación",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TU5c55shgf8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b4jAM2aOZoQ",
-      "title": "Guerre en Ukraine: une frappe russe sur un bus fait au moins 20 morts et onze blessés",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b4jAM2aOZoQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SXtvnJZTT1I",
-      "title": "Putin appears to forget Russian national anthem on live television | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SXtvnJZTT1I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wCVEXSJk5ek",
-      "title": "Mitglied in Sachsen-Anhalts AfD-Regierung: CDU entzieht Mohring Mitgliedsrechte | #mohring #afd",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wCVEXSJk5ek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZqtPKf-2bB4",
-      "title": "Amazon driver surprised with over $5,000 after singing to video doorbell",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZqtPKf-2bB4",
       "publishedAt": null,
       "durationSeconds": null
     }
