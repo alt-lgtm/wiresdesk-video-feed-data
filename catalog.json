@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T16:00:27.022Z",
-  "totalArchiveVideos": 10906,
+  "generatedAt": "2026-12-13T16:30:17.843Z",
+  "totalArchiveVideos": 10913,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "IOhqonbJ8fI",
+      "title": "Spedizione punitiva partita da una lite sui social: grave un ventenne",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IOhqonbJ8fI",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "N9dvEL8anqM",
+      "title": "Serbie : au lendemain de l’explosion dans une usine, la population locale se mobilise",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N9dvEL8anqM",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "Kddj5wD4d2g",
+      "title": "Prosecutors urge life sentence for Luigi Mangione in UnitedHealthcare CEO's death",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Kddj5wD4d2g",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "doZqmqCnRnY",
@@ -1504,6 +1540,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gQmcRNfRsKA",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "3H4f1QQKOA8",
+      "title": "Jerusalem Daily: Israelis protest new government",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3H4f1QQKOA8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WnXIlorb-ng",
+      "title": "Jacky Liang’s family arrives for subway vigil",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WnXIlorb-ng",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EnawhVRmRkA",
+      "title": "Sen. Thom Tillis says JD Vance can’t ‘recreate that magic’ of Trump in 2028",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EnawhVRmRkA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sqwgwNvHIi0",
+      "title": "Death toll rises in massive Serbian explosion",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sqwgwNvHIi0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nk47KvNsat8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l7AEary5dHc",
-      "title": "Sheinbaum habló en ´La Mañanera del Pueblo' sobre el proceso de extradición de Inés Gómez Mont",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l7AEary5dHc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KvgiOW6EnV4",
-      "title": "La presidenta informo que Horacio Duarte esta hospitalizado pero fuera de peligro",
-      "source": "Milenio",
-      "category": "Salud",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KvgiOW6EnV4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_Zo5WY6g8XQ",
-      "title": "Meet Israel's new Prime Minister Gadi Eisenkot",
-      "source": "Associated Press",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_Zo5WY6g8XQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bW72TyI1CAw",
-      "title": "Police swarm scene of Milwaukee mosque shooting | #ajshorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bW72TyI1CAw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ECyjVuqD86Q",
-      "title": "Dominique de Villepin estime que David Lisnard représente “un monde d’inégalités”",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ECyjVuqD86Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oucBstqStok",
-      "title": "BARACK OBAMA pide decir la verdad para RECUPERAR LA CONFIANZA en la democracia #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oucBstqStok",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FHvmmL32-Kk",
-      "title": "Colombian forces kill 20 FARC dissidents in air strike on camp",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FHvmmL32-Kk",
       "publishedAt": null,
       "durationSeconds": null
     }
