@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T00:58:27.012Z",
-  "totalArchiveVideos": 10755,
+  "generatedAt": "2026-12-13T01:30:17.560Z",
+  "totalArchiveVideos": 10758,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "8sgp298cO4s",
+      "title": "Del desacuerdo al chapulineo: Morena y el Verde en Tabasco | #Voces",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8sgp298cO4s",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "FWnU37iKBNs",
@@ -1708,6 +1720,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/B4YcavYyDaA",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "ML8KxsRZEY8",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed? | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ML8KxsRZEY8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MraF_zcJzeM",
+      "title": "Everest’s ‘Green Boots’ remembered after 30 years",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MraF_zcJzeM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IBGgbyoTP2I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PYaMRxcru7w",
-      "title": "Injured hiker rescued from 11,000-foot California mountain",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PYaMRxcru7w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2lopBqmW9W4",
-      "title": "Spain back in EU migration spotlight as Canary Islands crossings hit record high",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2lopBqmW9W4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TNwvyZNwlg8",
-      "title": "Renzi show ad Atreju nel confronto con Bignami: \"Frutta e verdura costano il 31% in più. Non è colpa",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TNwvyZNwlg8",
       "publishedAt": null,
       "durationSeconds": null
     }
