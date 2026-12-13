@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T15:30:17.939Z",
-  "totalArchiveVideos": 10899,
+  "generatedAt": "2026-12-13T16:00:27.022Z",
+  "totalArchiveVideos": 10906,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "doZqmqCnRnY",
+      "title": "Philippines : un hélicoptère s'écrase peu après son décollage",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/doZqmqCnRnY",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "uFWJVoal268",
+      "title": "Una anciana de 70 años, rociada con gas pimienta y electrocutada varias veces por un policía",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uFWJVoal268",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "rpCzMRjxgNc",
+      "title": "Should Israel be suspended from international basketball?",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rpCzMRjxgNc",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "TxcZ8wUp4BA",
@@ -1468,6 +1504,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gQmcRNfRsKA",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "NLSLXs4jqJw",
+      "title": "Bicho-preguiça é resgatado pela PM de SP e 'passeia' de viatura policial",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NLSLXs4jqJw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5giv0oDmnd0",
+      "title": "Capturan en India al tigre fugitivo tras más de una semana de búsqueda",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5giv0oDmnd0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TdnydJY0ASw",
+      "title": "President Trump, Xi meeting to headline G20 summit in Florida",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TdnydJY0ASw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qWagHfpruL0",
+      "title": "Zohran Mamdani says voters are ‘hungry for a new kind of politics’ for 2028",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qWagHfpruL0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FHvmmL32-Kk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "142BZd7j8Q8",
-      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/142BZd7j8Q8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lQJxNWfBvE0",
-      "title": "Doctor explains the ‘mystery virus’ that has many feeling sick",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lQJxNWfBvE0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b9KS9jl9SE8",
-      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b9KS9jl9SE8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "caFlBo1bGvQ",
-      "title": "China shows new military tech at Zhuhai Airshow",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/caFlBo1bGvQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mYLxYhCi8xk",
-      "title": "Is waking up at 3 a.m. to workout actually healthy?",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mYLxYhCi8xk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ovDZhCM6iXU",
-      "title": "Meet the priest who went viral on drums",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ovDZhCM6iXU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZQBITuKNByI",
-      "title": "El mejor café de especialidad de Chacagiales",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZQBITuKNByI",
       "publishedAt": null,
       "durationSeconds": null
     }
