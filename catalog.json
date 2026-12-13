@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T20:00:27.416Z",
-  "totalArchiveVideos": 10965,
+  "generatedAt": "2026-12-13T20:22:21.000Z",
+  "totalArchiveVideos": 10969,
   "count": 500,
   "videos": [
     {
@@ -1516,6 +1516,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/aP_D3NnkV5c",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "bS4KwVqqYyA",
+      "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bS4KwVqqYyA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OdF4wVXsG6o",
+      "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OdF4wVXsG6o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Bv0ttMTbdu4",
+      "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+      "source": "Euronews English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bv0ttMTbdu4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5MB2iJi0Z94",
+      "title": "Accusé de vi0lences s*xuelles, Juan Branco obtient un non-lieu",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5MB2iJi0Z94",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RxyiJ8fazA8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E-Cqhm6GPDs",
-      "title": "Produtor é condenado a mais de 44 anos de prisão pela morte do ator Jeff Machado",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E-Cqhm6GPDs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kunG9jp02EI",
-      "title": "André Mendonça diz ser alvo de tentativa de intimidação após pedido de investigação sobre instituto",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kunG9jp02EI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XtMS5KlVVwE",
-      "title": "‘Not a game’: Milwaukee police chief rebukes shooting at Islamic center",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XtMS5KlVVwE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4nK_bYsfEA4",
-      "title": "Milwaukee Islamic center shooting: Eyewitness speaks to Al Jazeera",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4nK_bYsfEA4",
       "publishedAt": null,
       "durationSeconds": null
     }
