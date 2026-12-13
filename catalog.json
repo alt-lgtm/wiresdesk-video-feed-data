@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T07:00:17.690Z",
-  "totalArchiveVideos": 10781,
+  "generatedAt": "2026-12-13T07:25:17.902Z",
+  "totalArchiveVideos": 10785,
   "count": 500,
   "videos": [
     {
@@ -1675,27 +1675,51 @@
       "durationSeconds": null
     },
     {
-      "id": "Tlr1IBloOws",
-      "title": "Deadly Kyiv car blast probed as possible terror attack",
-      "source": "ABC News",
+      "id": "DrB6Ib6-SkM",
+      "title": "\"I had my bag packed, ready to go to prison\" | Backstory",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "us",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Tlr1IBloOws",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/DrB6Ib6-SkM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "TNufPDujlR4",
-      "title": "El peor Sánchez pone minas en el camino a Feijóo: Delcy Rodríguez, la UE y la Diputación Permanente",
-      "source": "ESdiario TV",
+      "id": "Kyx86IXT2BY",
+      "title": "Miss France 2027: la Miss Nord-Pas-de-Calais Shana Mendes couronnée à 19 ans",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Kyx86IXT2BY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MRbi1JOnkuA",
+      "title": "Air France embauche de plus en plus  de mécaniciennes",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MRbi1JOnkuA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3SKRIJr3GOk",
+      "title": "Donald Trump sobre posible intervención militar en Cuba",
+      "source": "EL PAÍS",
       "category": "Política",
       "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TNufPDujlR4",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/3SKRIJr3GOk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/puNM3N8pFh4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e94qLXLyteg",
-      "title": "Soudan : Une église médiévale révèle un pan méconnu de l’histoire du pays • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e94qLXLyteg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ILgBi1EE3PM",
-      "title": "ZOHRAN MAMDANI celebra JANUCÁ en Nueva York y condena el antisemitismo #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ILgBi1EE3PM",
       "publishedAt": null,
       "durationSeconds": null
     }
