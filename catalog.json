@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-12T23:58:17.738Z",
-  "totalArchiveVideos": 10754,
+  "generatedAt": "2026-12-13T00:58:27.012Z",
+  "totalArchiveVideos": 10755,
   "count": 500,
   "videos": [
     {
@@ -1708,6 +1708,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/B4YcavYyDaA",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "UIEzOfc_Oig",
+      "title": "Tommy Robinson holds Christmas rally ahead of sentencing | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UIEzOfc_Oig",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TNwvyZNwlg8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_XbF4ZNG-GY",
-      "title": "Attenta terr0riste au cœur de Kiev",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_XbF4ZNG-GY",
       "publishedAt": null,
       "durationSeconds": null
     }
