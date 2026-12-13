@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T02:30:17.907Z",
-  "totalArchiveVideos": 10762,
+  "generatedAt": "2026-12-13T03:00:17.576Z",
+  "totalArchiveVideos": 10764,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "ngMYxTOqUS0",
+      "title": "¿Verificar para qué? ¿Hoy No Circula sigue funcionando?⁣⁣",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ngMYxTOqUS0",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "ZZ4EEOYpQLA",
@@ -1735,15 +1747,15 @@
       "durationSeconds": null
     },
     {
-      "id": "B4YcavYyDaA",
-      "title": "Los negocios de josé Bono bajo la lupa: de los aviones a sus inversiones hoteleras en México",
-      "source": "ESdiario TV",
-      "category": "Ciencia",
-      "country": "es",
-      "lang": "es",
+      "id": "0dSo2WYxoE0",
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B4YcavYyDaA",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/0dSo2WYxoE0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BEWU4S0Mfmk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EOp6z3CDdEA",
-      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EOp6z3CDdEA",
       "publishedAt": null,
       "durationSeconds": null
     }
