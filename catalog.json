@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T13:30:17.809Z",
-  "totalArchiveVideos": 10866,
+  "generatedAt": "2026-12-13T14:00:26.960Z",
+  "totalArchiveVideos": 10870,
   "count": 500,
   "videos": [
+    {
+      "id": "hxtl1XKJ3PU",
+      "title": "Luto nacional en Serbia tras la fatídica explosión",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hxtl1XKJ3PU",
+      "publishedAt": "2026-12-13T13:59:58.000Z",
+      "durationSeconds": 76
+    },
     {
       "id": "-XTidnA3Nx4",
       "title": "Consiguen capturar al escurridizo tigre huido en la India",
@@ -29,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "r1jAfbuc5iA",
+      "title": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras #shorts #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r1jAfbuc5iA",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "YkFZE0FEjFQ",
@@ -1528,6 +1552,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7TeOIJWYows",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "ynijNzy4Zew",
+      "title": "Residents remain in shock after Serbia’s Baric explosion | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ynijNzy4Zew",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Lv94ecpGWbo",
+      "title": "Generación: una multitud vibró con Rubius en el final del encuentro",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Lv94ecpGWbo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lDkILPwoT-Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MyKWS3hevnc",
-      "title": "Former quarterbacks look back on 2001 Army-Navy game",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MyKWS3hevnc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "frXRW0J6rRQ",
-      "title": "Former President Obama on how to 'rebuild trust' in democracy",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/frXRW0J6rRQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "clSTygioPwI",
-      "title": "US lawmakers on NAZA and policy on Israel",
-      "source": "The Guardian",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/clSTygioPwI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SIRGEbDfyQA",
-      "title": "'Eisenkot's challenge will be to impose his will'",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SIRGEbDfyQA",
       "publishedAt": null,
       "durationSeconds": null
     }
