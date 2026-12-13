@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T10:30:17.762Z",
-  "totalArchiveVideos": 10813,
+  "generatedAt": "2026-12-13T10:55:17.886Z",
+  "totalArchiveVideos": 10818,
   "count": 500,
   "videos": [
     {
@@ -1600,6 +1600,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QVtchdULl0s",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "x8mkMhXbIQ0",
+      "title": "Gillibrand doesn't rule out run for Senate Democratic leader",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x8mkMhXbIQ0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "H0rp6OBh3XA",
+      "title": "Trump says ‘we’re learning more’ after Milwaukee mosque shooting",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H0rp6OBh3XA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9JP2M2Ejeuo",
+      "title": "\"Ja się cieszę, że nie spadłem niżej\" #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9JP2M2Ejeuo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7ibU9sBXSy4",
+      "title": "Ravagnani contro D'Urso: \"Scorretta sui social\"",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7ibU9sBXSy4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fyssTl2zI6E",
+      "title": "Eleganza ed emozione: Eleonora Daniele regina per una notte",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fyssTl2zI6E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/fJcb2jdzYDM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5PXXY0PF_l4",
-      "title": "Are the UK’s border policies making small boat crossings deadlier?",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5PXXY0PF_l4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XCqmj63y4Ow",
-      "title": "Asaltan a mano armada a dos mujeres en Puebla; las despojan de 200 mil pesos",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XCqmj63y4Ow",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jOgqv4bfbnk",
-      "title": "Valditara sui coltelli a scuola: \"Senza repressione non potremmo intervenire\"",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jOgqv4bfbnk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YJz7oq3jUO0",
-      "title": "Firefighters take on a burning semi-truck in high winds",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YJz7oq3jUO0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1_ICdj29GIY",
-      "title": "Édouard Philippe voit-il filer sa campagne ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1_ICdj29GIY",
       "publishedAt": null,
       "durationSeconds": null
     }
