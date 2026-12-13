@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T05:00:17.730Z",
-  "totalArchiveVideos": 10771,
+  "generatedAt": "2026-12-13T05:30:17.795Z",
+  "totalArchiveVideos": 10773,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "2D_EieBON_U",
+      "title": "30 ans de Mars Attacks!, un film anti-Trump ?",
+      "source": "Franceinfo",
+      "category": "Cultura",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2D_EieBON_U",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "7D_jg7Uyovk",
@@ -1675,27 +1687,15 @@
       "durationSeconds": null
     },
     {
-      "id": "LwSR20Nn0ug",
-      "title": "Homem se agarrou a botijão de gás para sobreviver a naufrágio no RS",
-      "source": "g1",
+      "id": "3rP_-eUPujU",
+      "title": "Why mathematics still needs humans | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LwSR20Nn0ug",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "038fcW7mnvE",
-      "title": "Chilean fashion museum buys Princess Diana’s ‘revenge dress’",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/038fcW7mnvE",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/3rP_-eUPujU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
