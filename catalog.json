@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T04:00:17.828Z",
-  "totalArchiveVideos": 10768,
+  "generatedAt": "2026-12-13T04:09:26.891Z",
+  "totalArchiveVideos": 10770,
   "count": 500,
   "videos": [
     {
@@ -1699,27 +1699,27 @@
       "durationSeconds": null
     },
     {
-      "id": "RSnkNcqiBeE",
-      "title": "Madre y abuelos de Valeria, vinculados a proceso; obligaban a dos niñas a vender dulces",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "id": "ZGwLGGtcv14",
+      "title": "Republicans projected to win Louisiana runoff elections",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RSnkNcqiBeE",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/ZGwLGGtcv14",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Wsj6do-OUIQ",
-      "title": "Ucrânia: três chefes militares entre os quatro mortos na explosão de carro em Kiev",
-      "source": "Euronews Português",
+      "id": "aJY3Ev19UgA",
+      "title": "La UE lanza en Atenas su primera política turística común al tiempo que pacta con la OMT",
+      "source": "Euronews en español",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "global",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Wsj6do-OUIQ",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/aJY3Ev19UgA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
