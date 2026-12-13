@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T16:30:17.843Z",
-  "totalArchiveVideos": 10913,
+  "generatedAt": "2026-12-13T17:00:17.582Z",
+  "totalArchiveVideos": 10917,
   "count": 500,
   "videos": [
+    {
+      "id": "Ye3mkv2IiYY",
+      "title": "Rescatan a 68 perros en Tarragona y atienden a su propietario, en vulnerabilidad extrema",
+      "source": "El Mundo",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ye3mkv2IiYY",
+      "publishedAt": "2026-12-13T16:36:18.000Z",
+      "durationSeconds": 34
+    },
     {
       "id": "e_XaTcbnHr0",
       "title": "💬 ¿Puede la IA romper la seguridad de tu cuenta bancaria o te tu whatsapp?",
@@ -53,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "_RPlhdi7lZM",
+      "title": "Broadway’s ‘A Few Good Men’ cast applauds Sen. Mark Kelly",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_RPlhdi7lZM",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "IOhqonbJ8fI",
@@ -1531,15 +1555,27 @@
       "durationSeconds": null
     },
     {
-      "id": "gQmcRNfRsKA",
-      "title": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "id": "JBeGDs2V2aI",
+      "title": "India and Canada strike landmark trade deal after years of tensions",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gQmcRNfRsKA",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/JBeGDs2V2aI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "caqKM_dyhOg",
+      "title": "Iran’s FM makes historic Libya visit in push for African ties",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/caqKM_dyhOg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iP3jaJ5YcPQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NWUt_BDv7dI",
-      "title": "Sanremo 77, i primi Big in gara: Salmo, Emma, Loredana Bertè, Centomilacarie, Gaia e i Tamango",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NWUt_BDv7dI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NcFYbN7IHH0",
-      "title": "Fusillade dans un centre islamique à Milwaukee",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NcFYbN7IHH0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nk47KvNsat8",
-      "title": "Duckworth blasts Trump and Hegseth after talks collapse on Iran war restrictions",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nk47KvNsat8",
       "publishedAt": null,
       "durationSeconds": null
     }
