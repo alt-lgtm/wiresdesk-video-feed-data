@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T15:00:27.511Z",
-  "totalArchiveVideos": 10891,
+  "generatedAt": "2026-12-13T15:30:17.939Z",
+  "totalArchiveVideos": 10899,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "TxcZ8wUp4BA",
+      "title": "Estados Unidos acolhem cimeira do G20 em Miami numa altura de conflitos globais",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TxcZ8wUp4BA",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "aWrS-pYTyhA",
+      "title": "Denis Villeneuve confiant pour la réalisation du prochain film de la saga \"James Bond\"",
+      "source": "BFMTV",
+      "category": "Cultura",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aWrS-pYTyhA",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "bGfiCaUtGeA",
+      "title": "Trump prepara la cumbre del G20 en Miami, marcada por las guerras en Ucrania y Oriente Medio",
+      "source": "Euronews en español",
+      "category": "Política",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bGfiCaUtGeA",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "hkIo7aTLT_k",
@@ -1111,18 +1147,6 @@
       "durationSeconds": 48
     },
     {
-      "id": "Hqb9z-2vlT8",
-      "title": "PBA: el audio de un comisario pidiendo una oficial \"linda y gauchita\" para recibir a una autoridad",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Hqb9z-2vlT8",
-      "publishedAt": "2026-12-11T20:55:06.000Z",
-      "durationSeconds": 96
-    },
-    {
       "id": "47dPRZy6HEM",
       "title": "Senado dos EUA aprova projeto de financiamento que evita shutdown",
       "source": "GloboNews",
@@ -1447,39 +1471,63 @@
       "durationSeconds": null
     },
     {
-      "id": "m8V3P3s4wlM",
-      "title": "Protesta y tensión en el acto de Milei en Mar del Plata: manifestantes recibieron al presidente",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/m8V3P3s4wlM",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "CPbwx55DL9o",
-      "title": "CONTRADICCIÓN | Rocío Nahle exigió no toquen a su familia, pero días después su secretario atacó",
-      "source": "Azteca Noticias",
+      "id": "RAnL4AMRcHE",
+      "title": "Les humains ont aussi un sonar ! (comme les dauphins)",
+      "source": "Franceinfo",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CPbwx55DL9o",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/RAnL4AMRcHE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "OlEk2cok7t0",
-      "title": "Nail salon worker arrested in alleged attempted poisoning: Police",
-      "source": "ABC News",
+      "id": "zlvh8f9H58M",
+      "title": "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+      "source": "Euronews English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zlvh8f9H58M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EDhdhfAfZHk",
+      "title": "Zohran Mamdani responds to criticism of potential sentence for 13-year-old in Brooklyn chef killing",
+      "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OlEk2cok7t0",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/EDhdhfAfZHk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WM3Beaj8sOs",
+      "title": "NY Sen. Gillibrand weighs in on AOC’s Senate run",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WM3Beaj8sOs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s8jWpS4iIWY",
+      "title": "How Andrew Scott Performs Shakespeare With Life or Death Stakes",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s8jWpS4iIWY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZQBITuKNByI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9KYDiM-tLlM",
-      "title": "Doctor explains the ‘mystery virus’ that has many feeling sick",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9KYDiM-tLlM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sno9j9vBFA4",
-      "title": "RaiNews.it entra al Palafiori in esclusiva per raccontare come sarà Casasanremo 2027",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sno9j9vBFA4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2mLA8cbFt_E",
-      "title": "Accoltella a scuola un compagno di 14 anni e ferisce una professoressa",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2mLA8cbFt_E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UhX1WR7JHhQ",
-      "title": "Fireballs streak across Portugal",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UhX1WR7JHhQ",
       "publishedAt": null,
       "durationSeconds": null
     }
