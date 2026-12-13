@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T06:28:18.314Z",
-  "totalArchiveVideos": 10779,
+  "generatedAt": "2026-12-13T07:00:17.690Z",
+  "totalArchiveVideos": 10781,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/RQdst8dC1Yo",
       "publishedAt": "2026-12-12T14:42:01.000Z",
       "durationSeconds": 69
+    },
+    {
+      "id": "uy2RVITdCSQ",
+      "title": "Größter Sternschnuppen-Regen des Jahres",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uy2RVITdCSQ",
+      "publishedAt": "2026-12-12",
+      "durationSeconds": null
     },
     {
       "id": "2D_EieBON_U",
@@ -1684,6 +1696,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TNufPDujlR4",
       "publishedAt": "2026-12-11",
+      "durationSeconds": null
+    },
+    {
+      "id": "5w1ZUpYcs_Q",
+      "title": "US Senator displays bomb casing decorated for Christmas",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5w1ZUpYcs_Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ILgBi1EE3PM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KC0jfXvX0p8",
-      "title": "VIDEOANÁLISIS: ¿Qué papel jugará Puigdemont en su retorno? #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/KC0jfXvX0p8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z_ylJMzF8Pc",
-      "title": "Ces pancartes des mobilisations lycéennes entrent au musée",
-      "source": "Franceinfo",
-      "category": "Sociedad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z_ylJMzF8Pc",
       "publishedAt": null,
       "durationSeconds": null
     }
