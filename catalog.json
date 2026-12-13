@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T08:00:18.263Z",
-  "totalArchiveVideos": 10786,
+  "generatedAt": "2026-12-13T08:16:26.934Z",
+  "totalArchiveVideos": 10787,
   "count": 500,
   "videos": [
     {
@@ -1663,15 +1663,15 @@
       "durationSeconds": null
     },
     {
-      "id": "gOChfHj9Mtk",
-      "title": "Dino vê indícios contra Mendonça e envia para Fachin caso sobre investigação de instituto",
-      "source": "g1",
+      "id": "aY6H0T0bot8",
+      "title": "Copper price surge fuels thefts at Japanese temples and shrines",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gOChfHj9Mtk",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/aY6H0T0bot8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
