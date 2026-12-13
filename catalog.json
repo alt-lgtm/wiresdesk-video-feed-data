@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T17:30:17.850Z",
-  "totalArchiveVideos": 10932,
+  "generatedAt": "2026-12-13T18:00:18.061Z",
+  "totalArchiveVideos": 10938,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "h7mMDTcSH7Y",
+      "title": "Começa reforço de segurança nas praias do Rio de Janeiro",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/h7mMDTcSH7Y",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "LJv2EaIdl9Y",
+      "title": "Ohio State's Jeremiah Smith wins Heisman",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LJv2EaIdl9Y",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "jVknhnzGYzQ",
@@ -1531,15 +1555,51 @@
       "durationSeconds": null
     },
     {
-      "id": "cb6W7-rFeoo",
-      "title": "Voluntários realizam casamento para atender sonho de noiva entrar com avô em tratamento #shorts #g1",
-      "source": "g1",
+      "id": "TyOAMnp9NeA",
+      "title": "Dos profesores detenidos durante una firma de libros de Ayuso en Madrid",
+      "source": "El Mundo",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cb6W7-rFeoo",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/TyOAMnp9NeA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "F_MnH8s97JI",
+      "title": "How Tom Cruise Said Yes to ‘Digger’",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/F_MnH8s97JI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "x-yfZf1OUXg",
+      "title": "What fuels Nancy Pelosi? Hot dogs, ice cream and bacon-topped donuts",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x-yfZf1OUXg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "y0NUNYgJcG0",
+      "title": "Thousands protests Israel’s newly formed government",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y0NUNYgJcG0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jpyJfI5xhYk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8dwo2w99G6E",
-      "title": "At least one killed in shooting at Milwaukee Islamic centre | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8dwo2w99G6E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OOCekHGcKEc",
-      "title": "🌊 New 'Baywatch' reboot premieres in Los Angeles",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OOCekHGcKEc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KHUn1GGRHDw",
-      "title": "Lionel Messi is now a Barbie Ken Doll",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KHUn1GGRHDw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AOZ7B9xoaYA",
-      "title": "\"Guerra do Putin saiu pela culatra\", diz Vitelio Brustolin",
-      "source": "CNN Brasil",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AOZ7B9xoaYA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R-nb5jTRT3U",
-      "title": "Ukraine : une trêve pendant les fêtes ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R-nb5jTRT3U",
       "publishedAt": null,
       "durationSeconds": null
     }
