@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T03:52:17.903Z",
-  "totalArchiveVideos": 11026,
+  "generatedAt": "2026-12-14T04:28:26.823Z",
+  "totalArchiveVideos": 11029,
   "count": 500,
   "videos": [
     {
@@ -1528,6 +1528,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LSF0Zi3doaI",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "3L2xwfJjwEY",
+      "title": "Navegadora Tamara Klink relata drama vivido em travessia pelo gelo do Ártico: 'Ah, eu vou morrer'",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3L2xwfJjwEY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OmT8ZcPaj4o",
+      "title": "‘Up’ inspired house takes flight in California",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OmT8ZcPaj4o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gj3OOlxwDY8",
+      "title": "Trump to meet France, Italy leaders at G20",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gj3OOlxwDY8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UahHmMSJVak",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ore0bnhoa_A",
-      "title": "El regreso de Puigdemont: así ha embarcado en Bruselas rumbo a Barcelona tras nueve años #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ore0bnhoa_A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WvApJVWevRU",
-      "title": "Álex Grijelmo sobre el diccionario de la RAE: \"Me gustaría que estuviera la palabra estaribel\"",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WvApJVWevRU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kkLIrB4PhMw",
-      "title": "Meet Grogneur, the AI bear attacking all French politicians but one: David Lisnard",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kkLIrB4PhMw",
       "publishedAt": null,
       "durationSeconds": null
     }
