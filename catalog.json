@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T01:30:18.294Z",
-  "totalArchiveVideos": 11008,
+  "generatedAt": "2026-12-14T02:00:18.012Z",
+  "totalArchiveVideos": 11010,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "SKP94tx-OT4",
+      "title": "Funcionários chineses sobem em telhado da BYD para cobrar salários",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SKP94tx-OT4",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "U1iofdAXVUQ",
@@ -1507,15 +1519,15 @@
       "durationSeconds": null
     },
     {
-      "id": "Wxj8KtYaWM4",
-      "title": "Asociaciones instalan carpas en la Basílica para rescatar a perritos abandonados tras peregrinación",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
+      "id": "W5HHhWzA7dc",
+      "title": "'Doutor Cria': a defesa da foto que fez tese de doutorado viralizar #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Wxj8KtYaWM4",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/W5HHhWzA7dc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iT84F7AAeYo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OH95z-pGs8w",
-      "title": "La truite française star des repas de fêtes",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OH95z-pGs8w",
       "publishedAt": null,
       "durationSeconds": null
     }
