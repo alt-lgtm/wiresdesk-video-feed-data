@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T03:27:17.694Z",
-  "totalArchiveVideos": 11024,
+  "generatedAt": "2026-12-14T03:52:17.903Z",
+  "totalArchiveVideos": 11026,
   "count": 500,
   "videos": [
     {
@@ -1528,6 +1528,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LSF0Zi3doaI",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "NBWpF0Rj9f4",
+      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia | #AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NBWpF0Rj9f4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sVUMDB-cE-E",
+      "title": "Israel’s Eisenkot to approve inquiry into October 7 attack failures",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sVUMDB-cE-E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kkLIrB4PhMw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DTv3WZPlTqU",
-      "title": "Rome opens Claudius Aqueduct restoration site to the public for the first time",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DTv3WZPlTqU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "06wkx3q1IiU",
-      "title": "Bélgica: corte de árvores de Natal ajuda a proteger reserva natural",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/06wkx3q1IiU",
       "publishedAt": null,
       "durationSeconds": null
     }
