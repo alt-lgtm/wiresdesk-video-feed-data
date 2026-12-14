@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T02:00:18.012Z",
-  "totalArchiveVideos": 11010,
+  "generatedAt": "2026-12-14T02:25:17.695Z",
+  "totalArchiveVideos": 11015,
   "count": 500,
   "videos": [
     {
@@ -1507,15 +1507,63 @@
       "durationSeconds": null
     },
     {
-      "id": "47dPRZy6HEM",
-      "title": "Senado dos EUA aprova projeto de financiamento que evita shutdown",
-      "source": "GloboNews",
-      "category": "Política",
+      "id": "71o0IcjnkdY",
+      "title": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/71o0IcjnkdY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZybQ47dHG2w",
+      "title": "Golpe das bolsas de luxo: esquema de pirâmide faz vítimas terem perdas milionárias #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/47dPRZy6HEM",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/ZybQ47dHG2w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R6Vgjl-j8qY",
+      "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R6Vgjl-j8qY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u6axJliTTUk",
+      "title": "Israeli teens confronted after spitting at Armenian monastery | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u6axJliTTUk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VR3dwZhG3pw",
+      "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VR3dwZhG3pw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HJALmRFejmc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_KMihgk99zE",
-      "title": "Buscan a exalcaldesa de Malinalco, Edomex por presuntos nexos con La Nueva Familia Michoacana.",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_KMihgk99zE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EdtL_nrW7w4",
-      "title": "Pope Leo meets George Clooney ahead of Christmas concert",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EdtL_nrW7w4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L7U9DlG6nZ4",
-      "title": "‘Targeted Attack’ on a Milwaukee Mosque Leaves One Man Dead",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L7U9DlG6nZ4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iT84F7AAeYo",
-      "title": "Muslim leaders respond to Milwaukee shooting",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iT84F7AAeYo",
       "publishedAt": null,
       "durationSeconds": null
     }
