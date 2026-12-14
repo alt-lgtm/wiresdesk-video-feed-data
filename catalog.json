@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T00:28:20.151Z",
-  "totalArchiveVideos": 11002,
+  "generatedAt": "2026-12-14T01:00:17.595Z",
+  "totalArchiveVideos": 11005,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "b5pmClHtqQ0",
+      "title": "Novas imagens mostram bicheiro Vinicius Drumond momentos antes de ser executado no Rio #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/b5pmClHtqQ0",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "U_GRrj-_buE",
+      "title": "Fantástico acompanha buscas por sobreviventes ao naufrágio no Rio Grande do Sul #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U_GRrj-_buE",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "MAQTsFcse70",
+      "title": "Imagens mostram fio elétrico rompido atingindo mulher com descarga de 14 mil volts em SP #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MAQTsFcse70",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "ckEWvIIN5tk",
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NWH106XLMQA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Mr5bplPYpgk",
-      "title": "Paraguay storm: At least 13 dead and thousands displaced as river rises around capital Asuncion",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Mr5bplPYpgk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "u7GhUFYISCU",
-      "title": "MAMDANI pide el fin al GENOCIDIO en Gaza #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/u7GhUFYISCU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TJZDvTsWvkU",
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TJZDvTsWvkU",
       "publishedAt": null,
       "durationSeconds": null
     }
