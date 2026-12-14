@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T06:27:27.002Z",
-  "totalArchiveVideos": 11043,
+  "generatedAt": "2026-12-14T07:00:17.883Z",
+  "totalArchiveVideos": 11047,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "eU6M6Mt0afw",
+      "title": "Conte, Schlein e il suicidio sull’Ucraina",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eU6M6Mt0afw",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "_Z8z3TZ4PqE",
+      "title": "Railway worker saves passenger being dragged by train",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_Z8z3TZ4PqE",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "lfInKgAbabs",
@@ -1480,6 +1504,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sKEfxJZdRh0",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "GwW-Iek2KMY",
+      "title": "Search underway for dozens trapped by India mine blast | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GwW-Iek2KMY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "33LxflQczf0",
+      "title": "Índia: capturado tigre em fuga após oito dias de buscas",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/33LxflQczf0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/n49Whh9RImM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FKWEBiAe_I4",
-      "title": "Couple sets record with hundreds of Christmas trees in their home",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FKWEBiAe_I4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9ol3jTog47I",
-      "title": "MOMENTO: Puigdemont pisa Barcelona por primera vez sin causas pendientes en nueve años #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9ol3jTog47I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9SodC_ciJSQ",
-      "title": "¡Marc Márquez sorprende a Felipe VI! Así llega a su encuentro con el Rey",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9SodC_ciJSQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zZ4Wi0eoujs",
-      "title": "Bulgaria y Dinamarca bloquean el nuevo paquete de sanciones a Rusia",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zZ4Wi0eoujs",
       "publishedAt": null,
       "durationSeconds": null
     }
