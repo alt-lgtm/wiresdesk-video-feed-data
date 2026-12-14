@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T05:26:17.867Z",
-  "totalArchiveVideos": 11036,
+  "generatedAt": "2026-12-14T05:56:17.876Z",
+  "totalArchiveVideos": 11041,
   "count": 500,
   "videos": [
     {
@@ -1480,6 +1480,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sKEfxJZdRh0",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "QSbBvJVP28Q",
+      "title": "How Trump and Xi's honeymoon could be over after the G20",
+      "source": "The Telegraph",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QSbBvJVP28Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4alCDHopS94",
+      "title": "India: The fight for comedy and free speech | 101 East #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4alCDHopS94",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9RBavBgPsgg",
+      "title": "¡Terremoto mortal en China! Sismo deja muertos, heridos y personas atrapadas entre los escombros",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9RBavBgPsgg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wZYYhDSIv2w",
+      "title": "CELEBRACIÓN TERMINA MAL | Camioneta arrolla a asistentes de un desfile en Acapulco",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wZYYhDSIv2w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pzjPwjB1jmo",
+      "title": "China earthquake kills 61 as rescuers rush aid to survivors in sub-zero weather. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pzjPwjB1jmo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/y8T11C_gRrc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9yCr0h7V6dI",
-      "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9yCr0h7V6dI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FufNrkIuKFk",
-      "title": "Sammeklage gegen Vodafone: Rund 200 Euro Geld zurück?  #tagesschau #nachrichten #vodafone #klage",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FufNrkIuKFk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OdR5-HHJRC4",
-      "title": "La respuesta de Ayuso al escrache durante la presentación de «Íntimo»",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OdR5-HHJRC4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3lIZ4gNetLM",
-      "title": "Deaths reported after massive blast at Serbian explosives factory, official says. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3lIZ4gNetLM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yn1Ey6CrEWo",
-      "title": "South Korea Tightens Exam Security After AI Scandal",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yn1Ey6CrEWo",
       "publishedAt": null,
       "durationSeconds": null
     }
