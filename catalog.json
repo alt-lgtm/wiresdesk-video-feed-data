@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T04:28:26.823Z",
-  "totalArchiveVideos": 11029,
+  "generatedAt": "2026-12-14T05:00:17.822Z",
+  "totalArchiveVideos": 11031,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "lfInKgAbabs",
+      "title": "Scary and hairy Krampus takes over Munich’s old town",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lfInKgAbabs",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "CimsZwe84w8",
@@ -1519,15 +1531,15 @@
       "durationSeconds": null
     },
     {
-      "id": "LSF0Zi3doaI",
-      "title": "Blasts rock Serbian explosives factory | DW News",
+      "id": "-YmPTBXmBc8",
+      "title": "Serbia blast survivors tell their story | DW News",
       "source": "DW News",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LSF0Zi3doaI",
-      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/shorts/-YmPTBXmBc8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Axl7HTNW65I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UahHmMSJVak",
-      "title": "Qatar Strengthens Food Security Through Ambitious Self-Sufficiency Goals",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UahHmMSJVak",
       "publishedAt": null,
       "durationSeconds": null
     }
