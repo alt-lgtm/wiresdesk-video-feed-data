@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-13T23:30:17.846Z",
-  "totalArchiveVideos": 10996,
+  "generatedAt": "2026-12-13T23:52:17.699Z",
+  "totalArchiveVideos": 11000,
   "count": 500,
   "videos": [
     {
@@ -1507,15 +1507,51 @@
       "durationSeconds": null
     },
     {
-      "id": "im4cZxHnlhU",
-      "title": "EU presiona exilio en Cuba, trámite digital de pasaporte y Francia elimina el deber conyugal",
-      "source": "Azteca Noticias",
+      "id": "2MOC9LzTjYY",
+      "title": "Israeli forces kill 7-year-old girl as deadly attacks continue in Gaza",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "mx",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2MOC9LzTjYY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CqtwygJ7-gM",
+      "title": "7 year old boy recounts 73 days in ICE detention | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CqtwygJ7-gM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CleUbUN5zg0",
+      "title": "Gastón Gaudio habló sobre las elecciones de Independiente: \"La gente no podía más\"",
+      "source": "LA NACION",
+      "category": "Política",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/im4cZxHnlhU",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/CleUbUN5zg0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Zwqd8h4Kfvk",
+      "title": "Israelis clash with police in protest over new Eisenkot government",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zwqd8h4Kfvk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zKhk5l1OOz8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OcAIvi_6j60",
-      "title": "Vecinos se enfrentan con la GN por presuntamente asesinar a un hombre en Cuernavaca",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OcAIvi_6j60",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UP-8HeNqw14",
-      "title": "US Senate passes funding bill to avoid shutdown as Democrats target Iran war funding",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UP-8HeNqw14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p3b7H0TvBYs",
-      "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-      "source": "CNN",
-      "category": "Tecnología",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p3b7H0TvBYs",
       "publishedAt": null,
       "durationSeconds": null
     }
