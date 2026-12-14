@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T03:00:17.527Z",
-  "totalArchiveVideos": 11021,
+  "generatedAt": "2026-12-14T03:27:17.694Z",
+  "totalArchiveVideos": 11024,
   "count": 500,
   "videos": [
     {
@@ -1528,6 +1528,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LSF0Zi3doaI",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "_JZb7n5KLkw",
+      "title": "Nithya Raman is sworn as new Los Angeles mayor",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_JZb7n5KLkw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "D6r9RuNWlaY",
+      "title": "Baby white rhino makes his debut at an Arizona zoo",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D6r9RuNWlaY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sL_EsuTPLYU",
+      "title": "¡Santa Claus en acción! Así fue la rodada en Londres",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sL_EsuTPLYU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/06wkx3q1IiU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5yJ4NqmE20A",
-      "title": "Powerful explosion in Serbian factory injures many",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5yJ4NqmE20A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cIK5WURcwX0",
-      "title": "Paris: un bébé de 7 mois laissé seul deux heures dans une crèche après la fermeture",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cIK5WURcwX0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6iaLGDR5wTg",
-      "title": "Les emballages plastiques des fruits et légumes en forte hausse",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6iaLGDR5wTg",
       "publishedAt": null,
       "durationSeconds": null
     }
