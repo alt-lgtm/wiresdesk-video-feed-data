@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T07:00:17.883Z",
-  "totalArchiveVideos": 11047,
+  "generatedAt": "2026-12-14T07:30:17.942Z",
+  "totalArchiveVideos": 11050,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "_iCnwL1fUVs",
+      "title": "Meta est en panne",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_iCnwL1fUVs",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "-vMY8VXrj_U",
+      "title": "Russian spies 'behind cyber attack on UK energy sector'",
+      "source": "Sky News",
+      "category": "Tecnología",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-vMY8VXrj_U",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "eU6M6Mt0afw",
@@ -1495,15 +1519,15 @@
       "durationSeconds": null
     },
     {
-      "id": "sKEfxJZdRh0",
-      "title": "Explosionen in serbischer Sprengstofffabrik",
-      "source": "Tagesschau",
+      "id": "oMEko2Hv4XY",
+      "title": "Meta: une panne touche Instagram, Facebook et WhatsApp",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sKEfxJZdRh0",
-      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/shorts/oMEko2Hv4XY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CgyhuDlWwwQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9PWXdQEk43U",
-      "title": "Primogenito: «Sul palco ho pianto, è stata una liberazione»",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9PWXdQEk43U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n49Whh9RImM",
-      "title": "Tous deux en déplacement en Martinique, Emmanuel Macron et Jean-Luc Mélenchon vont-ils se saluer ?",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n49Whh9RImM",
       "publishedAt": null,
       "durationSeconds": null
     }
