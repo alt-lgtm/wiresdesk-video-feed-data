@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T01:00:17.595Z",
-  "totalArchiveVideos": 11005,
+  "generatedAt": "2026-12-14T01:30:18.294Z",
+  "totalArchiveVideos": 11008,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "U1iofdAXVUQ",
+      "title": "Luciano Nakis ganó las elecciones y será el nuevo presidente de Independiente",
+      "source": "LA NACION",
+      "category": "Política",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U1iofdAXVUQ",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "b5pmClHtqQ0",
@@ -1507,27 +1519,27 @@
       "durationSeconds": null
     },
     {
-      "id": "mp13UTgGd0Q",
-      "title": "Gunman wearing swastika kills one outside US mosque | DW News",
-      "source": "DW News",
+      "id": "BNtTPw909mg",
+      "title": "Como é feito o primeiro antídoto contra o veneno das picadas de abelhas africanas #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BNtTPw909mg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4VEk81EwNv0",
+      "title": "Serbia factory blast death toll rises to 14 as thousands displaced",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mp13UTgGd0Q",
-      "publishedAt": "2026-12-11",
-      "durationSeconds": null
-    },
-    {
-      "id": "zoaB1EU5tqg",
-      "title": "Texas firefighters rescue goat from 40-foot well",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zoaB1EU5tqg",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/shorts/4VEk81EwNv0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OH95z-pGs8w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NWH106XLMQA",
-      "title": "El senado de ESTADOS UNIDOS aprueba fondos para evitar un CIERRE federal #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NWH106XLMQA",
       "publishedAt": null,
       "durationSeconds": null
     }
