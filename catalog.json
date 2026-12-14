@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T02:25:17.695Z",
-  "totalArchiveVideos": 11015,
+  "generatedAt": "2026-12-14T03:00:17.527Z",
+  "totalArchiveVideos": 11021,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/0p90b1B3BLo",
       "publishedAt": "2026-12-13T03:56:24.000Z",
       "durationSeconds": 51
+    },
+    {
+      "id": "CimsZwe84w8",
+      "title": "ADIÓS, PEQUEÑO PUNCH | El macaco que conquistó al mundo con su peluche",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CimsZwe84w8",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "zlJ0yAeqVQE",
+      "title": "La realidad de la educación en México: computadoras de cartón en Oaxaca",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zlJ0yAeqVQE",
+      "publishedAt": "2026-12-13",
+      "durationSeconds": null
     },
     {
       "id": "SKP94tx-OT4",
@@ -1504,6 +1528,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LSF0Zi3doaI",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "mtzMvwsmE2U",
+      "title": "New dawn for Italian football after under-17 World Cup win | #AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mtzMvwsmE2U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dESetGSKLsM",
+      "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dESetGSKLsM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kDlrTRTbg_4",
+      "title": "Bodycam captures officer tasing 70-year-old at traffic stop",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kDlrTRTbg_4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s7dtPjxIUW0",
+      "title": "'Gota a gota': agiotas colombianos ameaçam até juiz em esquema de empréstimos ilegais no Brasil #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s7dtPjxIUW0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6iaLGDR5wTg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JES1voWlUds",
-      "title": "Carles Puigdemont deja su casa en Waterloo antes de tomar su vuelo a Barcelona #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JES1voWlUds",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5SMJuhBA-Io",
-      "title": "Real-life ‘Up’ house lifts off in California with 600+ balloons",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5SMJuhBA-Io",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MiOIkOGixn8",
-      "title": "India’s Modi faces Sikh protesters at Toronto rally | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MiOIkOGixn8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "On0hYOkB3jg",
-      "title": "Mit 82 zockt Jacqueline GTA VI im Seniorenheim #tagesschau #nachrichten #gta #oma",
-      "source": "Tagesschau",
-      "category": "Cultura",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/On0hYOkB3jg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sNy2XbSyULY",
-      "title": "Gaza Meningitis Outbreak: Hospitals Struggle to Cope with Rising Cases",
-      "source": "Al Jazeera English",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sNy2XbSyULY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HJALmRFejmc",
-      "title": "El complicado futuro de marius borg: el hijo de mette Marit pone contra las cuerdas al rey noruego",
-      "source": "ESdiario TV",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HJALmRFejmc",
       "publishedAt": null,
       "durationSeconds": null
     }
