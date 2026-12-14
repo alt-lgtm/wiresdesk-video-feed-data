@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T05:56:17.876Z",
-  "totalArchiveVideos": 11041,
+  "generatedAt": "2026-12-14T06:27:27.002Z",
+  "totalArchiveVideos": 11043,
   "count": 500,
   "videos": [
     {
@@ -1480,6 +1480,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sKEfxJZdRh0",
       "publishedAt": "2026-12-12",
+      "durationSeconds": null
+    },
+    {
+      "id": "iNT80dKLrRc",
+      "title": "Hundreds mourn educator killed by off-duty border officer",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iNT80dKLrRc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gUBgz8bF--g",
+      "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gUBgz8bF--g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zZ4Wi0eoujs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b3Vo-xfq4gc",
-      "title": "Mexico’s Ongoing War on Drug Cartels: Two Decades of Fighting Organised Crime",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b3Vo-xfq4gc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "y8T11C_gRrc",
-      "title": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/y8T11C_gRrc",
       "publishedAt": null,
       "durationSeconds": null
     }
