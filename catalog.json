@@ -2,10 +2,34 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T02:00:17.604Z",
-  "totalArchiveVideos": 11553,
+  "generatedAt": "2026-12-15T02:30:17.898Z",
+  "totalArchiveVideos": 11557,
   "count": 500,
   "videos": [
+    {
+      "id": "Sb8A84Ukkd0",
+      "title": "Severe weather hits U.S. with snow, rain, and tornadoes",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Sb8A84Ukkd0",
+      "publishedAt": "2026-12-15T02:28:31.000Z",
+      "durationSeconds": 55
+    },
+    {
+      "id": "HlV3kqyRCqw",
+      "title": "¡COMPUTADORAS DE CARTÓN! Así toman clases de informática en Oaxaca",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HlV3kqyRCqw",
+      "publishedAt": "2026-12-15T02:19:14.000Z",
+      "durationSeconds": 107
+    },
     {
       "id": "jWbzH33ZJKo",
       "title": "PIERDE EL CONTROL: Tráiler vuelca y bloquea la autopista Oaxaca-Cuacnopala",
@@ -257,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "UnWi0ghym-0",
+      "title": "Waack: Brasil insiste no multilateralismo de um mundo extinto",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UnWi0ghym-0",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "evxry45CdSg",
@@ -2047,15 +2083,15 @@
       "durationSeconds": null
     },
     {
-      "id": "YMOunR8JEyo",
-      "title": "¿Sabotaje o accidente? Serbia busca respuestas tras las devastadoras explosiones en una fábrica",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
+      "id": "hvJ4keUUjFk",
+      "title": "AI CEO on how we should prepare for a rise in cyberattacks",
+      "source": "CNN",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YMOunR8JEyo",
-      "publishedAt": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/hvJ4keUUjFk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/g2LjKzxAlvE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qpU_IGenv48",
-      "title": "França: David Lisnard junta 15 mil pessoas no primeiro comício em Lyon",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qpU_IGenv48",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nNqnyd4-Wqo",
-      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nNqnyd4-Wqo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Hfzlddp_sjE",
-      "title": "Latino political gains raise hopes of challenge to Trump's immigration policies",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Hfzlddp_sjE",
       "publishedAt": null,
       "durationSeconds": null
     }
