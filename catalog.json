@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T03:00:17.603Z",
-  "totalArchiveVideos": 11561,
+  "generatedAt": "2026-12-15T03:30:20.267Z",
+  "totalArchiveVideos": 11565,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,30 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "uWvhOqTKRZM",
+      "title": "¡ENTREGÓ A SU HERMANO! Alcalde de Chiapas lo presenta ante la Fiscalía",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uWvhOqTKRZM",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "uXZRC0yYmSQ",
+      "title": "Chris Evans walks green carpet at 'Avengers: Doomsday' world premiere",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uXZRC0yYmSQ",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "p4emkrD2f5Y",
@@ -2071,15 +2095,27 @@
       "durationSeconds": null
     },
     {
-      "id": "SVqzfROUVcI",
-      "title": "Decenas de muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
-      "source": "El Mundo",
+      "id": "aYio4_TR9Jc",
+      "title": "Chris Hemsworth, Elsa Pataky at 'Avengers: Doomsday' world premiere",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SVqzfROUVcI",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/aYio4_TR9Jc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wyvBmqgyq8M",
+      "title": "‘Catastrophe’: AI was top of mind for G20 leaders",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wyvBmqgyq8M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/f7OD5o109i8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c70389MdUNo",
-      "title": "En Chine, un séisme de magnitude 5,8 fait 61 morts",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c70389MdUNo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oyk0t8UhfWU",
-      "title": "Trump says US may go on offensive to 'finish' Iran war",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oyk0t8UhfWU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rGReURdYiuo",
-      "title": "Sérvia: moradores de Barič em choque com casas destruídas após explosão mortal em fábrica",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rGReURdYiuo",
       "publishedAt": null,
       "durationSeconds": null
     }
