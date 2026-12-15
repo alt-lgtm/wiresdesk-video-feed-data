@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T02:30:17.898Z",
-  "totalArchiveVideos": 11557,
+  "generatedAt": "2026-12-15T03:00:17.603Z",
+  "totalArchiveVideos": 11561,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "p4emkrD2f5Y",
+      "title": "Pedro Pascal walks the green carpet at 'Avengers: Doomsday' world premiere",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/p4emkrD2f5Y",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "UnWi0ghym-0",
@@ -2071,15 +2083,39 @@
       "durationSeconds": null
     },
     {
-      "id": "rtMd1b-z2BQ",
-      "title": "The 'urban explorer' kids risking their lives for a social media challenge",
-      "source": "Sky News",
+      "id": "c9wdk0lAOvU",
+      "title": "La Fiscalía de BROOKLYN difunde videos del ATAQUE contra COCINERO en el metro de NUEVA YORK #shorts",
+      "source": "EL PAÍS",
+      "category": "Cultura",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c9wdk0lAOvU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "602anD27q1A",
+      "title": "First Lady Melania hosts spouses of G20 leaders",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rtMd1b-z2BQ",
-      "publishedAt": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/602anD27q1A",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oSCUFJZ-X0E",
+      "title": "Robert Downey Jr. and Susan Downey walk the green carpet",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oSCUFJZ-X0E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rGReURdYiuo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mdX1ZtDux3c",
-      "title": "Uzbekistan’s Javokhir Sindarov dethrones Gukesh as world chess champion",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mdX1ZtDux3c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_C6N-Nq-1CI",
-      "title": "Deadly mine collapse traps workers in eastern India | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_C6N-Nq-1CI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "g2LjKzxAlvE",
-      "title": "Kyrgyzstan expands mountain tourism with a new year-round ski resort",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/g2LjKzxAlvE",
       "publishedAt": null,
       "durationSeconds": null
     }
