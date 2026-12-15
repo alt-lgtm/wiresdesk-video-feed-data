@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T07:00:17.845Z",
-  "totalArchiveVideos": 11596,
+  "generatedAt": "2026-12-15T07:30:17.874Z",
+  "totalArchiveVideos": 11601,
   "count": 500,
   "videos": [
     {
@@ -269,6 +269,30 @@
       "url": "https://www.youtube.com/shorts/PhQSUwvyU-0",
       "publishedAt": "2026-12-14T11:25:50.000Z",
       "durationSeconds": 24
+    },
+    {
+      "id": "RigOC6MGK28",
+      "title": "Ce que l'on sait sur l'homme qui a ouvert le feu à Paris avant de se suicider",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RigOC6MGK28",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "Ul538INa23c",
+      "title": "AI warnings loom over Trump's lavish G20 dinner",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ul538INa23c",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "I5ozKihQR1Y",
@@ -2047,39 +2071,39 @@
       "durationSeconds": null
     },
     {
-      "id": "JidQn2CWivc",
-      "title": "Terremoto deixa 61 mortos na China e frio dificulta resgate | CNN BRASIL",
-      "source": "CNN Brasil",
+      "id": "ASbGM3RkWzA",
+      "title": "Venezuelan political prisoners freed after mass pardon | #AJ shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JidQn2CWivc",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/ASbGM3RkWzA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "CxlrNrinUvU",
-      "title": "Precht über SPD-Boykott bei Siegmund-Vereidung: \"Hat ein bisschen was Pubertäres\" | #lanz #precht",
-      "source": "ZDFheute",
+      "id": "8KzfRmKAFjs",
+      "title": "Dinamarca e Italia se enfrentan en la UE por un posible veto a los visados para turistas rusos",
+      "source": "Euronews en español",
       "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CxlrNrinUvU",
-      "publishedAt": "2026-12-14",
-      "durationSeconds": null
-    },
-    {
-      "id": "BaFjEgOvW2w",
-      "title": "¿Qué le pasó al mono Punch? #monopunch #animales #macaco",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
+      "country": "global",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BaFjEgOvW2w",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/8KzfRmKAFjs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vM7eVBe0qF4",
+      "title": "Four Seasons singer Frankie Valli hospitalized",
+      "source": "NBC News",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vM7eVBe0qF4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GXu3PmIFUM0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0CCpE1saytA",
-      "title": "Eisenkot celebra su primera reunión de gabinete #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0CCpE1saytA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SWyIgHUoEBo",
-      "title": "Illa sobre el legado de Maragall: \"Un encargo que tenemos el deber de cumplir\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SWyIgHUoEBo",
       "publishedAt": null,
       "durationSeconds": null
     }
