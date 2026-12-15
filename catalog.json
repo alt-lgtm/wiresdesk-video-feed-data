@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T08:00:17.627Z",
-  "totalArchiveVideos": 11605,
+  "generatedAt": "2026-12-15T08:30:17.583Z",
+  "totalArchiveVideos": 11611,
   "count": 500,
   "videos": [
+    {
+      "id": "fYVoBJJuWbU",
+      "title": "G20 summit: A new world order?",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fYVoBJJuWbU",
+      "publishedAt": "2026-12-15T08:23:36.000Z",
+      "durationSeconds": 78
+    },
     {
       "id": "Sb8A84Ukkd0",
       "title": "Severe weather hits U.S. with snow, rain, and tornadoes",
@@ -53,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/YKoZdWw01nk",
       "publishedAt": "2026-12-15T00:26:05.000Z",
       "durationSeconds": 64
+    },
+    {
+      "id": "LdgFSBcPC1Q",
+      "title": "IMAGES BFM - L'arme de l'homme qui s'est suicidé après avoir ouvert le feu à Paris",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LdgFSBcPC1Q",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "IuWifsVnlmc",
+      "title": "Visualisez la percée dans les sondages de David Lisnard",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IuWifsVnlmc",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
     },
     {
       "id": "Wmj7_wN8Y6Q",
@@ -2080,6 +2116,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8S-oE4iY0Q0",
       "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "4hnhStilapo",
+      "title": "Protestas en la llegada de los líderes a la cumbre del G20 #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4hnhStilapo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XpKI2PIeO_I",
+      "title": "FBI says truck possibly connected to Texas mosque fires",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XpKI2PIeO_I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sRb1tDZReHk",
+      "title": "Smoke engulfs high-rise in Jerusalem",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sRb1tDZReHk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jIMy5vZuJgY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VXXqOYOrgXA",
-      "title": "Terremoto de magnitude 5,8 deixa ao menos 61 mortos na China",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VXXqOYOrgXA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qMK3XdkXqbw",
-      "title": "Wtargnęli do strusiarni i próbowali ukraść emu #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qMK3XdkXqbw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "73aQciBbu2g",
-      "title": "Sébastien Lecornu dénonce le \"traditionnel bal des faux-culs\" avant le vote sur la censure",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/73aQciBbu2g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xkYOjRcJmKo",
-      "title": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xkYOjRcJmKo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LgTJwxnKvlc",
-      "title": "💊 España bate récords en el consumo de tranquilizantes - CU3NT4M3L0",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LgTJwxnKvlc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oAPnLZ15pM0",
-      "title": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oAPnLZ15pM0",
       "publishedAt": null,
       "durationSeconds": null
     }
