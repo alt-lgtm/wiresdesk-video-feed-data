@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T07:30:17.874Z",
-  "totalArchiveVideos": 11601,
+  "generatedAt": "2026-12-15T08:00:17.627Z",
+  "totalArchiveVideos": 11605,
   "count": 500,
   "videos": [
     {
@@ -269,6 +269,30 @@
       "url": "https://www.youtube.com/shorts/PhQSUwvyU-0",
       "publishedAt": "2026-12-14T11:25:50.000Z",
       "durationSeconds": 24
+    },
+    {
+      "id": "sQ5SlgBd864",
+      "title": "Scharfe Worte bei G20-Gipfel: Merz attackiert russischen Außenminister Lawrow | #merz #lawrow #g20",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sQ5SlgBd864",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "iSrdwufNgsY",
+      "title": "African Union says South Africa’s absence hurts G20 bloc | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iSrdwufNgsY",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "RigOC6MGK28",
@@ -2059,15 +2083,27 @@
       "durationSeconds": null
     },
     {
-      "id": "jw4yfH-8458",
-      "title": "Bombeiros levam surpresa de Natal a crianças com cancro em Atenas",
+      "id": "M26p-gwLCoQ",
+      "title": "Carcavelos: o vinho português que conquistou um presidente dos EUA e quase foi extinto pela...",
       "source": "Euronews Português",
-      "category": "Actualidad",
+      "category": "Política",
       "country": "pt",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jw4yfH-8458",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/M26p-gwLCoQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DENgMBSEJ7A",
+      "title": "Mounted police disperse football fans after pitch invasion in Israel | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DENgMBSEJ7A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oAPnLZ15pM0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N31wgvj7n08",
-      "title": "Danish Foreign Minister: The EU must ban visas for Russian tourists",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N31wgvj7n08",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2tMe8TPiBxw",
-      "title": "Carrera de Papás Noel en Budapest",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2tMe8TPiBxw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GXu3PmIFUM0",
-      "title": "China earthquake kills 61 as rescuers search for survivors. #BBCNews",
-      "source": "BBC News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GXu3PmIFUM0",
       "publishedAt": null,
       "durationSeconds": null
     }
