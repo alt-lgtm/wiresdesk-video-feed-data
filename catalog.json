@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T03:30:20.267Z",
-  "totalArchiveVideos": 11565,
+  "generatedAt": "2026-12-15T04:00:17.926Z",
+  "totalArchiveVideos": 11570,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "00ZGva6FOkY",
+      "title": "US and India strike enormous trade deal | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/00ZGva6FOkY",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "uWvhOqTKRZM",
@@ -2092,6 +2104,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wmtfoSw4TDc",
       "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "JXuo6WTKRGE",
+      "title": "Rescatada con vida tras el sismo en China: el frío complica todo",
+      "source": "Azteca Noticias",
+      "category": "Sociedad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JXuo6WTKRGE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iBKhTYAj2co",
+      "title": "STF tem quatro votos para manter início da escala 5x2 nesta quarta-feira (16)",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iBKhTYAj2co",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "98DQdZpQmOg",
+      "title": "Salários de magistrados sobem em 23 tribunais após STF limitar pagamento de penduricalhos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/98DQdZpQmOg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4RPiSawomIQ",
+      "title": "Entire police department resigns after 70-year-old woman is tasered | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4RPiSawomIQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HJndPo0uKFM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cnVO3KXZ2qQ",
-      "title": "US Measles outbreak hits Amish community",
-      "source": "Al Jazeera English",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cnVO3KXZ2qQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WraHXKihlww",
-      "title": "Thousands protest Israel's newly formed government",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WraHXKihlww",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HeLuI6SxsEs",
-      "title": "Un terremoto en China deja decenas de víctimas #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HeLuI6SxsEs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B7Y9lVdeHRU",
-      "title": "Ebba Busch: The antidote to dangerous populism is not more populism",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B7Y9lVdeHRU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "f7OD5o109i8",
-      "title": "Présidentielle: Jean-Luc Mélenchon répond aux propositions de David Lisnard",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f7OD5o109i8",
       "publishedAt": null,
       "durationSeconds": null
     }
