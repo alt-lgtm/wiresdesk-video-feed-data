@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-14T23:30:17.901Z",
-  "totalArchiveVideos": 11512,
+  "generatedAt": "2026-12-15T00:00:17.793Z",
+  "totalArchiveVideos": 11518,
   "count": 500,
   "videos": [
+    {
+      "id": "Wmj7_wN8Y6Q",
+      "title": "Oklahoma town outraged after officer uses Taser on 70-year-old during traffic stop",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wmj7_wN8Y6Q",
+      "publishedAt": "2026-12-14T23:54:16.000Z",
+      "durationSeconds": 95
+    },
     {
       "id": "yG4Ip-91bkA",
       "title": "Em 1989, Cacique Raoni viajou pelo mundo para defender a Amazônia e os povos originários #g1",
@@ -221,6 +233,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "HEonOwAmdc8",
+      "title": "Trump says he was ‘having a little fun’ when he floated Ivanka’s name for UN role",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HEonOwAmdc8",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "o2pwjX13ts4",
@@ -1996,6 +2020,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zlJ0yAeqVQE",
       "publishedAt": "2026-12-13",
+      "durationSeconds": null
+    },
+    {
+      "id": "lB7E_J6fbF0",
+      "title": "PF passa a exigir conta no gov.br para emitir passaporte",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lB7E_J6fbF0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rXkf1xsnBVY",
+      "title": "Estado pede desculpas por Chacina da Candelária após mais de 30 anos e anuncia reparações às vítimas",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rXkf1xsnBVY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZmEPrhT3phk",
+      "title": "17-year-old charged in Brooklyn subway killing to be tried in adult court",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZmEPrhT3phk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Ljuk2q3Rqng",
+      "title": "Venezuelan migrants queue for passports amid Chile’s deportation crackdown",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ljuk2q3Rqng",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mtzMvwsmE2U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dESetGSKLsM",
-      "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dESetGSKLsM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kDlrTRTbg_4",
-      "title": "Bodycam captures officer tasing 70-year-old at traffic stop",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kDlrTRTbg_4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "s7dtPjxIUW0",
-      "title": "'Gota a gota': agiotas colombianos ameaçam até juiz em esquema de empréstimos ilegais no Brasil #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/s7dtPjxIUW0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "71o0IcjnkdY",
-      "title": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/71o0IcjnkdY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZybQ47dHG2w",
-      "title": "Golpe das bolsas de luxo: esquema de pirâmide faz vítimas terem perdas milionárias #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZybQ47dHG2w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R6Vgjl-j8qY",
-      "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R6Vgjl-j8qY",
       "publishedAt": null,
       "durationSeconds": null
     }
