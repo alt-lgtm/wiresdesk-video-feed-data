@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T00:00:17.793Z",
-  "totalArchiveVideos": 11518,
+  "generatedAt": "2026-12-15T00:30:26.950Z",
+  "totalArchiveVideos": 11524,
   "count": 500,
   "videos": [
+    {
+      "id": "YKoZdWw01nk",
+      "title": "Mother of 6-year-old killed at Sandy Hook on why she forgives her daughter's shooter",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YKoZdWw01nk",
+      "publishedAt": "2026-12-15T00:26:05.000Z",
+      "durationSeconds": 64
+    },
     {
       "id": "Wmj7_wN8Y6Q",
       "title": "Oklahoma town outraged after officer uses Taser on 70-year-old during traffic stop",
@@ -233,6 +245,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "-2-BplpxXxQ",
+      "title": "Newly released video in fatal beating of Jie Cai “Jacky” Liang",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-2-BplpxXxQ",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "HEonOwAmdc8",
@@ -1999,27 +2023,51 @@
       "durationSeconds": null
     },
     {
-      "id": "CimsZwe84w8",
-      "title": "ADIÓS, PEQUEÑO PUNCH | El macaco que conquistó al mundo con su peluche",
+      "id": "U1YDyJnPNSk",
+      "title": "EXIGEN SU RENUNCIA | Encaran a Delfina Gómez durante evento en Atlacomulco",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CimsZwe84w8",
-      "publishedAt": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/U1YDyJnPNSk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "zlJ0yAeqVQE",
-      "title": "La realidad de la educación en México: computadoras de cartón en Oaxaca",
+      "id": "-gcA01ef108",
+      "title": "UNA MADRE SUPLICA | La búsqueda de Carlos Emilio llega hasta el Vaticano",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zlJ0yAeqVQE",
-      "publishedAt": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/-gcA01ef108",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OqkHqhdI280",
+      "title": "Buscas pelos 15 pescadores desaparecidos em naufrágio no RS chegam ao quinto dia #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OqkHqhdI280",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RzususoGLVw",
+      "title": "Trump shows Modi a replica Oval Office, saying he had it built for G20",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RzususoGLVw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sVUMDB-cE-E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_JZb7n5KLkw",
-      "title": "Nithya Raman is sworn as new Los Angeles mayor",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_JZb7n5KLkw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D6r9RuNWlaY",
-      "title": "Baby white rhino makes his debut at an Arizona zoo",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D6r9RuNWlaY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sL_EsuTPLYU",
-      "title": "¡Santa Claus en acción! Así fue la rodada en Londres",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sL_EsuTPLYU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mtzMvwsmE2U",
-      "title": "New dawn for Italian football after under-17 World Cup win | #AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Deportes",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mtzMvwsmE2U",
       "publishedAt": null,
       "durationSeconds": null
     }
