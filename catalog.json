@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T05:30:17.593Z",
-  "totalArchiveVideos": 11585,
+  "generatedAt": "2026-12-15T06:00:17.829Z",
+  "totalArchiveVideos": 11588,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "e_ZvpfznU84",
+      "title": "'A few of them I do not like' - Trump addresses world leaders at G20. #BBCNews",
+      "source": "BBC News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e_ZvpfznU84",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "izpyDMHTd4o",
@@ -2068,6 +2080,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1CQ3XKgfWws",
       "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "2BUcMvBH2zs",
+      "title": "Detainees at Florida ICE immigration center hold protest",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2BUcMvBH2zs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rGH1zGAFXBg",
+      "title": "Teen to be tried as adult in NYC subway death",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rGH1zGAFXBg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LwePmz5jofw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Cg3Bms5oijM",
-      "title": "Massive fire closes major highway tunnel in Nevada",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Cg3Bms5oijM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xIcYc-69ZzE",
-      "title": "Quevedo revoluciona Lanzarote con un concierto sorpresa ante cerca de 2.000 personas",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xIcYc-69ZzE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AkpF9Nglwms",
-      "title": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AkpF9Nglwms",
       "publishedAt": null,
       "durationSeconds": null
     }
