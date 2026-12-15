@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T04:00:17.926Z",
-  "totalArchiveVideos": 11570,
+  "generatedAt": "2026-12-15T04:30:17.563Z",
+  "totalArchiveVideos": 11576,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "MApnIBYAjgg",
+      "title": "Extienden vigencia de 4 millones de credenciales INE",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MApnIBYAjgg",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "00ZGva6FOkY",
@@ -2095,15 +2107,63 @@
       "durationSeconds": null
     },
     {
-      "id": "wmtfoSw4TDc",
-      "title": "Serbia reckons with aftermath from deadly blasts at explosives factory",
-      "source": "CNN",
+      "id": "Dnh1NFHLbx0",
+      "title": "91-year-old Greek woman evicted from Athens home by Israeli owner | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dnh1NFHLbx0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dpD3njq_BLg",
+      "title": "US, India sign trade deal Trump says is worth $500 billion",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dpD3njq_BLg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "y-z4-JKZ44U",
+      "title": "Milwaukee mosque guard hailed as hero for facing gunman",
+      "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wmtfoSw4TDc",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/y-z4-JKZ44U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0Ris8quZgKk",
+      "title": "Ohio governor calls for vaccinations after measles death",
+      "source": "NBC News",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0Ris8quZgKk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mTjwKtyaq3g",
+      "title": "Russia-Ukraine war dominates opening day of G20 summit in Florida",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mTjwKtyaq3g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/P7B6tYGV-uI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vuJEmR-k3sk",
-      "title": "Could cyberattacks cause a financial crisis?",
-      "source": "Reuters",
-      "category": "Tecnología",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vuJEmR-k3sk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HeZEb5bPJZ4",
-      "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HeZEb5bPJZ4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BX0pqY_ttMg",
-      "title": "Chine: au moins 61 morts après un séisme dans le nord-ouest du pays",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BX0pqY_ttMg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eg2wHl1VLOc",
-      "title": "Rescuers pull people from building after quake hits China's Gansu",
-      "source": "Reuters",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eg2wHl1VLOc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HJndPo0uKFM",
-      "title": "Could rent-free shops for young entrepreneurs bring new life to the high street? #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HJndPo0uKFM",
       "publishedAt": null,
       "durationSeconds": null
     }
