@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T06:00:17.829Z",
-  "totalArchiveVideos": 11588,
+  "generatedAt": "2026-12-15T06:30:17.652Z",
+  "totalArchiveVideos": 11594,
   "count": 500,
   "videos": [
     {
@@ -271,16 +271,16 @@
       "durationSeconds": 24
     },
     {
-      "id": "C9tFrG7p7vY",
-      "title": "La maison du film “Là-haut” s’envole pour de vrai aux États-Unis",
-      "source": "BFMTV",
+      "id": "gxobVKbo1Vg",
+      "title": "Anthony Mackie on how filming 'Avengers: Doomsday' was like summer camp",
+      "source": "ABC News",
       "category": "Cultura",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
-      "publishedAt": "2026-12-14T09:42:47.000Z",
-      "durationSeconds": 50
+      "url": "https://www.youtube.com/shorts/gxobVKbo1Vg",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "e_ZvpfznU84",
@@ -2071,15 +2071,63 @@
       "durationSeconds": null
     },
     {
-      "id": "1CQ3XKgfWws",
-      "title": "Australien gedenkt Opfern des Anschlags am Bondi Beach",
-      "source": "Tagesschau",
-      "category": "Cultura",
-      "country": "de",
-      "lang": "de",
+      "id": "zZVv-gJ579E",
+      "title": "Mamdani vows justice after not guilty plea in subway killing | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1CQ3XKgfWws",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/zZVv-gJ579E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VEr6W0I13LQ",
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VEr6W0I13LQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CWx6zaJmsh4",
+      "title": "Tom Hiddleston walks the green carpet at 'Avengers: Doomsday' premiere",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CWx6zaJmsh4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s9pIMRxQc7E",
+      "title": "Chris Evans on the decision to bring back Steve Rogers in 'Avengers: Doomsday'",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s9pIMRxQc7E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CVAOUkHVPgo",
+      "title": "Man rescued after being dragged by train in India",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CVAOUkHVPgo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Iy49bI_8vNI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8l3CIeMi9KU",
-      "title": "Decenas de muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8l3CIeMi9KU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IKdBByW_vfo",
-      "title": "Can the AfD Deliver on Its Promises? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IKdBByW_vfo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gqIKaB9Ak-I",
-      "title": "Deadly earthquake in China leaves buildings in ruins",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gqIKaB9Ak-I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LwePmz5jofw",
-      "title": "Who will not be at the G20 summit",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LwePmz5jofw",
       "publishedAt": null,
       "durationSeconds": null
     }
