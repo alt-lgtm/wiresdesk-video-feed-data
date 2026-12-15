@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T04:58:17.688Z",
-  "totalArchiveVideos": 11580,
+  "generatedAt": "2026-12-15T05:30:17.593Z",
+  "totalArchiveVideos": 11585,
   "count": 500,
   "videos": [
     {
@@ -281,6 +281,18 @@
       "url": "https://www.youtube.com/shorts/C9tFrG7p7vY",
       "publishedAt": "2026-12-14T09:42:47.000Z",
       "durationSeconds": 50
+    },
+    {
+      "id": "izpyDMHTd4o",
+      "title": "DE BAILE A ABRAZOS: Migrante que bailó con ICE se reencuentra con su familia",
+      "source": "Azteca Noticias",
+      "category": "Sociedad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/izpyDMHTd4o",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "MApnIBYAjgg",
@@ -2059,15 +2071,51 @@
       "durationSeconds": null
     },
     {
-      "id": "L-1ZETTf224",
-      "title": "Terremoto in Cina: corsa contro il tempo sotto la neve per salvare i dispersi",
-      "source": "RaiNews",
+      "id": "0Tt4qoa86xc",
+      "title": "Perú declara EMERGENCIA SANITARIA ante el avance del DENGUE #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L-1ZETTf224",
-      "publishedAt": "2026-12-14",
+      "url": "https://www.youtube.com/shorts/0Tt4qoa86xc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gDwIuR6a-GU",
+      "title": "Sen.-elect Talarico criticized for saying Holy Family would be picked up by ICE",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gDwIuR6a-GU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "t2G0MHq3btM",
+      "title": "Marché de Rungis : ce n’est pas (encore) la folie de Noël",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/t2G0MHq3btM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_EQ0h6piwNg",
+      "title": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_EQ0h6piwNg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/AkpF9Nglwms",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_qhfZw_nB-4",
-      "title": "Israeli police detain protesters blocking main Tel Aviv highway",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_qhfZw_nB-4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ox054qwsKKM",
-      "title": "Surf lifesavers honor victims at Bondi Beach",
-      "source": "Reuters",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ox054qwsKKM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6oSO-IYIJD4",
-      "title": "#YaTDigo: Encuentros complicados",
-      "source": "RTVE Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6oSO-IYIJD4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pWMKwkNa6aU",
-      "title": "Kallas: Zelenskyy should have been invited to the G20 summit",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pWMKwkNa6aU",
       "publishedAt": null,
       "durationSeconds": null
     }
