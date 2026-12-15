@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-15T06:30:17.652Z",
-  "totalArchiveVideos": 11594,
+  "generatedAt": "2026-12-15T07:00:17.845Z",
+  "totalArchiveVideos": 11596,
   "count": 500,
   "videos": [
     {
@@ -269,6 +269,18 @@
       "url": "https://www.youtube.com/shorts/PhQSUwvyU-0",
       "publishedAt": "2026-12-14T11:25:50.000Z",
       "durationSeconds": 24
+    },
+    {
+      "id": "I5ozKihQR1Y",
+      "title": "WARNING: GRAPHIC CONTENT - Video shows Oklahoma police repeatedly tasering 70-year-old woman",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I5ozKihQR1Y",
+      "publishedAt": "2026-12-14",
+      "durationSeconds": null
     },
     {
       "id": "gxobVKbo1Vg",
@@ -2068,6 +2080,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BaFjEgOvW2w",
       "publishedAt": "2026-12-14",
+      "durationSeconds": null
+    },
+    {
+      "id": "KW7glw2g0oE",
+      "title": "A few I don’t respect 'in the slightest’: Trump on G20 leaders",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KW7glw2g0oE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SWyIgHUoEBo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Yjz_b1zcfrA",
-      "title": "Xi Jinping urges Merz to help ease trade tensions between China and EU",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Yjz_b1zcfrA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Iy49bI_8vNI",
-      "title": "India's IndiGo cancels 230 flights due to Microsoft outage",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Iy49bI_8vNI",
       "publishedAt": null,
       "durationSeconds": null
     }
