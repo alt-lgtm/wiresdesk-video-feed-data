@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T06:30:27.238Z",
-  "totalArchiveVideos": 12161,
+  "generatedAt": "2026-12-16T07:00:17.630Z",
+  "totalArchiveVideos": 12168,
   "count": 500,
   "videos": [
     {
@@ -221,6 +221,54 @@
       "url": "https://www.youtube.com/shorts/0BpyXhExjB8",
       "publishedAt": "2026-12-15T11:53:54.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "0Mv-4zdGWTo",
+      "title": "Estados Unidos: especialista diz que Trump se aproxima de Moscovo",
+      "source": "Euronews Português",
+      "category": "Política",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0Mv-4zdGWTo",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "yUgPKLhaA00",
+      "title": "União Europeia: eurodeputado pede mais testes a carros autónomos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yUgPKLhaA00",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "NQfGfsFM2xo",
+      "title": "Presidente interina da Venezuela amnistia mais de mil presos políticos",
+      "source": "Euronews Português",
+      "category": "Política",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NQfGfsFM2xo",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "PaL5Ae9KL_w",
+      "title": "45 miliardi per il riarmo, Meloni ci indebita",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PaL5Ae9KL_w",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
     },
     {
       "id": "escNKalwbMI",
@@ -1999,15 +2047,39 @@
       "durationSeconds": null
     },
     {
-      "id": "LjJTcc6ItP0",
-      "title": "Saudi crown prince calls for restoration of maritime navigation at G20 | AJ #shorts",
-      "source": "Al Jazeera English",
+      "id": "yOwO7GvRy70",
+      "title": "Can bread bring down governments?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yOwO7GvRy70",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JMmzjNdtMCA",
+      "title": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says",
+      "source": "Euronews English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LjJTcc6ItP0",
-      "publishedAt": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/JMmzjNdtMCA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6LiKflAtLgg",
+      "title": "UK government to propose mandatory £150 fee on all households to fund BBC. #UK #BBC #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6LiKflAtLgg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OV5z5C0huJ0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qAlRZoIWwTA",
-      "title": "The perils of political comedy in India | 101 East #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qAlRZoIWwTA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GoqcO_Zhb_k",
-      "title": "🛂 De 7.500 € por un pasaporte rumano falso a 600.000 españoles nuevos 🇪🇺📜",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GoqcO_Zhb_k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Dks-7CGKEaI",
-      "title": "👏 🎞️ 'La Bola Negra' arrasa con 20 nominaciones en los Premios Goya 2027 #Antena3Noticias",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dks-7CGKEaI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E63BvdC8jQY",
-      "title": "Is Europe reclaiming its digital sovereignty?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E63BvdC8jQY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Q3Gca1q2vrs",
-      "title": "China: frio rigoroso dificulta operações de busca por sobreviventes do terramoto em Gansu",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q3Gca1q2vrs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "f_qzjHwilyg",
-      "title": "Após mais de 30 horas, incêndio em prédios na região da 25 de Março não foi extinto",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f_qzjHwilyg",
       "publishedAt": null,
       "durationSeconds": null
     }
