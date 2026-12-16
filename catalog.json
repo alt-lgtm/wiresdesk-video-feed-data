@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T08:30:27.418Z",
-  "totalArchiveVideos": 12187,
+  "generatedAt": "2026-12-16T09:00:17.683Z",
+  "totalArchiveVideos": 12192,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_CbIZ2rOUXc",
       "publishedAt": "2026-12-16T00:30:02.000Z",
       "durationSeconds": 14
+    },
+    {
+      "id": "lxr1RAmTB94",
+      "title": "Los dibujos de la hija de Meloni que han enternecido al G20",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lxr1RAmTB94",
+      "publishedAt": "2026-12-16",
+      "durationSeconds": null
     },
     {
       "id": "QUQ7i1_yXq0",
@@ -2059,15 +2071,51 @@
       "durationSeconds": null
     },
     {
-      "id": "d1ohPAprY20",
-      "title": "Dozens rescued from Jerusalem high-rise fire",
+      "id": "0NQz4-ylpTA",
+      "title": "Los incendios siguen arrasando la Amazonia brasileña, con el ser humano como principal causante",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0NQz4-ylpTA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g6naPPu7kCo",
+      "title": "Car crashes off California cliff",
       "source": "NBC News",
-      "category": "Sociedad",
+      "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d1ohPAprY20",
-      "publishedAt": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/g6naPPu7kCo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WqMc7KVKC3I",
+      "title": "Guterres logra un acuerdo para abrir dos nuevos puntos de paso en la isla de Chipre",
+      "source": "Euronews en español",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WqMc7KVKC3I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "W0ETjhIAFrk",
+      "title": "Feijóo, sobre la sentencia del 'caso Kitchen': \"El PSOE debería callarse\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W0ETjhIAFrk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/q6heEN6fCXY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "20mv5IKXccA",
-      "title": "Photographer tells stories of children’s realities in Gaza | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/20mv5IKXccA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MjyIEjCGytE",
-      "title": "Mesmerizing murmuration dances in skies above Rome",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MjyIEjCGytE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2ijPT6GDe08",
-      "title": "💳  Hackeo masivo en 3 millones de tarjetas bancarias",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2ijPT6GDe08",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ffXxlHJal9A",
-      "title": "Slavery reparations: is Europe legally obliged to pay under UN guidance?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ffXxlHJal9A",
       "publishedAt": null,
       "durationSeconds": null
     }
