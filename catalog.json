@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T07:30:17.695Z",
-  "totalArchiveVideos": 12173,
+  "generatedAt": "2026-12-16T08:00:27.173Z",
+  "totalArchiveVideos": 12180,
   "count": 500,
   "videos": [
+    {
+      "id": "f3S2w1Wz5jY",
+      "title": "\"Alguém acendeu esse fogo\": Amazónia continua a arder e a principal causa ainda é a mão humana",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f3S2w1Wz5jY",
+      "publishedAt": "2026-12-16T07:49:46.000Z",
+      "durationSeconds": 119
+    },
     {
       "id": "0GRBJO1pEUc",
       "title": "EL SIGNIFICADO OCULTO | ¿Por qué las piñatas tradicionales tienen siete picos?",
@@ -221,6 +233,42 @@
       "url": "https://www.youtube.com/shorts/0BpyXhExjB8",
       "publishedAt": "2026-12-15T11:53:54.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "ETswWR7RKXM",
+      "title": "Ucrânia e Rússia trocam 500 prisioneiros de guerra cada numa operação de grande escala",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ETswWR7RKXM",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "rRezivhd9lo",
+      "title": "Monarchs arrive at Mexico’s forest sanctuary for winter",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rRezivhd9lo",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "Pey7epCOfao",
+      "title": "Ucrania y Rusia inician un intercambio de prisioneros en Bielorrusia",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Pey7epCOfao",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
     },
     {
       "id": "8oszXIcX6wg",
@@ -2044,6 +2092,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FhHmFZwxpU0",
       "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "WQJBo1MC9mA",
+      "title": "Guerre en Ukraine: Donald Trump dit penser que Poutine \"veut un accord\", mais pas Volodymyr Zelensky",
+      "source": "BFMTV",
+      "category": "Política",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WQJBo1MC9mA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bkY6rqkjWR8",
+      "title": "Is Ukraine worse off after Donald Trump's G20 summit?",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bkY6rqkjWR8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5fU7GWvCPvQ",
+      "title": "Colombia reels from wave of attacks amid security crackdown",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5fU7GWvCPvQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/N9MGFj5Z4k8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xwBs2_IcKzo",
-      "title": "Cuerpo alerta en el G20 del lastre de las guerras Ucrania y Oriente Medio para el crecimiento",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xwBs2_IcKzo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z0_izdu5sdc",
-      "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z0_izdu5sdc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xF3HHGTvrhE",
-      "title": "Senior fellow says the G20 has no 'prospects of concrete success'",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xF3HHGTvrhE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tjyAP5Eq4uo",
-      "title": "🇻🇪 Delcy Rodríguez indulta a más de 1.000 personas en Venezuela 🏛️🇪🇸",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tjyAP5Eq4uo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZETTaPypSv0",
-      "title": "Kenya’s gospel street party gives young people a place to worship, connect and find hope",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZETTaPypSv0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AN4iduYB1Sk",
-      "title": "Murder suspect seen moments before New York subway attack",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AN4iduYB1Sk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EsEa70jQhnU",
-      "title": "Chacra: Trump organiza reunião corrupta do G20 em seu resort em Miami, nos EUA",
-      "source": "g1",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EsEa70jQhnU",
       "publishedAt": null,
       "durationSeconds": null
     }
