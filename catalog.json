@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T08:00:27.173Z",
-  "totalArchiveVideos": 12180,
+  "generatedAt": "2026-12-16T08:30:27.418Z",
+  "totalArchiveVideos": 12187,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/_CbIZ2rOUXc",
       "publishedAt": "2026-12-16T00:30:02.000Z",
       "durationSeconds": 14
+    },
+    {
+      "id": "QUQ7i1_yXq0",
+      "title": "Une explosion dans une mine de charbon en Inde fait au moins 18 morts",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QUQ7i1_yXq0",
+      "publishedAt": "2026-12-16",
+      "durationSeconds": null
+    },
+    {
+      "id": "dT8aFBA1g3Q",
+      "title": "Serbia's TNT factory blasts spark fears of toxic pollution | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dT8aFBA1g3Q",
+      "publishedAt": "2026-12-16",
+      "durationSeconds": null
     },
     {
       "id": "hMO0-BXFdpI",
@@ -2047,51 +2071,63 @@
       "durationSeconds": null
     },
     {
-      "id": "Sb5tgRJBas4",
-      "title": "Temporal alaga ônibus, exige resgate de botes e deixa uma pessoa morta na Zona Oeste de São Paulo",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Sb5tgRJBas4",
-      "publishedAt": "2026-12-15",
-      "durationSeconds": null
-    },
-    {
-      "id": "anYyaEnxktc",
-      "title": "Corpo de socorrista que desapareceu no mar de Copacabana, na Zona Sul do Rio, é encontrado",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/anYyaEnxktc",
-      "publishedAt": "2026-12-15",
-      "durationSeconds": null
-    },
-    {
-      "id": "6BMv8UuK6X0",
-      "title": "Pressão de Trump ajuda Lula, mas tem preço para o Brasil",
-      "source": "g1",
+      "id": "NysTp5NNCvY",
+      "title": "G20 : Donald Trump estime que Poutine veut un accord de paix",
+      "source": "Franceinfo",
       "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6BMv8UuK6X0",
-      "publishedAt": "2026-12-15",
-      "durationSeconds": null
-    },
-    {
-      "id": "FhHmFZwxpU0",
-      "title": "Pillages du 17 octobre à Paris: \"Près de 230 personnes traduites devant la justice\" à ce stade",
-      "source": "BFMTV",
-      "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FhHmFZwxpU0",
-      "publishedAt": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/NysTp5NNCvY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kicB9xKav34",
+      "title": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kicB9xKav34",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TCJn7vNs8Y0",
+      "title": "Tear gas and explosions as Hezbollah protesters clash with security forces in Beirut. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TCJn7vNs8Y0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LXuGuVIEdXM",
+      "title": "Ayuso pide a Feijóo que le ayude a \"proteger a los estudiantes\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LXuGuVIEdXM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Tb9o5apYKfI",
+      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Tb9o5apYKfI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ffXxlHJal9A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P2fSVZ7ZG8M",
-      "title": "🇫🇷 Lily Collins bids 'Emily in Paris' farewell",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P2fSVZ7ZG8M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "o5uRtPEkI3o",
-      "title": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/o5uRtPEkI3o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N9MGFj5Z4k8",
-      "title": "Carney reminds Putin of UN obligation to settle disputes peacefully",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N9MGFj5Z4k8",
       "publishedAt": null,
       "durationSeconds": null
     }
