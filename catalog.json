@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T05:58:17.648Z",
-  "totalArchiveVideos": 12155,
+  "generatedAt": "2026-12-16T06:30:27.238Z",
+  "totalArchiveVideos": 12161,
   "count": 500,
   "videos": [
     {
@@ -221,6 +221,42 @@
       "url": "https://www.youtube.com/shorts/0BpyXhExjB8",
       "publishedAt": "2026-12-15T11:53:54.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "escNKalwbMI",
+      "title": "Ginette Kolinka : Emmanuel Macron appelle le RN à \"l'esprit de décence\"",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/escNKalwbMI",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "HcyRBhbV1Gc",
+      "title": "ARD-Vorsitzender Florian Hager zur Abstimmung über die Kündigung der Medienstaatsverträge",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HcyRBhbV1Gc",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
+    },
+    {
+      "id": "7PHmLKVCzr0",
+      "title": "How the Kurdish Peshmerga fights ISIS sleeper cells in Iraq | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7PHmLKVCzr0",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
     },
     {
       "id": "wpY0e-Yc_EY",
@@ -1975,15 +2011,39 @@
       "durationSeconds": null
     },
     {
-      "id": "dcrP74Lftuk",
-      "title": "Os presentamos al REY DE LA LOTERÍA 👑#loteria #loteríanacional #juegosdeazar",
-      "source": "El Mundo",
+      "id": "A42eF4H8Ho0",
+      "title": "New BBC levy 'good news for most people', PM insists",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dcrP74Lftuk",
-      "publishedAt": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/A42eF4H8Ho0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eCwD_4lmPL4",
+      "title": "Tiffany Trump’s father-in-law aids proposed us military sale",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eCwD_4lmPL4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5brRrl0beAo",
+      "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5brRrl0beAo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/f_qzjHwilyg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EbyDFcEkmzo",
-      "title": "Operação mira grupo suspeito de fraudar licitações de medicamentos em SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EbyDFcEkmzo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xz67IGlznPs",
-      "title": "Guerre en Ukraine: passe d'armes à distance entre Emmanuel Macron et Vladimir Poutine",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xz67IGlznPs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LCH5Z_GGuSc",
-      "title": "G20 : l'Europe fait front contre Vladimir Poutine",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LCH5Z_GGuSc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CEiAn4-TV_k",
-      "title": "Voici à quoi vont ressembler nos futurs billets",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CEiAn4-TV_k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J96pgFrnVLQ",
-      "title": "G20 summit confirms Trump has 'tilted towards Moscow', says expert",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J96pgFrnVLQ",
       "publishedAt": null,
       "durationSeconds": null
     }
