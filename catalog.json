@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-16T07:00:17.630Z",
-  "totalArchiveVideos": 12168,
+  "generatedAt": "2026-12-16T07:30:17.695Z",
+  "totalArchiveVideos": 12173,
   "count": 500,
   "videos": [
     {
@@ -221,6 +221,18 @@
       "url": "https://www.youtube.com/shorts/0BpyXhExjB8",
       "publishedAt": "2026-12-15T11:53:54.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "8oszXIcX6wg",
+      "title": "La présidente de Nantes Université agressée par un individu masqué",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8oszXIcX6wg",
+      "publishedAt": "2026-12-15",
+      "durationSeconds": null
     },
     {
       "id": "0Mv-4zdGWTo",
@@ -2035,15 +2047,51 @@
       "durationSeconds": null
     },
     {
-      "id": "f4ZZ3K1Q_eg",
-      "title": "Cursos de saúde e tecnologia ganham espaço; engenharias recuam",
-      "source": "g1",
-      "category": "Tecnología",
-      "country": "br",
+      "id": "OLcxAWsNMu8",
+      "title": "Sheinbaum responds to Trump's ballet quip at G20",
+      "source": "Reuters",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OLcxAWsNMu8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nw-c6Ir9cCo",
+      "title": "União Europeia suaviza proibição de carros a combustão a partir de 2035",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f4ZZ3K1Q_eg",
-      "publishedAt": "2026-12-15",
+      "url": "https://www.youtube.com/shorts/nw-c6Ir9cCo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7Sp76gf6UhY",
+      "title": "Could AI regulation stifle innovation in the name of public protection? #DohaDebates",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/7Sp76gf6UhY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZDdGJQ12eZQ",
+      "title": "Armenia’s PM gives tour of G20 suite at Trump’s Doral resort",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZDdGJQ12eZQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EsEa70jQhnU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QeahyjcU4qM",
-      "title": "Curto-circuito assusta passageiros na Linha 8-Diamante durante chuva na Grande SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QeahyjcU4qM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XC3TyczsUik",
-      "title": "Two aircraft collide on JFK taxiway",
-      "source": "CNN",
-      "category": "Ciencia",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XC3TyczsUik",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zM9t4XDlvFc",
-      "title": "Il dubbio come strumento fondamentale",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zM9t4XDlvFc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OV5z5C0huJ0",
-      "title": "How can musicians make money in 2026?",
-      "source": "Euronews English",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OV5z5C0huJ0",
       "publishedAt": null,
       "durationSeconds": null
     }
