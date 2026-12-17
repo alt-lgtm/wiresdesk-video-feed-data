@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T07:30:27.344Z",
-  "totalArchiveVideos": 12741,
+  "generatedAt": "2026-12-17T07:54:17.913Z",
+  "totalArchiveVideos": 12743,
   "count": 500,
   "videos": [
     {
@@ -1159,27 +1159,27 @@
       "durationSeconds": null
     },
     {
-      "id": "2tgEAyWESZU",
-      "title": "🧐 ¿Harías la cola de Doña Manolita #loteríadenavidad #sorteoextraordinariodenavidad",
-      "source": "El Mundo",
+      "id": "rQQOQ8A2MVQ",
+      "title": "Israel mata quatro capacetes azuis nepaleses da ONU na Síria em ataque “acidental”",
+      "source": "Euronews Português",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "pt",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2tgEAyWESZU",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/rQQOQ8A2MVQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "_pMw05oomiU",
-      "title": "Germany opens first center to assess potential young army recruits | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
+      "id": "VnUQ-LpjeBk",
+      "title": "House clerk reads Trump’s message after Epstein bill veto",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_pMw05oomiU",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/VnUQ-LpjeBk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
