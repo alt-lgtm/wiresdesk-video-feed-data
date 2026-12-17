@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T06:00:17.856Z",
-  "totalArchiveVideos": 12725,
+  "generatedAt": "2026-12-17T06:30:27.050Z",
+  "totalArchiveVideos": 12728,
   "count": 500,
   "videos": [
     {
@@ -137,18 +137,6 @@
       "url": "https://www.youtube.com/shorts/cDaP9LOVONg",
       "publishedAt": "2026-12-16T10:53:24.000Z",
       "durationSeconds": 47
-    },
-    {
-      "id": "dSkoA8zXnE8",
-      "title": "Passageiros relatam dificuldades após falha na linha 15-prata, em SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dSkoA8zXnE8",
-      "publishedAt": "2026-12-16T10:21:43.000Z",
-      "durationSeconds": 150
     },
     {
       "id": "woWTAQeyMv4",
@@ -1195,27 +1183,39 @@
       "durationSeconds": null
     },
     {
-      "id": "V_yyssQDD68",
-      "title": "Falha na Linha 15-Prata do Metrô provoca superlotação de ônibus e protesto de passageiros em SP",
-      "source": "g1",
+      "id": "MHQ5yH6i_3g",
+      "title": "\"Bardzo drogie kawałki niebieskiego szkła\" #tvn24",
+      "source": "TVN24",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "pl",
+      "lang": "pl",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V_yyssQDD68",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/MHQ5yH6i_3g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "SKKyE0c4Q3Y",
-      "title": "On a vu Doomsday à 4h du mat'",
-      "source": "Franceinfo",
+      "id": "HETfDHoXTa4",
+      "title": "La ex del PSOE se vuelve loca contra Pipi Estrada en GH VIP: “Eres malo y manipulador”",
+      "source": "ESdiario TV",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SKKyE0c4Q3Y",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/HETfDHoXTa4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mQ6-4k4J4pk",
+      "title": "Tribunal Electoral rechaza queja de Morena contra “La Casa de los Mañosos”",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mQ6-4k4J4pk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
