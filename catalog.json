@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T03:58:17.930Z",
-  "totalArchiveVideos": 12709,
+  "generatedAt": "2026-12-17T04:26:17.691Z",
+  "totalArchiveVideos": 12713,
   "count": 500,
   "videos": [
     {
@@ -1279,39 +1279,51 @@
       "durationSeconds": null
     },
     {
-      "id": "Z8mX88INjhM",
-      "title": "Trump estalla contra una periodista de la CNN: \"Soy el más honesto, no necesito dinero, gané mucho\"",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z8mX88INjhM",
-      "publishedAt": "2026-12-16",
-      "durationSeconds": null
-    },
-    {
-      "id": "Te-oBWWv9Qc",
-      "title": "How does Andy Burnham want to fund the BBC? #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
+      "id": "mT9uX1P_W44",
+      "title": "Police recover $200 million in stolen Nvidia chips",
+      "source": "Reuters",
+      "category": "Economía",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Te-oBWWv9Qc",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/mT9uX1P_W44",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "U0n0oxjOsH8",
-      "title": "Trump afirma que su \"instinto\" le dice que Zelenski no quiere la paz",
-      "source": "Euronews en español",
+      "id": "zjoiwwsEN7Y",
+      "title": "Arabs bear the brunt of anti-govt protests in Israel | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zjoiwwsEN7Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9j4xeFkBI5Q",
+      "title": "Philippine Senate to vote on VP Sara Duterte's impeachment amid protests",
+      "source": "Al Jazeera English",
       "category": "Política",
       "country": "global",
-      "lang": "es",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U0n0oxjOsH8",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/9j4xeFkBI5Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tbu2MWyQYiI",
+      "title": "Pushing boundaries in Indian comedy | 101 East #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tbu2MWyQYiI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "de",
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/8sgDAKwTsZg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V2HGyYtDgZ4",
-      "title": "Muere el líder indígena, Raoni Metuktire #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V2HGyYtDgZ4",
       "publishedAt": null,
       "durationSeconds": null
     }
