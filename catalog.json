@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T04:26:17.691Z",
-  "totalArchiveVideos": 12713,
+  "generatedAt": "2026-12-17T05:00:17.656Z",
+  "totalArchiveVideos": 12717,
   "count": 500,
   "videos": [
     {
@@ -1267,15 +1267,51 @@
       "durationSeconds": null
     },
     {
-      "id": "G0D66__6NP0",
-      "title": "Escala de trabalho 5x2 começa a valer a partir desta terça-feira (16)",
-      "source": "GloboNews",
+      "id": "CfOw0YUpKZA",
+      "title": "Rockslide damages semi-truck and cars in Virginia highway",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/G0D66__6NP0",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/CfOw0YUpKZA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GJ50P6ZglnA",
+      "title": "¿Por qué el control de precios no resuelve la crisis de vivienda?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GJ50P6ZglnA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MgMPkzI3b4Y",
+      "title": "La presidenta pide a la Auditoría que explique porqué se congelaron las cuentas de Samuel García",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MgMPkzI3b4Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xNBpzZDjH84",
+      "title": "ABC renews Kimmel’s contract despite Trump’s past ire with the host",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xNBpzZDjH84",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_u_WuyBYGLM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Hg3He90VtxQ",
-      "title": "Civil rights heroes erased | Nikole Hannah-Jones #DejaVu #Shorts #Podcast",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/Hg3He90VtxQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uYHXtxKoqSY",
-      "title": "US special envoys Witkoff and Kushner arrive in Belarus",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uYHXtxKoqSY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8sgDAKwTsZg",
-      "title": "Trumps Gipfel im Golfresort - G20 in Miami | Der Trump-Effekt #86 | auslandsjournal – der Podcast",
-      "source": "ZDFheute",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/8sgDAKwTsZg",
       "publishedAt": null,
       "durationSeconds": null
     }
