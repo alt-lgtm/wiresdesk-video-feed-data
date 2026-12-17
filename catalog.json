@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T06:30:27.050Z",
-  "totalArchiveVideos": 12728,
+  "generatedAt": "2026-12-17T06:57:17.863Z",
+  "totalArchiveVideos": 12733,
   "count": 500,
   "videos": [
     {
@@ -1180,6 +1180,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_pMw05oomiU",
       "publishedAt": "2026-12-16",
+      "durationSeconds": null
+    },
+    {
+      "id": "DsD1XPc0His",
+      "title": "Siria e Gaza: per Israele c’è sempre l’impunità",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DsD1XPc0His",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qgOKH5DVWqI",
+      "title": "Massive fire engulfs Texas petrochemical plant",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qgOKH5DVWqI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PWBAmo86S8I",
+      "title": "Pre-schooler tempts fate with 100 kilogram pet python | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PWBAmo86S8I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-l1gsyil7fQ",
+      "title": "Prometieron hasta 15 gallinas, pero nomás no las mandan",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-l1gsyil7fQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gqo0fXAH3fo",
+      "title": "South Korean president shows off drawing from Italian PM’s daughter",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gqo0fXAH3fo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WDGCKYg3ZbA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r5ujYc7MiJY",
-      "title": "💶 Adiós a los puentes y ventanas: así serán los nuevos billetes de euro 🦅🌊",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r5ujYc7MiJY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HMdPOuLhZ5I",
-      "title": "India mine death toll hits 18 as families demand answers",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HMdPOuLhZ5I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LaAwOzhKV4I",
-      "title": "Macron says Trump knows Putin started Ukraine war",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LaAwOzhKV4I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YNsJtR6ZR7A",
-      "title": "Trump calls reporter ‘corrupt’ after question on corruption | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YNsJtR6ZR7A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4WLBHtN1qCE",
-      "title": "Jogo do bicho: operação prende suspeitos de grupo do contraventor Adilsinho no RJ",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4WLBHtN1qCE",
       "publishedAt": null,
       "durationSeconds": null
     }
