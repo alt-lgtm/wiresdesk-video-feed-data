@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T02:30:17.632Z",
-  "totalArchiveVideos": 12693,
+  "generatedAt": "2026-12-17T02:53:17.662Z",
+  "totalArchiveVideos": 12697,
   "count": 500,
   "videos": [
     {
@@ -1372,6 +1372,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wXO6QVjfYnw",
       "publishedAt": "2026-12-16",
+      "durationSeconds": null
+    },
+    {
+      "id": "Jqxrx5QKyZU",
+      "title": "Will the Chicago Bears find a new home in Illinois?",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Jqxrx5QKyZU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tHTGXAdC2wQ",
+      "title": "Waack: Guerra no STF transforma a Justiça em ringue | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tHTGXAdC2wQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "c6KuNZyLHdw",
+      "title": "Carros importados devem ficar mais caros após pedido da Anfavea | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c6KuNZyLHdw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GAMM6xO5y8I",
+      "title": "Resy is down and people are losing it",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GAMM6xO5y8I",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gnP5Fkzp6sw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X8sMMoFtzk0",
-      "title": "Merz bei G20-Gipfel: \"Große Geschlossenheit der Europäer\" | #ZDFheute #Aktuelles #G20 #Merz",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X8sMMoFtzk0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9uNRFxziUKA",
-      "title": "Thailand: Abschied von Königin Sirikit",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9uNRFxziUKA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YmUw2QrRA0k",
-      "title": "Trump says Putin wants deal to end the war but Zelenskyy doesn't",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YmUw2QrRA0k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "T9GSDK7i6uA",
-      "title": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T9GSDK7i6uA",
       "publishedAt": null,
       "durationSeconds": null
     }
