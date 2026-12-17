@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T05:00:17.656Z",
-  "totalArchiveVideos": 12717,
+  "generatedAt": "2026-12-17T05:20:17.935Z",
+  "totalArchiveVideos": 12720,
   "count": 500,
   "videos": [
     {
@@ -1264,6 +1264,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_W_48EqDJ-0",
       "publishedAt": "2026-12-16",
+      "durationSeconds": null
+    },
+    {
+      "id": "d8qElk_yllM",
+      "title": "Ataque israelí contra instalación de la ONU en Siria deja cuatro cascos azules muertos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/d8qElk_yllM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zwCkKEW75yc",
+      "title": "Quería el inflable para su nieto y terminó arruinando el show",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zwCkKEW75yc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WVC7euPeUNU",
+      "title": "Service PJ : Crans-Montana, un an après, vivre avec",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WVC7euPeUNU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3B0dBnfkLpc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FjcfvF5obZE",
-      "title": "Dance moves: Why is France recognising the cancan as intangible cultural heritage?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FjcfvF5obZE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Sva3WAb3FHo",
-      "title": "Mexico’s Sheinbaum responds to Trump’s ballet comments at G20",
-      "source": "CNN",
-      "category": "Deportes",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Sva3WAb3FHo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_u_WuyBYGLM",
-      "title": "Trump diz acreditar que Putin quer a paz, mas Zelenskyy não",
-      "source": "Euronews Português",
-      "category": "Política",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_u_WuyBYGLM",
       "publishedAt": null,
       "durationSeconds": null
     }
