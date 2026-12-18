@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T08:00:17.603Z",
-  "totalArchiveVideos": 13304,
+  "generatedAt": "2026-12-18T08:30:17.891Z",
+  "totalArchiveVideos": 13308,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "18DOBiP7NG8",
+      "title": "Pelea entre diputados y protestas en Kosovo",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/18DOBiP7NG8",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "cIReqzqhNH4",
@@ -856,6 +868,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "OMHoeWWD4lU",
+      "title": "Procès Luigi Mangione : des personnes campent à New York",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OMHoeWWD4lU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cKFEVO7eZyo",
+      "title": "Drivers risking lives for online views at unauthorised car meets, police warn. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cKFEVO7eZyo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9PB63plQRYQ",
+      "title": "EU offers Serbia €60 million in emergency support after explosives factory disaster",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9PB63plQRYQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mWIvl1yzD_E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4RdO2snQA-Y",
-      "title": "La línea de alta velocidad entre Sevilla y Madrid se reanuda con tranquilidad entre los viajeros",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4RdO2snQA-Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DjGQWzdIbmk",
-      "title": "Fernando Bravo: su labor en el periodismo y la importancia del rating",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DjGQWzdIbmk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vQhrmibQ-cQ",
-      "title": "Survivor rescued 21 hours after Russian strike in Ukraine",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vQhrmibQ-cQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n1YIRaUMQoI",
-      "title": "Sheinbaum apela al humanismo por Cuba en el G20: \"los pueblos no deberían sufrir\"",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n1YIRaUMQoI",
       "publishedAt": null,
       "durationSeconds": null
     }
