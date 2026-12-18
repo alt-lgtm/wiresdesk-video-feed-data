@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T04:00:24.349Z",
-  "totalArchiveVideos": 13258,
+  "generatedAt": "2026-12-18T04:30:21.361Z",
+  "totalArchiveVideos": 13262,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "FI03RmDaHmo",
+      "title": "Trump’s pick for top White House cybersecurity job amplified QAnon content",
+      "source": "CNN",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FI03RmDaHmo",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "O1LmoMMUj9o",
@@ -700,6 +712,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "nG55xT4RNw4",
+      "title": "SANTA SE VENGÓ | El Grinch pierde el equilibrio y termina en el suelo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nG55xT4RNw4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Pi0Rf7Cfm_w",
+      "title": "'Lord Italiano' Exponen a hombre invadiendo ciclovía en Polanco, CdMx",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Pi0Rf7Cfm_w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xzw8LS2CJQ8",
+      "title": "Videocolumna | ¿Dónde encontrar las mejores canastas navideñas?",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xzw8LS2CJQ8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/luJj5o15uLw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mx4iF3eADLk",
-      "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mx4iF3eADLk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "K8c50vAAb-8",
-      "title": "La police ouvre le feu après un refus d'obtempérer dans le Var",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K8c50vAAb-8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_856leSN2fI",
-      "title": "Donald Trump bloque une loi sur la transparence du dossier Epstein",
-      "source": "Franceinfo",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_856leSN2fI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XPh0LOSDCXw",
-      "title": "Sale el primer tren AVE desde Madrid a Andalucía tras el accidente de Urda (Toledo)",
-      "source": "El Mundo",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XPh0LOSDCXw",
       "publishedAt": null,
       "durationSeconds": null
     }
