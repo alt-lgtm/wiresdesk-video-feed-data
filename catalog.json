@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T07:00:17.657Z",
-  "totalArchiveVideos": 13292,
+  "generatedAt": "2026-12-18T07:22:17.969Z",
+  "totalArchiveVideos": 13297,
   "count": 500,
   "videos": [
     {
@@ -808,6 +808,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "VABX_lDlOCg",
+      "title": "Japan Sees First Rise in Births in Over a Decade Amid Efforts to Reverse Population Decline",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VABX_lDlOCg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dcYKFSgWvlw",
+      "title": "Peru landslide kills at least 13 after heavy rain",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dcYKFSgWvlw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-Pb0FWitlKw",
+      "title": "Disparition de Luka: une information judiciaire ouverte pour “enlèvement et séquestration”",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-Pb0FWitlKw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ez-gStVRzck",
+      "title": "Jusqu'à 255€ pour quatre heures de stationnement à Paris",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ez-gStVRzck",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6iw_4EG3AWw",
+      "title": "Why is the US population growing at its lowest rate in history? #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6iw_4EG3AWw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3NNSIunbE7c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zbhoBdkPEhM",
-      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zbhoBdkPEhM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wZsAqDnUEUI",
-      "title": "🏠 ¿Por qué ni construir sin freno ni topar alquileres resuelve la crisis de la vivienda? 🏙️📉",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wZsAqDnUEUI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SFbbjYXcLpY",
-      "title": "How can we make informed choices about a technology we still don’t fully understand? #DohaDebates",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/SFbbjYXcLpY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E0vd44L5UnE",
-      "title": "Cada vez menos jovens querem seguir carreira de professor",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E0vd44L5UnE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hFSbd1CCIDA",
-      "title": "Se a inteligência artificial está ocupando cagos júnior, por onde os jovens vão começar?",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hFSbd1CCIDA",
       "publishedAt": null,
       "durationSeconds": null
     }
