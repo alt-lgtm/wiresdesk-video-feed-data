@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T04:30:21.361Z",
-  "totalArchiveVideos": 13262,
+  "generatedAt": "2026-12-18T04:54:26.959Z",
+  "totalArchiveVideos": 13268,
   "count": 500,
   "videos": [
     {
@@ -712,6 +712,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "biLWEGI6_jc",
+      "title": "Why did Uzbekistan and Kazakhstan join Trump's new trade route? | DW News",
+      "source": "DW News",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/biLWEGI6_jc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SpzWU15q0TQ",
+      "title": "Tiny patients wear festive costumes at Cleveland Clinic Children’s Hospital",
+      "source": "ABC News",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SpzWU15q0TQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qGoY0sFXv98",
+      "title": "US senators grill Howard Lutnick over alleged Nvidia chip smuggling to China",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qGoY0sFXv98",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2AqucchupRg",
+      "title": "GOLPE AL CJNG | Mexicano admite lavar más de 750 mil dólares en Estados Unidos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2AqucchupRg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pNJ8jNyqO4k",
+      "title": "PIROTECNIA Y SUS CONSECUENCIAS | Muere Paquita, la primera canguro nacida en santuario de Querétaro",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pNJ8jNyqO4k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oVNAW4W_fJY",
+      "title": "Epstein survivor on Congress’s override of Trump’s veto",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oVNAW4W_fJY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CbEEiH8XCCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7sz6c6i2O7k",
-      "title": "Avengers doomsday : entre excitation et déception",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7sz6c6i2O7k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gNahZ4KYw5A",
-      "title": "Neuer SPD-Vorsitz: Schwesig tritt mit Heil für Doppelspitze an",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gNahZ4KYw5A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BD8lyvoLLKQ",
-      "title": "Police rescue man missing in the Arizona desert for weeks",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BD8lyvoLLKQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TviTRhGOlZU",
-      "title": "Congresista republicano quiere revocar el veto de Trump sobre el proyecto de ley de Epstein #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TviTRhGOlZU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-SGFp-rkP18",
-      "title": "Philippines votes to impeach Vice President Sara Duterte | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-SGFp-rkP18",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "luJj5o15uLw",
-      "title": "Cocaine hidden in fake onions: Spanish police bust international drug ring",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/luJj5o15uLw",
       "publishedAt": null,
       "durationSeconds": null
     }
