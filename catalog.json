@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T19:30:17.803Z",
-  "totalArchiveVideos": 13589,
+  "generatedAt": "2026-12-18T20:00:26.995Z",
+  "totalArchiveVideos": 13594,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,42 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "s7KYtxDfb_U",
+      "title": "Dois reclusos fogem da prisão de Mons, na Bélgica, após serrarem grades da cela",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s7KYtxDfb_U",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "bI2DoXNhIJw",
+      "title": "Márcio Canella deixa a prisão por decisão de Moraes após diplomação pelo TRE-RJ",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bI2DoXNhIJw",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "uUrC2dTC4Po",
+      "title": "At least 15 dead in migrant shipwreck off Lampedusa | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uUrC2dTC4Po",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "rKENqT_4sts",
@@ -1792,6 +1828,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "hbtDwmCa6yg",
+      "title": "Droht die Abschiebung der asylsuchenden Handwerks-Azubis?",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hbtDwmCa6yg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "m9hFxPcYgAQ",
+      "title": "Two inmates escape Belgian prison sawing through bars and scaling walls",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m9hFxPcYgAQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/030ZtNk5TMA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ndMC8GgpPVo",
-      "title": "TRENAZO | La arrolla el tren cuando iba a antragar un auto prestado",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ndMC8GgpPVo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p46ZtxiQytM",
-      "title": "Congress votes to override President Trump's veto of Epstein files bill",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p46ZtxiQytM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QJNqHKeh3FI",
-      "title": "More Epstein files could be released: Will Andrew feature again?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QJNqHKeh3FI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Higq9sBbSek",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump's veto. #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Higq9sBbSek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4jhbQhIavqE",
-      "title": "Sheinbaum kontert Trump mit ihrem Doktortitel | #ZDFheute #Mexiko #Trump #G20",
-      "source": "ZDFheute",
-      "category": "Deportes",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4jhbQhIavqE",
       "publishedAt": null,
       "durationSeconds": null
     }
