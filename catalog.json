@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T05:30:17.860Z",
-  "totalArchiveVideos": 13274,
+  "generatedAt": "2026-12-18T06:00:23.963Z",
+  "totalArchiveVideos": 13280,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "w9nwlbBqsQ0",
+      "title": "VACACIONES BAJO SOSPECHA | Samuel García adelanta descanso mientras la ASF busca notificarlo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/w9nwlbBqsQ0",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "Fhv6zhiHLz0",
+      "title": "TENSIÓN EN GUANTÁNAMO | Estados Unidos evalúa desplegar cientos de militares en Cuba",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fhv6zhiHLz0",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "Wh-yGsfEerA",
+      "title": "\"Popieramy stałe członkostwo Polski w G20\" #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wh-yGsfEerA",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "WtsmyZoXRwg",
@@ -724,6 +760,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "v8J5B8AedoM",
+      "title": "How much can a stadium change in 50 years? | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/v8J5B8AedoM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "opRvcWZMrdM",
+      "title": "Pastor arrested for allegedly taking church money",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/opRvcWZMrdM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8pj0sU25NqE",
+      "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8pj0sU25NqE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dDjGfcVRAYw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xzUpLMo3rvU",
-      "title": "Inside Ukraine’s multibillion-dollar scam centers",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xzUpLMo3rvU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HfftHipe0M8",
-      "title": "🚆 ¿Por qué falla tanto Cercanías? Los datos de la crisis histórica 🚌📉",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HfftHipe0M8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3sLpBRisRNI",
-      "title": "L'avant-première de la série \"Harry Potter\" à Londres perturbée par des manifestants",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3sLpBRisRNI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l03U2PjSZRE",
-      "title": "Burnham: 10-year plan will 'provide clear direction for UK'",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l03U2PjSZRE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CW9PFYNzNHs",
-      "title": "Brasil dos extremos: quase mil municípios têm chuva recorde; 145 enfrentam seca histórica",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CW9PFYNzNHs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kQROE9hgXvU",
-      "title": "Filipino senator casts decisive vote in Sara Duterte impeachment | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kQROE9hgXvU",
       "publishedAt": null,
       "durationSeconds": null
     }
