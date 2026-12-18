@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T07:22:17.969Z",
-  "totalArchiveVideos": 13297,
+  "generatedAt": "2026-12-18T08:00:17.603Z",
+  "totalArchiveVideos": 13304,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,54 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "jn42yyMzu5I",
+      "title": "\"Limpamos locais de morte\": como funciona a Deathclean, a empresa dos cartazes virais?",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jn42yyMzu5I",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "68-lBGYFXBs",
+      "title": "\"Dopóki żyję, będę z Orkiestrą\" #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/68-lBGYFXBs",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "EnxbpEWrbvg",
+      "title": "Banquet du Canon français: un contre-canon organisé dans le Valenciennois",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EnxbpEWrbvg",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "Fn7YzpOQiTQ",
+      "title": "BBC headquarters move just 'gesture politics'?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fn7YzpOQiTQ",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "DS3Ar8hilI4",
@@ -808,6 +856,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "oaR-XJkhmVM",
+      "title": "Arabian Oryx: Qatar’s Success Story in the Fight Against Extinction",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oaR-XJkhmVM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "L8ijcmDsBDw",
+      "title": "UN envoys demand accountability over Israeli killing of peacekeepers | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/L8ijcmDsBDw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sz-uGqtjyfw",
+      "title": "Expert picks apart Trump’s defence of Epstein files veto",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sz-uGqtjyfw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/n1YIRaUMQoI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zPhWs581xrg",
-      "title": "Maman, je suis né dans l'avion",
-      "source": "Franceinfo",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zPhWs581xrg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BhCxdXCntUY",
-      "title": "How prepared is Europe to tackle AI-backed human trafficking networks?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BhCxdXCntUY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JvQrvDAee9k",
-      "title": "Are boring buildings bad for us? This designer thinks so",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JvQrvDAee9k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sGi6PFQOzLc",
-      "title": "🚗 Trabajadores atrapados casi dos horas para salir por las obras en la Castellana y la M-30 🏥⏳",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sGi6PFQOzLc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wvLUq3oVo1k",
-      "title": "Il Presidente Mattarella accoglie i bambini delle case famiglia per gli auguri di Natale",
-      "source": "RaiNews",
-      "category": "Política",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wvLUq3oVo1k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GeONrhXXHOo",
-      "title": "Trump veta la ley sobre los archivos de Epstein minutos antes de su entrada en vigor #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GeONrhXXHOo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3NNSIunbE7c",
-      "title": "Sánchez debería estar en el AVE a Sevilla: se reanuda el tráfico con desconfianza",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3NNSIunbE7c",
       "publishedAt": null,
       "durationSeconds": null
     }
