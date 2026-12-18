@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T00:00:19.068Z",
-  "totalArchiveVideos": 13205,
+  "generatedAt": "2026-12-18T00:30:17.863Z",
+  "totalArchiveVideos": 13212,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,42 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "wP2a0u78BXU",
+      "title": "SIGUE LA INVESTIGACIÓN | ASF mantiene indagatorias relacionadas con Samuel García en Nuevo León",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wP2a0u78BXU",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "qJP9ElX8TjQ",
+      "title": "Após temporal em São Paulo, moradores temem mais chuvas #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qJP9ElX8TjQ",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "f7dYlmV6o0U",
+      "title": "Noah Goldstein on Rosalía’s new album",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f7dYlmV6o0U",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "jwQiZ7C_jKU",
@@ -436,6 +472,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "SQFZk_N2GBM",
+      "title": "Ciberataques con IA: Nueva Zelanda y Canadá piden prepararse y la red rusa que engaña reclutas",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SQFZk_N2GBM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CYVp21awKU8",
+      "title": "Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol #g1 #shorts #g1política",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CYVp21awKU8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2aWbOt1NFYo",
+      "title": "Mato Grosso do Sul decreta situação de emergência em todo o estado por causa das chuvas #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2aWbOt1NFYo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IO3seLUdiqY",
+      "title": "Death toll rises to 33 in India coal mine explosion as families seek answers",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IO3seLUdiqY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mT9uX1P_W44",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zjoiwwsEN7Y",
-      "title": "Arabs bear the brunt of anti-govt protests in Israel | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zjoiwwsEN7Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9j4xeFkBI5Q",
-      "title": "Philippine Senate to vote on VP Sara Duterte's impeachment amid protests",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9j4xeFkBI5Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tbu2MWyQYiI",
-      "title": "Pushing boundaries in Indian comedy | 101 East #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tbu2MWyQYiI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d6edTz87hkQ",
-      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d6edTz87hkQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AiDdiTAN04Y",
-      "title": "Mulheres dedicam quase o dobro do tempo dos homens às tarefas de casa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AiDdiTAN04Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cUDK63jYmSA",
-      "title": "Homem desaparece após ser arrastado por correnteza de rio em SP | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cUDK63jYmSA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XTtGj5lQM0w",
-      "title": "PSG beat Sundowns to retain Intercontinental Cup title | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XTtGj5lQM0w",
       "publishedAt": null,
       "durationSeconds": null
     }
