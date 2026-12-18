@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-17T23:30:26.893Z",
-  "totalArchiveVideos": 13198,
+  "generatedAt": "2026-12-18T00:00:19.068Z",
+  "totalArchiveVideos": 13205,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,30 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "jwQiZ7C_jKU",
+      "title": "\"On a fait des études, on a galéré. C'était pareil pour tout le monde\", dit Papy Officiel, streamer",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jwQiZ7C_jKU",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "pvMSvjdq7Vc",
+      "title": "Macaulay Culkin's 'Home Alone' beanie is up for auction",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pvMSvjdq7Vc",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "0ORWqdKQ-VE",
@@ -412,6 +436,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "SHvqdqRzzDs",
+      "title": "ASALTANTES irrumpen en la CASA de Dave Keuning, el GUITARRISTA de THE KILLERS #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SHvqdqRzzDs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zJAUas8K6s8",
+      "title": "VIVIENDA CASI INALCANZABLE | Ni con el crédito máximo del Fovissste alcanza en CDMX",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zJAUas8K6s8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8uD4ygywUps",
+      "title": "Fmr. AI adviser: ‘No idea’ why Lutnick blames Biden for chip exports",
+      "source": "NBC News",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8uD4ygywUps",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jJ3x4pzpTxE",
+      "title": "‘Total disaster’: Senators react to Lutnick hearing",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jJ3x4pzpTxE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "J2_y4ldS9h8",
+      "title": "A meteorologist’s 3-day rule for holiday travel",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J2_y4ldS9h8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/XTtGj5lQM0w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "49SWcirMstQ",
-      "title": "Thousands of liters of wine spill into Spanish port",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/49SWcirMstQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "btkQ8dkhhqw",
-      "title": "India and EU sign trade deal covering 2 billion people | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/btkQ8dkhhqw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X7Bd9nIMHnw",
-      "title": "Automovilista se pasa un tope y embiste a taxista en la Pachuca-Tulancingo",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X7Bd9nIMHnw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HkTdu1ZQE78",
-      "title": "Howard Lutnick to face US Senate over alleged Nvidia chip smuggling to China",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HkTdu1ZQE78",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jddZL7U2sCw",
-      "title": "Couple gets engaged onstage following Nutcracker performance",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jddZL7U2sCw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SeJV146M0io",
-      "title": "Massive fire at Texas chemical plant | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SeJV146M0io",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P0jKN61ag8w",
-      "title": "Homem desaparece em São Paulo após ser arrastado por correnteza",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P0jKN61ag8w",
       "publishedAt": null,
       "durationSeconds": null
     }
