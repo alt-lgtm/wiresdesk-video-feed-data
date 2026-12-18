@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T04:54:26.959Z",
-  "totalArchiveVideos": 13268,
+  "generatedAt": "2026-12-18T05:30:17.860Z",
+  "totalArchiveVideos": 13274,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "WtsmyZoXRwg",
+      "title": "TRAGEDIA POR NEGLIGENCIA | Mapache mata a bebé en guardería clandestina de Florida",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WtsmyZoXRwg",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "FI03RmDaHmo",
@@ -712,6 +724,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "2vsCcihcUfQ",
+      "title": "Marchés de Noël en Allemagne : la sécurité à tout prix",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2vsCcihcUfQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u8dciO0OwLs",
+      "title": "New York City moves to regulate Amazon deliveries",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u8dciO0OwLs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-Kgs4Cnk2Yc",
+      "title": "FDA approves new weight loss drug",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-Kgs4Cnk2Yc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LD5FutVzxxg",
+      "title": "\"To nie jest pomoc Ukrainie, to samoobrona\" - ambasador o strącaniu rosyjskich rakiet przez NATO",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LD5FutVzxxg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dkl_we1UzaE",
+      "title": "James Taylor says house fire cause likely electrical",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dkl_we1UzaE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kQROE9hgXvU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "i-kphLJfId0",
-      "title": "Video shows moments before fire erupts in a Nevada tunnel",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/i-kphLJfId0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MTm4ewejwC8",
-      "title": "\"Jakaś tam gąska\", SMS i zaproszenie na kawę #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MTm4ewejwC8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MIxJ1Wly4eo",
-      "title": "L'un des plus importants narcotrafiquants français libéré",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MIxJ1Wly4eo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4dbWZT0_BFM",
-      "title": "El nuevo elenco de Harry Potter debuta en Londres",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4dbWZT0_BFM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3odK7siHx7g",
-      "title": "Why is Russia reinforcing Kaliningrad? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3odK7siHx7g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CbEEiH8XCCA",
-      "title": "Zelenskyy reveals his wish for the new year: \"Peace.\"",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CbEEiH8XCCA",
       "publishedAt": null,
       "durationSeconds": null
     }
