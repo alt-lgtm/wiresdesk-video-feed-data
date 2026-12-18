@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T06:30:23.094Z",
-  "totalArchiveVideos": 13288,
+  "generatedAt": "2026-12-18T07:00:17.657Z",
+  "totalArchiveVideos": 13292,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "DS3Ar8hilI4",
+      "title": "Dominomics: Can China break the dollar’s grip on oil? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DS3Ar8hilI4",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "Kluj1P9HTRk",
@@ -796,6 +808,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "5mn8DxpNnXk",
+      "title": "Il campo largo si ferma anche sulla mediazione di AVS",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5mn8DxpNnXk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8QfiwaNoJ-g",
+      "title": "Former Kosovo PM released after supporters violently confront police | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8QfiwaNoJ-g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GkuxraSvPAg",
+      "title": "Protesters clash with police in Kosovo after former PM was detained | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GkuxraSvPAg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/hFSbd1CCIDA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QpTYrAGqgVQ",
-      "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QpTYrAGqgVQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Xj_QFVbnDao",
-      "title": "Le cercueil de Ginette Kolinka arrive dans la cour des Invalides",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xj_QFVbnDao",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6oH3652W2Nc",
-      "title": "AP photographer shares how he captured a wounded veteran in Ukraine",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6oH3652W2Nc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3zHVZUtpgkY",
-      "title": "Speaker Mike Johnson on Trump’s veto of the Epstein files bill",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3zHVZUtpgkY",
       "publishedAt": null,
       "durationSeconds": null
     }
