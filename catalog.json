@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T03:30:17.681Z",
-  "totalArchiveVideos": 13254,
+  "generatedAt": "2026-12-18T04:00:24.349Z",
+  "totalArchiveVideos": 13258,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/18qdK-tIrAE",
       "publishedAt": "2026-12-17T20:59:53.000Z",
       "durationSeconds": 38
+    },
+    {
+      "id": "O1LmoMMUj9o",
+      "title": "Aline Midlej: parlamentares dizem ao Brasil para não mexer com eles",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/O1LmoMMUj9o",
+      "publishedAt": "2026-12-17",
+      "durationSeconds": null
     },
     {
       "id": "befnzAuWmwM",
@@ -688,6 +700,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/oWSozaETYQc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "QEw197Nbz9k",
+      "title": "Israelis block roads in violent anti-government protests | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QEw197Nbz9k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qBMR3M-R9yo",
+      "title": "Khloé Kardashian’s brand ordered to pay employee $9M",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qBMR3M-R9yo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MlFy_o-S9KI",
+      "title": "More Venezuelan return home after years abroad as migration patterns shift",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MlFy_o-S9KI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/XPh0LOSDCXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2kEsYGDnBc8",
-      "title": "High-speed chase uncovers $200m in stolen Nvidia chips | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2kEsYGDnBc8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HUAwL1g5rxg",
-      "title": "House Speaker Mike Johnson calls Epstein bill 'dangerous'",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HUAwL1g5rxg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kFAZFNB6p94",
-      "title": "Fallecen dos cascos azules por un ataque israelí en una instalación de la ONU",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kFAZFNB6p94",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DjusHf8lhQw",
-      "title": "Meloni gifts daughter's drawing to South Korea's Lee",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DjusHf8lhQw",
       "publishedAt": null,
       "durationSeconds": null
     }
