@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T18:00:27.181Z",
-  "totalArchiveVideos": 13861,
+  "generatedAt": "2026-12-19T18:30:17.651Z",
+  "totalArchiveVideos": 13868,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "l1gD2LvTPTU",
+      "title": "L'influenceuse Johanna Clermont visée par une enquête pour braconnage en Ukraine",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/l1gD2LvTPTU",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "hscbLD-THTM",
@@ -1708,6 +1720,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ex2PGZarmJI",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZciMBr2oWE0",
+      "title": "A 25 años del 2001: ¿qué sintieron quienes asumieron la presidencia en medio de la crisis?",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZciMBr2oWE0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cBDA2kVYxQY",
+      "title": "Fuerte choque entre un camión y un colectivo en Recoleta: hay 17 heridos",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cBDA2kVYxQY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_5gT8LRn0OE",
+      "title": "En 'La Mañanera del Pueblo' se dieron a conocer una serie de recomendaciones para motociclistas",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_5gT8LRn0OE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jeaOnT-lKGE",
+      "title": "El oleaje en Asturias, Cantabria y Galicia provocado por la borrasca 'DIANE', en imágenes #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jeaOnT-lKGE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BoljXA8wiP4",
+      "title": "Journée de mobilisation contre la vie chère",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BoljXA8wiP4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DTvR_MCxsR4",
+      "title": "The city that wakes up earlier than almost anywhere",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DTvR_MCxsR4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/W6NA-QfEQao",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ylTTjAm9fHg",
-      "title": "EU member states step up Mediterranean maritime security with joint military operations",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ylTTjAm9fHg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FXCf02eV20I",
-      "title": "🟠 El apunte de Vicente Vallés #Antena3Noticias",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FXCf02eV20I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SnfYlYiXdBA",
-      "title": "Ucrania mata a 3 personas en Luhansk ocupada, según un líder prorruso",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SnfYlYiXdBA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hqJNZIKM5gY",
-      "title": "The secret behind the world's oldest restaurant",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hqJNZIKM5gY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XDVRM8SKquQ",
-      "title": "1-month-old baby dies from extreme cold in Gaza | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XDVRM8SKquQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qXJrojCLiGk",
-      "title": "Miles de peregrinos honran a San Lázaro en Cuba",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qXJrojCLiGk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IrvKdrdYsDY",
-      "title": "\"C'était mieux avant !\" Vraiment ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IrvKdrdYsDY",
       "publishedAt": null,
       "durationSeconds": null
     }
