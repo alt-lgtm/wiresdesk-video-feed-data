@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T02:00:17.604Z",
-  "totalArchiveVideos": 13714,
+  "generatedAt": "2026-12-19T02:30:27.169Z",
+  "totalArchiveVideos": 13716,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "aAmzfzOBKYM",
+      "title": "Sheinbaum habló sobre el T-MEC, dice que hay un trato preferencial y que se espera mantenerlo",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aAmzfzOBKYM",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "Dej4sT0f3Ng",
@@ -1816,6 +1828,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Y0jP-bjLrjM",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "bYsLdoU8r3w",
+      "title": "Farm bill offers states SNAP relief, but millions remain without benefits",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bYsLdoU8r3w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7z0-QGAWIN0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uzppcdw_oxo",
-      "title": "How Lutnick just expanded the Nvidia blast radius",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uzppcdw_oxo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2QbTaNfJQTM",
-      "title": "Pesquisadores lançam plataforma digital que cataloga espécies do bioma brasileiro #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2QbTaNfJQTM",
       "publishedAt": null,
       "durationSeconds": null
     }
