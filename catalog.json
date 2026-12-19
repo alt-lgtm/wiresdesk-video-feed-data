@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T21:30:17.695Z",
-  "totalArchiveVideos": 13906,
+  "generatedAt": "2026-12-19T21:59:27.022Z",
+  "totalArchiveVideos": 13910,
   "count": 500,
   "videos": [
     {
@@ -1720,6 +1720,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/DL4zzpZCmsM",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "EZAuSlA7bTo",
+      "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+      "source": "The New York Times",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EZAuSlA7bTo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "05OztrtNzJg",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/05OztrtNzJg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RBBSIoKyqYw",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RBBSIoKyqYw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bM_Foedjcvk",
+      "title": "Neel Nanda lascia Google: serve un freno all'IA per creare sistemi di controllo",
+      "source": "RaiNews",
+      "category": "Tecnología",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bM_Foedjcvk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/R-1IPyrobjc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EENkSTvhmYc",
-      "title": "Quelles solutions face à la flambée des prix des carburants en Afrique ? • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EENkSTvhmYc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "W-GBuzegeK4",
-      "title": "Marchetto a Confidential: \"Il pc di Stasi è stato manomesso\"",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W-GBuzegeK4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JNmCcQ5oafU",
-      "title": "¿Te han puesto alguna vez alguna etiqueta? #spotifyequal #mujeres #sexismo #igualdaddegenero",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JNmCcQ5oafU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "27bBJ0p7iIw",
-      "title": "Lucy Powell responds to Palace's intervention on House of Lords",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/27bBJ0p7iIw",
       "publishedAt": null,
       "durationSeconds": null
     }
