@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T19:30:17.985Z",
-  "totalArchiveVideos": 13882,
+  "generatedAt": "2026-12-19T20:00:17.843Z",
+  "totalArchiveVideos": 13886,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "jczj_DVzqQs",
+      "title": "Is Russia planning a false flag attack on Nato? | In Brief",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jczj_DVzqQs",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "koIMmadP_vo",
@@ -581,30 +593,6 @@
       "url": "https://www.youtube.com/shorts/vvTnrhLgak0",
       "publishedAt": "2026-12-18T13:32:57.000Z",
       "durationSeconds": 178
-    },
-    {
-      "id": "3EzNLN7aBY0",
-      "title": "Teen girl charged in fatal New York subway attack released",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3EzNLN7aBY0",
-      "publishedAt": "2026-12-18T11:54:53.000Z",
-      "durationSeconds": 35
-    },
-    {
-      "id": "sFodg4lwBNo",
-      "title": "¿Quién es Yenesi? #yenesi #artistas #actrices #artistadrag #premiosgoya",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sFodg4lwBNo",
-      "publishedAt": "2026-12-18T11:50:28.000Z",
-      "durationSeconds": 85
     },
     {
       "id": "sMO25Tf5ElI",
@@ -1723,27 +1711,39 @@
       "durationSeconds": null
     },
     {
-      "id": "4hpsAJiWAFI",
-      "title": "'Feito com carinho': tender de Natal tem preparo diferente dos presuntos cru e cozido; entenda",
-      "source": "g1",
+      "id": "iXvc8zjtKe0",
+      "title": "Les images des mobilisations du 19 décembre partout en France",
+      "source": "Le Monde",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4hpsAJiWAFI",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/iXvc8zjtKe0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "ABz8KYaMfrs",
-      "title": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
-      "source": "g1",
+      "id": "EJ2p0v3LV8E",
+      "title": "Why does London say Wallahi?",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ABz8KYaMfrs",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/EJ2p0v3LV8E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mRZZdlTv3xg",
+      "title": "France deploys 70,000 police officers for nationwide protests",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mRZZdlTv3xg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
