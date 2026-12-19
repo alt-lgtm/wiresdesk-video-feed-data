@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-18T23:30:27.033Z",
-  "totalArchiveVideos": 13675,
+  "generatedAt": "2026-12-19T00:00:17.971Z",
+  "totalArchiveVideos": 13682,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,30 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "DIzUGSgwyBc",
+      "title": "¡CUIDADO ESTAS VACACIONES! | Cofepris detecta 14 playas contaminadas en México",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DIzUGSgwyBc",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "9JENoKITJzk",
+      "title": "¿NO QUE NO? | Morena perfila a Celeste Salgado para gobernar Iguala",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9JENoKITJzk",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "u2IWt6DFfqY",
@@ -1351,18 +1375,6 @@
       "durationSeconds": 94
     },
     {
-      "id": "oXM3RGTr77s",
-      "title": "15-year-old suspect in fatal NYC subway beating to be released from custody",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oXM3RGTr77s",
-      "publishedAt": "2026-12-17T22:51:07.000Z",
-      "durationSeconds": 159
-    },
-    {
       "id": "hhj5upRdevo",
       "title": "AGRESIÓN Y RENUNCIA | Jesús Mora deja la dirigencia de Morena en Michoacán",
       "source": "Azteca Noticias",
@@ -1867,63 +1879,63 @@
       "durationSeconds": null
     },
     {
-      "id": "aLlCnBH2jYY",
-      "title": "¡Indignación! Captan a menor manejando una motocicleta en Ecatepec",
-      "source": "Milenio",
+      "id": "hbSus2bCWsM",
+      "title": "Families of Luigi Mangione and Brian Thompson leave court after sentencing",
+      "source": "Associated Press",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aLlCnBH2jYY",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/hbSus2bCWsM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "cCn3WqAwGUc",
-      "title": "\"Hola a todos\": el ingreso del presidente Milei al America Business Forum",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cCn3WqAwGUc",
-      "publishedAt": "2026-12-17",
-      "durationSeconds": null
-    },
-    {
-      "id": "dz7yzTqhI8k",
-      "title": "SIN PAGO NAVIDEÑO | Trabajadores de limpia suspenden labores por falta de aguinaldo en Oaxaca",
+      "id": "3cIZp6T-xZ0",
+      "title": "¿PROTEGER O EXTORSIONAR? | Detienen a policía y exagentes en Chihuahua",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dz7yzTqhI8k",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/3cIZp6T-xZ0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "PhjtQuWe2No",
-      "title": "Sheinbaum dijo que su salario es la mitad de lo que ganaban gobiernos anteriores",
-      "source": "Milenio",
-      "category": "Economía",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PhjtQuWe2No",
-      "publishedAt": "2026-12-17",
-      "durationSeconds": null
-    },
-    {
-      "id": "cKNYVtYG7qY",
-      "title": "Drugged abuse survivor told she could be accused of faking sleep | The UK Tonight",
-      "source": "Sky News",
+      "id": "4vOERZuokRA",
+      "title": "Cancelamento de 16 voos causa transtornos a passageiros no Aeroporto de Congonhas (SP) #g1 #shorts",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4vOERZuokRA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NHmma0aTIPw",
+      "title": "Miniature horses, Santa Claus visit children at Athens Hospital",
+      "source": "Reuters",
+      "category": "Salud",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cKNYVtYG7qY",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/NHmma0aTIPw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9LI6puTmq5Y",
+      "title": "🎲 'Jumanji: Open World' cast celebrates final film of decades-long series",
+      "source": "Reuters",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9LI6puTmq5Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VTRfYrLstsQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tL342srGGAE",
-      "title": "Senate votes to override Trump’s veto on new Epstein files bill",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tL342srGGAE",
       "publishedAt": null,
       "durationSeconds": null
     }
