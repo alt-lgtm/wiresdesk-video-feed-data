@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T05:30:26.958Z",
-  "totalArchiveVideos": 13742,
+  "generatedAt": "2026-12-19T05:52:17.941Z",
+  "totalArchiveVideos": 13744,
   "count": 500,
   "videos": [
     {
@@ -149,18 +149,6 @@
       "url": "https://www.youtube.com/shorts/bpEwuXMFO-s",
       "publishedAt": "2026-12-18T06:26:34.000Z",
       "durationSeconds": 121
-    },
-    {
-      "id": "wXZoho5ESe0",
-      "title": "Congresso aprova orçamento para 2027; texto prevê R$ 68,7 bilhões em emendas #g1 #shorts #notícias",
-      "source": "g1",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
-      "publishedAt": "2026-12-18T02:04:41.000Z",
-      "durationSeconds": 162
     },
     {
       "id": "B4QjQ4MXDko",
@@ -1792,6 +1780,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sXbQ_F54QD0",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "a51GmhzIMlM",
+      "title": "Caen 3 funcionarios por la desaparición de 4 turistas mexiquenses en Mazatlán, Sinaloa",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a51GmhzIMlM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fcJ_UPWrACg",
+      "title": "Jake Tapper’s exit interview with Mike Johnson",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fcJ_UPWrACg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PAaH9rSmKoU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d9lciys8x5w",
-      "title": "UN renews Syria peacekeeping mandate after Israeli strike kills peacekeepers",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d9lciys8x5w",
       "publishedAt": null,
       "durationSeconds": null
     }
