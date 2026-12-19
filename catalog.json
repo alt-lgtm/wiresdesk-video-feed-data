@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T07:00:17.597Z",
-  "totalArchiveVideos": 13746,
+  "generatedAt": "2026-12-19T07:26:17.991Z",
+  "totalArchiveVideos": 13749,
   "count": 500,
   "videos": [
     {
@@ -1771,15 +1771,39 @@
       "durationSeconds": null
     },
     {
-      "id": "7SRTrGGloRk",
-      "title": "Why Trump can’t veto the new Epstein files bill again. #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
+      "id": "ftdE7brFZCg",
+      "title": "Une nouvelle espèce de musaraigne \"minuscule\"",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ftdE7brFZCg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vI1uxl13v4Q",
+      "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7SRTrGGloRk",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/vI1uxl13v4Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CFJMX59NuD4",
+      "title": "‘I just want my son’: Families of Indian miners reject compensation offer | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CFJMX59NuD4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MlFy_o-S9KI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4BK8mm2cRME",
-      "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4BK8mm2cRME",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lAefGZiEHnU",
-      "title": "15-year-old suspect charged in connection with Jacky Liang attack released from custody",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lAefGZiEHnU",
       "publishedAt": null,
       "durationSeconds": null
     }
