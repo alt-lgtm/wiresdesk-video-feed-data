@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T13:00:27.042Z",
-  "totalArchiveVideos": 13793,
+  "generatedAt": "2026-12-19T13:30:17.647Z",
+  "totalArchiveVideos": 13800,
   "count": 500,
   "videos": [
+    {
+      "id": "PBVCzJxYmW4",
+      "title": "Can the avengers assemble more UK jobs in film industry? #BBCNews",
+      "source": "BBC News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PBVCzJxYmW4",
+      "publishedAt": "2026-12-19T13:25:45.000Z",
+      "durationSeconds": 72
+    },
     {
       "id": "2ejA3VxiFFU",
       "title": "Lula critica valor das emendas parlamentares: 'É quase um assalto'",
@@ -53,6 +65,42 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "3vX95PS0v3k",
+      "title": "Donut pobił rekord Guinnessa w kategorii \"najgłośniejszy kot domowy na świecie\" #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3vX95PS0v3k",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "Dai41Rx3wCA",
+      "title": "Incendie sur le site industriel de Safran à Molsheim",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dai41Rx3wCA",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "DsuIo7hHHbw",
+      "title": "Los trabajadores inmigrantes en Francia reivindican su papel en la economía francesa",
+      "source": "Euronews en español",
+      "category": "Economía",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DsuIo7hHHbw",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "r9hmD8B_2rI",
@@ -1708,6 +1756,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Fn7YzpOQiTQ",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "5-Jr45Wavs8",
+      "title": "Luigi Mangione sentenced to 35 years for killing health insurance CEO",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5-Jr45Wavs8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "l-BD8OfaUOk",
+      "title": "Circles in the sky, as seen from space",
+      "source": "CNN",
+      "category": "Ciencia",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/l-BD8OfaUOk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BthyrrJ9Zg0",
+      "title": "The hidden details you might miss in big buildings",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BthyrrJ9Zg0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9PB63plQRYQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oaR-XJkhmVM",
-      "title": "Arabian Oryx: Qatar’s Success Story in the Fight Against Extinction",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oaR-XJkhmVM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L8ijcmDsBDw",
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L8ijcmDsBDw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sz-uGqtjyfw",
-      "title": "Expert picks apart Trump’s defence of Epstein files veto",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sz-uGqtjyfw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VABX_lDlOCg",
-      "title": "Japan Sees First Rise in Births in Over a Decade Amid Efforts to Reverse Population Decline",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VABX_lDlOCg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dcYKFSgWvlw",
-      "title": "Peru landslide kills at least 13 after heavy rain",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dcYKFSgWvlw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-Pb0FWitlKw",
-      "title": "Disparition de Luka: une information judiciaire ouverte pour “enlèvement et séquestration”",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Pb0FWitlKw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ez-gStVRzck",
-      "title": "Jusqu'à 255€ pour quatre heures de stationnement à Paris",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ez-gStVRzck",
       "publishedAt": null,
       "durationSeconds": null
     }
