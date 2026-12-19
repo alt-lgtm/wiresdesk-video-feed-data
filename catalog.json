@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T02:30:27.169Z",
-  "totalArchiveVideos": 13716,
+  "generatedAt": "2026-12-19T03:00:17.681Z",
+  "totalArchiveVideos": 13718,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "bT2mz1N1EdE",
+      "title": "¡Posada a otro nivel! Albañiles utilizan grúa para colgar piñata",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bT2mz1N1EdE",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "aAmzfzOBKYM",
@@ -1828,6 +1840,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Y0jP-bjLrjM",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "fO9POTohHog",
+      "title": "¡LE TOCÓ TODO! | Mujer termina con una piñata en la cabeza durante posada",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fO9POTohHog",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SaMr9D_ilj0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "k6T-8G1auRg",
-      "title": "¿Y LA JUSTICIA? | Fiscalía pide 3,211 millones mientras víctimas denuncian abandono",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/k6T-8G1auRg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7z0-QGAWIN0",
-      "title": "Ladrón que roba a Ladrón | Mono roba lentes a una turista, pero un hombre interviene",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7z0-QGAWIN0",
       "publishedAt": null,
       "durationSeconds": null
     }
