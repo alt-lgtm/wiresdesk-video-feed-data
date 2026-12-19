@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T15:00:26.884Z",
-  "totalArchiveVideos": 13824,
+  "generatedAt": "2026-12-19T15:30:27.263Z",
+  "totalArchiveVideos": 13830,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,42 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "PmMHfVDmeMU",
+      "title": "Death toll rises to 19 after migrant boat hits rocks off Italy's Lampedusa Island",
+      "source": "Euronews English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PmMHfVDmeMU",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "CaVeapnwPwc",
+      "title": "Appeals court overturns Richard Allen’s conviction in Delphi murders",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CaVeapnwPwc",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "JAo_IBmFDI0",
+      "title": "Stonehenge se abrirá a bodas civiles en 2027",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JAo_IBmFDI0",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "fkvlKH_iIVQ",
@@ -377,18 +413,6 @@
       "url": "https://www.youtube.com/shorts/rwdPJsFVJHs",
       "publishedAt": "2026-12-18T10:25:41.000Z",
       "durationSeconds": 48
-    },
-    {
-      "id": "HdICY4qxMQ4",
-      "title": "Un deslizamiento deja 13 muertos en Perú",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HdICY4qxMQ4",
-      "publishedAt": "2026-12-18T09:26:22.000Z",
-      "durationSeconds": 59
     },
     {
       "id": "sMO25Tf5ElI",
@@ -1744,6 +1768,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0cKoiYb0ido",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "UIoWGTUsJJM",
+      "title": "ANUARIO 2026: Darío Amodei, el biofísico que se quedó con el cetro de la IA",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UIoWGTUsJJM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Y0r3rrySEc4",
+      "title": "Les bois de rennes : un trésor pour la médecine",
+      "source": "Franceinfo",
+      "category": "Cultura",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Y0r3rrySEc4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZUI0SDtZVB0",
+      "title": "Millions on the move during holiday travel rush",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZUI0SDtZVB0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_HI1OUxcvkQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CQoRD8y2cUE",
-      "title": "Massive fire engulfs an Arizona mansion",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CQoRD8y2cUE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rhEqrj9f70U",
-      "title": "Así fue la salida de la UDEF de la sede de Vox tras diez horas de registro #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rhEqrj9f70U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UarD8r8Qp8U",
-      "title": "Disparition de Luka: la colère du père du jeune homme sur le manque d'avancées dans l'enquête",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UarD8r8Qp8U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ovuxI8Y8DSY",
-      "title": "Ginette Kolinka:\"Il ne fallait pas accepter le principe d'un hommage national\",selon Marion Maréchal",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ovuxI8Y8DSY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4fkQuVZmr4w",
-      "title": "Sécheresse : y aura-til des sapins à Noël ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4fkQuVZmr4w",
       "publishedAt": null,
       "durationSeconds": null
     }
