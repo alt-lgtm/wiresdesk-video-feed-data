@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T06:16:17.949Z",
-  "totalArchiveVideos": 13745,
+  "generatedAt": "2026-12-19T07:00:17.597Z",
+  "totalArchiveVideos": 13746,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/bpEwuXMFO-s",
       "publishedAt": "2026-12-18T06:26:34.000Z",
       "durationSeconds": 121
+    },
+    {
+      "id": "sMO25Tf5ElI",
+      "title": "Air France: un vol Paris-Miami dérouté en Islande après le signalement d'un incendie à bord",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sMO25Tf5ElI",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "B4QjQ4MXDko",
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lAefGZiEHnU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PAaH9rSmKoU",
-      "title": "Rescue teams search for survivors after deadly landslide in Peru | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PAaH9rSmKoU",
       "publishedAt": null,
       "durationSeconds": null
     }
