@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T11:49:26.534Z",
-  "totalArchiveVideos": 13780,
+  "generatedAt": "2026-12-19T12:30:17.859Z",
+  "totalArchiveVideos": 13788,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,30 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "Zwe0oSUe8vQ",
+      "title": "Retrospectiva CNN 2026",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zwe0oSUe8vQ",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "5X4Yq9HePbI",
+      "title": "'Toxic kitchens' banned in California over lung disease fears",
+      "source": "Sky News",
+      "category": "Salud",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5X4Yq9HePbI",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "McUDP3fAbEk",
@@ -209,18 +233,6 @@
       "url": "https://www.youtube.com/shorts/HdICY4qxMQ4",
       "publishedAt": "2026-12-18T09:26:22.000Z",
       "durationSeconds": 59
-    },
-    {
-      "id": "bpEwuXMFO-s",
-      "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bpEwuXMFO-s",
-      "publishedAt": "2026-12-18T06:26:34.000Z",
-      "durationSeconds": 121
     },
     {
       "id": "sMO25Tf5ElI",
@@ -1687,27 +1699,75 @@
       "durationSeconds": null
     },
     {
-      "id": "Kluj1P9HTRk",
-      "title": "MILLONES SIN ACLARAR | Las cuentas pendientes de gobiernos de Morena ante la ASF",
-      "source": "Azteca Noticias",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
+      "id": "nwRpcmOEqJE",
+      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kluj1P9HTRk",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/nwRpcmOEqJE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "QMMDZRYd58I",
-      "title": "Dreaming of a white Christmas? Here's how the forecast looks",
-      "source": "Sky News",
+      "id": "6YVTMcoqEoU",
+      "title": "Ebola : le quotidien des hygiénistes en République démocratique du Congo",
+      "source": "Le Monde",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6YVTMcoqEoU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kqIGSTtel-8",
+      "title": "Legal hurdles, creative friction and a mental hospital: How ‘Elf’ became a modern classic",
+      "source": "CNN",
+      "category": "Salud",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QMMDZRYd58I",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/kqIGSTtel-8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-fOS7juam9M",
+      "title": "Can Christian candidates help Democrats win? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-fOS7juam9M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "au0l4S2Oc7s",
+      "title": "Los trabajadores inmigrantes en Francia reivindican su papel en la economía francesa",
+      "source": "Euronews en español",
+      "category": "Economía",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/au0l4S2Oc7s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yq7owrtOp0E",
+      "title": "Ramla Ali: ‘She hates boxing’ | Game Theory",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yq7owrtOp0E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GkuxraSvPAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6AjYrW7jNuE",
-      "title": "MÉXICO MERECE MÁS | Ricardo Salinas Pliego comparte su mensaje de Navidad",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6AjYrW7jNuE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aO6vPGe41II",
-      "title": "¡De policía a prófugo! Mujer embiste patrulla de su esposo en Tijuana",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aO6vPGe41II",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6HI2-eFCUH4",
-      "title": "Idaho snowplow driver hailed hero for saving a baby’s life",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6HI2-eFCUH4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wqKFAgwQNfQ",
-      "title": "Une influenceuse chasse française fait polémique en Ukraine",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wqKFAgwQNfQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c0ijQ1C2Hew",
-      "title": "Why do you get ill the moment you finish work for Christmas?",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c0ijQ1C2Hew",
       "publishedAt": null,
       "durationSeconds": null
     }
