@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T22:57:17.999Z",
-  "totalArchiveVideos": 13926,
+  "generatedAt": "2026-12-19T23:30:17.667Z",
+  "totalArchiveVideos": 13929,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "qi12f0mQ5s4",
+      "title": "Ministério da Saúde distribui 13 mil doses da vacina contra mpox",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qi12f0mQ5s4",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "kLpwlK5J1I0",
@@ -1711,27 +1723,27 @@
       "durationSeconds": null
     },
     {
-      "id": "s-JGT2PxSW0",
-      "title": "Las crisis globales que podrían golpear a México en 2027",
-      "source": "Milenio",
+      "id": "qq-C-pW5PCg",
+      "title": "Sky correspondent challenges far-right former Israeli minister at protests",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/s-JGT2PxSW0",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/qq-C-pW5PCg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "yZTklhM3X5w",
-      "title": "Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
-      "source": "g1",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
+      "id": "2iU4xGGrxR8",
+      "title": "ACE Award 2026: Uruguay hosts Sheikh Tamim anti-corruption ceremony",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yZTklhM3X5w",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/2iU4xGGrxR8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/uBwDKKlRoaM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "33YZF7rKpMA",
-      "title": "🇺🇦 Sebastian Stan to play Zelenskiy in upcoming film, media report says",
-      "source": "Reuters",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/33YZF7rKpMA",
       "publishedAt": null,
       "durationSeconds": null
     }
