@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T11:30:17.601Z",
-  "totalArchiveVideos": 13778,
+  "generatedAt": "2026-12-19T11:49:26.534Z",
+  "totalArchiveVideos": 13780,
   "count": 500,
   "videos": [
     {
@@ -1711,27 +1711,27 @@
       "durationSeconds": null
     },
     {
-      "id": "w9nwlbBqsQ0",
-      "title": "VACACIONES BAJO SOSPECHA | Samuel García adelanta descanso mientras la ASF busca notificarlo",
-      "source": "Azteca Noticias",
+      "id": "7mVVpQ9z8go",
+      "title": "Ci siamo infiltrate nel mercato delle armi | Abisso",
+      "source": "Fanpage.it",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w9nwlbBqsQ0",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/7mVVpQ9z8go",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Fhv6zhiHLz0",
-      "title": "TENSIÓN EN GUANTÁNAMO | Estados Unidos evalúa desplegar cientos de militares en Cuba",
-      "source": "Azteca Noticias",
+      "id": "MwEp_qEJyhI",
+      "title": "Nord : le désarroi d'une buraliste après le cambriolage de son bar-tabac",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fhv6zhiHLz0",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/MwEp_qEJyhI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
