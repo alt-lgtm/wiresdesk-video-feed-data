@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T16:29:17.682Z",
-  "totalArchiveVideos": 13839,
+  "generatedAt": "2026-12-19T16:52:17.784Z",
+  "totalArchiveVideos": 13844,
   "count": 500,
   "videos": [
     {
@@ -1723,15 +1723,63 @@
       "durationSeconds": null
     },
     {
-      "id": "q5ngCEzQzjw",
-      "title": "Inés Mendoza, la moderadora de Meta a la que su trabajo llevó al suicido #meta #suicidio",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "id": "lRQgM16nQn0",
+      "title": "How Nigeria’s presidential election is a referendum on the economy | DW News",
+      "source": "DW News",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/q5ngCEzQzjw",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/lRQgM16nQn0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hiGRaNI9kYs",
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hiGRaNI9kYs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_Toseu8FW88",
+      "title": "Lampedusa aumenta balanço de naufrágio para 19 mortos e três desaparecidos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_Toseu8FW88",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jH-qD4hWSS0",
+      "title": "How everyday struggles drove Americans to call for change",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jH-qD4hWSS0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "khegTmFBzHg",
+      "title": "Mobilisation du 19 décembre à Paris : 44 interpellations et 7.000 contrôles",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/khegTmFBzHg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SEgA9CDVIW4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4Qg5_jQIOP8",
-      "title": "What does Andy Burnham's 10-year plan say about defence?",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4Qg5_jQIOP8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zJ8Nyb_WF8Y",
-      "title": "Three killed in Ukrainian strike on occupied territory as Crimean Bridge targeted again",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zJ8Nyb_WF8Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NdcaJEYI0Sw",
-      "title": "Runaway bull captured after dayslong search",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NdcaJEYI0Sw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qQh2rZsSh3k",
-      "title": "💙 Cómo hablar de la muerte con un niño: espacio sin prisas y el valor de mostrar tristeza 🫂",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qQh2rZsSh3k",
       "publishedAt": null,
       "durationSeconds": null
     }
