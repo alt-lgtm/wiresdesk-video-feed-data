@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T21:00:17.644Z",
-  "totalArchiveVideos": 13902,
+  "generatedAt": "2026-12-19T21:30:17.695Z",
+  "totalArchiveVideos": 13906,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "THJfHF7hvy8",
+      "title": "Republican Sen. Joni Ernst says GOP ‘got what we deserved’ in midterms",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/THJfHF7hvy8",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "bw7nq9WGjE0",
@@ -1711,39 +1723,39 @@
       "durationSeconds": null
     },
     {
-      "id": "QE9hRTBHipg",
-      "title": "Ucrânia lança ataque na região ocupada de Luhansk: três mortos e explosões junto à ponte da Crimeia",
-      "source": "Euronews Português",
+      "id": "eUup_PruQBs",
+      "title": "Naufragio a Lampedusa: il bilancio sale a 19, tra loro altri bambini",
+      "source": "RaiNews",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QE9hRTBHipg",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/eUup_PruQBs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "WFUh1IywiAY",
-      "title": "¿Cuál es el mito de las mujeres que más pereza te da? #igualdaddegenero #spotifyequal",
-      "source": "El Mundo",
+      "id": "S6juoHHDp7g",
+      "title": "La judokate Romane Dicko contrainte de passer un test de féminité",
+      "source": "Franceinfo",
+      "category": "Sociedad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/S6juoHHDp7g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5fPkxBNK4lI",
+      "title": "ANUARIO 2026: Lali Espósito, un año dorado para la reina del pop argentino",
+      "source": "LA NACION",
       "category": "Actualidad",
-      "country": "es",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WFUh1IywiAY",
-      "publishedAt": "2026-12-18",
-      "durationSeconds": null
-    },
-    {
-      "id": "Ewmy1DeLTBc",
-      "title": "Residentes de São Paulo tentam recuperar bens após cheias devastadoras",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ewmy1DeLTBc",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/5fPkxBNK4lI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/27bBJ0p7iIw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-wTDQgBJXUU",
-      "title": "Qatar Celebrates National Day with Pride and Unity",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-wTDQgBJXUU",
       "publishedAt": null,
       "durationSeconds": null
     }
