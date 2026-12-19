@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T03:30:17.643Z",
-  "totalArchiveVideos": 13728,
+  "generatedAt": "2026-12-19T03:43:26.986Z",
+  "totalArchiveVideos": 13730,
   "count": 500,
   "videos": [
     {
@@ -1840,6 +1840,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6gnZ3W-lndc",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "bSgZd4aLCao",
+      "title": "https://www.cnn.com/2026/12/18/health/video/chasing-life-sanjay-gupta-adam-grant-tension-vod-vrtc",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bSgZd4aLCao",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fBniWDMFXu0",
+      "title": "Competidor desacelera em prova de triatlo para concorrente cruzar a linha de chegada com as filhas",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fBniWDMFXu0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/G1e6O3Eyyhw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y55lPO6qx5E",
-      "title": "Teen girl charged in connection with fatal NYC subway beating released to mother",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y55lPO6qx5E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-cBS7_k8SN8",
-      "title": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-cBS7_k8SN8",
       "publishedAt": null,
       "durationSeconds": null
     }
