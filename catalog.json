@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T04:09:17.711Z",
-  "totalArchiveVideos": 13734,
+  "generatedAt": "2026-12-19T05:00:17.688Z",
+  "totalArchiveVideos": 13737,
   "count": 500,
   "videos": [
+    {
+      "id": "07WHHOTOSKA",
+      "title": "DOS AÑOS BUSCÁNDOLO | Encuentran sin vida a Olin Vargas en CDMX",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/07WHHOTOSKA",
+      "publishedAt": "2026-12-19T04:42:36.000Z",
+      "durationSeconds": 83
+    },
     {
       "id": "f2JY2X-O2Bw",
       "title": "1 em cada 5 brasileiras já sofreu violência sexual",
@@ -149,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "VlcIHTekuNo",
+      "title": "German lawmakers setup up commission to investigate far-right | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VlcIHTekuNo",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "DK5vXv9XGpg",
@@ -1795,39 +1819,15 @@
       "durationSeconds": null
     },
     {
-      "id": "GfzejfeZINE",
-      "title": "US life expectancy on the rise, CDC report",
-      "source": "ABC News",
+      "id": "kqXNgSSGAdw",
+      "title": "Virginia police ‘arrest’ the Grinch during holiday parade",
+      "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GfzejfeZINE",
-      "publishedAt": "2026-12-17",
-      "durationSeconds": null
-    },
-    {
-      "id": "WNA5FoC7nJw",
-      "title": "\"Está condenada, sigue con prisión domiciliaria\":Martín Menem restó importancia al fallo de Casación",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WNA5FoC7nJw",
-      "publishedAt": "2026-12-17",
-      "durationSeconds": null
-    },
-    {
-      "id": "3tDtMrM68g8",
-      "title": "DE DULCES A golpes: Convivencia navideña termina en riña campal en Querétaro",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3tDtMrM68g8",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/kqXNgSSGAdw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
