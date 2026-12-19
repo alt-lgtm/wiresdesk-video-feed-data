@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T09:10:18.029Z",
-  "totalArchiveVideos": 13759,
+  "generatedAt": "2026-12-19T10:00:17.669Z",
+  "totalArchiveVideos": 13763,
   "count": 500,
   "videos": [
+    {
+      "id": "N3JAWt1Es6A",
+      "title": "Impressive Christmas light show in London is AI-generated. #Christmas #London #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N3JAWt1Es6A",
+      "publishedAt": "2026-12-19T09:55:57.000Z",
+      "durationSeconds": 54
+    },
     {
       "id": "07WHHOTOSKA",
       "title": "DOS AÑOS BUSCÁNDOLO | Encuentran sin vida a Olin Vargas en CDMX",
@@ -1711,15 +1723,39 @@
       "durationSeconds": null
     },
     {
-      "id": "FI03RmDaHmo",
-      "title": "Trump’s pick for top White House cybersecurity job amplified QAnon content",
-      "source": "CNN",
-      "category": "Tecnología",
-      "country": "us",
-      "lang": "en",
+      "id": "m-P2iOoKCh4",
+      "title": "Ecco la sauna circondata dal ghiaccio nel cuore della Finlandia",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FI03RmDaHmo",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/m-P2iOoKCh4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8rMpcSOiQkU",
+      "title": "Handicapé à 80%, Martin* est sans domicile fixe et attend un logement social depuis 4 ans",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8rMpcSOiQkU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "93s-iKDLuDo",
+      "title": "Colère après la disparition d'un jeune Alsacien",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/93s-iKDLuDo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pNJ8jNyqO4k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oVNAW4W_fJY",
-      "title": "Epstein survivor on Congress’s override of Trump’s veto",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oVNAW4W_fJY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nG55xT4RNw4",
-      "title": "SANTA SE VENGÓ | El Grinch pierde el equilibrio y termina en el suelo",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nG55xT4RNw4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Pi0Rf7Cfm_w",
-      "title": "'Lord Italiano' Exponen a hombre invadiendo ciclovía en Polanco, CdMx",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Pi0Rf7Cfm_w",
       "publishedAt": null,
       "durationSeconds": null
     }
