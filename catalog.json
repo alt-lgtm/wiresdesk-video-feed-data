@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T19:00:27.003Z",
-  "totalArchiveVideos": 13875,
+  "generatedAt": "2026-12-19T19:30:17.985Z",
+  "totalArchiveVideos": 13882,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,42 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "koIMmadP_vo",
+      "title": "Avião de propaganda cai no mar de Copacabana",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/koIMmadP_vo",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "Wy-ZTD_LnWU",
+      "title": "Mobilisation du 19 décembre: Laurent Nuñez, ministre de l'Intérieur, annonce \"662 interpellations\"",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wy-ZTD_LnWU",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "0qBV81EjUlI",
+      "title": "Woman uses Dyson hair styler for ultimate gift wrapping hack",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0qBV81EjUlI",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "26LGORUazUA",
@@ -1708,6 +1744,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ABz8KYaMfrs",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "w4PCL_UlefQ",
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/w4PCL_UlefQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sWkEEyw7P6c",
+      "title": "France prepares for wave of cost-of-living protests as security ramps up",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sWkEEyw7P6c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "A4l_SYUSYVI",
+      "title": "Laura Marano and AFSHEEN launch their holiday music duo Purple and Red",
+      "source": "ABC News",
+      "category": "Cultura",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A4l_SYUSYVI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cQZkoQYd-IE",
+      "title": "L'aventurier Sylvain Tesson raconta sa passion pour les stacks",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cQZkoQYd-IE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/DaGXgjZqyXs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Du7rsUOMJ3E",
-      "title": "Jeux, Goodies... : comment les candidats s'invitent à la table des fêtes",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Du7rsUOMJ3E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2Vz5gjhk8dg",
-      "title": "Pérou : au moins 19 morts dans une coulée de boue dans les Andes",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2Vz5gjhk8dg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w76ac_E17mY",
-      "title": "Crépol : la justice confirme la circonstance aggravante de racisme",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w76ac_E17mY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wg02vxecFe0",
-      "title": "Colère dans la rue : la présidentielle sous pression ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wg02vxecFe0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rISZUeUBrl0",
-      "title": "Endrick confirma que quiere \"salir\" del Madrid y desafía a Mourinho #Endrick #Mourinho #RealMadrid",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rISZUeUBrl0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fVKjrDuZEis",
-      "title": "Thai woman survives after train ploughs into her car",
-      "source": "The Telegraph",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fVKjrDuZEis",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4z-IAV574G4",
-      "title": "Tornado tears through southern Chile",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4z-IAV574G4",
       "publishedAt": null,
       "durationSeconds": null
     }
