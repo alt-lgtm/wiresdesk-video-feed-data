@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T00:00:17.971Z",
-  "totalArchiveVideos": 13682,
+  "generatedAt": "2026-12-19T00:30:17.682Z",
+  "totalArchiveVideos": 13689,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,42 @@
       "url": "https://www.youtube.com/shorts/wXZoho5ESe0",
       "publishedAt": "2026-12-18T02:04:41.000Z",
       "durationSeconds": 162
+    },
+    {
+      "id": "2u9b7gTc4OU",
+      "title": "EL CIELO NAVIDEÑO | Superluna fría, solsticio de invierno y otros espectáculos astronómicos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2u9b7gTc4OU",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "OhmZTX5kWx0",
+      "title": "Luigi Mangione recibe sentencia de 35 años #justicia #noticias",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OhmZTX5kWx0",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "H2TCOJnAXLU",
+      "title": "Can E4-R4 prevent a forever war? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H2TCOJnAXLU",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": null
     },
     {
       "id": "DIzUGSgwyBc",
@@ -1375,18 +1411,6 @@
       "durationSeconds": 94
     },
     {
-      "id": "hhj5upRdevo",
-      "title": "AGRESIÓN Y RENUNCIA | Jesús Mora deja la dirigencia de Morena en Michoacán",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hhj5upRdevo",
-      "publishedAt": "2026-12-17T22:45:05.000Z",
-      "durationSeconds": 46
-    },
-    {
       "id": "jn42yyMzu5I",
       "title": "\"Limpamos locais de morte\": como funciona a Deathclean, a empresa dos cartazes virais?",
       "source": "Euronews Português",
@@ -1843,39 +1867,51 @@
       "durationSeconds": null
     },
     {
-      "id": "N_wrxgLhGLQ",
-      "title": "Un vecino evitó que una camioneta chocara contra un cartel de altura en Palermo",
-      "source": "LA NACION",
+      "id": "ReusNxvtUKc",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N_wrxgLhGLQ",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/ReusNxvtUKc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "C3PMuxd4Qys",
-      "title": "Milei elogió a Elon Musk y lo consideró \"el da Vinci del siglo XXI\" por inventar \"autos que vuelan\"",
-      "source": "LA NACION",
+      "id": "aNQcxlkhc4g",
+      "title": "Mangione ‘barely reacted’ when sentencing read out",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/C3PMuxd4Qys",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/aNQcxlkhc4g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "YRj7R89zfss",
-      "title": "Milei apuntó contra Lula en Miami: “Es lo que tenemos que terminar de sacar del continente”",
-      "source": "LA NACION",
+      "id": "RGYXayOjkRg",
+      "title": "Morte de chef reacende debate sobre maioridade penal nos EUA; entenda",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/RGYXayOjkRg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "E1-JgR5iz2Y",
+      "title": "Beirut struggles with rubbish as landfill blockade deepens Hezbollah-government row",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YRj7R89zfss",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/E1-JgR5iz2Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9s1m6xs1oaM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3AykoivLioA",
-      "title": "Lutnick points the finger at everyone but himself and Trump",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3AykoivLioA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xCBLbGwKUV0",
-      "title": "UNSC to discuss Israeli settlements as 3,000 new West Bank units approved",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xCBLbGwKUV0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VTRfYrLstsQ",
-      "title": "US Congress overrides president’s veto to pass Epstein bill. #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VTRfYrLstsQ",
       "publishedAt": null,
       "durationSeconds": null
     }
