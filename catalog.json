@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T10:00:17.669Z",
-  "totalArchiveVideos": 13763,
+  "generatedAt": "2026-12-19T10:30:27.010Z",
+  "totalArchiveVideos": 13765,
   "count": 500,
   "videos": [
+    {
+      "id": "2ejA3VxiFFU",
+      "title": "Lula critica valor das emendas parlamentares: 'É quase um assalto'",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2ejA3VxiFFU",
+      "publishedAt": "2026-12-19T10:13:12.000Z",
+      "durationSeconds": 55
+    },
     {
       "id": "N3JAWt1Es6A",
       "title": "Impressive Christmas light show in London is AI-generated. #Christmas #London #BBCNews",
@@ -1720,6 +1732,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WtsmyZoXRwg",
       "publishedAt": "2026-12-17",
+      "durationSeconds": null
+    },
+    {
+      "id": "4muTR-LE5U0",
+      "title": "Les budgets pour 2027 définitivement adoptés",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4muTR-LE5U0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qGoY0sFXv98",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2AqucchupRg",
-      "title": "GOLPE AL CJNG | Mexicano admite lavar más de 750 mil dólares en Estados Unidos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2AqucchupRg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pNJ8jNyqO4k",
-      "title": "PIROTECNIA Y SUS CONSECUENCIAS | Muere Paquita, la primera canguro nacida en santuario de Querétaro",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pNJ8jNyqO4k",
       "publishedAt": null,
       "durationSeconds": null
     }
