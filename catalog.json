@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T10:43:17.921Z",
-  "totalArchiveVideos": 14000,
+  "generatedAt": "2026-12-20T11:30:17.602Z",
+  "totalArchiveVideos": 14006,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "ZJtEnT1n4Co",
+      "title": "El alcalde de Alicante desata la polémica con su comentario sobre el churro y la porra",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZJtEnT1n4Co",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "-cx4Aj5TGn0",
@@ -1783,27 +1795,63 @@
       "durationSeconds": null
     },
     {
-      "id": "TG6ayHdB4FM",
-      "title": "Cross-country storm expected to sweep through U.S. next week",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
+      "id": "3ys0op6iRKY",
+      "title": "Más de 300 coches eléctricos dañados por el temporal marítimo en Gijón #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TG6ayHdB4FM",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/3ys0op6iRKY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "EMEn7Q-VDrE",
-      "title": "James, Mamdani, Hochul arrive at Jacky Liang funeral",
-      "source": "NBC News",
-      "category": "Actualidad",
+      "id": "OoDuqpsJky0",
+      "title": "Mike Johnson compares GOP midterm election loss to a Category 5 hurricane",
+      "source": "CNN",
+      "category": "Política",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EMEn7Q-VDrE",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/OoDuqpsJky0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ISRuOHu9Df8",
+      "title": "INFO BFMTV : La CRS 8 déployée aux Halles à Paris ce dimanche pour prévenir les pillages",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ISRuOHu9Df8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "I7hx1uHnlk0",
+      "title": "Une manifestation pro-Nétanyahou dégénère en Israël",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I7hx1uHnlk0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s3IOf2IKitw",
+      "title": "#YaTDigo: Suspenso en inglés",
+      "source": "RTVE Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s3IOf2IKitw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/a3MrsJf4kjw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5so2AqHaL9w",
-      "title": "Shipwreck off Italian coast kills at least 15 migrants",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5so2AqHaL9w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XEFa0g8a3pA",
-      "title": "Peru: deslizamento de terras nos Andes mata pelo menos 19 pessoas",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XEFa0g8a3pA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "odhLy0wOBMw",
-      "title": "Desastres naturais deixam R$ 19 bilhões de prejuízo no país",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/odhLy0wOBMw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gvLUvXWRxJw",
-      "title": "Popularidade de Lula pode cair caso economia \"derrape\" em 2027, diz Eurasia",
-      "source": "CNN Brasil",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gvLUvXWRxJw",
       "publishedAt": null,
       "durationSeconds": null
     }
