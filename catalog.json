@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T04:34:17.961Z",
-  "totalArchiveVideos": 13960,
+  "generatedAt": "2026-12-20T05:30:17.900Z",
+  "totalArchiveVideos": 13962,
   "count": 500,
   "videos": [
+    {
+      "id": "_6yV4N0vsNk",
+      "title": "Thousands of Netanyahu Supporters Protest Israel’s New Government",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
+      "publishedAt": "2026-12-20T05:27:14.000Z",
+      "durationSeconds": 83
+    },
     {
       "id": "WUAqv3LUArc",
       "title": "Why Hezbollah Demonstrations Have Shut Down Beirut Streets",
@@ -1756,6 +1768,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wRze5sR7c3g",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "6sinXjUGaK0",
+      "title": "La koutia, un dessert typique des fêtes de Noël en Ukraine",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6sinXjUGaK0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dhPUTx60IWI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EMVSi-GhoLk",
-      "title": "Las caras femeninas entre los ministrables de Vox #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EMVSi-GhoLk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sZN_bKAdKDE",
-      "title": "Why is US cannabis flooding illegally into Europe?",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sZN_bKAdKDE",
       "publishedAt": null,
       "durationSeconds": null
     }
