@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T01:00:17.741Z",
-  "totalArchiveVideos": 13941,
+  "generatedAt": "2026-12-20T01:30:27.012Z",
+  "totalArchiveVideos": 13945,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "T6FBjGNZPKw",
+      "title": "French protesters defy national bans | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/T6FBjGNZPKw",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "aKRY2zVzKIQ",
@@ -797,18 +809,6 @@
       "url": "https://www.youtube.com/shorts/hovtQ7EEe9E",
       "publishedAt": "2026-12-18T18:15:28.000Z",
       "durationSeconds": 85
-    },
-    {
-      "id": "vvTnrhLgak0",
-      "title": "Mega da Virada vai pagar R$ 1 bilhão; sorteio será às 11h de 1º de janeiro de 2027",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vvTnrhLgak0",
-      "publishedAt": "2026-12-18T13:32:57.000Z",
-      "durationSeconds": 178
     },
     {
       "id": "sMO25Tf5ElI",
@@ -1759,15 +1759,39 @@
       "durationSeconds": null
     },
     {
-      "id": "u97yqUzIjMQ",
-      "title": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "5HMEMrGW2Qk",
+      "title": "Why Mike Johnson voted to override Trump’s veto",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/u97yqUzIjMQ",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/5HMEMrGW2Qk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jAeUmkfIPYQ",
+      "title": "Why are US servicemen leaving the military? | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jAeUmkfIPYQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eVS4hAynvqk",
+      "title": "How India became a chess superpower",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eVS4hAynvqk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9-9cnZP7BiA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B0uk1zFt54E",
-      "title": "‘Avengers: Doomsday’ got destroyed by critics. Now it’s time for MCU fans to weigh in",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B0uk1zFt54E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vwc5AzpnyfA",
-      "title": "007 First Light sequel announced with new features teased. #007 #JamesBond #FirstLight #BBCNews",
-      "source": "BBC News",
-      "category": "Cultura",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vwc5AzpnyfA",
       "publishedAt": null,
       "durationSeconds": null
     }
