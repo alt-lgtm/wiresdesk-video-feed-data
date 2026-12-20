@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T06:30:17.923Z",
-  "totalArchiveVideos": 13969,
+  "generatedAt": "2026-12-20T07:17:18.300Z",
+  "totalArchiveVideos": 13971,
   "count": 500,
   "videos": [
     {
@@ -1759,27 +1759,27 @@
       "durationSeconds": null
     },
     {
-      "id": "AicMQXLBw34",
-      "title": "Lei da França confirma que sexo não é um dever",
-      "source": "GloboNews",
+      "id": "l-4hiUwUt-k",
+      "title": "no title",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AicMQXLBw34",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/l-4hiUwUt-k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "PpFXcTknv9A",
-      "title": "W imię władzy... #tvn24 #faktytvn",
-      "source": "TVN24",
+      "id": "VgHQs6g4KFI",
+      "title": "Italy's €1 houses: A dream opportunity, but for whom? | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PpFXcTknv9A",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/VgHQs6g4KFI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
