@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T01:30:27.012Z",
-  "totalArchiveVideos": 13945,
+  "generatedAt": "2026-12-20T02:00:18.437Z",
+  "totalArchiveVideos": 13950,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "o8TJKw-9IxA",
+      "title": "Ballando con le stelle: Noemi Bocchi e Giovanni Pernice vincono la ventunesima edizione",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/o8TJKw-9IxA",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "T6FBjGNZPKw",
@@ -1756,6 +1768,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TaHzC9nBOBY",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "iZgHuHfx-2U",
+      "title": "Car slams into Missouri home, driver attempts to flip it back over",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iZgHuHfx-2U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pbjLhHmy6vU",
+      "title": "Vance Is Jeered During Speech at Conservative Conference",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pbjLhHmy6vU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "F0L6Xl_VWRs",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/F0L6Xl_VWRs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5D0PwENdqOY",
+      "title": "Tarcísio diz que não sabe como solucionar enchentes em São Paulo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5D0PwENdqOY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EZdOwfBTapc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CEuX4KH9BRg",
-      "title": "Garbage piles up in Beirut amid Hezbollah protests | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CEuX4KH9BRg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "leK8VsDbcYQ",
-      "title": "Donut becomes the world’s loudest cat",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/leK8VsDbcYQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ThjEl3IELzA",
-      "title": "El caso que generó polémica en Isla Mujeres",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ThjEl3IELzA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "g8wATeBnFHg",
-      "title": "Côte d'Ivoire : l’organisation matérielle des élections confiée au ministère de l’Intérieur",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/g8wATeBnFHg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9-9cnZP7BiA",
-      "title": "El alcalde de Alicante a un concejal: \"A usted lo del churro le encanta\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9-9cnZP7BiA",
       "publishedAt": null,
       "durationSeconds": null
     }
