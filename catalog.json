@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T11:30:17.602Z",
-  "totalArchiveVideos": 14006,
+  "generatedAt": "2026-12-20T12:00:19.215Z",
+  "totalArchiveVideos": 14011,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "a4hsy35tUKw",
+      "title": "¿Tu árbol de Navidad te enferma? Estos adornos podrían causar alergias",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a4hsy35tUKw",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "hj_xdQSYUs8",
+      "title": "Cadillac Lyriq prova que é possível buscar inspiração no passado sem ser brega",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hj_xdQSYUs8",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "ZJtEnT1n4Co",
@@ -1792,6 +1816,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CaFHZPCLHvw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "by7gh3r_yYk",
+      "title": "Tel Aviv faces another anti-government protest | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/by7gh3r_yYk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fi5uZoZY62g",
+      "title": "🚘Muchos alumnos recurren a estos municipios para sacarse el carnet ante las largas listas de espera",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fi5uZoZY62g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aIOwZzu3h0M",
+      "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aIOwZzu3h0M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/850Xd4ZMjJE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xW0XJ3--O8I",
-      "title": "Young Republicans react to Trump Epstein veto",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xW0XJ3--O8I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Bw26161KqwY",
-      "title": "Thousands of Mahamid Arabs flee to Nigeria after Niger expulsion order",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Bw26161KqwY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v3TOCGwTxHA",
-      "title": "Amende pour TikTok",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v3TOCGwTxHA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "k_2e2M59S28",
-      "title": "Les pompiers venaient pour leur calendrier, ils sauvent la retraitée",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/k_2e2M59S28",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "a3MrsJf4kjw",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a3MrsJf4kjw",
       "publishedAt": null,
       "durationSeconds": null
     }
