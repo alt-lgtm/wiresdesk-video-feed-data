@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T03:58:17.706Z",
-  "totalArchiveVideos": 13956,
+  "generatedAt": "2026-12-20T04:30:26.159Z",
+  "totalArchiveVideos": 13959,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,30 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "oQJSsRjv8AQ",
+      "title": "“Yo no quería ser buscadora”: mujeres exigen respuestas al Estado",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oQJSsRjv8AQ",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "P25Mknj2XqM",
+      "title": "Berlin marks tenth anniversary of Christmas market attack | DW News",
+      "source": "DW News",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P25Mknj2XqM",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "WSpNcXHbKr0",
@@ -1735,39 +1759,15 @@
       "durationSeconds": null
     },
     {
-      "id": "uiqgNVzE4pk",
-      "title": "Incrementan las muertes de mineros de carbón en India",
-      "source": "Milenio",
+      "id": "cC_4vcAqnBs",
+      "title": "New Israel protests erupt against new government",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uiqgNVzE4pk",
-      "publishedAt": "2026-12-18",
-      "durationSeconds": null
-    },
-    {
-      "id": "wu7wM3R7S5E",
-      "title": "Fachin cobra debate civilizadoe cordialidade entre ministros do STF no última sessão do ano",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/wu7wM3R7S5E",
-      "publishedAt": "2026-12-18",
-      "durationSeconds": null
-    },
-    {
-      "id": "7wqlxUNvEWI",
-      "title": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7wqlxUNvEWI",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/cC_4vcAqnBs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
