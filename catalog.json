@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T10:22:17.702Z",
-  "totalArchiveVideos": 13996,
+  "generatedAt": "2026-12-20T10:43:17.921Z",
+  "totalArchiveVideos": 14000,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EMEn7Q-VDrE",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "12sf29Ju3Wo",
+      "title": "Fans claim Olympian Eileen Gu hasn’t said enough about Jacky Liang’s death",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/12sf29Ju3Wo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cMPJxjNCqfU",
+      "title": "JD Vance booed and heckled at conservative conference in Arizona | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cMPJxjNCqfU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BZkOnvxZ-90",
+      "title": "'Ghorba', un retrato de la nostalgia en la vida de los migrantes magrebís en España #shorts",
+      "source": "EL PAÍS",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BZkOnvxZ-90",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6RQoASNEa28",
+      "title": "Syria family finds mass grave of relatives amid justice push",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6RQoASNEa28",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gvLUvXWRxJw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rX6wU0xe0fQ",
-      "title": "Brytyjczyk szukał bohaterów z Krakowa. Uratowali mu życie po zamachu #tvn24 #faktytvn",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rX6wU0xe0fQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e7i8QsNTKRQ",
-      "title": "Au Bangladesh, l’épidémie de dengue s’aggrave sous l’effet du climat • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e7i8QsNTKRQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6EtxZWGKA5Y",
-      "title": "L'aliscafo si è inabissato: il recupero della scatola nera",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6EtxZWGKA5Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gw9XptaHGcw",
-      "title": "Hungary lifts its veto on Ukraine’s EU accession. But the real winner is Moldova",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gw9XptaHGcw",
       "publishedAt": null,
       "durationSeconds": null
     }
