@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-19T23:30:17.667Z",
-  "totalArchiveVideos": 13929,
+  "generatedAt": "2026-12-20T00:00:17.904Z",
+  "totalArchiveVideos": 13932,
   "count": 500,
   "videos": [
+    {
+      "id": "WUAqv3LUArc",
+      "title": "Why Hezbollah Demonstrations Have Shut Down Beirut Streets",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WUAqv3LUArc",
+      "publishedAt": "2026-12-19T23:45:28.000Z",
+      "durationSeconds": 115
+    },
     {
       "id": "MqG3leKb_kc",
       "title": "Santa hangs out with alligators in Florida",
@@ -113,6 +125,30 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "GoyQylkUBWw",
+      "title": "Repórter do SBT tem celular furtado ao vivo no Rio",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GoyQylkUBWw",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "dSrwnvvLr6A",
+      "title": "Zapatistas march in Mexico City over Mexico's missing persons crisis",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dSrwnvvLr6A",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "qi12f0mQ5s4",
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cIZriEJFF14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9Z3l1jVXdu4",
-      "title": "At least 19 people killed after mudslide in Peruvian Andes",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9Z3l1jVXdu4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HSF2HSWO-UA",
-      "title": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HSF2HSWO-UA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uBwDKKlRoaM",
-      "title": "This designer’s harshest critics call him ‘gimmicky’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uBwDKKlRoaM",
       "publishedAt": null,
       "durationSeconds": null
     }
