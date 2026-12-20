@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T14:30:17.683Z",
-  "totalArchiveVideos": 14050,
+  "generatedAt": "2026-12-20T15:00:17.864Z",
+  "totalArchiveVideos": 14052,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "2Qw7NvN3SPs",
+      "title": "Confrontos violentos em Tirana. Manifestantes antigovernamentais a atacam sede do Partido Socialista",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2Qw7NvN3SPs",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "YvTsv0bJgKA",
@@ -1879,15 +1891,15 @@
       "durationSeconds": null
     },
     {
-      "id": "97pnrLtiC6E",
-      "title": "Israel: protestos contra o novo governo tomam as ruas",
-      "source": "GloboNews",
+      "id": "FtBEu3BjoOo",
+      "title": "Lebanon tensions rise as Hezbollah supporters rally in Beirut",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/97pnrLtiC6E",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/FtBEu3BjoOo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MHK4046HXVI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "By38oIKP8O0",
-      "title": "\"Il lavoro è un hobby per gli uomini\": Maura Bloom a Magnetica",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/By38oIKP8O0",
       "publishedAt": null,
       "durationSeconds": null
     }
