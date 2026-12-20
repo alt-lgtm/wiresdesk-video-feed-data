@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T09:00:18.034Z",
-  "totalArchiveVideos": 13981,
+  "generatedAt": "2026-12-20T09:30:21.663Z",
+  "totalArchiveVideos": 13987,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "zwHagiB3ruI",
+      "title": "\"Znajomy prezydenta i oferta ułaskawienia\". Pytania o jawność życia publicznego #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zwHagiB3ruI",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "YQ5c1iNNPC4",
@@ -1792,6 +1804,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zIo1KlcixNk",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "dGh7JeuZ8bw",
+      "title": "La strada scompare nel bianco della neve: è l'effetto whiteout",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dGh7JeuZ8bw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aWIhZz2MvXo",
+      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aWIhZz2MvXo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8xdeoWuR0IU",
+      "title": "Vance calls out hecklers as he's booed at conservative conference. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8xdeoWuR0IU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "llfUtjboYGc",
+      "title": "Belgian students protest police brutality and tuition fees",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/llfUtjboYGc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OD-CVD4zpEE",
+      "title": "Mexico youth group gamifies fight against everyday corruption",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OD-CVD4zpEE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/f630yoKUngA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KMmhPCAP0fA",
-      "title": "Ronzheimer bei Lanz: \"Putin ist nicht bereit\" | #Ukraine #Russland #Lanz #Diplomatie #ZDFheute",
-      "source": "ZDFheute",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KMmhPCAP0fA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XZf2Hgnpzdw",
-      "title": "Congress overrides President Trump’s veto of second Epstein Files Transparency Act",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XZf2Hgnpzdw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L3YDc8CYLSw",
-      "title": "Jacky Liang's family prepares for burial as teenage suspect released",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L3YDc8CYLSw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mIImSl0Ineg",
-      "title": "¿Cómo es el día a día de los españoles? ¿A qué dedicamos más tiempo? #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mIImSl0Ineg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gEOZyfNXnqk",
-      "title": "How has Iran weathered the US naval blockade?",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gEOZyfNXnqk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KMDQvHlkNZk",
-      "title": "U.S. strikes alleged drug boat in the Caribbean",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KMDQvHlkNZk",
       "publishedAt": null,
       "durationSeconds": null
     }
