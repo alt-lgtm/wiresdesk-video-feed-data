@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T14:00:17.606Z",
-  "totalArchiveVideos": 14043,
+  "generatedAt": "2026-12-20T14:30:17.683Z",
+  "totalArchiveVideos": 14050,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,42 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "YvTsv0bJgKA",
+      "title": "W kolejce po życie #faktytvn",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YvTsv0bJgKA",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "2xRwcpAzcfg",
+      "title": "Mediterranean migration: Why the journey to Europe remains deadly",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2xRwcpAzcfg",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "XaUsWwcYSUs",
+      "title": "La Inteligencia de EE.UU. cree que Rusia está detrás de la mortal explosión en fábrica serbia",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XaUsWwcYSUs",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "Dg8QrZn8-RI",
@@ -1852,6 +1888,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/97pnrLtiC6E",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "ErU1erU4oVU",
+      "title": "Las luces navideñas más mágicas de toda Europa",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ErU1erU4oVU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nd2bRZ-VItw",
+      "title": "Nach Raketenangriff: Hightech-Prothese für Anna | #Ukraine #Prothese #ZDFheute #auslandsjournal",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nd2bRZ-VItw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0oHICnDiNQg",
+      "title": "Fire kills furniture factory workers in India",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0oHICnDiNQg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wk90T7QNRBg",
+      "title": "UN set to name caretaker chief as Council deadlocks",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wk90T7QNRBg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/By38oIKP8O0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3g5otwPdPlE",
-      "title": "How a Police chase uncovered about $200 million of stolen Nvidia chips",
-      "source": "Associated Press",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3g5otwPdPlE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-qhQuGV4v3w",
-      "title": "Hungría levanta su veto a Ucrania y allana el camino europeo de Moldavia",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-qhQuGV4v3w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GsSAZAHSHCg",
-      "title": "Lula diz que ninguém pode gastar mais do que ganha ao defender ajuste das contas públicas",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GsSAZAHSHCg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IEfzI412cqw",
-      "title": "Cientistas fazem mapeamento histórico de pinguins na Antártida para monitorar mudanças climáticas",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IEfzI412cqw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xDi6kfRLZo0",
-      "title": "Sara Duterte's impeachment: Former Philippine VP says she accepts verdict",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xDi6kfRLZo0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ehYjniTNZ0E",
-      "title": "Un gommone naufraga a Lampedusa: morti sette bambini",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ehYjniTNZ0E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9OtvMa-05cw",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9OtvMa-05cw",
       "publishedAt": null,
       "durationSeconds": null
     }
