@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T00:00:17.904Z",
-  "totalArchiveVideos": 13932,
+  "generatedAt": "2026-12-20T00:30:17.698Z",
+  "totalArchiveVideos": 13939,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,30 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "DCfpOR4J4mY",
+      "title": "JD Vance fires back at hecklers after boos ring out during raucous AmericaFest speech",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DCfpOR4J4mY",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "pxbqwFjjH1M",
+      "title": "Russian Spies Caused Deadly Explosions in Serbian Factory, U.S. Assesses",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pxbqwFjjH1M",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "GoyQylkUBWw",
@@ -1747,15 +1771,63 @@
       "durationSeconds": null
     },
     {
-      "id": "wpFUwPLcYyQ",
-      "title": "Thyssenkrupp imports Amazon tin amid mining pollution probe | DW News",
-      "source": "DW News",
+      "id": "nfBfnE_fCy8",
+      "title": "Sheinbaum acusa presión de empresas en contratos de renta de vehículos del gobierno",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nfBfnE_fCy8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PvrGpFdHYbk",
+      "title": "At least 19 dead, including nine children, after migrant boat sinks off Lampedusa",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PvrGpFdHYbk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "i-uM_D-VdrA",
+      "title": "Anti-govt protests erupt in Israel | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wpFUwPLcYyQ",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/i-uM_D-VdrA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ypCEhe_NRUY",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ypCEhe_NRUY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vPy1r1n9HI0",
+      "title": "A 25 años del 2001: ¿hubo un intento de voltear a Fernando de la Rúa?",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vPy1r1n9HI0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vwc5AzpnyfA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uDTyyJNQSuA",
-      "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uDTyyJNQSuA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZQZVQrOpCp4",
-      "title": "Landslide in Peru's Andes kills at least 19",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZQZVQrOpCp4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P9czqZbZMJI",
-      "title": "Exposição no Museu da Língua Portuguesa celebra diversidade e conexão dos países que falam o idioma",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P9czqZbZMJI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QCTP0-FxIrM",
-      "title": "Empresário investigado como elo entre Ibaneis e Vorcaro é preso em Brasília",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QCTP0-FxIrM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qqrgkj569Oo",
-      "title": "Três pessoas morrem e duas ficam feridas após casa desabar em São Paulo",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qqrgkj569Oo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cIZriEJFF14",
-      "title": "Who were the four Nepali peacekeepers killed by Israel in Syria?",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cIZriEJFF14",
       "publishedAt": null,
       "durationSeconds": null
     }
