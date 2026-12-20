@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T03:00:26.938Z",
-  "totalArchiveVideos": 13953,
+  "generatedAt": "2026-12-20T03:58:17.706Z",
+  "totalArchiveVideos": 13956,
   "count": 500,
   "videos": [
     {
@@ -1771,15 +1771,39 @@
       "durationSeconds": null
     },
     {
-      "id": "TaHzC9nBOBY",
-      "title": "Mueren 14 inmigrantes al chocar en Lampedusa",
-      "source": "Euronews en español",
-      "category": "Sociedad",
+      "id": "KyTZf8j90UA",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Tecnología",
       "country": "global",
-      "lang": "es",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TaHzC9nBOBY",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/KyTZf8j90UA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "szQPNokomDw",
+      "title": "Thief robs Brazilian reporter live on air | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/szQPNokomDw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9VP9LVPAw5s",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9VP9LVPAw5s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/sGykMotS3L8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PuxBFt9qmqI",
-      "title": "At least 19 people have been killed in a landslide in Peru | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PuxBFt9qmqI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-Bcs9xFciN4",
-      "title": "Ousted Philippine Vice President Duterte accepts conviction",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Bcs9xFciN4",
       "publishedAt": null,
       "durationSeconds": null
     }
