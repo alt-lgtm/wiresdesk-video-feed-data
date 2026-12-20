@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T10:00:17.683Z",
-  "totalArchiveVideos": 13992,
+  "generatedAt": "2026-12-20T10:22:17.702Z",
+  "totalArchiveVideos": 13996,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/EMEn7Q-VDrE",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "CaauAXngydU",
+      "title": "Zakłócone przemówienie wiceprezydenta #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CaauAXngydU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aYK2Fc11kdw",
+      "title": "GOP senator has ‘concerns’ about women ‘sidelined’ in Hegseth’s military",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aYK2Fc11kdw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-jnahDehKC8",
+      "title": "Merz en el G-20: “Han muerto 700.000 soldados rusos  en Ucrania, ¿cuántos más van a sacrificar en...",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-jnahDehKC8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "m4pMFBgSWKQ",
+      "title": "Gaza: Nobody can say they didn't know #AlJazeeraStoriesUntold #Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m4pMFBgSWKQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gw9XptaHGcw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Q_J1t6ULEL8",
-      "title": "Gifle au Parlement, arrestation et manifestation... Que se passe t-il au Kosovo?",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q_J1t6ULEL8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IKRc8NXD9rg",
-      "title": "Krieg in der Ukraine: Warum stoppt China Putin nicht? | #Ukraine #China #Russland #ZDFheute",
-      "source": "ZDFheute",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IKRc8NXD9rg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B_kp9CXQw3E",
-      "title": "Arkansas Supreme Court suspends chief justice for alleged misconduct",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B_kp9CXQw3E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_U6pIaeOzdE",
-      "title": "Sec. Luctnick grilled by Republicans and Democrats",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_U6pIaeOzdE",
       "publishedAt": null,
       "durationSeconds": null
     }
