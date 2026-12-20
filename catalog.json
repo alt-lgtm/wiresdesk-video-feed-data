@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T20:00:17.895Z",
-  "totalArchiveVideos": 14137,
+  "generatedAt": "2026-12-20T20:30:27.420Z",
+  "totalArchiveVideos": 14141,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "dwB0PjNiVF4",
+      "title": "'Violent' protests in Israel as anti-government demonstrators take to streets",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dwB0PjNiVF4",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "n14IPRya1pU",
@@ -1852,6 +1864,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/MSm-yUQOBP0",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "VVyUFUSKklo",
+      "title": "El narco más buscado. El líder de la banda Los Menores quedó bajo máxima vigilancia en Ezeiza",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VVyUFUSKklo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6TjQ5YWaD3U",
+      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6TjQ5YWaD3U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Q82TxsPH2SI",
+      "title": "SUD-LIBAN : le dernier Noël des Casques bleus",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Q82TxsPH2SI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PITdRMoy8iY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EUL-OCT3t0s",
-      "title": "ANUARIO 2026: Tripulación Artemis II: los cuatro que volvieron a la Luna",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EUL-OCT3t0s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aZ_b1HVWxps",
-      "title": "ANUARIO 2026: Lionel Messi, el adiós a la selección argentina con el corazón en la mano",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aZ_b1HVWxps",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y7F45ceV8xo",
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y7F45ceV8xo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MfHO16mQgOc",
-      "title": "Un par de presos se ha fugado de la cárcel belga de Mons tras serrar los barrotes",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MfHO16mQgOc",
       "publishedAt": null,
       "durationSeconds": null
     }
