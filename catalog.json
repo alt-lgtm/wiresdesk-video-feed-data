@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T18:30:26.982Z",
-  "totalArchiveVideos": 14116,
+  "generatedAt": "2026-12-20T18:59:18.092Z",
+  "totalArchiveVideos": 14120,
   "count": 500,
   "videos": [
     {
@@ -1888,6 +1888,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/w_2-xd9bxmg",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "W7PXFROPS7Y",
+      "title": "GTA 6 : l'Iran interdit le jeu en raison de ses scènes de violence et de nudité",
+      "source": "BFMTV",
+      "category": "Cultura",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W7PXFROPS7Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "S8Os7x-bPEs",
+      "title": "Thousands take part in Santa charity run in Madrid",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/S8Os7x-bPEs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PTVY_457ysw",
+      "title": "10,000 payasos corriendo por Madrid en la tradicional carrera de Navidad",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PTVY_457ysw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FhmiOFXgckU",
+      "title": "At least 19 migrants killed in boat crash off Italy's Lampedusa",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FhmiOFXgckU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ryiRRP86wtg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "elBN1eS4iBs",
-      "title": "De Paul renovó su look antes de su casamiento con Tini Stoessel",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/elBN1eS4iBs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uH-euhgre0Q",
-      "title": "BALACERA EN POLANCO |  Muere hombre tras intento de asalto; esto es lo que se sabe",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uH-euhgre0Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "peH6QPl6pGM",
-      "title": "Congreso anula el veto de Trump sobre los archivos Epstein y la UIF bloquea cuentas a Samuel García",
-      "source": "Milenio",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/peH6QPl6pGM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0KOPDWisNwQ",
-      "title": "Senate Democrats preview agenda for 120th Congress",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0KOPDWisNwQ",
       "publishedAt": null,
       "durationSeconds": null
     }
