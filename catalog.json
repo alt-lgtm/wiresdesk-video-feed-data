@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T22:30:27.226Z",
-  "totalArchiveVideos": 14161,
+  "generatedAt": "2026-12-20T23:00:17.676Z",
+  "totalArchiveVideos": 14163,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "xT4AnS1TS14",
+      "title": "Man Utd bottom at Christmas: Could they actually be relegated?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xT4AnS1TS14",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "nRos1PyhjJc",
@@ -1828,6 +1840,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YIIoIoO8rFk",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "sQ0R8YfcDak",
+      "title": "Nepal’s FM visits Syria site of deadly Israeli strike on UN peacekeepers",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sQ0R8YfcDak",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dACCim5Aodc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WsDhEpPsN70",
-      "title": "Japão anuncia maior reforço militar desde a 2ª Guerra Mundial, com investimento de US$ 410 bilhões",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WsDhEpPsN70",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rT6euL9QWnY",
-      "title": "Deslizamento mata 21 pessoas no Peru",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rT6euL9QWnY",
       "publishedAt": null,
       "durationSeconds": null
     }
