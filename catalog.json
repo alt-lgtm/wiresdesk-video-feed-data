@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T07:17:18.300Z",
-  "totalArchiveVideos": 13971,
+  "generatedAt": "2026-12-20T08:00:17.903Z",
+  "totalArchiveVideos": 13974,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,18 @@
       "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
       "publishedAt": "2026-12-19T00:52:15.000Z",
       "durationSeconds": 116
+    },
+    {
+      "id": "xTro6OVx-ig",
+      "title": "Noemi Bocchi si infortuna in finale, Pernice: “Ha una contrattura alla gamba”",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xTro6OVx-ig",
+      "publishedAt": "2026-12-19",
+      "durationSeconds": null
     },
     {
       "id": "QCPA2rsvFEg",
@@ -1747,15 +1759,27 @@
       "durationSeconds": null
     },
     {
-      "id": "okIpLTnmSS4",
-      "title": "Former death row inmate Richard Glossip released from prison",
-      "source": "ABC News",
+      "id": "jBXn7G8dUs0",
+      "title": "World's largest wind farm goes online - but Britain's energy grid can't keep up",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "us",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/okIpLTnmSS4",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/jBXn7G8dUs0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "92cIYUkISnI",
+      "title": "França mobiliza 70.000 polícias para protestos nacionais e proíbe concentrações nos centros urbanos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/92cIYUkISnI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/gqC6JjxsZlY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2tGgindF_Lc",
-      "title": "More heavy rain leaves displaced Gaza families in flooded tents",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2tGgindF_Lc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qSDBwtTcUfQ",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qSDBwtTcUfQ",
       "publishedAt": null,
       "durationSeconds": null
     }
