@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T21:30:26.955Z",
-  "totalArchiveVideos": 14157,
+  "generatedAt": "2026-12-20T22:30:27.226Z",
+  "totalArchiveVideos": 14161,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "nRos1PyhjJc",
+      "title": "El Niño promete temperaturas muito acima da média neste verão, diz meteorologista",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nRos1PyhjJc",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "zAQnnbaTpPo",
@@ -1819,27 +1831,39 @@
       "durationSeconds": null
     },
     {
-      "id": "YPhV_iWivjo",
-      "title": "Both families in courtroom as Luigi Mangione sentenced to 35 years in prison",
-      "source": "ABC News",
+      "id": "zRu1uYR5D8Q",
+      "title": "‘Dune: Part Three’ screenings are being canceled in China. Why?",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YPhV_iWivjo",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/zRu1uYR5D8Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "tBI8vCXDsCI",
-      "title": "Why did Alabama Sen. Tommy Tuberville vote against overridingPresident Trump's Epstein bill veto?",
-      "source": "ABC News",
-      "category": "Política",
+      "id": "4Xy5K1wBFi0",
+      "title": "San Diego deputy rescues 84-year-old woman from house fire",
+      "source": "NBC News",
+      "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tBI8vCXDsCI",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/4Xy5K1wBFi0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TAeERlKdUpY",
+      "title": "¿Quién vigila las facultades de la UIF para congelar cuentas?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TAeERlKdUpY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rT6euL9QWnY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cu3qqvm_tkA",
-      "title": "Inside the courtroom as Luigi Mangione is sentenced to more than 35 years in prison",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cu3qqvm_tkA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pbxZYW4UoEw",
-      "title": "Home video offers a glimpse of Brian Thompson’s life as a father",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pbxZYW4UoEw",
       "publishedAt": null,
       "durationSeconds": null
     }
