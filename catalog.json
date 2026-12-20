@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T20:30:27.420Z",
-  "totalArchiveVideos": 14141,
+  "generatedAt": "2026-12-20T21:00:18.295Z",
+  "totalArchiveVideos": 14146,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,30 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "LHC49DgprV8",
+      "title": "Diversión. Los hijos de Enzo Fernández disfrutan de la nieve",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LHC49DgprV8",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "gSHXZYnv0YQ",
+      "title": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
+      "source": "ABC News",
+      "category": "Salud",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gSHXZYnv0YQ",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "dwB0PjNiVF4",
@@ -1843,27 +1867,39 @@
       "durationSeconds": null
     },
     {
-      "id": "OE_xG5dXJPE",
-      "title": "Luigi Mangione sentenced to 35 years in prison",
-      "source": "ABC News",
+      "id": "vR6StHdI5jo",
+      "title": "Abel Pintos interpretó \"La Llave\" en la Basílica de San Nicolás y emocionó a todos los fieles",
+      "source": "LA NACION",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
+      "country": "ar",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OE_xG5dXJPE",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/vR6StHdI5jo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "MSm-yUQOBP0",
-      "title": "Luigi Mangione avoids life sentence over charges related to killing of healthcare CEO",
-      "source": "Sky News",
+      "id": "g6Vlhuu3Ip0",
+      "title": "Soñado. El look de Pampita para la boda de Tini Stoessel y Rodrigo de Paul",
+      "source": "LA NACION",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g6Vlhuu3Ip0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TlCE1WQ6sDM",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MSm-yUQOBP0",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/TlCE1WQ6sDM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HlSHhuMTdR8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4PXqtGBn7uE",
-      "title": "Fierce fighting continues in Yemen's Taiz as humanitarian crisis worsens",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4PXqtGBn7uE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p-kKKAuiC_E",
-      "title": "Mateusz Banasiuk o Jerzym Owsiaku: jest atakowany niesprawiedliwie  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p-kKKAuiC_E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PITdRMoy8iY",
-      "title": "‘An attack on idea of America,’ El-Sayed on Milwaukee shooting",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PITdRMoy8iY",
       "publishedAt": null,
       "durationSeconds": null
     }
