@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T23:00:17.676Z",
-  "totalArchiveVideos": 14163,
+  "generatedAt": "2026-12-20T23:30:17.600Z",
+  "totalArchiveVideos": 14165,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "f49YJQydDmQ",
+      "title": "Apoiadores de Netanyahu protestam em Israel contra novo governo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f49YJQydDmQ",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "xT4AnS1TS14",
@@ -1840,6 +1852,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YIIoIoO8rFk",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "f8HbLae1NTc",
+      "title": "MÚSICA SIN FRONTERAS: CLUBZ busca conquistar el mundo cantando en español",
+      "source": "Azteca Noticias",
+      "category": "Cultura",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f8HbLae1NTc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rEd9n05jtGg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EJFezc4auMg",
-      "title": "Massive sinkhole opens on a Brooklyn street",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EJFezc4auMg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dACCim5Aodc",
-      "title": "Sucesso nas redes sociais, galinha sedosa se torna pet em casas de Goiás #shorts #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dACCim5Aodc",
       "publishedAt": null,
       "durationSeconds": null
     }
