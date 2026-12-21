@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T07:00:17.926Z",
-  "totalArchiveVideos": 14209,
+  "generatedAt": "2026-12-21T07:26:19.251Z",
+  "totalArchiveVideos": 14211,
   "count": 500,
   "videos": [
     {
@@ -1828,6 +1828,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Dej4sT0f3Ng",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "WvErVmfOpjo",
+      "title": "🎅 Santas bring Christmas cheer to vulnerable Latin American communities",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WvErVmfOpjo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Yr_J6N3edN4",
+      "title": "Santa Claus takes Christmas cheer to new heights in Seoul",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Yr_J6N3edN4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LWDpcBioAek",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zOds5opkFqY",
-      "title": "Split verdict for US soldier who profited from Polymarket betting on Maduro capture",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zOds5opkFqY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EIfjavTIrfk",
-      "title": "India mine blast toll rises above 40 | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EIfjavTIrfk",
       "publishedAt": null,
       "durationSeconds": null
     }
