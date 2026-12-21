@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T05:00:17.642Z",
-  "totalArchiveVideos": 14198,
+  "generatedAt": "2026-12-21T06:00:17.629Z",
+  "totalArchiveVideos": 14201,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "lvUI7MNC66E",
+      "title": "Robots humanoïdes, la révolution IA",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lvUI7MNC66E",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "q_FvtrBpt7A",
@@ -941,18 +953,6 @@
       "url": "https://www.youtube.com/shorts/07WHHOTOSKA",
       "publishedAt": "2026-12-19T04:42:36.000Z",
       "durationSeconds": 83
-    },
-    {
-      "id": "f2JY2X-O2Bw",
-      "title": "1 em cada 5 brasileiras já sofreu violência sexual",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f2JY2X-O2Bw",
-      "publishedAt": "2026-12-19T00:52:15.000Z",
-      "durationSeconds": 116
     },
     {
       "id": "l76ubiCnxVI",
@@ -1840,6 +1840,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGDOLQbKOCw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "k-6Kh-Ubuys",
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k-6Kh-Ubuys",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "laBVWTv_Hz0",
+      "title": "Peruvian families bury landslide victims",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/laBVWTv_Hz0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/DpcFhIeMrhw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jQCgcWBXcN8",
-      "title": "Face-to-face double piano debuts in Paris",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jQCgcWBXcN8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3kOkmwexBAg",
-      "title": "Luigi Mangione sentenced to just over 35 years in prison",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3kOkmwexBAg",
       "publishedAt": null,
       "durationSeconds": null
     }
