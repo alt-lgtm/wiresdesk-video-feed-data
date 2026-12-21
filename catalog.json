@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T04:04:27.029Z",
-  "totalArchiveVideos": 14196,
+  "generatedAt": "2026-12-21T05:00:17.642Z",
+  "totalArchiveVideos": 14198,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "q_FvtrBpt7A",
+      "title": "Ukraine strikes key Crimean bridge again | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/q_FvtrBpt7A",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "ng_vLyViTv0",
@@ -1828,6 +1840,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGDOLQbKOCw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "3F5asxQEs6M",
+      "title": "Israel suspected in Iranian scientist assassination | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3F5asxQEs6M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3kOkmwexBAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GLzzqCGWQIY",
-      "title": "Un socavón obliga a evacuar cuatro edificios en Nueva York #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GLzzqCGWQIY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ffXuUvu5gU8",
-      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ffXuUvu5gU8",
       "publishedAt": null,
       "durationSeconds": null
     }
