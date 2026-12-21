@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T02:28:17.704Z",
-  "totalArchiveVideos": 14185,
+  "generatedAt": "2026-12-21T03:00:17.669Z",
+  "totalArchiveVideos": 14190,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,42 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "xg_SO3d4jSw",
+      "title": "Professor sobrevivente de espancamento no RJ diz ter se sentido abandonado pela polícia",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xg_SO3d4jSw",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "QlPXob7TY74",
+      "title": "Thousands in Georgia protest new stray dog regulations | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QlPXob7TY74",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "UiivlpgJ-uo",
+      "title": "Flock of turkeys outside of metro in Montreal",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UiivlpgJ-uo",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "pyYNQnATepg",
@@ -1771,39 +1807,27 @@
       "durationSeconds": null
     },
     {
-      "id": "2u9b7gTc4OU",
-      "title": "EL CIELO NAVIDEÑO | Superluna fría, solsticio de invierno y otros espectáculos astronómicos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
+      "id": "gqZ0ly3xANQ",
+      "title": "Luis Caputo arremetió contra los K por los cambios en el mercado: \"Siempre vuelven peores\"",
+      "source": "LA NACION",
+      "category": "Economía",
+      "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2u9b7gTc4OU",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/gqZ0ly3xANQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "OhmZTX5kWx0",
-      "title": "Luigi Mangione recibe sentencia de 35 años #justicia #noticias",
-      "source": "Azteca Noticias",
+      "id": "JdiIa-Hmqlk",
+      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OhmZTX5kWx0",
-      "publishedAt": "2026-12-18",
-      "durationSeconds": null
-    },
-    {
-      "id": "H2TCOJnAXLU",
-      "title": "Can E4-R4 prevent a forever war? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H2TCOJnAXLU",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/JdiIa-Hmqlk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lufp2_BVJQw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UIWQvNb9Ie4",
-      "title": "Trump says he ‘expected’ override of Epstein files bill veto",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UIWQvNb9Ie4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ReusNxvtUKc",
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ReusNxvtUKc",
       "publishedAt": null,
       "durationSeconds": null
     }
