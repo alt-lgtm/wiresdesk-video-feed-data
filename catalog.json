@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T08:54:17.717Z",
-  "totalArchiveVideos": 14226,
+  "generatedAt": "2026-12-21T09:30:17.664Z",
+  "totalArchiveVideos": 14231,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,42 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "KVJBCOSPOVQ",
+      "title": "Israel: Eisenkot condena violência em protesto de apoiantes de Netanyahu",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KVJBCOSPOVQ",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "DY7J0vcHUdw",
+      "title": "JD Vance bei „America Fest“ ausgebuht | #Vance #USA #MAGA #ZDFheute",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DY7J0vcHUdw",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "nh8We2r6vyU",
+      "title": "Thailand rescues hundreds of migrants from island camps",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nh8We2r6vyU",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "3JdL2T5YK2c",
@@ -1783,27 +1819,27 @@
       "durationSeconds": null
     },
     {
-      "id": "DK5vXv9XGpg",
-      "title": "Virales: ideó un método para evitar que pisen a su perro",
-      "source": "LA NACION",
+      "id": "0Em2Im6uv9I",
+      "title": "Remembering Frankie Valli's legendary career",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DK5vXv9XGpg",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/0Em2Im6uv9I",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "FOKjg2pZmdA",
-      "title": "Exponen a policías que robaron sobre con más de 5 mil pesos de auto en Ecatepec",
-      "source": "Milenio",
+      "id": "ixKVtgAuDHs",
+      "title": "Frankie Valli dies at 92",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FOKjg2pZmdA",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/ixKVtgAuDHs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qONYq1KtD_k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N66fTNUMBHM",
-      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N66fTNUMBHM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bSgZd4aLCao",
-      "title": "https://www.cnn.com/2026/12/18/health/video/chasing-life-sanjay-gupta-adam-grant-tension-vod-vrtc",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bSgZd4aLCao",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fBniWDMFXu0",
-      "title": "Competidor desacelera em prova de triatlo para concorrente cruzar a linha de chegada com as filhas",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fBniWDMFXu0",
       "publishedAt": null,
       "durationSeconds": null
     }
