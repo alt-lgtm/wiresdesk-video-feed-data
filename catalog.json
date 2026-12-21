@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T07:26:19.251Z",
-  "totalArchiveVideos": 14211,
+  "generatedAt": "2026-12-21T08:00:22.995Z",
+  "totalArchiveVideos": 14214,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,30 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "x4okk0e-jcY",
+      "title": "The shocking scale of drug-facilitated sexual abuse revealed",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x4okk0e-jcY",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZwudzebqHD0",
+      "title": "Ratcliffe promised ‘10 out of 10s’ – he has delivered 20th out of 20",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZwudzebqHD0",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "DdxjwRgx3cc",
@@ -1819,15 +1843,15 @@
       "durationSeconds": null
     },
     {
-      "id": "Dej4sT0f3Ng",
-      "title": "Ibovespa fecha estável com fiscal no radar; dólar cai na semana | CNN Brasil",
-      "source": "CNN Brasil",
+      "id": "2052fC6WZ_s",
+      "title": "Surging Covid, flu and RSV fuel 'tripledemic' fears",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dej4sT0f3Ng",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/2052fC6WZ_s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/bYsLdoU8r3w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pdk9I0SeswA",
-      "title": "No podrás creer cómo este oso negro abraza a su peluche 🧸🥺 #osito #animales #shorts",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pdk9I0SeswA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LWDpcBioAek",
-      "title": "STF encerra o ano sob tensão e leva crise para 2027 | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LWDpcBioAek",
       "publishedAt": null,
       "durationSeconds": null
     }
