@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T03:30:26.993Z",
-  "totalArchiveVideos": 14195,
+  "generatedAt": "2026-12-21T04:04:27.029Z",
+  "totalArchiveVideos": 14196,
   "count": 500,
   "videos": [
     {
@@ -1828,6 +1828,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGDOLQbKOCw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "2bor3RaHLEk",
+      "title": "Italy’s Lampedusa mourns after migrant shipwreck kills at least 19 people",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2bor3RaHLEk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ffXuUvu5gU8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qILKmLQNKlM",
-      "title": "Trump says ‘good chance’ he’ll create AI guardrails with China",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qILKmLQNKlM",
       "publishedAt": null,
       "durationSeconds": null
     }
