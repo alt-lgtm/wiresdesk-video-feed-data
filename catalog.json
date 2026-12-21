@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-20T23:54:17.730Z",
-  "totalArchiveVideos": 14169,
+  "generatedAt": "2026-12-21T00:30:17.675Z",
+  "totalArchiveVideos": 14174,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "pyYNQnATepg",
+      "title": "How supporters of far-right streamer Nick Fuentes organized to boo Vance",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pyYNQnATepg",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "f49YJQydDmQ",
@@ -1831,15 +1843,51 @@
       "durationSeconds": null
     },
     {
-      "id": "-Xp8qLx36bE",
-      "title": "Iraqi forces take full control of Jurf al-Nasr after Kataib Hezbollah brigades ordered to disband",
-      "source": "Al Jazeera English",
+      "id": "e5mZiGgu9RM",
+      "title": "Continúa la búsqueda las víctimas de un deslizamiento de tierra en Perú #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "global",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e5mZiGgu9RM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gH78n5vutSg",
+      "title": "SORPRENDENTE HALLAZGO PREHISTÓRICO | Descubren al “abuelo” de los dinosaurios en Argentina",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gH78n5vutSg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MQAk1cqpGTQ",
+      "title": "Tomasz Schafernaker presents his final BBC weather forecast. #BBCWeather #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Xp8qLx36bE",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/MQAk1cqpGTQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wdBxQyxms_o",
+      "title": "Fireballs streak across the sky in the mid-Atlantic",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wdBxQyxms_o",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9LI6puTmq5Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7628OmZmOKk",
-      "title": "La CONDENA de LUIGI MANGIONE dos años después de asesinar a CEO #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7628OmZmOKk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cbe6IibQHpw",
-      "title": "A história de Helena Sória e da Blanche Brasil",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cbe6IibQHpw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5Vwq3N72quQ",
-      "title": "Meurtre d’un dirigeant d’assurance aux États-Unis: Luigi Mangione condamné à 35 ans de prison",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5Vwq3N72quQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3DfgdHwQpKQ",
-      "title": "French student protester held for 32 hours without charge, rights groups alarmed",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3DfgdHwQpKQ",
       "publishedAt": null,
       "durationSeconds": null
     }
