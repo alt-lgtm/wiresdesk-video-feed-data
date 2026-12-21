@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T22:00:17.907Z",
-  "totalArchiveVideos": 14526,
+  "generatedAt": "2026-12-21T22:30:24.432Z",
+  "totalArchiveVideos": 14535,
   "count": 500,
   "videos": [
+    {
+      "id": "pnfSYaDwpwU",
+      "title": "What is the Trump administration's end game with Cuba?",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pnfSYaDwpwU",
+      "publishedAt": "2026-12-21T22:24:39.000Z",
+      "durationSeconds": 71
+    },
     {
       "id": "c3nbXeUz50A",
       "title": "soumission chimique : un ex-élu britannique condamné à la perpétuité",
@@ -173,6 +185,42 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "PNbjOgPfIjY",
+      "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PNbjOgPfIjY",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "cNnrLGGCpEs",
+      "title": "Neue Zweifel: Nicht von Caspar David Friedrich?",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cNnrLGGCpEs",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "9Le03xeaia4",
+      "title": "Joanne Young urges law change after abusers sentenced",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9Le03xeaia4",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "W4pK7xAzxi0",
@@ -1231,18 +1279,6 @@
       "durationSeconds": 33
     },
     {
-      "id": "_siwAA56a8U",
-      "title": "Susana Vieira fala sobre machismo, casamento e independência feminina",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_siwAA56a8U",
-      "publishedAt": "2026-12-20T12:48:09.000Z",
-      "durationSeconds": 177
-    },
-    {
       "id": "x4okk0e-jcY",
       "title": "The shocking scale of drug-facilitated sexual abuse revealed",
       "source": "Sky News",
@@ -1879,15 +1915,63 @@
       "durationSeconds": null
     },
     {
-      "id": "l76ubiCnxVI",
-      "title": "Schoolchildren storm three shopping centres on last day of term",
-      "source": "The Telegraph",
+      "id": "hNbdWFdjRBY",
+      "title": "N.Y. grocery store killer could face death penalty",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hNbdWFdjRBY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ktVogc3rHp4",
+      "title": "OpenAI interrompe teste com agentes de IA",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ktVogc3rHp4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WApCnxZf1g4",
+      "title": "Un étudiant reconstitue des documents Epstein grâce à l'IA",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WApCnxZf1g4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vd1jm6I6Ij0",
+      "title": "Winter storm threatens holiday travel in US. #BBCNews",
+      "source": "BBC News",
       "category": "Sociedad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l76ubiCnxVI",
-      "publishedAt": "2026-12-19",
+      "url": "https://www.youtube.com/shorts/vd1jm6I6Ij0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "loQKFLP9r28",
+      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/loQKFLP9r28",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YLf_AkEQiJo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qCna7UTle6c",
-      "title": "Explosions en Serbie : les États-Unis pointent la Russie",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qCna7UTle6c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8NMG2uyPiuc",
-      "title": "How police are responding to raised terror threat level this Christmas",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8NMG2uyPiuc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n1PYT8t7e10",
-      "title": "\"Ho trasportato l'esplosivo che poteva uccidere Ciampi\": le rivelazioni dell'ex Folgore a Confidenti",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n1PYT8t7e10",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JrMWiB4aiM0",
-      "title": "Violences lors d'une manifestation pro-Nétanyahou à Tel-Aviv",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JrMWiB4aiM0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "41dB8LK9DVg",
-      "title": "Cautious lull in Taiz after days of Yemen frontline clashes",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/41dB8LK9DVg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "s5z_TytdN4Y",
-      "title": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/s5z_TytdN4Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9PKI9iJqV3Q",
-      "title": "Fuertes enfrentamientos entre la policía y los seguidores de Netanyahu #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9PKI9iJqV3Q",
       "publishedAt": null,
       "durationSeconds": null
     }
