@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T11:30:17.876Z",
-  "totalArchiveVideos": 14276,
+  "generatedAt": "2026-12-21T12:00:17.999Z",
+  "totalArchiveVideos": 14283,
   "count": 500,
   "videos": [
+    {
+      "id": "y_OISiuQos8",
+      "title": "Caputo confirmó que China le envió US$1800 millones al país; la CGT llama a un paro hoy de 10 a 14",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y_OISiuQos8",
+      "publishedAt": "2026-12-21T11:44:19.000Z",
+      "durationSeconds": 128
+    },
     {
       "id": "RjhtzYEE0xk",
       "title": "🇺🇸 ¿Puede Trump hacer en Cuba lo mismo que en Venezuela? 🇨🇺⚠️",
@@ -41,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "k0fh0bQbBzs",
+      "title": "Da fábrica na China até sua árvore: a diferença do custo do enfeite popular do Natal #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k0fh0bQbBzs",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "L1tInae22YU",
@@ -1891,15 +1915,63 @@
       "durationSeconds": null
     },
     {
-      "id": "McUDP3fAbEk",
-      "title": "So wurden 3.500 Drohmails verschickt",
-      "source": "Tagesschau",
+      "id": "1KVdhL1moc4",
+      "title": "Ayuso sobe el indulto al ex fiscal general: \"Sigue una deriva propia de regímenes autoritarios\"",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/McUDP3fAbEk",
-      "publishedAt": "2026-12-19",
+      "url": "https://www.youtube.com/shorts/1KVdhL1moc4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_BMtrmUezXU",
+      "title": "Julien Odoul, porte-parole du RN",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_BMtrmUezXU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YMsi4eO_OTI",
+      "title": "'Tragic irony': Brother mourns Nepali peacekeeper killed in Israeli strike",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YMsi4eO_OTI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WMlhEjUeSAI",
+      "title": "Manchester United fans watch their team sink to 90-year low | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WMlhEjUeSAI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tHLJi1lMsXI",
+      "title": "'Real Housewives' star survives three-story fall during honeymoon",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tHLJi1lMsXI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kqIGSTtel-8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-fOS7juam9M",
-      "title": "Can Christian candidates help Democrats win? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-fOS7juam9M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "au0l4S2Oc7s",
-      "title": "Los trabajadores inmigrantes en Francia reivindican su papel en la economía francesa",
-      "source": "Euronews en español",
-      "category": "Economía",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/au0l4S2Oc7s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yq7owrtOp0E",
-      "title": "Ramla Ali: ‘She hates boxing’ | Game Theory",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yq7owrtOp0E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7mVVpQ9z8go",
-      "title": "Ci siamo infiltrate nel mercato delle armi | Abisso",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7mVVpQ9z8go",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MwEp_qEJyhI",
-      "title": "Nord : le désarroi d'une buraliste après le cambriolage de son bar-tabac",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MwEp_qEJyhI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EldZJfDAGJw",
-      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EldZJfDAGJw",
       "publishedAt": null,
       "durationSeconds": null
     }
