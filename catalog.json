@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T06:00:17.629Z",
-  "totalArchiveVideos": 14201,
+  "generatedAt": "2026-12-21T06:15:18.117Z",
+  "totalArchiveVideos": 14204,
   "count": 500,
   "videos": [
     {
@@ -1840,6 +1840,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGDOLQbKOCw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "mOQEjRMKGWU",
+      "title": "Singing legend Frankie Valli dies at 92",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mOQEjRMKGWU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JjilmywG0h0",
+      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever? | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JjilmywG0h0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "igiOoCr7acw",
+      "title": "Drugs and drones spark fear in India. #India #Punjab #Pakistan #SouthAsia #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/igiOoCr7acw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UXRigW49nQo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SeB437Drem0",
-      "title": "Soldier who bet on Maduro raid found guilty of wire fraud",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SeB437Drem0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w_jVAkHE3-4",
-      "title": "UN Security Council ends UNIFIL peacekeeping mission in southern Lebanon after 48 years",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w_jVAkHE3-4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DpcFhIeMrhw",
-      "title": "American hacker who went missing after conviction seen in Russia",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DpcFhIeMrhw",
       "publishedAt": null,
       "durationSeconds": null
     }
