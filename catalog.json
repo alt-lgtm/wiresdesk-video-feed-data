@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T03:00:17.669Z",
-  "totalArchiveVideos": 14190,
+  "generatedAt": "2026-12-21T03:30:26.993Z",
+  "totalArchiveVideos": 14195,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/_6yV4N0vsNk",
       "publishedAt": "2026-12-20T05:27:14.000Z",
       "durationSeconds": 83
+    },
+    {
+      "id": "ng_vLyViTv0",
+      "title": "Luis Caputo habló de su vinculo con el presidente Milei y elogió sus aportes en economía",
+      "source": "LA NACION",
+      "category": "Economía",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ng_vLyViTv0",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "hR-G6q9Q9xM",
+      "title": "Congress approves college sports bill, sending it to Trump",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hR-G6q9Q9xM",
+      "publishedAt": "2026-12-20",
+      "durationSeconds": null
     },
     {
       "id": "xg_SO3d4jSw",
@@ -1804,6 +1828,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGDOLQbKOCw",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "a88HdrE-Uws",
+      "title": "The giant winter waves of Nazare, Portugal are back | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a88HdrE-Uws",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R86PkJp_Fx4",
+      "title": "Congress approves college sports bill, sending it to Trump",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R86PkJp_Fx4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JVUClrEO89Y",
+      "title": "Rochester, NY sues Trump administration over Lake Ontario name change",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JVUClrEO89Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qILKmLQNKlM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vgraja8999c",
-      "title": "Inside America's food insecurity crisis",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vgraja8999c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jH4osAvhwIM",
-      "title": "7.1 magnitude earthquake strikes northern Japan",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jH4osAvhwIM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E3McaGLiI3U",
-      "title": "Farm bill offers states SNAP relief, but millions remain without benefits",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E3McaGLiI3U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XQVV1Pys29s",
-      "title": "Mamdani, Hochul and more speak at Liang’s funeral",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XQVV1Pys29s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lufp2_BVJQw",
-      "title": "Trump afirma que vetó la ley sobre Epstein para proteger la Constitución #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lufp2_BVJQw",
       "publishedAt": null,
       "durationSeconds": null
     }
