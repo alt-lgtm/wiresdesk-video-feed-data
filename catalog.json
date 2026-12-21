@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T00:52:17.929Z",
-  "totalArchiveVideos": 14176,
+  "generatedAt": "2026-12-21T01:48:17.926Z",
+  "totalArchiveVideos": 14178,
   "count": 500,
   "videos": [
     {
@@ -1828,6 +1828,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9JENoKITJzk",
       "publishedAt": "2026-12-18",
+      "durationSeconds": null
+    },
+    {
+      "id": "o_FL6Gh8GTg",
+      "title": "Hezbollah supporters throng the streets | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/o_FL6Gh8GTg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0hC4ujDiE3M",
+      "title": "'Dunesday' shatters box office records",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0hC4ujDiE3M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/3cIZp6T-xZ0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4vOERZuokRA",
-      "title": "Cancelamento de 16 voos causa transtornos a passageiros no Aeroporto de Congonhas (SP) #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4vOERZuokRA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NHmma0aTIPw",
-      "title": "Miniature horses, Santa Claus visit children at Athens Hospital",
-      "source": "Reuters",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NHmma0aTIPw",
       "publishedAt": null,
       "durationSeconds": null
     }
