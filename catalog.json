@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T09:30:17.664Z",
-  "totalArchiveVideos": 14231,
+  "generatedAt": "2026-12-21T10:00:23.935Z",
+  "totalArchiveVideos": 14238,
   "count": 500,
   "videos": [
     {
@@ -17,6 +17,30 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "r5YRuF2icLw",
+      "title": "Jean-Noël Barrot à Gaza: une première depuis le début de la guerre",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r5YRuF2icLw",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "vTw5OvY0ARI",
+      "title": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz #fiscalgeneral",
+      "source": "El Mundo",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vTw5OvY0ARI",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "KVJBCOSPOVQ",
@@ -1027,18 +1051,6 @@
       "durationSeconds": 54
     },
     {
-      "id": "07WHHOTOSKA",
-      "title": "DOS AÑOS BUSCÁNDOLO | Encuentran sin vida a Olin Vargas en CDMX",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/07WHHOTOSKA",
-      "publishedAt": "2026-12-19T04:42:36.000Z",
-      "durationSeconds": 83
-    },
-    {
       "id": "l76ubiCnxVI",
       "title": "Schoolchildren storm three shopping centres on last day of term",
       "source": "The Telegraph",
@@ -1807,15 +1819,63 @@
       "durationSeconds": null
     },
     {
-      "id": "VlcIHTekuNo",
-      "title": "German lawmakers setup up commission to investigate far-right | DW News",
-      "source": "DW News",
+      "id": "CgcgAY7cXTQ",
+      "title": "Carlos Tévez tras su despedida del fútbol #shorts",
+      "source": "EL PAÍS",
+      "category": "Deportes",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CgcgAY7cXTQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Juv32nRA2zE",
+      "title": "🚆 Reabre el AVE Madrid-Andalucía pero el miedo persiste ✈️📉",
+      "source": "El Confidencial",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Juv32nRA2zE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "t_h8rxEZvp8",
+      "title": "Varios heridos tras las protestas antigubernamentales en Tel Aviv: Eisenkot condena la violencia",
+      "source": "Euronews en español",
       "category": "Actualidad",
       "country": "global",
-      "lang": "en",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VlcIHTekuNo",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/t_h8rxEZvp8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "V2_jGqKUmh0",
+      "title": "JD Vance, abucheado por jóvenes conservadores en Arizona #jdvance",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/V2_jGqKUmh0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R-d4_CQXxkg",
+      "title": "Una pesadilla compartida: el testimonio de Lucía Contreras #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R-d4_CQXxkg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0MJ5ouw2YNc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "U-8wnechNDI",
-      "title": "Man who spent nearly 30 years on death row speaks out",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U-8wnechNDI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kqXNgSSGAdw",
-      "title": "Virginia police ‘arrest’ the Grinch during holiday parade",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kqXNgSSGAdw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XRreugEKXKg",
-      "title": "Prisoners in Belgium escape by tying bedsheets together",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XRreugEKXKg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jaxreCrJXeI",
-      "title": "MEDIO MILLÓN PROMETIDO | Joven mexicano desaparece tras ser reclutado por Rusia",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jaxreCrJXeI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qONYq1KtD_k",
-      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qONYq1KtD_k",
       "publishedAt": null,
       "durationSeconds": null
     }
