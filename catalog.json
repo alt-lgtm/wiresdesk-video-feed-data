@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T21:00:17.591Z",
-  "totalArchiveVideos": 14507,
+  "generatedAt": "2026-12-21T21:30:27.003Z",
+  "totalArchiveVideos": 14514,
   "count": 500,
   "videos": [
+    {
+      "id": "c3nbXeUz50A",
+      "title": "soumission chimique : un ex-élu britannique condamné à la perpétuité",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c3nbXeUz50A",
+      "publishedAt": "2026-12-21T21:01:33.000Z",
+      "durationSeconds": 103
+    },
     {
       "id": "_EL0LK8xtBs",
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town. #Ecuador #BBCNews",
@@ -161,6 +173,42 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "gWlLE3Octa4",
+      "title": "Impactante. Chaco amaneció inundado por las crecidas de los ríos Paraná y Paraguay",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gWlLE3Octa4",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "4bH7k0zo-Pw",
+      "title": "Sheinbaum consiguió acuerdos con China, Brasil, Canadá y Europa en el G20",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4bH7k0zo-Pw",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "b4GounX_O70",
+      "title": "'Não sei se quero morrer de velhice', revela Ney Matogrosso",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/b4GounX_O70",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "NdLpfWEfmDc",
@@ -1867,30 +1915,6 @@
       "durationSeconds": null
     },
     {
-      "id": "a4hsy35tUKw",
-      "title": "¿Tu árbol de Navidad te enferma? Estos adornos podrían causar alergias",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a4hsy35tUKw",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "hj_xdQSYUs8",
-      "title": "Cadillac Lyriq prova que é possível buscar inspiração no passado sem ser brega",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hj_xdQSYUs8",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
       "id": "l76ubiCnxVI",
       "title": "Schoolchildren storm three shopping centres on last day of term",
       "source": "The Telegraph",
@@ -1900,6 +1924,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/l76ubiCnxVI",
       "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "zpGD1LWS3fA",
+      "title": "Manchester United go rock bottom of the Premier League | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zpGD1LWS3fA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hNxCNutG29M",
+      "title": "Un británico es condenado a cadena perpetua por drogar y violar a su esposa durante 13 años",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hNxCNutG29M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SqhQmJl20Wo",
+      "title": "🎟️ 'Dunesday' box-office battle reaps Hollywood record",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SqhQmJl20Wo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CwqbodKRgl0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "y5H3tV1KW4o",
-      "title": "Far-right protests in Tel Aviv against new prime minister turn violent. #Israel #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/y5H3tV1KW4o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1l-_Id3WHq0",
-      "title": "US strike on alleged drug boat kills four",
-      "source": "Sky News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1l-_Id3WHq0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3Q_Km19R_j4",
-      "title": "LIGNE ROUGE - 1975: Dalida popularise le disco en France",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3Q_Km19R_j4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "by7gh3r_yYk",
-      "title": "Tel Aviv faces another anti-government protest | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/by7gh3r_yYk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fi5uZoZY62g",
-      "title": "🚘Muchos alumnos recurren a estos municipios para sacarse el carnet ante las largas listas de espera",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fi5uZoZY62g",
       "publishedAt": null,
       "durationSeconds": null
     }
