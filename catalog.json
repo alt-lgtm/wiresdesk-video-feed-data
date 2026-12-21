@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-21T19:30:17.983Z",
-  "totalArchiveVideos": 14474,
+  "generatedAt": "2026-12-21T20:00:17.894Z",
+  "totalArchiveVideos": 14479,
   "count": 500,
   "videos": [
+    {
+      "id": "_EL0LK8xtBs",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town. #Ecuador #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_EL0LK8xtBs",
+      "publishedAt": "2026-12-21T19:58:34.000Z",
+      "durationSeconds": 24
+    },
     {
       "id": "GZXzB0e-4lY",
       "title": "Roberto Martinez hired as new head coach of U.S. men's national team",
@@ -149,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "rFFQmc07B6E",
+      "title": "Motorista de cerca de 70 anos espera resgate em pé dentro de carro tombado em SP",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rFFQmc07B6E",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "nL7gp86p8D8",
@@ -1843,18 +1867,6 @@
       "durationSeconds": null
     },
     {
-      "id": "HCuQJe844Ec",
-      "title": "Francesco Totti: “Ho visto tutte le esibizioni, Noemi una donna superlativa”",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HCuQJe844Ec",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
       "id": "l76ubiCnxVI",
       "title": "Schoolchildren storm three shopping centres on last day of term",
       "source": "The Telegraph",
@@ -1864,6 +1876,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/l76ubiCnxVI",
       "publishedAt": "2026-12-19",
+      "durationSeconds": null
+    },
+    {
+      "id": "vVALxBQ7ya0",
+      "title": "China cancels 'Dune: Part Three' screenings",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vVALxBQ7ya0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZgNH7iys2EY",
+      "title": "Cuba prepares to defend itself as tensions with US rise",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZgNH7iys2EY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TLq4eUmHxJM",
+      "title": "Una rata se subió sobre un hombre que dormía en el metro de Santiago, Chile",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TLq4eUmHxJM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OD-CVD4zpEE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uob1vtcbusI",
-      "title": "Wie Tierschützende Straßenkatzen in Berlin helfen #tagesschau #nachrichten #katzen #tiere",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uob1vtcbusI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BldEAWHM-Fc",
-      "title": "Outgoing Sen. Cornyn is asked if he has any regrets",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BldEAWHM-Fc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wK1_GscCRCQ",
-      "title": "What is Russia doing in Libya? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wK1_GscCRCQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9IO4XWb5jxg",
-      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9IO4XWb5jxg",
       "publishedAt": null,
       "durationSeconds": null
     }
