@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T00:00:27.115Z",
-  "totalArchiveVideos": 14566,
+  "generatedAt": "2026-12-22T00:30:17.882Z",
+  "totalArchiveVideos": 14573,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,42 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "wgeK7x0gl38",
+      "title": "Pela primeira vez, ONU terá uma mulher no comando, mas de forma interina",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wgeK7x0gl38",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "t7G6wMsBT6U",
+      "title": "¡ASÍ QUIÉN TRABAJA! Perrito convierte una retroexcavadora en su parque de diversiones",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/t7G6wMsBT6U",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "h-8fqqEiIZI",
+      "title": "Agentes de IA da OpenAI criam mundo virtual para casamento e adiam trabalho para depois da festa",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/h-8fqqEiIZI",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "1yJMiIMhNdI",
@@ -1867,51 +1903,51 @@
       "durationSeconds": null
     },
     {
-      "id": "SJAoLlkXx_o",
-      "title": "Ucrânia volta a atacar ponte da Crimeia, afirma Rússia",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SJAoLlkXx_o",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "huNzIC6EbWU",
-      "title": "Temporal em BH: 3,2 mil seguem sem luz e bombeiros registram 94 ocorrências de queda de árvores",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/huNzIC6EbWU",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "ZJqLphBSEtg",
-      "title": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil",
+      "id": "xog48AR8LBk",
+      "title": "Sirens sound as Kuwait comes under Iranian attack | AJ #shorts",
       "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZJqLphBSEtg",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/xog48AR8LBk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Q9bC9B4VgWQ",
-      "title": "Former CIA officer steals millions in taxpayer money",
-      "source": "NBC News",
-      "category": "Actualidad",
+      "id": "H3nneHFq5tw",
+      "title": "SpaceX lands Super Heavy booster for the first time in over a year",
+      "source": "CNN",
+      "category": "Ciencia",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q9bC9B4VgWQ",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/H3nneHFq5tw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_qehXV1D8Bo",
+      "title": "UK PM Burnham probes criticism of King Charles amid House of Lords reform",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_qehXV1D8Bo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lmIynCiTQxs",
+      "title": "Reforma tributária: novas regras que valeriam em 1º de janeiro são adiadas para março",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lmIynCiTQxs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vVSKIVBYzAQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rkWB8pXhMrk",
-      "title": "Inside Israel's biggest far-right protest",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rkWB8pXhMrk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ut3hi8C-Gug",
-      "title": "Una marea de Papás Noel llenan Atenas en una cita solidaria con participantes de hasta 50 países",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ut3hi8C-Gug",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9kTKBdqMNc4",
-      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9kTKBdqMNc4",
       "publishedAt": null,
       "durationSeconds": null
     }
