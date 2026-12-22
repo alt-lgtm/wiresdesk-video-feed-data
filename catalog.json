@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T02:30:17.615Z",
-  "totalArchiveVideos": 14600,
+  "generatedAt": "2026-12-22T03:00:17.862Z",
+  "totalArchiveVideos": 14604,
   "count": 500,
   "videos": [
+    {
+      "id": "2i0o3g97Aow",
+      "title": "UN AÑO DOLOROSO: Los casos de maltrato animal que indignaron a México",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2i0o3g97Aow",
+      "publishedAt": "2026-12-22T02:51:00.000Z",
+      "durationSeconds": 90
+    },
     {
       "id": "cH0Q-JeTSho",
       "title": "A year that saw the rise of AI-powered hacking, with more to come",
@@ -197,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "PaW7d4xReJo",
+      "title": "Fux diverge de Gilmar sobre decisões individuais de ministros",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PaW7d4xReJo",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "R6pWJzL1LDI",
@@ -1903,51 +1927,27 @@
       "durationSeconds": null
     },
     {
-      "id": "328618GENMc",
-      "title": "¿Fue un error de diciembre? Lo que cuentan las reservas de 1994",
-      "source": "Milenio",
+      "id": "8aBg4QOD7mk",
+      "title": "FAMILIA EXIGE JUSTICIA: Confrontan a ginecólogo señalado por presunto abuso sexual",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/328618GENMc",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/8aBg4QOD7mk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "FK66F8lpEpk",
-      "title": "República Democrática do Congo: chefe da OMS visita leste e apela a tréguas humanitárias",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FK66F8lpEpk",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "tLQNorcOdkQ",
-      "title": "Doctor gave 'risky' drugs to pregnant women, according to NY health officials",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
+      "id": "iXAdjZE5sYQ",
+      "title": "SpaceX catches Starship booster, part one of double catch | #AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Ciencia",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tLQNorcOdkQ",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "EV0StducaXE",
-      "title": "Minnesota senator says indicting Ochoa is about accountability",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EV0StducaXE",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/iXAdjZE5sYQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
