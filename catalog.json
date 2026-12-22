@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T01:30:25.990Z",
-  "totalArchiveVideos": 14589,
+  "generatedAt": "2026-12-22T02:00:27.153Z",
+  "totalArchiveVideos": 14595,
   "count": 500,
   "videos": [
+    {
+      "id": "cH0Q-JeTSho",
+      "title": "A year that saw the rise of AI-powered hacking, with more to come",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cH0Q-JeTSho",
+      "publishedAt": "2026-12-22T01:56:06.000Z",
+      "durationSeconds": 92
+    },
     {
       "id": "pnfSYaDwpwU",
       "title": "What is the Trump administration's end game with Cuba?",
@@ -185,6 +197,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "x-pXfJh5KO8",
+      "title": "SpaceX to attempt double-catch test",
+      "source": "ABC News",
+      "category": "Ciencia",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x-pXfJh5KO8",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "QhrvDBiolrI",
@@ -1936,6 +1960,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/t64PaxCs4CE",
       "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "6WgrqwBPVdA",
+      "title": "U.S. official: Airstrike kills multiple Iranians in Iraq",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6WgrqwBPVdA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "__Ky65Zz8pc",
+      "title": "Contra hackers, Kodak retoma fabricação de microfilmes",
+      "source": "GloboNews",
+      "category": "Cultura",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/__Ky65Zz8pc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gj_xVDb-bp4",
+      "title": "Trabuco convenceu Lula e procurou Toffoli para adiar a reforma tributária | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gj_xVDb-bp4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6SO5sj2tyVY",
+      "title": "Elon Musk and SpaceX donate shares to Trump Accounts for children",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6SO5sj2tyVY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SzPrF1IwONg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ih68VX1JgwE",
-      "title": "Sen. Andy Kim says he hopes Sec. Lutnick is out of a job soon",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ih68VX1JgwE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RGHGQM1x3GI",
-      "title": "Rep. Massie reacts to Trump’s veto of Epstein bill",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RGHGQM1x3GI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "u3eGdhVVTWo",
-      "title": "Senators react to Lutnick’s testimony",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/u3eGdhVVTWo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KdbSeSrGMMc",
-      "title": "Italia acoge la primera carrera autónoma europea",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KdbSeSrGMMc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "W8STq_kdCN4",
-      "title": "Lorca, el pacto de silencio, en La Comentada con Manuel F. Reina | RTVE Noticias",
-      "source": "RTVE Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W8STq_kdCN4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jRU0CwFDayU",
-      "title": "🗣️ Musicians play in Sex Pistols' former apartment",
-      "source": "Reuters",
-      "category": "Cultura",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jRU0CwFDayU",
       "publishedAt": null,
       "durationSeconds": null
     }
