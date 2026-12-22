@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T04:00:18.001Z",
-  "totalArchiveVideos": 14609,
+  "generatedAt": "2026-12-22T04:30:17.891Z",
+  "totalArchiveVideos": 14611,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "ALbVCTh9AmU",
+      "title": "TENSIÓN AL LÍMITE: Cuba refuerza sus defensas mientras Estados Unidos aumenta la presión",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ALbVCTh9AmU",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "FHVPV2UU9gw",
@@ -1900,6 +1912,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/T1TXseqxba0",
       "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "2gFENREC6bs",
+      "title": "Dakar Youth Olympics workers unpaid as Senegal secures $2bn IMF bailout",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2gFENREC6bs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FCPz3JNrt5g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nXLv6VlaVLc",
-      "title": "Chile suspends Anglo American copper mine after toxic river spill",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nXLv6VlaVLc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WR8Ai5Xr8io",
-      "title": "Crans-Montana, il video inedito di un anno fa",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WR8Ai5Xr8io",
       "publishedAt": null,
       "durationSeconds": null
     }
