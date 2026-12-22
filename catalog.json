@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T07:30:17.974Z",
-  "totalArchiveVideos": 14631,
+  "generatedAt": "2026-12-22T07:57:48.003Z",
+  "totalArchiveVideos": 14635,
   "count": 500,
   "videos": [
     {
@@ -1963,15 +1963,51 @@
       "durationSeconds": null
     },
     {
-      "id": "C1fARPGT4qg",
-      "title": "Rep. Mike Turner on sentiment in new Congress",
-      "source": "ABC News",
+      "id": "vpk320cCN68",
+      "title": "Residents of Ecuador town buried by mudslide after El Niño rains say aid is insufficient",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vpk320cCN68",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "thOBM109cTk",
+      "title": "Indonesia's 2026 wildfire crisis: Toxic haze, deaths and protests",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/thOBM109cTk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Yo_2NO97xRQ",
+      "title": "Nike dumps Kevin Durant after nearly 20 years together",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Yo_2NO97xRQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "I9eP2ugRNU4",
+      "title": "Trump makes new push for child investment accounts",
+      "source": "NBC News",
       "category": "Política",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/C1fARPGT4qg",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/I9eP2ugRNU4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Q82TxsPH2SI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "N_J3hg6aTrw",
-      "title": "Sen. Jack Reed on potential U.S. military action",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N_J3hg6aTrw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AeEUS0HGhAQ",
-      "title": "Sen. Jack Reed says 'issues' need to be addressed after Senate fails to approve bill",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AeEUS0HGhAQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p20jkqbHN9w",
-      "title": "Gaza Christians celebrate Christmas at Holy Family Church amid war",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p20jkqbHN9w",
       "publishedAt": null,
       "durationSeconds": null
     }
