@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T08:30:18.146Z",
-  "totalArchiveVideos": 14640,
+  "generatedAt": "2026-12-22T09:00:27.022Z",
+  "totalArchiveVideos": 14646,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,42 @@
       "url": "https://www.youtube.com/shorts/cH0Q-JeTSho",
       "publishedAt": "2026-12-22T01:56:06.000Z",
       "durationSeconds": 92
+    },
+    {
+      "id": "ttHgVzRYuBU",
+      "title": "🍀 \"A mí la lotería ya me tocó el 17 de diciembre\" ❤️✨",
+      "source": "El Confidencial",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ttHgVzRYuBU",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "tdxkv6EZrqw",
+      "title": "États-Unis : les fast-food s'adaptent aux médicaments anti-obésité",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tdxkv6EZrqw",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "z25v8ZEsI9I",
+      "title": "Frankreich: Proteste unter massivem Polizeiaufgebot | #frankreich #proteste",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z25v8ZEsI9I",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "D9TTeQWatek",
@@ -1951,39 +1987,39 @@
       "durationSeconds": null
     },
     {
-      "id": "LHC49DgprV8",
-      "title": "Diversión. Los hijos de Enzo Fernández disfrutan de la nieve",
-      "source": "LA NACION",
+      "id": "7q5pbDXZeTI",
+      "title": "Airman surprises sons with heartwarming Christmas homecoming",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "ar",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7q5pbDXZeTI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SjaLrOLs-ZI",
+      "title": "Cientos de personas aguardan el inicio del Sorteo de la Lotería de Navidad 2026 en el Teatro Real",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LHC49DgprV8",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/SjaLrOLs-ZI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "gSHXZYnv0YQ",
-      "title": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
-      "source": "ABC News",
-      "category": "Salud",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gSHXZYnv0YQ",
-      "publishedAt": "2026-12-20",
-      "durationSeconds": null
-    },
-    {
-      "id": "dwB0PjNiVF4",
-      "title": "'Violent' protests in Israel as anti-government demonstrators take to streets",
-      "source": "ABC News",
+      "id": "RrTUQL8C2A4",
+      "title": "Kto następcą Tuska? #tvn24",
+      "source": "TVN24",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
+      "country": "pl",
+      "lang": "pl",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dwB0PjNiVF4",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/RrTUQL8C2A4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8m4TZ4IgDnk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vR6StHdI5jo",
-      "title": "Abel Pintos interpretó \"La Llave\" en la Basílica de San Nicolás y emocionó a todos los fieles",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vR6StHdI5jo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "g6Vlhuu3Ip0",
-      "title": "Soñado. El look de Pampita para la boda de Tini Stoessel y Rodrigo de Paul",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/g6Vlhuu3Ip0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TlCE1WQ6sDM",
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TlCE1WQ6sDM",
       "publishedAt": null,
       "durationSeconds": null
     }
