@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T04:56:17.665Z",
-  "totalArchiveVideos": 14612,
+  "generatedAt": "2026-12-22T05:30:17.832Z",
+  "totalArchiveVideos": 14617,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "8358r-VoQkY",
+      "title": "Trump admin agrees to sell Red Cross HQ without telling them",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8358r-VoQkY",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "ALbVCTh9AmU",
@@ -1891,27 +1903,51 @@
       "durationSeconds": null
     },
     {
-      "id": "5MYSDyjfKbk",
-      "title": "Temporal provoca desabamento de parte do teto de igreja em Belo Horizonte; ninguém fica ferido",
-      "source": "GloboNews",
+      "id": "xCXrUyG3sH0",
+      "title": "UN appoints caretaker chief as search for Guterres successor stalls | AJ Shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5MYSDyjfKbk",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/xCXrUyG3sH0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "T1TXseqxba0",
-      "title": "Mit dem Fahrrad durch Sibirien #tagesschau #nachrichten #fahrrad #weltumrundung #sibirien #winter",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "id": "Pw9BA2NXnfg",
+      "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+      "source": "Euronews English",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T1TXseqxba0",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/Pw9BA2NXnfg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kg6AekSljTY",
+      "title": "ChatGPT-6.3 peut-il vraiment lire sur les lèvres ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kg6AekSljTY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Z8299NDbQ40",
+      "title": "Death toll rises to 19 as search for Ecuador flood victims continues | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z8299NDbQ40",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PTVY_457ysw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FhmiOFXgckU",
-      "title": "At least 19 migrants killed in boat crash off Italy's Lampedusa",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FhmiOFXgckU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pnf6sy6ZalA",
-      "title": "KI-Musik auf dem Weihnachtsmarkt",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pnf6sy6ZalA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Y20_Mko1YZo",
-      "title": "Bangladesh: Six killed as Hasina supporters clash with security forces | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Y20_Mko1YZo",
       "publishedAt": null,
       "durationSeconds": null
     }
