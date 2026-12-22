@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T03:20:17.962Z",
-  "totalArchiveVideos": 14605,
+  "generatedAt": "2026-12-22T04:00:18.001Z",
+  "totalArchiveVideos": 14609,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "FHVPV2UU9gw",
+      "title": "¿Y EL EJEMPLO? Exhiben a policía tirando basura en calles de CDMX",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FHVPV2UU9gw",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "PaW7d4xReJo",
@@ -1555,18 +1567,6 @@
       "durationSeconds": 88
     },
     {
-      "id": "W9ea5U-b8gs",
-      "title": "Sheinbaum alude a la conciencia de los alumnos de CU para disminuir el consumo de comida chatarra",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W9ea5U-b8gs",
-      "publishedAt": "2026-12-20T18:00:06.000Z",
-      "durationSeconds": 57
-    },
-    {
       "id": "x4okk0e-jcY",
       "title": "The shocking scale of drug-facilitated sexual abuse revealed",
       "source": "Sky News",
@@ -1903,15 +1903,39 @@
       "durationSeconds": null
     },
     {
-      "id": "29csvKf29bk",
-      "title": "Ucrânia volta a atacar ponte da Crimeia, afirma Rússia",
-      "source": "Euronews Português",
+      "id": "Ghxm0HKHl54",
+      "title": "Palestinian man saves puppy after Israeli demolition | #AJ shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/29csvKf29bk",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/Ghxm0HKHl54",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nIxZOW8wxPQ",
+      "title": "Demonstrators protest against ICE operations at San Francisco airport",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nIxZOW8wxPQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3h12xB8U6WA",
+      "title": "Pacific Northwest winter storm snarls holiday travel",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3h12xB8U6WA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WR8Ai5Xr8io",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Kqe0MvnpaWI",
-      "title": "Un élan de solidarité sauve un bar-tabac du Nord",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kqe0MvnpaWI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8XCrSOk8HoA",
-      "title": "10 ans avec Macron : Comment Macron a-t-il gouverné ?",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8XCrSOk8HoA",
       "publishedAt": null,
       "durationSeconds": null
     }
