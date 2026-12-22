@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T06:00:26.981Z",
-  "totalArchiveVideos": 14621,
+  "generatedAt": "2026-12-22T06:30:17.883Z",
+  "totalArchiveVideos": 14623,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,18 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "jQOaUooLUbU",
+      "title": "Kierwiński o wpłatach na kampanię KO #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jQOaUooLUbU",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "OQmf2iYfSz4",
@@ -1936,6 +1948,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TldRWhbkfPI",
       "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "4XI1rVQCT8s",
+      "title": "Inside the alleged plot to smuggle Nvidia AI chips into China",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4XI1rVQCT8s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jNY503xD5bU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Qd5Et3lvDPI",
-      "title": "Pro-Palestinian protesters chant ‘boycott baby-killers’ outside Israeli-owned shop",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Qd5Et3lvDPI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w23ruk4NIR0",
-      "title": "🇻🇪 \"La presencia de Feijóo es un problema tremendo para Delcy Rodríguez\" 🇪🇸⚖️",
-      "source": "El Confidencial",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w23ruk4NIR0",
       "publishedAt": null,
       "durationSeconds": null
     }
