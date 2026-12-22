@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T06:30:17.883Z",
-  "totalArchiveVideos": 14623,
+  "generatedAt": "2026-12-22T07:00:26.947Z",
+  "totalArchiveVideos": 14626,
   "count": 500,
   "videos": [
     {
@@ -209,6 +209,30 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "PwAy5Oi8Ra4",
+      "title": "EUA restringem exportação de chips, UE lamenta e von der Leyen pede revisão",
+      "source": "Euronews Português",
+      "category": "Tecnología",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PwAy5Oi8Ra4",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "yCQvIwgVFIU",
+      "title": "From AI sceptic to AI believer: What changed Burnham's mind?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yCQvIwgVFIU",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "jQOaUooLUbU",
@@ -1939,15 +1963,15 @@
       "durationSeconds": null
     },
     {
-      "id": "TldRWhbkfPI",
-      "title": "US Vice President JD Vance heckled at conservative gathering | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
+      "id": "doPnpvrfSK8",
+      "title": "Accordo Campo Largo: cosa c'è dietro",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TldRWhbkfPI",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/doPnpvrfSK8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dMrbbKs11mY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R5DiyZ5mrVU",
-      "title": "Las recomendaciones literarias de la artista Marta de la Fuente #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R5DiyZ5mrVU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jNY503xD5bU",
-      "title": "Attentat déjoué : \"Il faut prévenir s’il y a des menaces précises\", estime Jean-Philippe Tanguy",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jNY503xD5bU",
       "publishedAt": null,
       "durationSeconds": null
     }
