@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-22T00:30:17.882Z",
-  "totalArchiveVideos": 14573,
+  "generatedAt": "2026-12-22T01:00:17.856Z",
+  "totalArchiveVideos": 14580,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,30 @@
       "url": "https://www.youtube.com/shorts/badKnryDTBY",
       "publishedAt": "2026-12-21T06:37:32.000Z",
       "durationSeconds": 28
+    },
+    {
+      "id": "bph_sP-SPf4",
+      "title": "Câmeras flagram carro invadir ciclovia e atingir vendedor de água de coco; motorista é preso",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bph_sP-SPf4",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "DaZFzRDyVyc",
+      "title": "Americans continue to give to charity despite economic concerns",
+      "source": "ABC News",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DaZFzRDyVyc",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": null
     },
     {
       "id": "wgeK7x0gl38",
@@ -1900,6 +1924,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/O0PaPrLBlYM",
       "publishedAt": "2026-12-20",
+      "durationSeconds": null
+    },
+    {
+      "id": "8SfWbXm87Yg",
+      "title": "Inquérito é aberto a pedido da PF com base em mensagens de Vorcaro com Hugo Motta",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8SfWbXm87Yg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LzTM_11c2QE",
+      "title": "Pix recebido à noite e no fim de semana terá limite de R$ 7 mil para ser transferido",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LzTM_11c2QE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TMY9tZCWOkU",
+      "title": "What is the biggest revelation from Lutnick’s testimony?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TMY9tZCWOkU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tUeixCMDYi8",
+      "title": "The issue that dominated politics in 2026",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tUeixCMDYi8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1hDgcpAmIFk",
+      "title": "PETA asks NORAD to ditch reindeer from tracker",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1hDgcpAmIFk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wDipxieFNIc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wV_LFf-aTeI",
-      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wV_LFf-aTeI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gy0RyXhKXyc",
-      "title": "French cities clean up after protests as shopkeepers report 50% drop in Christmas revenue",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gy0RyXhKXyc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dVCgSQTxMfo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v_RKgAqhIzQ",
-      "title": "Timothée Chalamet on AI guardrails: ‘We don’t all want to f***ing die’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v_RKgAqhIzQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SKp9Q2yQ0YQ",
-      "title": "Ce couple allemand installe 650 sapins de Noël dans sa propre maison",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SKp9Q2yQ0YQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4USASC1R3ME",
-      "title": "Al menos 29 policías resultan heridos en Tel Aviv en protestas contra el Gobierno israelí",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4USASC1R3ME",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vVSKIVBYzAQ",
-      "title": "Gaza Christians celebrate Christmas at Holy Family Church amid war",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vVSKIVBYzAQ",
       "publishedAt": null,
       "durationSeconds": null
     }
