@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T06:19:17.691Z",
-  "totalArchiveVideos": 15128,
+  "generatedAt": "2026-12-23T07:00:17.788Z",
+  "totalArchiveVideos": 15133,
   "count": 500,
   "videos": [
     {
@@ -175,16 +175,16 @@
       "durationSeconds": 161
     },
     {
-      "id": "-Qqa8qMPzvQ",
-      "title": "SpaceX va tenter un double rattrapage inédit de sa fusée de 124 mètres de haut",
-      "source": "BFMTV",
-      "category": "Ciencia",
+      "id": "ye_rxbv3mqQ",
+      "title": "Clint Eastwood, légende du cinéma, est mort à 96 ans",
+      "source": "Franceinfo",
+      "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-Qqa8qMPzvQ",
-      "publishedAt": "2026-12-22T07:16:41.000Z",
-      "durationSeconds": 62
+      "url": "https://www.youtube.com/shorts/ye_rxbv3mqQ",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "Y-jMkcJMKNY",
@@ -1915,27 +1915,51 @@
       "durationSeconds": null
     },
     {
-      "id": "_dEqp7tVRK0",
-      "title": "La BCE recommande de garder du liquide chez soi face aux cyberattaques",
-      "source": "BFMTV",
-      "category": "Tecnología",
-      "country": "fr",
-      "lang": "fr",
+      "id": "8dP2WscwFRQ",
+      "title": "Alemanha detém dois suspeitos de planear ataque incendiário a fábrica de peças de drones",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_dEqp7tVRK0",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/8dP2WscwFRQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "WySsQu3fglY",
-      "title": "Cyberattaques : la BCE recommande de mettre de l'espèce de côté",
-      "source": "Franceinfo",
-      "category": "Tecnología",
-      "country": "fr",
-      "lang": "fr",
+      "id": "qywsHf1qRIw",
+      "title": "Clint Eastwood reflects on legacy in 1982 interview",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WySsQu3fglY",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/qywsHf1qRIw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "p5KXH_kD_9c",
+      "title": "Mexican fisherman says SpaceX is hurting his catch | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Ciencia",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/p5KXH_kD_9c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0WS1gi58OtU",
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0WS1gi58OtU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/thOBM109cTk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Yo_2NO97xRQ",
-      "title": "Nike dumps Kevin Durant after nearly 20 years together",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Yo_2NO97xRQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "I9eP2ugRNU4",
-      "title": "Trump makes new push for child investment accounts",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/I9eP2ugRNU4",
       "publishedAt": null,
       "durationSeconds": null
     }
