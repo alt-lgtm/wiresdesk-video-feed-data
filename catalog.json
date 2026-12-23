@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T02:30:17.874Z",
-  "totalArchiveVideos": 15092,
+  "generatedAt": "2026-12-23T03:00:27.296Z",
+  "totalArchiveVideos": 15099,
   "count": 500,
   "videos": [
     {
@@ -187,16 +187,16 @@
       "durationSeconds": 90
     },
     {
-      "id": "cH0Q-JeTSho",
-      "title": "A year that saw the rise of AI-powered hacking, with more to come",
-      "source": "Reuters",
+      "id": "icJ_JD9H49o",
+      "title": "What we know about Ukraine's new ballistic missile. #BBCNews",
+      "source": "BBC News",
       "category": "Actualidad",
-      "country": "global",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cH0Q-JeTSho",
-      "publishedAt": "2026-12-22T01:56:06.000Z",
-      "durationSeconds": 92
+      "url": "https://www.youtube.com/shorts/icJ_JD9H49o",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "G4J2566EpVU",
@@ -2023,15 +2023,75 @@
       "durationSeconds": null
     },
     {
-      "id": "x-pXfJh5KO8",
-      "title": "SpaceX to attempt double-catch test",
-      "source": "ABC News",
-      "category": "Ciencia",
+      "id": "I8qELmNn6v4",
+      "title": "Relembre a carreira de Clint Eastwood, que morreu aos 96 anos nesta terça-feira (22) #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I8qELmNn6v4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uT1SmgvmO2E",
+      "title": "Morre o ator e diretor Clint Eastwood, aos 96 anos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uT1SmgvmO2E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SOIBCfwabnM",
+      "title": "rump says he’s turning Red Cross HQ into a White House extension",
+      "source": "CNN",
+      "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x-pXfJh5KO8",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/SOIBCfwabnM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iON2xEbXW6s",
+      "title": "NYC councilwoman on NY AG probing pregnant women drug controversy",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iON2xEbXW6s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "34IhHyFj7CI",
+      "title": "Anderson shares viewer’s comment about grief from a child’s perspective",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/34IhHyFj7CI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OBGI09qEs-E",
+      "title": "¡NAVIDAD ENTRE LOMITOS! Perritos protagonizan la representación más tierna del nacimiento de Jesús",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OBGI09qEs-E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iXAdjZE5sYQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "L9bjFi4MdKQ",
-      "title": "105-year-old veteran plays national anthem at NHL game",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/L9bjFi4MdKQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bITuEI-8rqE",
-      "title": "Eisenkot leaves for first meeting with President Trump | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bITuEI-8rqE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hp6Y-ys1cMU",
-      "title": "ADIÓS A FRANKIE: Muere Frankie Valli, vocalista de The Four Seasons",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hp6Y-ys1cMU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3UFAsC7n0fw",
-      "title": "Thailand rescues 240 migrants off Krabi as police probe human trafficking",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3UFAsC7n0fw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6WgrqwBPVdA",
-      "title": "U.S. official: Airstrike kills multiple Iranians in Iraq",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6WgrqwBPVdA",
       "publishedAt": null,
       "durationSeconds": null
     }
