@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T04:00:27.067Z",
-  "totalArchiveVideos": 15109,
+  "generatedAt": "2026-12-23T04:30:17.593Z",
+  "totalArchiveVideos": 15113,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,18 @@
       "url": "https://www.youtube.com/shorts/-Qqa8qMPzvQ",
       "publishedAt": "2026-12-22T07:16:41.000Z",
       "durationSeconds": 62
+    },
+    {
+      "id": "RxKNNioeivM",
+      "title": "Nigeria shuts some Niger border crossings over refugee arrivals | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RxKNNioeivM",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "Va-Y-qLv-lU",
@@ -1999,15 +2011,39 @@
       "durationSeconds": null
     },
     {
-      "id": "ALbVCTh9AmU",
-      "title": "TENSIÓN AL LÍMITE: Cuba refuerza sus defensas mientras Estados Unidos aumenta la presión",
-      "source": "Azteca Noticias",
+      "id": "CNOEBVrMcYY",
+      "title": "Trump and Eisenkot discuss Iran at Mar-a-Lago meeting",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CNOEBVrMcYY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "B1oGsDiv2Qk",
+      "title": "Remembering western icon Clint Eastwood, dead at 96",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "mx",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B1oGsDiv2Qk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GqfzojUqHXE",
+      "title": "COLOMBIA | Una Navidad sofocante #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ALbVCTh9AmU",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/GqfzojUqHXE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kg6AekSljTY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Z8299NDbQ40",
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z8299NDbQ40",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R7m0AIYuCWg",
-      "title": "Extraditan de Venezuela a México a Erika “N”, conocida como \"la suegra asesina\"",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R7m0AIYuCWg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2gFENREC6bs",
-      "title": "Dakar Youth Olympics workers unpaid as Senegal secures $2bn IMF bailout",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2gFENREC6bs",
       "publishedAt": null,
       "durationSeconds": null
     }
