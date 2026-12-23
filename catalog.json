@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T05:28:17.745Z",
-  "totalArchiveVideos": 15121,
+  "generatedAt": "2026-12-23T06:00:17.754Z",
+  "totalArchiveVideos": 15126,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,18 @@
       "url": "https://www.youtube.com/shorts/-Qqa8qMPzvQ",
       "publishedAt": "2026-12-22T07:16:41.000Z",
       "durationSeconds": 62
+    },
+    {
+      "id": "Y-jMkcJMKNY",
+      "title": "Archaeologists make 'great' discovery in northern Greece",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Y-jMkcJMKNY",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "RxKNNioeivM",
@@ -1927,39 +1939,51 @@
       "durationSeconds": null
     },
     {
-      "id": "PwAy5Oi8Ra4",
-      "title": "EUA restringem exportação de chips, UE lamenta e von der Leyen pede revisão",
-      "source": "Euronews Português",
-      "category": "Tecnología",
-      "country": "pt",
-      "lang": "pt",
+      "id": "P0VsSY-Pwjs",
+      "title": "L'acteur Clint Eastwood, légende d'Hollywood, est mort à l'âge de 96 ans",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PwAy5Oi8Ra4",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/P0VsSY-Pwjs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "yCQvIwgVFIU",
-      "title": "From AI sceptic to AI believer: What changed Burnham's mind?",
-      "source": "Sky News",
+      "id": "rE0l6gLE4Zc",
+      "title": "American actor Clint Eastwood dies at 96",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yCQvIwgVFIU",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/rE0l6gLE4Zc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "jQOaUooLUbU",
-      "title": "Kierwiński o wpłatach na kampanię KO #tvn24",
-      "source": "TVN24",
+      "id": "ZXcqQ4v3GAE",
+      "title": "Suspects under arrest in deaths of American women in Panama",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jQOaUooLUbU",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/ZXcqQ4v3GAE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ULTZNcNMDOE",
+      "title": "Clint Eastwood, legendary actor and director, dead at 96",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ULTZNcNMDOE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kzCchFvZgK4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "doPnpvrfSK8",
-      "title": "Accordo Campo Largo: cosa c'è dietro",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/doPnpvrfSK8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4XI1rVQCT8s",
-      "title": "Inside the alleged plot to smuggle Nvidia AI chips into China",
-      "source": "CNN",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4XI1rVQCT8s",
       "publishedAt": null,
       "durationSeconds": null
     }
