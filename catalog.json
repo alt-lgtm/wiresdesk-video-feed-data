@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T06:00:17.754Z",
-  "totalArchiveVideos": 15126,
+  "generatedAt": "2026-12-23T06:19:17.691Z",
+  "totalArchiveVideos": 15128,
   "count": 500,
   "videos": [
     {
@@ -1936,6 +1936,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WySsQu3fglY",
       "publishedAt": "2026-12-21",
+      "durationSeconds": null
+    },
+    {
+      "id": "3akc6LciYdM",
+      "title": "US military exercises near Cuba fuel fears of possible attack",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3akc6LciYdM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uamBdG-90yc",
+      "title": "200 kids take over the American Museum of Natural History",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uamBdG-90yc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/I9eP2ugRNU4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5GqHim0M2dQ",
-      "title": "SpiceJet staff protest over unpaid pay",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5GqHim0M2dQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kzCchFvZgK4",
-      "title": "Can Britain's 'benefits' captial' turn things around?",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kzCchFvZgK4",
       "publishedAt": null,
       "durationSeconds": null
     }
