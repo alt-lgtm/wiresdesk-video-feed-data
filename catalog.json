@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T15:29:27.008Z",
-  "totalArchiveVideos": 15314,
+  "generatedAt": "2026-12-23T16:00:17.902Z",
+  "totalArchiveVideos": 15322,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,42 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "AJX4gvoY6ZQ",
+      "title": "Crecida del río Paraná: evacuaron a pobladores de Paso de la Patria, Corrientes",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AJX4gvoY6ZQ",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "8hraG8WYMFI",
+      "title": "Impactantes imágenes del cielo en San Luis y La Pampa: tormenta eléctrica, granizo y fuertes ráfagas",
+      "source": "LA NACION",
+      "category": "Sociedad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8hraG8WYMFI",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "f94nINZnE0w",
+      "title": "Israël - États-Unis : vers une nouvelle ère ?",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/f94nINZnE0w",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "TLV4OJLTDww",
@@ -1591,27 +1627,63 @@
       "durationSeconds": null
     },
     {
-      "id": "gyONPPk3vT4",
-      "title": "'Quem define o futuro de Cuba são os cubanos', diz Sheinbaum após ameaças de intervenção dos EUA",
-      "source": "GloboNews",
-      "category": "Deportes",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gyONPPk3vT4",
-      "publishedAt": "2026-12-22",
-      "durationSeconds": null
-    },
-    {
-      "id": "rS5HV412CeA",
-      "title": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
+      "id": "YNP5PE3San8",
+      "title": "Argentine: le président Javier Milei se moque de l'opposition au Parlement en mimant des pleurs",
       "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rS5HV412CeA",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/YNP5PE3San8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eC3g3YFbHC0",
+      "title": "Pourquoi de nombreux virements instantanés ne fonctionneront pas pendant les fêtes",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eC3g3YFbHC0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "W3MDpheQq04",
+      "title": "Le nord-ouest des États-Unis sous la neige • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W3MDpheQq04",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "T7S7bWKKJbQ",
+      "title": "From imported case to contained: Kenya’s 2026 Ebola response",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/T7S7bWKKJbQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "r5Lcg4Islu4",
+      "title": "Avoid family estrangement, have tough conversations this holiday season",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r5Lcg4Islu4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dcuH7ZHUY4c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3XBN9Myb7SU",
-      "title": "Trump administration to sell Red Cross headquarters to Trump Library Foundation, report says",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3XBN9Myb7SU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0PhJzDQVfu4",
-      "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0PhJzDQVfu4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6yWlwByz0AY",
-      "title": "Jensen Huang says he’s ‘humbled’ and ‘ashamed’ by his scandal",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6yWlwByz0AY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Z7K7VPSXhNg",
-      "title": "Zelenskyy claims first strike on Russian target using domestically-produced missile",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z7K7VPSXhNg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rjPUmiPx_2c",
-      "title": "🔝 📰 #TopNews | ¡Esta va a ser una Navidad a lo grande!",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rjPUmiPx_2c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CmuOai5rCko",
-      "title": "Mexique: un écrivain arrêté après un meurtre inspiré de son roman de vampires",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CmuOai5rCko",
       "publishedAt": null,
       "durationSeconds": null
     }
