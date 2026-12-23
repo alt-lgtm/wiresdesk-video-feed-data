@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T11:30:17.627Z",
-  "totalArchiveVideos": 15208,
+  "generatedAt": "2026-12-23T12:00:26.951Z",
+  "totalArchiveVideos": 15216,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "r1loJW5sloA",
+      "title": "Milei agradeció a los argentinos por “18 meses difíciles”; imputaron a Adorni por presunta evasión",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r1loJW5sloA",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "Wm0R8y0I7lc",
+      "title": "Ouça áudios de corretor morto em SP chamando colega para 'acertar contas'",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Wm0R8y0I7lc",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "n8w0gFbAxhg",
@@ -293,30 +317,6 @@
       "url": "https://www.youtube.com/shorts/zVtFaaJhnT4",
       "publishedAt": "2026-12-22T16:45:28.000Z",
       "durationSeconds": 166
-    },
-    {
-      "id": "VlsRJME4acA",
-      "title": "Paris: une manifestation non déclarée à l'occasion de l'anniversaire d'Emmanuel Macron",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VlsRJME4acA",
-      "publishedAt": "2026-12-22T11:59:13.000Z",
-      "durationSeconds": 33
-    },
-    {
-      "id": "Rof6lAEnysM",
-      "title": "Milei hablará por cadena nacional; se conoce hoy el veredicto en el juicio por la muerte de Maradona",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Rof6lAEnysM",
-      "publishedAt": "2026-12-22T11:52:26.000Z",
-      "durationSeconds": 124
     },
     {
       "id": "dDw4BgM0tEE",
@@ -1795,51 +1795,75 @@
       "durationSeconds": null
     },
     {
-      "id": "oI2_JDqZP78",
-      "title": "La maldición de Melilla, el único sitio de España donde nunca ha caído el Gordo #loteriadenavidad",
-      "source": "El Mundo",
+      "id": "CEguEPyZW0s",
+      "title": "Así ha sido la elección de Cayetana Álvarez de Toledo como presidenta del Congreso",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CEguEPyZW0s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MCUT_I_IjFA",
+      "title": "Cancer: des malades furieux après le déremboursement d'un traitement",
+      "source": "BFMTV",
+      "category": "Salud",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MCUT_I_IjFA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fk2R_q_nkSU",
+      "title": "El interminable recuento de votos en la elección de Álvarez de Toledo a la presidencia del Congreso",
+      "source": "EL PAÍS",
       "category": "Actualidad",
       "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oI2_JDqZP78",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/fk2R_q_nkSU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "cPWu_BV9MPg",
-      "title": "Pistola de massagem causa AVC? Entenda o que dizem vídeos nas redes e saiba como usar #g1 #shorts",
+      "id": "_iCkae5vk54",
+      "title": "How Senegal and Ivory Coast are strengthening trade ties with the Sahel",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_iCkae5vk54",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EucMXADPcLw",
+      "title": "🏛️ Alberto Asarta (Vox) da gracias a Dios, felicita la Navidad y cierra con un \"¡Viva España!\" 🇪🇸🎄",
+      "source": "El Confidencial",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EucMXADPcLw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "15j5d0BuFBE",
+      "title": "IPO: o que acontece com seu dinheiro quando uma empresa estreia na bolsa? #g1 #g1explica #shorts",
       "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cPWu_BV9MPg",
-      "publishedAt": "2026-12-22",
-      "durationSeconds": null
-    },
-    {
-      "id": "gGukWsmqNDM",
-      "title": "Pedro Figueiredo comenta relação de Hugo Motta e Daniel Vorcaro: 'Precisa ser investigado com rigor'",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gGukWsmqNDM",
-      "publishedAt": "2026-12-22",
-      "durationSeconds": null
-    },
-    {
-      "id": "2ZReB92Hgbo",
-      "title": "De anécdotas con el Rey de la lotería, @jornopapo 👑#loteria #loteríadenavidad",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2ZReB92Hgbo",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/15j5d0BuFBE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/z9ZhjmK618Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bix4KVgbCoQ",
-      "title": "🎉 ¡Locura en el Teatro Real! Así se ha vivido el anuncio del Gordo de la Lotería de Navidad 🍀✨",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bix4KVgbCoQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5snleCtrsfE",
-      "title": "Mendonça pede vista e suspende julgamento para restringir decisões individuais; placar está 1x1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5snleCtrsfE",
       "publishedAt": null,
       "durationSeconds": null
     }
