@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T03:30:17.863Z",
-  "totalArchiveVideos": 15104,
+  "generatedAt": "2026-12-23T04:00:27.067Z",
+  "totalArchiveVideos": 15109,
   "count": 500,
   "videos": [
+    {
+      "id": "hAMm3kZUn2Y",
+      "title": "Russia strikes Kyiv just hours before temp ceasefire expected to begin",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hAMm3kZUn2Y",
+      "publishedAt": "2026-12-23T03:55:09.000Z",
+      "durationSeconds": 26
+    },
     {
       "id": "eWJvVdJc7JM",
       "title": "\"O vírus não escolhe idade, religião ou orientação sexual\", alerta infectologista sobre Mpox",
@@ -173,6 +185,18 @@
       "url": "https://www.youtube.com/shorts/-Qqa8qMPzvQ",
       "publishedAt": "2026-12-22T07:16:41.000Z",
       "durationSeconds": 62
+    },
+    {
+      "id": "Va-Y-qLv-lU",
+      "title": "Sheinbaum dijo que si hay pruebas en contra de Rocha Moya, se procederá a la detención en México",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Va-Y-qLv-lU",
+      "publishedAt": "2026-12-22",
+      "durationSeconds": null
     },
     {
       "id": "e9d30VaaueE",
@@ -1987,15 +2011,39 @@
       "durationSeconds": null
     },
     {
-      "id": "FHVPV2UU9gw",
-      "title": "¿Y EL EJEMPLO? Exhiben a policía tirando basura en calles de CDMX",
+      "id": "PmIQiYchs-E",
+      "title": "Liberan a escritor acusado de presuntamente inspirar un feminicidio en Jalisco",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FHVPV2UU9gw",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/shorts/PmIQiYchs-E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tc0fWetu49k",
+      "title": "At least 23 dead after landslide in Peru",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tc0fWetu49k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1NTdsl7sV5g",
+      "title": "US Christmas toy prices soar 13% as tariffs and Iran war drive 'toyflation'",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1NTdsl7sV5g",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2gFENREC6bs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ghxm0HKHl54",
-      "title": "Palestinian man saves puppy after Israeli demolition | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ghxm0HKHl54",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nIxZOW8wxPQ",
-      "title": "Demonstrators protest against ICE operations at San Francisco airport",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nIxZOW8wxPQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3h12xB8U6WA",
-      "title": "Pacific Northwest winter storm snarls holiday travel",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3h12xB8U6WA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Dbg5vCNKVko",
-      "title": "US House of Representatives approves chips export-control legislation",
-      "source": "Reuters",
-      "category": "Tecnología",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dbg5vCNKVko",
       "publishedAt": null,
       "durationSeconds": null
     }
