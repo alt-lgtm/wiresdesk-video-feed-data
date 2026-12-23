@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-23T08:00:27.075Z",
-  "totalArchiveVideos": 15148,
+  "generatedAt": "2026-12-23T08:30:18.282Z",
+  "totalArchiveVideos": 15150,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "bTeryGwDxcc",
+      "title": "Les recherches se poursuivent pour retrouver Luka Gaugein",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bTeryGwDxcc",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "Xk_5UoQE3Jk",
@@ -1864,6 +1876,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/A14gHSEetUE",
       "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "e8up7LrBCvM",
+      "title": "Videoanálisis |Mariana Rodríguez: Amar a Nuevo León",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/e8up7LrBCvM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LK4SkNp-fxQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9iZLZn9QdQ8",
-      "title": "Residents of Ecuador town buried by mudslide after El Niño rains say aid is insufficient",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9iZLZn9QdQ8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KesOoVLH2Uc",
-      "title": "Alla fine il campo largo si è messo d’accordo su Ucraina e patrimoniale",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KesOoVLH2Uc",
       "publishedAt": null,
       "durationSeconds": null
     }
