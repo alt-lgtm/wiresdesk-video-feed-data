@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T15:30:17.623Z",
-  "totalArchiveVideos": 15699,
+  "generatedAt": "2026-12-24T16:00:18.093Z",
+  "totalArchiveVideos": 15707,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,42 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "X2geYdHrc2g",
+      "title": "Retrospectiva: relembre os fatos mais importantes na América Latina em 2026",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/X2geYdHrc2g",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "SG7Dybv51PQ",
+      "title": "Une tempête de neige paralyse les transports aux États-Unis",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SG7Dybv51PQ",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "x0Cs2Y2r_BQ",
+      "title": "Ucrania y sus aliados piden a Rusia ampliar la tregua de Navidad en enero",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x0Cs2Y2r_BQ",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "yrp0MtQ_HU8",
@@ -581,18 +617,6 @@
       "url": "https://www.youtube.com/shorts/tz2uApMFkKQ",
       "publishedAt": "2026-12-23T12:55:10.000Z",
       "durationSeconds": 144
-    },
-    {
-      "id": "HXWGGlhECVY",
-      "title": "\"Un très mauvais budget\"",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HXWGGlhECVY",
-      "publishedAt": "2026-12-23T11:17:28.000Z",
-      "durationSeconds": 90
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1687,15 +1711,63 @@
       "durationSeconds": null
     },
     {
-      "id": "N5or9iiEy3A",
-      "title": "Eisenkot bei Trump: Wie eng bleiben die USA und Israel?#tagesschau  #nachrichten #trump #israel #usa",
-      "source": "Tagesschau",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
+      "id": "4gUXTxGcbU8",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N5or9iiEy3A",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/4gUXTxGcbU8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "v_1f5ubDopg",
+      "title": "Calor extremo aciona dispositivo de incêndio em shopping de Florianópolis",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/v_1f5ubDopg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_b3UermkVGM",
+      "title": "Rewolucja w IKP! Kolejki na SOR-ach widoczne w aplikacji #faktytvn",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_b3UermkVGM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iEIlc-LYnL0",
+      "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iEIlc-LYnL0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DZJB2r7e2xM",
+      "title": "Snow falls in parts of Australia's Snowy Mountains on Christmas Eve. #Snow #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DZJB2r7e2xM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/15j5d0BuFBE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ahhYj0ufKnw",
-      "title": "Enlargement Commissioner Marta Kos speaks to Euronews",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ahhYj0ufKnw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kXVgvWEE-yQ",
-      "title": "Russia bombards Ukraine ahead of Christmas ceasefire | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kXVgvWEE-yQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KBb8KEzbPvg",
-      "title": "Florida police say they have busted a serial package thief",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KBb8KEzbPvg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "02XPE_Yzcrs",
-      "title": "Javier Milei mocks opposition lawmakers during visit to Congress",
-      "source": "The Telegraph",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/02XPE_Yzcrs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "S6Jta-C0EZs",
-      "title": "⚔️ ¿Quién liderará el PSOE?",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S6Jta-C0EZs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "K3gwTzsWhbg",
-      "title": "🏛️ El llamativo atuendo del segundo diputado más joven del Congreso (ERC) 🇪🇸👀",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K3gwTzsWhbg",
       "publishedAt": null,
       "durationSeconds": null
     }
