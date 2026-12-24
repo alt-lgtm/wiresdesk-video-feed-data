@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T15:00:17.858Z",
-  "totalArchiveVideos": 15691,
+  "generatedAt": "2026-12-24T15:30:17.623Z",
+  "totalArchiveVideos": 15699,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,30 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "yrp0MtQ_HU8",
+      "title": "Trump's tariffs face legal setback as $166bn refunds loom",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yrp0MtQ_HU8",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "_RTB0DlsymY",
+      "title": "President Trump signs farm bill, expresses reservations about chip export control bill",
+      "source": "ABC News",
+      "category": "Tecnología",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_RTB0DlsymY",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "CrvT9tlC8ys",
@@ -569,18 +593,6 @@
       "url": "https://www.youtube.com/shorts/HXWGGlhECVY",
       "publishedAt": "2026-12-23T11:17:28.000Z",
       "durationSeconds": 90
-    },
-    {
-      "id": "imUWmlti2-I",
-      "title": "Zelenskyy condena “malvadez absurda” da Rússia após ataques que mataram 10 pessoas antes da...",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/imUWmlti2-I",
-      "publishedAt": "2026-12-23T10:57:21.000Z",
-      "durationSeconds": 84
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1687,15 +1699,75 @@
       "durationSeconds": null
     },
     {
-      "id": "U5nSMan2_dg",
-      "title": "David Lisnard : le casting de ses soutiens",
+      "id": "B93tGst3VPs",
+      "title": "Este es el origen de los Ugly Sweaters",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B93tGst3VPs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "v7pRL8ge4uo",
+      "title": "Z miłości do bombek. Historia niezwykłej pasji #faktytvn",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/v7pRL8ge4uo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zNAg9icHJgo",
+      "title": "Les nouveaux chiffres du complotisme en France",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U5nSMan2_dg",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/zNAg9icHJgo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VVGy7Acrero",
+      "title": "Harald Lesch über Atomkraft: „Kurzfristiger Egoismus“ | #lanz #precht #podcast",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/VVGy7Acrero",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eJdJCglNtCE",
+      "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eJdJCglNtCE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oGIHkJYju1A",
+      "title": "The Rise, Fall and Return of Vending Machines in New York",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oGIHkJYju1A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/K3gwTzsWhbg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JtUGt6aPRck",
-      "title": "Russia unveils monument honoring North Korean soldiers killed fighting Ukraine",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JtUGt6aPRck",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "imBYaOT0A1M",
-      "title": "Trump says Israel will no longer need US military aid after 2028",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/imBYaOT0A1M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r8ggo_e0ChE",
-      "title": "To oni ratowali żubry. Spędziliśmy dzień z przyrodnikami (trailer) TVN24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r8ggo_e0ChE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zgD5ept5T1U",
-      "title": "Russian missiles pound central Kyiv in relentless night attack",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zgD5ept5T1U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "04_0T0-Is2I",
-      "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/04_0T0-Is2I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CtgDU33vF0g",
-      "title": "800 Millionen Euro Lottogewinn: Kleinstadt knackt El Gordo | #Spanien #ElGordo #Weihnachtslotterie",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CtgDU33vF0g",
       "publishedAt": null,
       "durationSeconds": null
     }
