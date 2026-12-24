@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T09:00:17.922Z",
-  "totalArchiveVideos": 15597,
+  "generatedAt": "2026-12-24T09:30:17.696Z",
+  "totalArchiveVideos": 15602,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "Op9_BT7LttE",
+      "title": "Frágil trégua natalícia começa após ataques mortíferos da Rússia contra a Ucrânia",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Op9_BT7LttE",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "0l4-wfQ2Ep8",
@@ -1579,15 +1591,51 @@
       "durationSeconds": null
     },
     {
-      "id": "icJ_JD9H49o",
-      "title": "What we know about Ukraine's new ballistic missile. #BBCNews",
-      "source": "BBC News",
+      "id": "H6pk_H_kDZ0",
+      "title": "Un alud deja en estado grave a un esquiador que quedó sepultado bajo la nieve en Astún #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/icJ_JD9H49o",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/H6pk_H_kDZ0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vZYZ5xEInYo",
+      "title": "Uccide la moglie in Liguria poi va in Abruzzo e accoltella a morte la figlia",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vZYZ5xEInYo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3B2Q6-1p5S4",
+      "title": "Bebe Vio, la laurea honoris causa a Pisa e la telefonata di Mattarella",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3B2Q6-1p5S4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Nw9oDDeUlMU",
+      "title": "Mainzelige Weihnachtswünsche vom ZDF! | #ZDFheute #FroheWeihnachten #Weihnachten",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Nw9oDDeUlMU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Q621OSiuFDQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gabxqGTue0g",
-      "title": "En EU, una mexicana de nombre Spfía Larrondo Hernández fue liberada tras ser detenida por ICE",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gabxqGTue0g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uWHNZfayr6U",
-      "title": "United flight aborts landing amid high winds in Las Vegas",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uWHNZfayr6U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Cx1pSUC5s7o",
-      "title": "Plane’s dicey landing in Las Vegas | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Cx1pSUC5s7o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "I8qELmNn6v4",
-      "title": "Relembre a carreira de Clint Eastwood, que morreu aos 96 anos nesta terça-feira (22) #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/I8qELmNn6v4",
       "publishedAt": null,
       "durationSeconds": null
     }
