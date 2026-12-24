@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T12:00:18.409Z",
-  "totalArchiveVideos": 15645,
+  "generatedAt": "2026-12-24T12:30:17.920Z",
+  "totalArchiveVideos": 15653,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "422IWfwyCxc",
+      "title": "La sfida di Natale a tavola: meglio panettone o pandoro? Il parere dei medici",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/422IWfwyCxc",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "4CTVwZiWr24",
@@ -1663,27 +1675,87 @@
       "durationSeconds": null
     },
     {
-      "id": "bTeryGwDxcc",
-      "title": "Les recherches se poursuivent pour retrouver Luka Gaugein",
+      "id": "eTU7AWz5kdk",
+      "title": "AI can now help you shop for the most difficult person on your list",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eTU7AWz5kdk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u1yCc_gNLdE",
+      "title": "Finlândia: Pai Natal parte da aldeia ártica para entregar presentes de Natal",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u1yCc_gNLdE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IX1t-cBTek0",
+      "title": "Tragédia em Pantin: uma das bebés faleceu, irmã continua na unidade de cuidados intensivos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IX1t-cBTek0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "epw5AJVkC5k",
+      "title": "Veja imagens da celebração de Natal pelo mundo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/epw5AJVkC5k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GZ5PP_pXmcM",
+      "title": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GZ5PP_pXmcM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qlraW6jJ-VQ",
+      "title": "Formigli, i leader politici in una parola",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qlraW6jJ-VQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xoELIGg14fQ",
+      "title": "25 ouvriers secourus après l'inondation d'une mine en Bolivie",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bTeryGwDxcc",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "o5gkIwO2vHE",
-      "title": "Rodzinna tragedia przed świętami. Zginęła trzyosobowa rodzina potrącona przez pijanego kierowcę",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/o5gkIwO2vHE",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/xoELIGg14fQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9GaC2BylWtg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9kZpqOSQuUY",
-      "title": "Ukraine strikes Russian target with own missile | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9kZpqOSQuUY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "--jg1KqtMKA",
-      "title": "U.S. disables commercial ship in the Gulf of Oman",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/--jg1KqtMKA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2IawS9coa_M",
-      "title": "Florida chimpanzee first to receive a pacemaker implant",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2IawS9coa_M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e8up7LrBCvM",
-      "title": "Videoanálisis |Mariana Rodríguez: Amar a Nuevo León",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/e8up7LrBCvM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PQ86CoW2_60",
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PQ86CoW2_60",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7FotfTWqUiI",
-      "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7FotfTWqUiI",
       "publishedAt": null,
       "durationSeconds": null
     }
