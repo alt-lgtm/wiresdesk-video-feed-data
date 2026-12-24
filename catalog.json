@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T06:30:17.946Z",
-  "totalArchiveVideos": 15571,
+  "generatedAt": "2026-12-24T07:00:17.934Z",
+  "totalArchiveVideos": 15579,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,42 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "6FqHLr92Mc8",
+      "title": "Tribunal pede detenção de ex-chefe de gabinete do primeiro-ministro grego por recusar depor",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6FqHLr92Mc8",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "a7ZEagA6-vs",
+      "title": "ONU nomeia Catherine Pollard secretária-geral interina por dois meses",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a7ZEagA6-vs",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "rajf5snGUtw",
+      "title": "Meet the Seoul 'doctor' saving childhood toys",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rajf5snGUtw",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "oLR5cNKT-Ks",
@@ -1600,6 +1636,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Q8sCWLFWE2I",
       "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "WbmSP2An36Q",
+      "title": "Chilean police clash with protestors over copper mine spill | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WbmSP2An36Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DpHdWdJA8cc",
+      "title": "U.S. strike kills two on alleged drug boat in Caribbean",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DpHdWdJA8cc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QZ53TWXqe2w",
+      "title": "Australia faces growing cyber threat as criminals disrupt major retailers",
+      "source": "Al Jazeera English",
+      "category": "Tecnología",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QZ53TWXqe2w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wwxxeTdgpxI",
+      "title": "ONU nomeia Catherine Pollard secretária-geral interina por dois meses",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wwxxeTdgpxI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZEwfJHJT42E",
+      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZEwfJHJT42E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Fo3mTGL0SYA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "huDUK8E1fNo",
-      "title": "Trump says he’d support Israel in disarming Hamas under new Israeli PM",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/huDUK8E1fNo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yxqi90Qy29E",
-      "title": "Judge orders release of woman arrested by ICE at Seattle-Tacoma Airport",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yxqi90Qy29E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aMTQNEzMvmw",
-      "title": "\"Sopranos\" actor Richard Portnow dies at 79 by suicide",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aMTQNEzMvmw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X24irJC8H9o",
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X24irJC8H9o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9REWxzisLnQ",
-      "title": "¡ARDEN LOS TAXIS! Queman unidades de transporte público en Coatepec Harinas, Edomex",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9REWxzisLnQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CEl_qf2W8c0",
-      "title": "Com calor e ar-condicionado ligado, Brasil registra maior consumo de energia da história #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CEl_qf2W8c0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GFE7po7ndk8",
-      "title": "Senegal’s $48bn debt crisis: How hidden borrowing led to an IMF bailout",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GFE7po7ndk8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dL-HoZ7sNow",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation. #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dL-HoZ7sNow",
       "publishedAt": null,
       "durationSeconds": null
     }
