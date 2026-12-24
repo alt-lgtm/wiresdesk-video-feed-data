@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T07:53:17.714Z",
-  "totalArchiveVideos": 15586,
+  "generatedAt": "2026-12-24T08:26:17.673Z",
+  "totalArchiveVideos": 15590,
   "count": 500,
   "videos": [
     {
@@ -245,18 +245,6 @@
       "url": "https://www.youtube.com/shorts/hAMm3kZUn2Y",
       "publishedAt": "2026-12-23T03:55:09.000Z",
       "durationSeconds": 26
-    },
-    {
-      "id": "eWJvVdJc7JM",
-      "title": "\"O vírus não escolhe idade, religião ou orientação sexual\", alerta infectologista sobre Mpox",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
-      "publishedAt": "2026-12-23T02:18:00.000Z",
-      "durationSeconds": 41
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1615,27 +1603,51 @@
       "durationSeconds": null
     },
     {
-      "id": "6G3YCBo_ulQ",
-      "title": "Clint Eastwood, ator e diretor norte-americano, morre aos 96 anos #g1 #shorts",
-      "source": "g1",
+      "id": "82OOROxzTZs",
+      "title": "Clint Eastwood remembered in California home town",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6G3YCBo_ulQ",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/82OOROxzTZs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Q8sCWLFWE2I",
-      "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-      "source": "ABC News",
-      "category": "Cultura",
+      "id": "j_ZtTuMrYNw",
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/j_ZtTuMrYNw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fcWaqMWiiME",
+      "title": "Winter storm disrupts holiday travel across parts of US",
+      "source": "CNN",
+      "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q8sCWLFWE2I",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/fcWaqMWiiME",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HUHbXDBNj3I",
+      "title": "Blackout - A small town shows how a crisis unfolds | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HUHbXDBNj3I",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OBGI09qEs-E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pA7qF_Zt_O4",
-      "title": "Two people violently attacked in West Hollywood",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pA7qF_Zt_O4",
       "publishedAt": null,
       "durationSeconds": null
     }
