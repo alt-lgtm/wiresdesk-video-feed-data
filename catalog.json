@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T05:18:17.917Z",
-  "totalArchiveVideos": 15565,
+  "generatedAt": "2026-12-24T06:00:21.096Z",
+  "totalArchiveVideos": 15567,
   "count": 500,
   "videos": [
     {
@@ -257,6 +257,18 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "DGK74JzAKA8",
+      "title": "¿DEMOCRACIA EN RIESGO? | ¿México está en riesgo de convertirse en una dictadura?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DGK74JzAKA8",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "Shuf1wlymvk",
@@ -1624,6 +1636,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6ywjoWpPA5I",
       "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "YPoS40r5DLE",
+      "title": "Outage disrupts travel at Raleigh-Durham Airport",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YPoS40r5DLE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dL-HoZ7sNow",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3zhf66kIDJs",
-      "title": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3zhf66kIDJs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Kq-aOt0rmgo",
-      "title": "El presidente Milei aseguró que la Argentina en 2023 el país vivía en un \"castillo de naipes\"",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kq-aOt0rmgo",
       "publishedAt": null,
       "durationSeconds": null
     }
