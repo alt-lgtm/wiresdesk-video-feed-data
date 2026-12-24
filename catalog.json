@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T09:30:17.696Z",
-  "totalArchiveVideos": 15602,
+  "generatedAt": "2026-12-24T09:52:17.758Z",
+  "totalArchiveVideos": 15608,
   "count": 500,
   "videos": [
     {
@@ -257,18 +257,6 @@
       "url": "https://www.youtube.com/shorts/B4eT0Ee-QlQ",
       "publishedAt": "2026-12-23T09:27:06.000Z",
       "durationSeconds": 77
-    },
-    {
-      "id": "hAMm3kZUn2Y",
-      "title": "Russia strikes Kyiv just hours before temp ceasefire expected to begin",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hAMm3kZUn2Y",
-      "publishedAt": "2026-12-23T03:55:09.000Z",
-      "durationSeconds": 26
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1579,15 +1567,75 @@
       "durationSeconds": null
     },
     {
-      "id": "e9d30VaaueE",
-      "title": "El último adiós a Clint Eastwood: Una vida dedicada al cine  #ClintEastwood #Cine",
-      "source": "Azteca Noticias",
-      "category": "Cultura",
-      "country": "mx",
+      "id": "9gwbai4A_DI",
+      "title": "Germany's AfD faces calls for ban as party gains ground in regional politics",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9gwbai4A_DI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "37ReF_CCZw4",
+      "title": "Noël: pourquoi les consoles de jeux seront-elles peu présentes sous le sapin cette année ?",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/37ReF_CCZw4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "86l3m1In_WM",
+      "title": "Trump anuncia la extensión de la tregua comercial entre EE UU y China durante otros seis meses",
+      "source": "EL PAÍS",
+      "category": "Política",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e9d30VaaueE",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/86l3m1In_WM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "F7PwDZRzg1U",
+      "title": "Rusia bombardea Ucrania antes de la entrada en vigor del alto el fuego navideño #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/F7PwDZRzg1U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jb5hWyhiWYw",
+      "title": "Weihnachten: So kannst du Streit mit der Familie vermeiden #tagesschau #nachrichten #weihnachten",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jb5hWyhiWYw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MHAgDUaw8To",
+      "title": "Santas spread festive joy around the world. #Santa #SantaClaus #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MHAgDUaw8To",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GqfzojUqHXE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PmIQiYchs-E",
-      "title": "Liberan a escritor acusado de presuntamente inspirar un feminicidio en Jalisco",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PmIQiYchs-E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tc0fWetu49k",
-      "title": "At least 23 dead after landslide in Peru",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tc0fWetu49k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1NTdsl7sV5g",
-      "title": "US Christmas toy prices soar 13% as tariffs and Iran war drive 'toyflation'",
-      "source": "Al Jazeera English",
-      "category": "Economía",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1NTdsl7sV5g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Q621OSiuFDQ",
-      "title": "¡NAVIDAD A CONTRARRELOJ! Revisa estos pendientes antes de celebrar con toda tu familia",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q621OSiuFDQ",
       "publishedAt": null,
       "durationSeconds": null
     }
