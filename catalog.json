@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T13:00:21.536Z",
-  "totalArchiveVideos": 15660,
+  "generatedAt": "2026-12-24T13:30:17.725Z",
+  "totalArchiveVideos": 15669,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,42 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "MLUSSlKDUSo",
+      "title": "Motoristas enfrentam congestionamento rumo ao litoral de SP na véspera de Natal",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MLUSSlKDUSo",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "aagQu7voJr0",
+      "title": "Guarulhos tem voos atrasados e cancelados na véspera do Natal",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aagQu7voJr0",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "N_c8tDUaSyA",
+      "title": "What are supermoons and why do they happen?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N_c8tDUaSyA",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "LEFhqeoe9es",
@@ -497,18 +533,6 @@
       "url": "https://www.youtube.com/shorts/imUWmlti2-I",
       "publishedAt": "2026-12-23T10:57:21.000Z",
       "durationSeconds": 84
-    },
-    {
-      "id": "B4eT0Ee-QlQ",
-      "title": "Muere Clint Eastwood a los 96 años: adiós a una leyenda del cine",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B4eT0Ee-QlQ",
-      "publishedAt": "2026-12-23T09:27:06.000Z",
-      "durationSeconds": 77
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1687,39 +1711,75 @@
       "durationSeconds": null
     },
     {
-      "id": "LrK3SpPzpd0",
-      "title": "Un père et ses fils soupçonnés d'un trafic d'armes hors norme",
+      "id": "xC0HN8vbWcw",
+      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xC0HN8vbWcw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AlUnnjRzyHI",
+      "title": "Huge fire rips through hundreds of homes in Cape Town | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AlUnnjRzyHI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vrSiGOVIfuI",
+      "title": "Curling draws children and adults alike during Christmas festivities near Rome’s Colosseum",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vrSiGOVIfuI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PqCzb4fzYQw",
+      "title": "Last supermoon of 2026 rises over California",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PqCzb4fzYQw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0xVor-xS0yc",
+      "title": "Une tempête traverse les États-Unis et perturbe les transports",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LrK3SpPzpd0",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/0xVor-xS0yc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "p0_vWhmuhos",
-      "title": "Guerre en Ukraine: des frappes massives russes s'abattent en Ukraine, quelques heures avant la trêve",
-      "source": "BFMTV",
+      "id": "LdwXl9jGCSA",
+      "title": "Baby dies after man throws twins from third-floor window in Paris suburb",
+      "source": "Euronews English",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p0_vWhmuhos",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "IiUHk8QWStk",
-      "title": "Qui va succéder à António Guterres à la tête de l'ONU?",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IiUHk8QWStk",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/LdwXl9jGCSA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-jTHkUTcfOU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vQYpsxfzWWc",
-      "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vQYpsxfzWWc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XdSkmK33cyA",
-      "title": "As measles roars back in richer nations, Romania points to a grim future",
-      "source": "Reuters",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XdSkmK33cyA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZOc0zDY5ikk",
-      "title": "Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZOc0zDY5ikk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ra5xcCuYQj4",
-      "title": "El primer ministro armenio, Nikol Pashinyan, graba como es por dentro una limusina #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ra5xcCuYQj4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NBH7KaBVZDc",
-      "title": "Russia strikes Ukraine ahead of holiday ceasefire",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NBH7KaBVZDc",
       "publishedAt": null,
       "durationSeconds": null
     }
