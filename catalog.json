@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T22:22:17.741Z",
-  "totalArchiveVideos": 15832,
+  "generatedAt": "2026-12-24T22:57:26.956Z",
+  "totalArchiveVideos": 15834,
   "count": 500,
   "videos": [
     {
@@ -1087,18 +1087,6 @@
       "durationSeconds": 18
     },
     {
-      "id": "N3Cb0Y3amRQ",
-      "title": "\"Disfruten las fiestas\": el saludo de fin de año de Colapinto a sus fans",
-      "source": "LA NACION",
-      "category": "Salud",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N3Cb0Y3amRQ",
-      "publishedAt": "2026-12-23T16:07:19.000Z",
-      "durationSeconds": 22
-    },
-    {
       "id": "6FqHLr92Mc8",
       "title": "Tribunal pede detenção de ex-chefe de gabinete do primeiro-ministro grego por recusar depor",
       "source": "Euronews Português",
@@ -1912,6 +1900,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/9JpStKdZ74Q",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "2IpBVWQk7Yk",
+      "title": "Winter storm brings heavy rain, travel delays to East Coast on Christmas Eve",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2IpBVWQk7Yk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mmwqcIlfCXw",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mmwqcIlfCXw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PLQr6-cWT6k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3ynyOuXReI0",
-      "title": "People in Lebanon adapt to protests and road closures",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3ynyOuXReI0",
       "publishedAt": null,
       "durationSeconds": null
     }
