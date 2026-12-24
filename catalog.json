@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T12:30:17.920Z",
-  "totalArchiveVideos": 15653,
+  "generatedAt": "2026-12-24T13:00:21.536Z",
+  "totalArchiveVideos": 15660,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,54 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "LEFhqeoe9es",
+      "title": "Queda de balão causa incêndio em fiação e afeta circulação de trens da Linha 7-Rubi em SP",
+      "source": "g1",
+      "category": "Sociedad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LEFhqeoe9es",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "xjEOfqk-6tk",
+      "title": "Sensação nas capitais pode chegar a 46º C; veja a previsão para o Natal",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xjEOfqk-6tk",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "GyhFS-lVT8A",
+      "title": "Un homme défenestre les deux bébés de son ex-compagne, l'un d'eux meu*t",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GyhFS-lVT8A",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "4a8UpgAhDHY",
+      "title": "Santa’s Village brings rare smiles to children in war-hit Goma",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4a8UpgAhDHY",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "422IWfwyCxc",
@@ -1672,6 +1720,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IiUHk8QWStk",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "LeqCAmPzNB0",
+      "title": "Can Europe shield its defence industry from Russian sabotage?",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LeqCAmPzNB0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KYCTJlAtpj0",
+      "title": "Confidential: “Sono entrato in Camera dei Deputati per dare l’allarme di un attentato”",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KYCTJlAtpj0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eee4_XOx4bI",
+      "title": "Brussels ‘stuntman Santa’ brings care home residents joy",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eee4_XOx4bI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NBH7KaBVZDc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "siU6LFyzkOg",
-      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/siU6LFyzkOg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UzNsHA1j5bw",
-      "title": "Trump and Eisenkot meet at Mar-a-Lago | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UzNsHA1j5bw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IzTT4m6mddk",
-      "title": "El PNV, contra la retirada de los pinganillos",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IzTT4m6mddk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8KSeNManvEI",
-      "title": "Guerre en Iran: Donald Trump affirme qu'il ne \"cherche pas à agir dans l'immédiat\"",
-      "source": "BFMTV",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8KSeNManvEI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DSFK1szroLA",
-      "title": "\"Pas de sujet de troupes françaises en Ukraine\", réaffirme Catherine Vautrin, ministre des Armées",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DSFK1szroLA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MpPZsdizyng",
-      "title": "Muere Clint Eastwood, icono de Hollywood, a los 96 años #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MpPZsdizyng",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9GaC2BylWtg",
-      "title": "India's youth-led Cockroach movement challenged Modi's government in 2026",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9GaC2BylWtg",
       "publishedAt": null,
       "durationSeconds": null
     }
