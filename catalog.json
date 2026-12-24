@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T07:29:17.701Z",
-  "totalArchiveVideos": 15582,
+  "generatedAt": "2026-12-24T07:53:17.714Z",
+  "totalArchiveVideos": 15586,
   "count": 500,
   "videos": [
     {
@@ -1636,6 +1636,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Q8sCWLFWE2I",
       "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "P4XnZorJABM",
+      "title": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P4XnZorJABM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ai07MmLONIY",
+      "title": "US, China agree six-month extension of Busan trade pact",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ai07MmLONIY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7tphYNkh7sE",
+      "title": "Trump says no plans to fund Israeli military beyond 2028",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7tphYNkh7sE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "R5watV50tXw",
+      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R5watV50tXw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pA7qF_Zt_O4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pTM_Rk2mhnw",
-      "title": "Trump Admin. deal to sell Red Cross HQ to Trump library criticized",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pTM_Rk2mhnw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wLD20aMqHHA",
-      "title": "Sheinbaum, tras acusaciones de dumping hechas por EU, dijo que espera que no aumenten los aranceles",
-      "source": "Milenio",
-      "category": "Economía",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wLD20aMqHHA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BZSCvQFIGx0",
-      "title": "Six Maradona medical team members convicted | DW News",
-      "source": "DW News",
-      "category": "Salud",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BZSCvQFIGx0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OXxX341R1tc",
-      "title": "AI cuts down the time at red lights",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OXxX341R1tc",
       "publishedAt": null,
       "durationSeconds": null
     }
