@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T16:00:18.093Z",
-  "totalArchiveVideos": 15707,
+  "generatedAt": "2026-12-24T16:30:20.867Z",
+  "totalArchiveVideos": 15714,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,54 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "W2bH-4-ambE",
+      "title": "¿Qué tanto sabemos realmente sobre el nacimiento de Jesús? 🎄",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W2bH-4-ambE",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "NuoJX_Dr2to",
+      "title": "Il pianista che suona dal fondo del lago: in Francia la magia nasce da un teatro sommerso",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NuoJX_Dr2to",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "H6RnZ71eyKs",
+      "title": "Finlande : l'engin volant abattu viendrait de Russie",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H6RnZ71eyKs",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "-ryJGjFFGZQ",
+      "title": "Un espectáculo de luces rinde tributo a Hungría",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-ryJGjFFGZQ",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "X2geYdHrc2g",
@@ -1699,15 +1747,39 @@
       "durationSeconds": null
     },
     {
-      "id": "n8w0gFbAxhg",
-      "title": "Loteria de Natal sorteia € 3 bilhões em prêmios na Espanha",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "J_6sFUbz5-M",
+      "title": "Sheinbaum dice que el IMSS Bienestar, a comparación del Seguro Popular, ofrece atención gratuita",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n8w0gFbAxhg",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/J_6sFUbz5-M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xcUAZY_TzjU",
+      "title": "La Polynésie en alerte rouge pour le passage de la tempête Zita",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xcUAZY_TzjU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "x__6Mb0J3dk",
+      "title": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x__6Mb0J3dk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LUTBlsbYZck",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CEguEPyZW0s",
-      "title": "Así ha sido la elección de Cayetana Álvarez de Toledo como presidenta del Congreso",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CEguEPyZW0s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MCUT_I_IjFA",
-      "title": "Cancer: des malades furieux après le déremboursement d'un traitement",
-      "source": "BFMTV",
-      "category": "Salud",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MCUT_I_IjFA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fk2R_q_nkSU",
-      "title": "El interminable recuento de votos en la elección de Álvarez de Toledo a la presidencia del Congreso",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fk2R_q_nkSU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_iCkae5vk54",
-      "title": "How Senegal and Ivory Coast are strengthening trade ties with the Sahel",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_iCkae5vk54",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EucMXADPcLw",
-      "title": "🏛️ Alberto Asarta (Vox) da gracias a Dios, felicita la Navidad y cierra con un \"¡Viva España!\" 🇪🇸🎄",
-      "source": "El Confidencial",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EucMXADPcLw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "15j5d0BuFBE",
-      "title": "IPO: o que acontece com seu dinheiro quando uma empresa estreia na bolsa? #g1 #g1explica #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/15j5d0BuFBE",
       "publishedAt": null,
       "durationSeconds": null
     }
