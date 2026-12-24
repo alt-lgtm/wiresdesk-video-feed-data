@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T07:00:17.934Z",
-  "totalArchiveVideos": 15579,
+  "generatedAt": "2026-12-24T07:29:17.701Z",
+  "totalArchiveVideos": 15582,
   "count": 500,
   "videos": [
     {
@@ -1636,6 +1636,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Q8sCWLFWE2I",
       "publishedAt": "2026-12-22",
+      "durationSeconds": null
+    },
+    {
+      "id": "z6bdRn83vxQ",
+      "title": "Guerre en Ukraine: le siège de la Croix-Rouge à Kiev en flammes avant la trêve de Noël",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z6bdRn83vxQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YhNRLkNTgcw",
+      "title": "Deux bébés de 3 mois jetés du 3e étage d'un immeuble",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YhNRLkNTgcw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3s6jZRp1pdY",
+      "title": "🎅 Santa Claus kicks off Christmas, rides sleigh from Arctic",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3s6jZRp1pdY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OXxX341R1tc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KjmqEnrOFDA",
-      "title": "Is Everyone You Know Getting Sick? This Might Be Why.",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KjmqEnrOFDA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3E8WCo0ZpbU",
-      "title": "Anti-Eisenkot government protests in Israel | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3E8WCo0ZpbU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Fo3mTGL0SYA",
-      "title": "SantaCon organizer pleads guilty to tax fraud",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fo3mTGL0SYA",
       "publishedAt": null,
       "durationSeconds": null
     }
