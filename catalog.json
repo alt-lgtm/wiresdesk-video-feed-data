@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T19:00:17.726Z",
-  "totalArchiveVideos": 15776,
+  "generatedAt": "2026-12-24T19:30:17.900Z",
+  "totalArchiveVideos": 15784,
   "count": 500,
   "videos": [
+    {
+      "id": "8gNl7I5xSBA",
+      "title": "Harry Potter als Serie: Vorfreude und Kritik",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8gNl7I5xSBA",
+      "publishedAt": "2026-12-24T19:23:53.000Z",
+      "durationSeconds": 51
+    },
     {
       "id": "-Ge_-2CmVhk",
       "title": "Weihnachten mit der Familie: Tipps für ein friedliches Miteinander",
@@ -125,6 +137,30 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "Z4oxVsdomsQ",
+      "title": "Zelenski acusa a Rusia de atacar Ucrania con más de 80 misiles antes de Navidad",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Z4oxVsdomsQ",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "hpXZbnYPBzk",
+      "title": "Bebê que se engasgou com milho de pipoca tem alta",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hpXZbnYPBzk",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "im0pd8OG2JU",
@@ -905,30 +941,6 @@
       "url": "https://www.youtube.com/shorts/N3Cb0Y3amRQ",
       "publishedAt": "2026-12-23T16:07:19.000Z",
       "durationSeconds": 22
-    },
-    {
-      "id": "XRbdUM38uJc",
-      "title": "#BuenosDías | ¡Comienza este miércoles 23 de diciembre bien informado! ☀️📰",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XRbdUM38uJc",
-      "publishedAt": "2026-12-23T14:28:07.000Z",
-      "durationSeconds": 54
-    },
-    {
-      "id": "zGd2SxIoT74",
-      "title": "\"Perondor\" Javier Milei compartio un video con IA con recreaciones del kirchnerismo",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zGd2SxIoT74",
-      "publishedAt": "2026-12-23T14:18:38.000Z",
-      "durationSeconds": 61
     },
     {
       "id": "6FqHLr92Mc8",
@@ -1879,15 +1891,63 @@
       "durationSeconds": null
     },
     {
-      "id": "EXBQIvYOk3g",
-      "title": "Cecilia Moreau denunció que hay gente con armas largas en el Congreso: \"Continúe las pelotas\"",
-      "source": "LA NACION",
+      "id": "0wai6N6kzbA",
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "ar",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0wai6N6kzbA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-AORPdnPbLw",
+      "title": "🫜 Radishes become holiday works of art at Mexican festival",
+      "source": "Reuters",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-AORPdnPbLw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "If-3p222j5Q",
+      "title": "Así se desvió el equipo EIM1 de OpenAI",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EXBQIvYOk3g",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/If-3p222j5Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fricCzQwMng",
+      "title": "Le succès des jeux de société à Noël",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fricCzQwMng",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OYAgUNfbefc",
+      "title": "El chef Marc Ribas protagoniza un baño solidario rodeado de tiburones",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OYAgUNfbefc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Gl6r_tWkJIg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iTwLL0N5GaY",
-      "title": "Laurent Nuñez évoque un \"niveau particulièrement élevé et actuel\" pour la fin d'année",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iTwLL0N5GaY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dp6CEbbQPis",
-      "title": "Muere Clint Eastwood a los 96 años: adiós a una leyenda del cine",
-      "source": "El Mundo",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dp6CEbbQPis",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5GbdLX6Fnm8",
-      "title": "Can you survive HYROX with almost no training?",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5GbdLX6Fnm8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TCaJJVxvC7o",
-      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TCaJJVxvC7o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "O1VZVRHTO8M",
-      "title": "Travelling with pets this festive season? Here’s what you need to know about the EU rules",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/O1VZVRHTO8M",
       "publishedAt": null,
       "durationSeconds": null
     }
