@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T01:00:18.575Z",
-  "totalArchiveVideos": 15534,
+  "generatedAt": "2026-12-24T01:30:17.761Z",
+  "totalArchiveVideos": 15538,
   "count": 500,
   "videos": [
     {
@@ -233,6 +233,18 @@
       "url": "https://www.youtube.com/shorts/eWJvVdJc7JM",
       "publishedAt": "2026-12-23T02:18:00.000Z",
       "durationSeconds": 41
+    },
+    {
+      "id": "GXue_tV8cL8",
+      "title": "Baby boy home for Christmas",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GXue_tV8cL8",
+      "publishedAt": "2026-12-23",
+      "durationSeconds": null
     },
     {
       "id": "o6pgk_hekmU",
@@ -1339,18 +1351,6 @@
       "durationSeconds": null
     },
     {
-      "id": "Xk_5UoQE3Jk",
-      "title": "Câmeras do próprio Denarc flagram policiais tirando cocaína de cofre antes de fiscalização, diz MP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xk_5UoQE3Jk",
-      "publishedAt": "2026-12-22T23:25:57.000Z",
-      "durationSeconds": 79
-    },
-    {
       "id": "o5gkIwO2vHE",
       "title": "Rodzinna tragedia przed świętami. Zginęła trzyosobowa rodzina potrącona przez pijanego kierowcę",
       "source": "TVN24",
@@ -1663,39 +1663,39 @@
       "durationSeconds": null
     },
     {
-      "id": "j2izEg_yd-0",
-      "title": "¡DETENIDO POR ESPERAR! Policía reclama demora en atención médica y detienen a enfermero",
-      "source": "Azteca Noticias",
+      "id": "XpyQLHU-r4o",
+      "title": "International force to deploy to Gaza by early 2027: Board of Peace official",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j2izEg_yd-0",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/XpyQLHU-r4o",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "XqV1s0m4K9c",
-      "title": "Santa brings holiday magic to children's hospital in Texas",
-      "source": "ABC News",
-      "category": "Salud",
+      "id": "LNjdHMPMzn4",
+      "title": "Russia strikes ICRC office in Kyiv hours before ceasefire",
+      "source": "NBC News",
+      "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XqV1s0m4K9c",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/LNjdHMPMzn4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "036DOu_FI7M",
-      "title": "¡EXIGEN A PEMEX! Campesinos reclaman indemnización por daños a sus cultivos en Huimanguillo",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
+      "id": "3HWSXAZd2V0",
+      "title": "\"Son momentos también de reflexión\": el llamado de Sheinbaum en estas fiestas",
+      "source": "Milenio",
+      "category": "Deportes",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/036DOu_FI7M",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/3HWSXAZd2V0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
