@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-24T11:00:19.505Z",
-  "totalArchiveVideos": 15627,
+  "generatedAt": "2026-12-24T11:30:17.602Z",
+  "totalArchiveVideos": 15633,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,42 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "M110RdrbLNg",
+      "title": "Tom Cruise, quella notte da Iñárritu: «Dovevo sapere come andava a finire Digger»",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M110RdrbLNg",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "BefGpAJMfzI",
+      "title": "Tutti i film di Natale: ecco cosa vedere durante le feste. Da Jumanji a Salute! a Bentornati al Sud",
+      "source": "RaiNews",
+      "category": "Cultura",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BefGpAJMfzI",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "Ez99xW4QMLo",
+      "title": "Bolivie : des mineurs secourus dans une mine d'or inondée",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ez99xW4QMLo",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "w9Z25myIRxI",
@@ -1627,15 +1663,39 @@
       "durationSeconds": null
     },
     {
-      "id": "ye_rxbv3mqQ",
-      "title": "Clint Eastwood, légende du cinéma, est mort à 96 ans",
+      "id": "nIjTX5-_834",
+      "title": "Policial militar de folga é morto durante ocorrência de roubo a residência no Morumbi, SP",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nIjTX5-_834",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PARpEg3Lelc",
+      "title": "Mexico City neighbourhood keeps Volkswagen Beetle tradition alive",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PARpEg3Lelc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gsm2ZR9ZQRE",
+      "title": "Présidentielle 2027 : Emmanuel Macron avait-il vraiment le choix ?",
       "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ye_rxbv3mqQ",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/gsm2ZR9ZQRE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/64tRxt6nrGI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8dP2WscwFRQ",
-      "title": "Alemanha detém dois suspeitos de planear ataque incendiário a fábrica de peças de drones",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8dP2WscwFRQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qywsHf1qRIw",
-      "title": "Clint Eastwood reflects on legacy in 1982 interview",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qywsHf1qRIw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p5KXH_kD_9c",
-      "title": "Mexican fisherman says SpaceX is hurting his catch | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Ciencia",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p5KXH_kD_9c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0WS1gi58OtU",
-      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0WS1gi58OtU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3akc6LciYdM",
-      "title": "US military exercises near Cuba fuel fears of possible attack",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3akc6LciYdM",
       "publishedAt": null,
       "durationSeconds": null
     }
