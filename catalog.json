@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T19:30:17.998Z",
-  "totalArchiveVideos": 16066,
+  "generatedAt": "2026-12-25T20:00:27.186Z",
+  "totalArchiveVideos": 16070,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "kt46GZ6WKQs",
+      "title": "Pope Leo Warns of A.I. Risks in Christmas Message",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kt46GZ6WKQs",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "HlUiKBHbhTs",
@@ -1855,15 +1867,39 @@
       "durationSeconds": null
     },
     {
-      "id": "DGK74JzAKA8",
-      "title": "¿DEMOCRACIA EN RIESGO? | ¿México está en riesgo de convertirse en una dictadura?",
-      "source": "Azteca Noticias",
+      "id": "dnNykXBiWbU",
+      "title": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DGK74JzAKA8",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/dnNykXBiWbU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rTTs9tnyBlM",
+      "title": "Flooding, power outages and flight cancellations are disrupting holiday travel",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rTTs9tnyBlM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1HqEes3tQo4",
+      "title": "Ukrainians gather at Kyiv Christmas tree during temporary ceasefire",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1HqEes3tQo4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZEwfJHJT42E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "W89oVkeoRV4",
-      "title": "One miner dead, 26 rescued from flooded Bolivia mine",
-      "source": "Reuters",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W89oVkeoRV4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LC2yA088zdM",
-      "title": "¿ADIÓS A CONTRAPESOS? ¿Está México concentrando demasiado poder en el Gobierno?",
-      "source": "Azteca Noticias",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LC2yA088zdM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rVwJ43JO2ig",
-      "title": "Wo sich der #Weihnachtsmann auf der Welt so rumtreibt #tagesschau #nachrichten #news",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rVwJ43JO2ig",
       "publishedAt": null,
       "durationSeconds": null
     }
