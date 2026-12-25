@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T13:00:17.690Z",
-  "totalArchiveVideos": 15945,
+  "generatedAt": "2026-12-25T13:30:26.992Z",
+  "totalArchiveVideos": 15951,
   "count": 500,
   "videos": [
+    {
+      "id": "4VkoG2ZD0xM",
+      "title": "Dois mortos na Ucrânia enquanto Moscovo e Kiev trocam acusações de violações da trégua de Natal",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4VkoG2ZD0xM",
+      "publishedAt": "2026-12-25T13:22:13.000Z",
+      "durationSeconds": 63
+    },
     {
       "id": "qESNOlsjzoc",
       "title": "Royals attend Christmas Day church service at Sandringham. #RoyalFamily #Christmas #BBCNews",
@@ -65,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "zUjr1ujQI6Y",
+      "title": "Budapest acoge por primera vez la mayor entrega navideña de comida para personas sin hogar",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zUjr1ujQI6Y",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "enfACQbxpyw",
@@ -1912,6 +1936,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cwOr48nmuG4",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "DrVtC3lUCI0",
+      "title": "Sénégal : l'OFNAC ouvre une enquête suite aux révélations d'Ousmane Sonko • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DrVtC3lUCI0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8MxykSGvFro",
+      "title": "Życzenia od papieża Leona XIV z okazji świąt Bożego Narodzenia.  #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8MxykSGvFro",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ErvErfiagOQ",
+      "title": "Les goodies des candidats à la présidentielle made in France ??",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ErvErfiagOQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "N7JxDEz25h0",
+      "title": "León XIV alerta del egoísmo y de la violencia entre jóvenes #leonxiv",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N7JxDEz25h0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LMTWOfQ_WuU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9UcdShgpx0w",
-      "title": "Cómo viajar con mascotas por la UE durante las Navidades: estás son las normas",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9UcdShgpx0w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HUsMVqK7TXQ",
-      "title": "Javier Milei explicó su apoyo a Israel: \"Los palestinos juegan sucio\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HUsMVqK7TXQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "opMyRoQW6TQ",
-      "title": "Milei: \"El realineamiento con Estados Unidos va a provocar que recuperemos las Malvinas\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/opMyRoQW6TQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ASD_UorjOFA",
-      "title": "99-year-old veteran fulfills dream of getting bachelor’s degree",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ASD_UorjOFA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sZ1WMizip5M",
-      "title": "¡Una barba con más de 3 kilos de espíritu navideño! 🎄",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sZ1WMizip5M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HKvqSs5seDE",
-      "title": "Noël dans la Grotte de la Pierre de Volvic",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HKvqSs5seDE",
       "publishedAt": null,
       "durationSeconds": null
     }
