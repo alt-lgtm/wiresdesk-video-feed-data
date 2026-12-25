@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T10:30:17.675Z",
-  "totalArchiveVideos": 15915,
+  "generatedAt": "2026-12-25T10:52:27.042Z",
+  "totalArchiveVideos": 15919,
   "count": 500,
   "videos": [
     {
@@ -1891,27 +1891,51 @@
       "durationSeconds": null
     },
     {
-      "id": "qlepM9DqQcw",
-      "title": "Judge pauses Trump administration's efforts to deport Somali refugees",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
+      "id": "WzSxIdS9Bg8",
+      "title": "Padre Júlio Lancellotti pede que Tarcísio de Freitas sancione lei para bebedouros nas ruas de SP",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qlepM9DqQcw",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/WzSxIdS9Bg8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "KCKwmxK6yqQ",
-      "title": "Deadly police shooting in Missouri captured on video",
-      "source": "ABC News",
+      "id": "yOPiF7OyUAA",
+      "title": "Serial \"Harry Potter i Kamień Filozoficzny\" już jest! Czy warto?  #tvn24",
+      "source": "TVN24",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
+      "country": "pl",
+      "lang": "pl",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KCKwmxK6yqQ",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/yOPiF7OyUAA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rWWqnA0UvpU",
+      "title": "🪟 ¿Puede una ventana rota acabar provocando un aumento de la delincuencia?",
+      "source": "Antena 3 Noticias",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rWWqnA0UvpU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Uj7oyWPCOFU",
+      "title": "Felipe VI pide un debate migratorio \"con profundidad y sosiego\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/Uj7oyWPCOFU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Aq7aNEoPTaY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vme3xnotKHA",
-      "title": "Salimos a la calle a averiguar cuál es el mejor pan dulce de la Ciudad",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vme3xnotKHA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rLMLvVVlx9g",
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rLMLvVVlx9g",
       "publishedAt": null,
       "durationSeconds": null
     }
