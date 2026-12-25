@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T21:30:17.936Z",
-  "totalArchiveVideos": 16088,
+  "generatedAt": "2026-12-25T21:58:18.023Z",
+  "totalArchiveVideos": 16091,
   "count": 500,
   "videos": [
     {
@@ -1900,6 +1900,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0l4-wfQ2Ep8",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "QztRyz-N-Ic",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QztRyz-N-Ic",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uRJZY2BEAQo",
+      "title": "At least 19 killed in Nigeria stampede at Christmas event",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uRJZY2BEAQo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sAyvpiqL6Uc",
+      "title": "Christmas storm causes holiday travel chaos",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sAyvpiqL6Uc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ejb-iqE1qxY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "W4pOD6NgjbM",
-      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/W4pOD6NgjbM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "82OOROxzTZs",
-      "title": "Clint Eastwood remembered in California home town",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/82OOROxzTZs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j_ZtTuMrYNw",
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j_ZtTuMrYNw",
       "publishedAt": null,
       "durationSeconds": null
     }
