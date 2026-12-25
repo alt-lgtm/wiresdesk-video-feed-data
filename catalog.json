@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T06:00:17.817Z",
-  "totalArchiveVideos": 15889,
+  "generatedAt": "2026-12-25T06:30:17.657Z",
+  "totalArchiveVideos": 15892,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,18 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "v-igTq5_sLM",
+      "title": "El mundo celebra la Navidad entre tradiciones, fe y esperanza",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/v-igTq5_sLM",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "u1G4NORx9Ro",
@@ -1831,39 +1843,27 @@
       "durationSeconds": null
     },
     {
-      "id": "gr9xA9PeNRw",
-      "title": "Lula assina decreto de indulto e deixa de fora condenados por crime organizado e por atos golpistas",
-      "source": "GloboNews",
+      "id": "OoOBd7RBA-I",
+      "title": "Pope Leo calls for 'strands of hope' amid world’s tangled troubles",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gr9xA9PeNRw",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/OoOBd7RBA-I",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "XETzQQ_IoMQ",
-      "title": "Hungria: seca extrema encarece árvores de Natal e pode causar escassez",
-      "source": "Euronews Português",
+      "id": "cHNKciaitWM",
+      "title": "Moment building collapses in Egypt’s Assiut governorate | #AJ short",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XETzQQ_IoMQ",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "hPof-tkpbfg",
-      "title": "Onça come picolé de carne para aliviar o calor em zoológico de Ribeirão Preto; veja vídeo",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hPof-tkpbfg",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/cHNKciaitWM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
