@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T02:30:17.745Z",
-  "totalArchiveVideos": 15871,
+  "generatedAt": "2026-12-25T02:52:17.775Z",
+  "totalArchiveVideos": 15873,
   "count": 500,
   "videos": [
     {
@@ -1948,6 +1948,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kWU5Q2RYW_0",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "SS4ouabRKLc",
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SS4ouabRKLc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zSuJ00EJjH0",
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zSuJ00EJjH0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0AbW9PGxgVU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tx3yE_M32Ps",
-      "title": "PRÉSIDENTIELLE : que changent les nouvelles dates pour vous ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tx3yE_M32Ps",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yc-ofu7RcGo",
-      "title": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yc-ofu7RcGo",
       "publishedAt": null,
       "durationSeconds": null
     }
