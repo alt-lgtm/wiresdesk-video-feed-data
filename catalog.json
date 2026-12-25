@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T22:30:17.916Z",
-  "totalArchiveVideos": 16094,
+  "generatedAt": "2026-12-25T23:00:26.944Z",
+  "totalArchiveVideos": 16099,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "XSHQYgjCdKs",
+      "title": "Au moins deux explosions entendues à Kiev peu après la fin de la trêve de Noël",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XSHQYgjCdKs",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "Ypjcwm0M_Tw",
+      "title": "How Ukrainians celebrated Christmas during brief ceasefire",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ypjcwm0M_Tw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "swZ8pPxy0eM",
@@ -1915,15 +1939,39 @@
       "durationSeconds": null
     },
     {
-      "id": "0l4-wfQ2Ep8",
-      "title": "L'une des jumelles de 3 mois défenestrées à Pantin est m0rte",
-      "source": "Franceinfo",
-      "category": "Actualidad",
+      "id": "6qR9oTBwqdo",
+      "title": "La Finlande soupçonne un avion militaire russe d'avoir violé son espace aérien le soir de Noël",
+      "source": "BFMTV",
+      "category": "Ciencia",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0l4-wfQ2Ep8",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/6qR9oTBwqdo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Yi99X_NB5jE",
+      "title": "ECUADOR: al menos ocho muertos por DESLAVE en ECUADOR #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Yi99X_NB5jE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Oqd0tGsphO0",
+      "title": "King Charles' Christmas speech on AI: Technology has potential for 'tremendous good' and 'harm'",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Oqd0tGsphO0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/vZYZ5xEInYo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3B2Q6-1p5S4",
-      "title": "Bebe Vio, la laurea honoris causa a Pisa e la telefonata di Mattarella",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3B2Q6-1p5S4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Nw9oDDeUlMU",
-      "title": "Mainzelige Weihnachtswünsche vom ZDF! | #ZDFheute #FroheWeihnachten #Weihnachten",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nw9oDDeUlMU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Fdv-gb5qtfQ",
-      "title": "Santa elephants give gifts to Thai students",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fdv-gb5qtfQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tdB2sHN-Ny0",
-      "title": "Alemanha: cantor Frank Zander serve ceia de Natal a 2500 pessoas sem-abrigo e carenciadas",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tdB2sHN-Ny0",
       "publishedAt": null,
       "durationSeconds": null
     }
