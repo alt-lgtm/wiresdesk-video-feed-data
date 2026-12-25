@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T12:00:17.900Z",
-  "totalArchiveVideos": 15933,
+  "generatedAt": "2026-12-25T12:30:17.673Z",
+  "totalArchiveVideos": 15940,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "ghhmWJOepJw",
+      "title": "Papa pede humanização das novas tecnologias em missa do dia de Natal",
+      "source": "GloboNews",
+      "category": "Tecnología",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ghhmWJOepJw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "WWGKVBAOqlQ",
+      "title": "Morbihan : deux personnes meurent noyées, emportées par la houle",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WWGKVBAOqlQ",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "ylUOnvY8x6I",
+      "title": "La bénédiction du pape à Noël",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ylUOnvY8x6I",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "_MkaqZjmbAM",
@@ -1915,15 +1951,51 @@
       "durationSeconds": null
     },
     {
-      "id": "uU_iS5oqjEM",
-      "title": "🍾 Alegría y euforia en Montcada i Reixac al repartir millones de euros en el Sorteo de la Lotería",
+      "id": "R9G22P1QfDc",
+      "title": "Puigdemont pide plantar cara a los herederos de los duques de Alba #puigdemont",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/R9G22P1QfDc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "h2hSPgdytZI",
+      "title": "‘Somali refugees can seek other relief options against deportation,’ says US lawyer",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/h2hSPgdytZI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vfAMUrv3SBg",
+      "title": "🎄🎶 'El Tamborilero', a lo Brasero",
       "source": "Antena 3 Noticias",
       "category": "Actualidad",
       "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uU_iS5oqjEM",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/vfAMUrv3SBg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "T5TO0NUWBqM",
+      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/T5TO0NUWBqM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HKvqSs5seDE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SPLwRHduhNI",
-      "title": "82 law licenses revoked in Arkansas bar exam scandal",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SPLwRHduhNI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PpWwM2zc3xQ",
-      "title": "Can This Block Make It Work?",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PpWwM2zc3xQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_S56Tw5MQ7I",
-      "title": "☀️ La previsión de Brasero: Nochebuena en paz, cálida Navidad",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_S56Tw5MQ7I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2d3WS6Ki65Q",
-      "title": "🔵 El PP anuncian una reforma en el reglamento",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2d3WS6Ki65Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iBB8WGvjhCQ",
-      "title": "¿Te imaginas estar descansando en la playa y que pase un poni a toda velocidad? 🐴🌊",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iBB8WGvjhCQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XPBw0fueYHc",
-      "title": "¿Vas a salir de viaje esta Navidad? Antes de arrancar, échale un ojo a los frenos de tu auto",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XPBw0fueYHc",
       "publishedAt": null,
       "durationSeconds": null
     }
