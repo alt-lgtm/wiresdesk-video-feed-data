@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T20:30:17.698Z",
-  "totalArchiveVideos": 16073,
+  "generatedAt": "2026-12-25T21:00:19.282Z",
+  "totalArchiveVideos": 16080,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,54 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "t5bln5bg1Sw",
+      "title": "¡Falsos policías con tenis montaron un retén para asaltar tráileres!",
+      "source": "Azteca Noticias",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/t5bln5bg1Sw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "vY4yIB-J_QA",
+      "title": "Veja os destaques do #g1em1minuto desta sexta-feira, 25 de dezembro. #g1",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vY4yIB-J_QA",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "9-SWqKHOUVk",
+      "title": "Bethlehem celebrations: Christmas day festivities offer hope to Palestinians",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9-SWqKHOUVk",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "nNyxZavpmOk",
+      "title": "El Nino triggers worst flooding in decades in Paraguay | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nNyxZavpmOk",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "FcZlxNSIKWw",
@@ -1831,39 +1879,39 @@
       "durationSeconds": null
     },
     {
-      "id": "6FqHLr92Mc8",
-      "title": "Tribunal pede detenção de ex-chefe de gabinete do primeiro-ministro grego por recusar depor",
-      "source": "Euronews Português",
+      "id": "uRReMu4JmGY",
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6FqHLr92Mc8",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "a7ZEagA6-vs",
-      "title": "ONU nomeia Catherine Pollard secretária-geral interina por dois meses",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a7ZEagA6-vs",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "rajf5snGUtw",
-      "title": "Meet the Seoul 'doctor' saving childhood toys",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rajf5snGUtw",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/uRReMu4JmGY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_MhCPMDcSKs",
+      "title": "La diputada Nayeli Salvatori fue captada lanzando regalos navideños",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_MhCPMDcSKs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gMaE-wzFXpQ",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gMaE-wzFXpQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YhNRLkNTgcw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3s6jZRp1pdY",
-      "title": "🎅 Santa Claus kicks off Christmas, rides sleigh from Arctic",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3s6jZRp1pdY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WbmSP2An36Q",
-      "title": "Chilean police clash with protestors over copper mine spill | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WbmSP2An36Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DpHdWdJA8cc",
-      "title": "U.S. strike kills two on alleged drug boat in Caribbean",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DpHdWdJA8cc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QZ53TWXqe2w",
-      "title": "Australia faces growing cyber threat as criminals disrupt major retailers",
-      "source": "Al Jazeera English",
-      "category": "Tecnología",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QZ53TWXqe2w",
       "publishedAt": null,
       "durationSeconds": null
     }
