@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T19:00:23.802Z",
-  "totalArchiveVideos": 16060,
+  "generatedAt": "2026-12-25T19:30:17.998Z",
+  "totalArchiveVideos": 16066,
   "count": 500,
   "videos": [
+    {
+      "id": "RqhLl20Q-ig",
+      "title": "Influenciador disse em vídeo que sairia sem capacete horas antes de morrer em batida de motos em SP",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RqhLl20Q-ig",
+      "publishedAt": "2026-12-25T19:14:04.000Z",
+      "durationSeconds": 59
+    },
     {
       "id": "xWTRTkMOHDM",
       "title": "Trump, sobre Cuba: \"Es una nación fallida\" #trump #cuba",
@@ -101,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "HlUiKBHbhTs",
+      "title": "¡Sudamérica enfrenta una emergencia por las lluvias y los efectos del fenómeno de El Niño! 🌧️",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HlUiKBHbhTs",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "5iLG3oV8Oeo",
+      "title": "¿Netanyahu pierde el respaldo de Trump?",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5iLG3oV8Oeo",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "zeAdq2pGMkA",
@@ -797,18 +833,6 @@
       "url": "https://www.youtube.com/shorts/FLwx1fnkjdo",
       "publishedAt": "2026-12-24T10:20:01.000Z",
       "durationSeconds": 49
-    },
-    {
-      "id": "AO7JjOu_pwE",
-      "title": "Atacan a balazos una combi de la Ruta 9 en Cuautla, Morelos por presunto cobro de piso",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AO7JjOu_pwE",
-      "publishedAt": "2026-12-24T04:46:48.000Z",
-      "durationSeconds": 43
     },
     {
       "id": "v-igTq5_sLM",
@@ -1843,15 +1867,39 @@
       "durationSeconds": null
     },
     {
-      "id": "Shuf1wlymvk",
-      "title": "Perrito cubrió vientre de mujer embarazada durante explosión de vehículo con pirotecnia en la GAM",
-      "source": "Milenio",
+      "id": "FPa2ORI5MqM",
+      "title": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
+      "source": "Tagesschau",
       "category": "Actualidad",
-      "country": "mx",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FPa2ORI5MqM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "w7psVB1wcO8",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/w7psVB1wcO8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yMY1CcrkqZs",
+      "title": "El alcalde de Nueva York felicita la Navidad en español #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Shuf1wlymvk",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/yMY1CcrkqZs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rVwJ43JO2ig",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YPoS40r5DLE",
-      "title": "Outage disrupts travel at Raleigh-Durham Airport",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YPoS40r5DLE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CvPOAORbboY",
-      "title": "Des animaux 100 % créoles menacés d’abandon en Guadeloupe",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CvPOAORbboY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oiQDZ_k0xNw",
-      "title": "Lewandowski Flashes D.H.S. Badge Months After Leaving Government",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oiQDZ_k0xNw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HzMny7p3lo0",
-      "title": "UN appoints Catherine Pollard as interim secretary-general",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HzMny7p3lo0",
       "publishedAt": null,
       "durationSeconds": null
     }
