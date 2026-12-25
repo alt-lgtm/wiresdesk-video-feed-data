@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T01:24:18.326Z",
-  "totalArchiveVideos": 15863,
+  "generatedAt": "2026-12-25T02:00:17.962Z",
+  "totalArchiveVideos": 15869,
   "count": 500,
   "videos": [
+    {
+      "id": "HCO7zCMEBqs",
+      "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones",
+      "source": "CNN",
+      "category": "Economía",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HCO7zCMEBqs",
+      "publishedAt": "2026-12-25T01:56:29.000Z",
+      "durationSeconds": 30
+    },
     {
       "id": "1jTW8g5lrJQ",
       "title": "Esto opina Diego Garrido del voto a favor a la Ley de Rentas Justas en CdMx de Movimiento Ciudadano",
@@ -161,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "lmxQT_Ox9N0",
+      "title": "“Con promesas, no va a haber resultados”: Tania Larios crítica a Morena por vivienda",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "Kf-suPYJ_Ak",
@@ -1912,6 +1936,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kWU5Q2RYW_0",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "p5WPYU_Ll7I",
+      "title": "Beirut relights Christmas tree as Hezbollah pauses antigovernment protests",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/p5WPYU_Ll7I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OBFKuu5HyiE",
+      "title": "Pope Leo leads Christmas Eve Mass at St. Peter’s",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OBFKuu5HyiE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NAWbGmcvNcE",
+      "title": "Un buque de combate de la armada estadunidense navega frente a las costas del norte de Cuba",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NAWbGmcvNcE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EQWugRtnyco",
+      "title": "Chino intentó enviar 24 tortugas por paquetería a Laos desde CdMx: así las ocultó",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EQWugRtnyco",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "de",
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/6MBvJtqwG0g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0t9GkC2oeTY",
-      "title": "Alice Weidel im Visier des chinesischen Geheimdienstes? #tagesschau  #nachrichten #china  #afd",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0t9GkC2oeTY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P7tcikG1_m8",
-      "title": "NASA plans to fix space station cooling system",
-      "source": "ABC News",
-      "category": "Ciencia",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P7tcikG1_m8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gQKoHqCJKH0",
-      "title": "President Trump says there are 'no immediate' plans for military action against Iran",
-      "source": "ABC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gQKoHqCJKH0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VQSIBh4dMH4",
-      "title": "Milei imita choro para provocar oposição na Argentina",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VQSIBh4dMH4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FSMJNATXp5o",
-      "title": "Come è iniziata l'occupazione di Gaza e Cisgiordania: la Guerra dei Sei Giorni",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FSMJNATXp5o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jOF_7DNeD58",
-      "title": "Santa or space debris?",
-      "source": "NBC News",
-      "category": "Ciencia",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jOF_7DNeD58",
       "publishedAt": null,
       "durationSeconds": null
     }
