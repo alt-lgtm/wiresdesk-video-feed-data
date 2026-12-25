@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T20:00:27.186Z",
-  "totalArchiveVideos": 16070,
+  "generatedAt": "2026-12-25T20:30:17.698Z",
+  "totalArchiveVideos": 16073,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "FcZlxNSIKWw",
+      "title": "Discours de Noël: le roi Charles III met en garde contre les effets des nouvelles technologies",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FcZlxNSIKWw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "kt46GZ6WKQs",
@@ -1855,15 +1867,27 @@
       "durationSeconds": null
     },
     {
-      "id": "oLR5cNKT-Ks",
-      "title": "Deux bébés en urgence absolue après avoir été jetés du troisième étage d'un immeuble à Pantin",
-      "source": "BFMTV",
+      "id": "CMff9F5TOsk",
+      "title": "Quase metade dos brasileiros vive em cidades sob alerta de calor; veja se a sua está na lista",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oLR5cNKT-Ks",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/CMff9F5TOsk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DXaPFbyt930",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DXaPFbyt930",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QZ53TWXqe2w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wwxxeTdgpxI",
-      "title": "ONU nomeia Catherine Pollard secretária-geral interina por dois meses",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wwxxeTdgpxI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZEwfJHJT42E",
-      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZEwfJHJT42E",
       "publishedAt": null,
       "durationSeconds": null
     }
