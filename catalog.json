@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T21:00:19.282Z",
-  "totalArchiveVideos": 16080,
+  "generatedAt": "2026-12-25T21:30:17.936Z",
+  "totalArchiveVideos": 16088,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "K0atXS9Qj2M",
+      "title": "Guerre en Ukraine: ces quatre soldats ukrainiens sont restés coupés du monde pendant 320 jours",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K0atXS9Qj2M",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "2heJx1dtQ0o",
+      "title": "Ukrainians celebrate Christmas amid fragile truce with Russia | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2heJx1dtQ0o",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "t5bln5bg1Sw",
@@ -1876,6 +1900,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0l4-wfQ2Ep8",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "3Qxsno-Lolk",
+      "title": "Finland’s president says Russia ‘highly likely’ to have fired downed cruise missile",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3Qxsno-Lolk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "27fftamogok",
+      "title": "Riders convocan una huelga el día de Navidad para \"visibilizar la precariedad del sector\" #shorts",
+      "source": "EL PAÍS",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/27fftamogok",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Crcq2mtV0gI",
+      "title": "États-Unis: un semi-remorque volé entraîne la police dans une course-poursuite",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Crcq2mtV0gI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "T6XRMBFb5Xo",
+      "title": "L'A69 boudée par les automobilistes",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/T6XRMBFb5Xo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VJVnBOqxbtM",
+      "title": "Club de lectura con Jacobo García, autor de 'Años luz' | EL PAÍS",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VJVnBOqxbtM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "e2I0NMOr-DQ",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e2I0NMOr-DQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/j_ZtTuMrYNw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fcWaqMWiiME",
-      "title": "Winter storm disrupts holiday travel across parts of US",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fcWaqMWiiME",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HUHbXDBNj3I",
-      "title": "Blackout - A small town shows how a crisis unfolds | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HUHbXDBNj3I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P4XnZorJABM",
-      "title": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P4XnZorJABM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ai07MmLONIY",
-      "title": "US, China agree six-month extension of Busan trade pact",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ai07MmLONIY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7tphYNkh7sE",
-      "title": "Trump says no plans to fund Israeli military beyond 2028",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7tphYNkh7sE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "R5watV50tXw",
-      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/R5watV50tXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z6bdRn83vxQ",
-      "title": "Guerre en Ukraine: le siège de la Croix-Rouge à Kiev en flammes avant la trêve de Noël",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z6bdRn83vxQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YhNRLkNTgcw",
-      "title": "Deux bébés de 3 mois jetés du 3e étage d'un immeuble",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YhNRLkNTgcw",
       "publishedAt": null,
       "durationSeconds": null
     }
