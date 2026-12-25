@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T05:30:17.910Z",
-  "totalArchiveVideos": 15887,
+  "generatedAt": "2026-12-25T06:00:17.817Z",
+  "totalArchiveVideos": 15889,
   "count": 500,
   "videos": [
     {
@@ -185,6 +185,18 @@
       "url": "https://www.youtube.com/shorts/PwzkeSt6tCc",
       "publishedAt": "2026-12-24T00:13:38.000Z",
       "durationSeconds": 122
+    },
+    {
+      "id": "u1G4NORx9Ro",
+      "title": "Madres buscadoras enfrentan una Navidad marcada por ausencias e incertidumbre",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u1G4NORx9Ro",
+      "publishedAt": "2026-12-24",
+      "durationSeconds": null
     },
     {
       "id": "_Av-vXlz7C0",
@@ -1171,18 +1183,6 @@
       "durationSeconds": 27
     },
     {
-      "id": "JCHl-E-nxGQ",
-      "title": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JCHl-E-nxGQ",
-      "publishedAt": "2026-12-23T18:56:27.000Z",
-      "durationSeconds": 103
-    },
-    {
       "id": "6FqHLr92Mc8",
       "title": "Tribunal pede detenção de ex-chefe de gabinete do primeiro-ministro grego por recusar depor",
       "source": "Euronews Português",
@@ -1867,15 +1867,15 @@
       "durationSeconds": null
     },
     {
-      "id": "Dg-Z4Tr6Bz0",
-      "title": "Trump: 'Não há plano imediato para atacar o Irã'",
-      "source": "GloboNews",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
+      "id": "iNqVqw2gW-E",
+      "title": "A Ukrainian soldier prays for peace on Christmas | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Dg-Z4Tr6Bz0",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/iNqVqw2gW-E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
