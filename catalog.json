@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T06:30:17.657Z",
-  "totalArchiveVideos": 15892,
+  "generatedAt": "2026-12-25T07:19:18.041Z",
+  "totalArchiveVideos": 15893,
   "count": 500,
   "videos": [
     {
@@ -1840,6 +1840,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CplIt7tCHF8",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "AZX1HRQCYjo",
+      "title": "Données piratées: voici ce que vous risquez vraiment",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AZX1HRQCYjo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VBOnfLI_JSk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mLms1Ul8SCo",
-      "title": "TCHAD : la protection des enfants reste un défi majeur • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mLms1Ul8SCo",
       "publishedAt": null,
       "durationSeconds": null
     }
