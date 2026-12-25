@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T12:30:17.673Z",
-  "totalArchiveVideos": 15940,
+  "generatedAt": "2026-12-25T13:00:17.690Z",
+  "totalArchiveVideos": 15945,
   "count": 500,
   "videos": [
+    {
+      "id": "qESNOlsjzoc",
+      "title": "Royals attend Christmas Day church service at Sandringham. #RoyalFamily #Christmas #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qESNOlsjzoc",
+      "publishedAt": "2026-12-25T12:59:52.000Z",
+      "durationSeconds": 34
+    },
     {
       "id": "8cnQDLh4OI8",
       "title": "Le pape dit espérer que la \"paix de Noël\" se répande sur toute la Terre",
@@ -53,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "enfACQbxpyw",
+      "title": "Nuvem 'prateleira' assusta banhistas no Rio Grande do Sul",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/enfACQbxpyw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "ghhmWJOepJw",
@@ -1891,63 +1915,39 @@
       "durationSeconds": null
     },
     {
-      "id": "3Jz5mUefys0",
-      "title": "💰 El Gordo de la Lotería de Navidad ha caído en Aranda de Duero (Burgos)",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3Jz5mUefys0",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "LwmRfkZuQvk",
-      "title": "Concierto dentro de un cenote en Yucatán desata polémica",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LwmRfkZuQvk",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "8z2oQO2RdAE",
-      "title": "No todo dolor de rodilla es normal: tres señales de alerta",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8z2oQO2RdAE",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "H4gauAf2BiE",
-      "title": "Cães farejadores apontam dois pontos em buscas por pai desaparecido após desabamento na Grande SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H4gauAf2BiE",
-      "publishedAt": "2026-12-23",
-      "durationSeconds": null
-    },
-    {
-      "id": "NHwZAEUC1YI",
-      "title": "Cuba: les habitants inquiets concernant une éventuelle attaque américaine",
+      "id": "ugzpI96tBTU",
+      "title": "Noël : lE pape Léon XIV appelle à \"un réveil des consciences\" face aux \"avancées technologiques\"",
       "source": "BFMTV",
+      "category": "Ciencia",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ugzpI96tBTU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UccTzfe4JOg",
+      "title": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
+      "source": "Franceinfo",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NHwZAEUC1YI",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/UccTzfe4JOg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "c4cn0zrQs88",
+      "title": "Dutch court orders immediate ban on Meta smart glasses sales | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c4cn0zrQs88",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
