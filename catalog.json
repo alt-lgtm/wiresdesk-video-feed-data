@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T07:19:18.041Z",
-  "totalArchiveVideos": 15893,
+  "generatedAt": "2026-12-25T08:30:17.922Z",
+  "totalArchiveVideos": 15896,
   "count": 500,
   "videos": [
+    {
+      "id": "8cnQDLh4OI8",
+      "title": "Le pape dit espérer que la \"paix de Noël\" se répande sur toute la Terre",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8cnQDLh4OI8",
+      "publishedAt": "2026-12-25T08:12:30.000Z",
+      "durationSeconds": 23
+    },
     {
       "id": "qLwUrFk4Y9c",
       "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after DUI arrest | #AJ shorts",
@@ -1840,6 +1852,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CplIt7tCHF8",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "bz6BtWyzqQA",
+      "title": "¿Cuáles han sido las novedades formales del mensaje de Navidad del Rey? #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bz6BtWyzqQA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4LtTno0IAoU",
+      "title": "State of emergency declared after major flooding in Georgia",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4LtTno0IAoU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-X6QfqPQf4M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6J42HfwNf2s",
-      "title": "Pourquoi Macron aime-t-il tant se déguiser ?",
-      "source": "Le Monde",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6J42HfwNf2s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4k444m3VuKU",
-      "title": "Bodies of UN peacekeepers arrive back in Nepal after Israeli attack",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4k444m3VuKU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VBOnfLI_JSk",
-      "title": "Should able-bodied actors play disables roles?",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VBOnfLI_JSk",
       "publishedAt": null,
       "durationSeconds": null
     }
