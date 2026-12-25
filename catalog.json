@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T03:58:18.051Z",
-  "totalArchiveVideos": 15879,
+  "generatedAt": "2026-12-25T04:28:27.057Z",
+  "totalArchiveVideos": 15880,
   "count": 500,
   "videos": [
     {
@@ -1891,15 +1891,15 @@
       "durationSeconds": null
     },
     {
-      "id": "7kR0ew-_U94",
-      "title": "¿Qué cambia entre Trump e Israel con Eisenkot en lugar de Netanyahu?",
-      "source": "Milenio",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
+      "id": "DX0tupByvLY",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7kR0ew-_U94",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/DX0tupByvLY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
