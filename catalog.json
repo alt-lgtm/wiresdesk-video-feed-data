@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T08:30:17.922Z",
-  "totalArchiveVideos": 15896,
+  "generatedAt": "2026-12-25T09:00:17.669Z",
+  "totalArchiveVideos": 15900,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "Cvtd663t9pk",
+      "title": "Syrians celebrate Christmas amid instability",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Cvtd663t9pk",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "v0z-Sqr-mvs",
@@ -1852,6 +1864,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CplIt7tCHF8",
       "publishedAt": "2026-12-23",
+      "durationSeconds": null
+    },
+    {
+      "id": "mMxi55e7YhU",
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mMxi55e7YhU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GecWO7b7-Vc",
+      "title": "A Christmas of grief for Venezuela families six months after earthquake | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GecWO7b7-Vc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0_kWZ27oVMg",
+      "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
+      "source": "Reuters",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0_kWZ27oVMg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Bq7T_zAgiQY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_VAwCgpKJjw",
-      "title": "Onda de calor no Natal: estado de SP pode ter até 39°C, e capital já bateu recorde do ano",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_VAwCgpKJjw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "T-Ilmtwif5o",
-      "title": "El Niño provoca extremos climáticos na América do Sul",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T-Ilmtwif5o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l98SjXEJu8s",
-      "title": "US singer Jason Derulo on his viral Mi Chico dance. #JasonDerulo #MiChico #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l98SjXEJu8s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-X6QfqPQf4M",
-      "title": "Le stade, espace de lutte féministe en Iran",
-      "source": "Franceinfo",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-X6QfqPQf4M",
       "publishedAt": null,
       "durationSeconds": null
     }
