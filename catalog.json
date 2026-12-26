@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T00:00:17.953Z",
-  "totalArchiveVideos": 16105,
+  "generatedAt": "2026-12-26T00:30:17.913Z",
+  "totalArchiveVideos": 16108,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "kWzD4HsXxxs",
+      "title": "Notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação; entenda a proposta | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kWzD4HsXxxs",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "cIeUFNTgcbc",
@@ -1948,6 +1960,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7ylVMeqS0K4",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "XaJ8JWP8sn8",
+      "title": "King Charles warns of technology’s potential for harm in his Christmas message | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XaJ8JWP8sn8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Fu0gwRupflw",
+      "title": "Sudan's army says RSF attacked from Ethiopia as heavy fighting hits Gedaref border crossing",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fu0gwRupflw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/M9tPCG0AHrI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9gwbai4A_DI",
-      "title": "Germany's AfD faces calls for ban as party gains ground in regional politics",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9gwbai4A_DI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "37ReF_CCZw4",
-      "title": "Noël: pourquoi les consoles de jeux seront-elles peu présentes sous le sapin cette année ?",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/37ReF_CCZw4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "86l3m1In_WM",
-      "title": "Trump anuncia la extensión de la tregua comercial entre EE UU y China durante otros seis meses",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/86l3m1In_WM",
       "publishedAt": null,
       "durationSeconds": null
     }
