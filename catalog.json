@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T04:29:17.727Z",
-  "totalArchiveVideos": 16130,
+  "generatedAt": "2026-12-26T05:30:20.607Z",
+  "totalArchiveVideos": 16134,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "9-qegwWZN4E",
+      "title": "Estonie : des cours de drone dans les lycées",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9-qegwWZN4E",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "gjrr7LHQ5GM",
+      "title": "Floods kill more than 100 in DR Congo’s capital | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gjrr7LHQ5GM",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "7_dEL86TzhQ",
@@ -1927,39 +1951,27 @@
       "durationSeconds": null
     },
     {
-      "id": "M110RdrbLNg",
-      "title": "Tom Cruise, quella notte da Iñárritu: «Dovevo sapere come andava a finire Digger»",
-      "source": "RaiNews",
+      "id": "DYLYYNKiguo",
+      "title": "US warship spotted near Cuba as military tensions escalate | #AJ shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M110RdrbLNg",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/DYLYYNKiguo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "BefGpAJMfzI",
-      "title": "Tutti i film di Natale: ecco cosa vedere durante le feste. Da Jumanji a Salute! a Bentornati al Sud",
-      "source": "RaiNews",
-      "category": "Cultura",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BefGpAJMfzI",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "Ez99xW4QMLo",
-      "title": "Bolivie : des mineurs secourus dans une mine d'or inondée",
-      "source": "BFMTV",
+      "id": "gycnz-0szrA",
+      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse | #AJ shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ez99xW4QMLo",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/gycnz-0szrA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Aim7mkKRlbk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "J-_LN-63ZoA",
-      "title": "German singer serves Christmas goose to 2,500 homeless people in Berlin",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/J-_LN-63ZoA",
       "publishedAt": null,
       "durationSeconds": null
     }
