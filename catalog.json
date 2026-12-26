@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T00:30:17.913Z",
-  "totalArchiveVideos": 16108,
+  "generatedAt": "2026-12-26T01:00:27.068Z",
+  "totalArchiveVideos": 16114,
   "count": 500,
   "videos": [
+    {
+      "id": "SquQsfk-Aks",
+      "title": "Suspect arrested after high-speed semi-truck chase",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
+      "publishedAt": "2026-12-26T00:58:18.000Z",
+      "durationSeconds": 57
+    },
     {
       "id": "4Ulad39sOkA",
       "title": "¡México supera a la IA! El “Tamal Klein” que causó sensación en Navidad",
@@ -125,6 +137,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "PX5xJqWPuWA",
+      "title": "Incêndio atinge lar de idosos em SC e deixa 13 mortos, dizem bombeiros",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PX5xJqWPuWA",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "RJeHD0qREDM",
+      "title": "Fumaça viaja até 300 km no Pará, e partículas no ar chegam a 8 vezes o limite da OMS",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RJeHD0qREDM",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "kWzD4HsXxxs",
@@ -1001,18 +1037,6 @@
       "url": "https://www.youtube.com/shorts/vSEv7tKlIqM",
       "publishedAt": "2026-12-24T10:44:58.000Z",
       "durationSeconds": 75
-    },
-    {
-      "id": "FLwx1fnkjdo",
-      "title": "Conmoción en París: 2 bebés gemelas, al borde de la muerte tras ser arrojadas desde un tercer piso",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FLwx1fnkjdo",
-      "publishedAt": "2026-12-24T10:20:01.000Z",
-      "durationSeconds": 49
     },
     {
       "id": "v-igTq5_sLM",
@@ -1951,15 +1975,39 @@
       "durationSeconds": null
     },
     {
-      "id": "7ylVMeqS0K4",
-      "title": "Afghanistan claims retaliatory strike after deadly Pakistani attack | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
+      "id": "8-rUOf_vzMI",
+      "title": "Iranians mark Christmas amid war and economic hardship | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Economía",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7ylVMeqS0K4",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/8-rUOf_vzMI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0XJu8W4WSrU",
+      "title": "¿Cambió la Navidad o cambiamos nosotros?",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0XJu8W4WSrU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BiTiT5FF03A",
+      "title": "Excesso de chuva causa falta d'água: enchente atinge captação, e Dourados (MS) tem racionamento",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BiTiT5FF03A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7STOKGgLijE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EZPJjKtOxmY",
-      "title": "Putin is being lied to by his own people about the Ukraine war",
-      "source": "The Telegraph",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EZPJjKtOxmY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b_ujGMVH5FA",
-      "title": "Belén se prepara para la Nochebuena #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b_ujGMVH5FA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1fOCi6w3vEk",
-      "title": "Homem terá atirado bebés gémeos de uma janela do terceiro andar em Paris",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1fOCi6w3vEk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M9tPCG0AHrI",
-      "title": "El coordinador de los espías abatidos en 2003 en Irak rememora la mayor tragedia del CNI #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M9tPCG0AHrI",
       "publishedAt": null,
       "durationSeconds": null
     }
