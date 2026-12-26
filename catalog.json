@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T02:30:17.976Z",
-  "totalArchiveVideos": 16124,
+  "generatedAt": "2026-12-26T03:00:27.025Z",
+  "totalArchiveVideos": 16126,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "CyJUWEJX_tU",
+      "title": "Vídeo mostra como ficou casa de repouso após incêndio que deixou 14 mortos em SC | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CyJUWEJX_tU",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "kTYwFoFhmRw",
@@ -1951,27 +1963,15 @@
       "durationSeconds": null
     },
     {
-      "id": "w9Z25myIRxI",
-      "title": "Motorista de ônibus é preso por embriaguez após avançar sinal vermelho e provocar acidente em SP",
-      "source": "g1",
+      "id": "Cd-qEQ5W31M",
+      "title": "Families in DR Congo grieve over Christmas after deadly floods | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w9Z25myIRxI",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "iejL7rKkKh8",
-      "title": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iejL7rKkKh8",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/Cd-qEQ5W31M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
