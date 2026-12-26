@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T09:18:27.001Z",
-  "totalArchiveVideos": 16152,
+  "generatedAt": "2026-12-26T10:00:27.418Z",
+  "totalArchiveVideos": 16153,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "uZg2SIKXCFM",
+      "title": "Disparition de Joy Valentin: \"Tous les moyens sont mobilisés\", selon la sous-préfète de Val de Briey",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uZg2SIKXCFM",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "Ey3cCcGCV0w",
@@ -1923,18 +1935,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4a8UpgAhDHY",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "422IWfwyCxc",
-      "title": "La sfida di Natale a tavola: meglio panettone o pandoro? Il parere dei medici",
-      "source": "RaiNews",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/422IWfwyCxc",
       "publishedAt": "2026-12-24",
       "durationSeconds": null
     },
