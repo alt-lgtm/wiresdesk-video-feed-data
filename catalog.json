@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T14:30:17.970Z",
-  "totalArchiveVideos": 16202,
+  "generatedAt": "2026-12-26T15:00:27.405Z",
+  "totalArchiveVideos": 16207,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "kNnX76VyCqM",
+      "title": "Navio de guerra dos EUA é avistado a 12km da costa de Cuba",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kNnX76VyCqM",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "_oDmwOYNcBQ",
@@ -1999,39 +2011,51 @@
       "durationSeconds": null
     },
     {
-      "id": "X2geYdHrc2g",
-      "title": "Retrospectiva: relembre os fatos mais importantes na América Latina em 2026",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "UI18rzs_A_A",
+      "title": "Serbia holds presidential elections after factory blast and political shift",
+      "source": "Euronews English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X2geYdHrc2g",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/UI18rzs_A_A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "SG7Dybv51PQ",
-      "title": "Une tempête de neige paralyse les transports aux États-Unis",
-      "source": "Franceinfo",
+      "id": "Wv2R8yTi53s",
+      "title": "Russia unleashes attacks on Ukraine as Christmas truce ends",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SG7Dybv51PQ",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/Wv2R8yTi53s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "x0Cs2Y2r_BQ",
-      "title": "Ucrania y sus aliados piden a Rusia ampliar la tregua de Navidad en enero",
-      "source": "Euronews en español",
+      "id": "mscfwjJFIcA",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
-      "lang": "es",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x0Cs2Y2r_BQ",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/mscfwjJFIcA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Jiu99mPDRmw",
+      "title": "Lista Fulci: \"Se mi dovessero eliminare il nome del mio assassino sta in questa lista\"",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Jiu99mPDRmw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/x__6Mb0J3dk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4gUXTxGcbU8",
-      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4gUXTxGcbU8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "v_1f5ubDopg",
-      "title": "Calor extremo aciona dispositivo de incêndio em shopping de Florianópolis",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v_1f5ubDopg",
       "publishedAt": null,
       "durationSeconds": null
     }
