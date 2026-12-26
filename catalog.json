@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T12:00:17.910Z",
-  "totalArchiveVideos": 16178,
+  "generatedAt": "2026-12-26T12:28:17.965Z",
+  "totalArchiveVideos": 16181,
   "count": 500,
   "videos": [
     {
@@ -1951,15 +1951,39 @@
       "durationSeconds": null
     },
     {
-      "id": "qmhdpaj_BwE",
-      "title": "UKRAINE / RUSSIE : la trêve de Noël va-t-elle tenir ?",
-      "source": "Franceinfo",
+      "id": "34YbOgEWcic",
+      "title": "Rússia lança mísseis balísticos sobre Kiev após fim da trégua de Natal",
+      "source": "Euronews Português",
       "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/34YbOgEWcic",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uKDA3_WijF8",
+      "title": "Caraïbes : un navire de guerre américain filmé au large de Cuba",
+      "source": "BFMTV",
+      "category": "Cultura",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qmhdpaj_BwE",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/uKDA3_WijF8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "U9hLpERWW4k",
+      "title": "short paraguay",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U9hLpERWW4k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lLVX_C34fEs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tSeE4DIAw-U",
-      "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tSeE4DIAw-U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XJUwqOBzFvI",
-      "title": "🔝 📰 #TopNews | En nuestro país, miles de personas cuidan de sus familiares",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XJUwqOBzFvI",
       "publishedAt": null,
       "durationSeconds": null
     }
