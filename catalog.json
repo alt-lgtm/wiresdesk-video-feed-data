@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T03:00:27.025Z",
-  "totalArchiveVideos": 16126,
+  "generatedAt": "2026-12-26T03:30:17.674Z",
+  "totalArchiveVideos": 16128,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "7_dEL86TzhQ",
+      "title": "Fire engulfs commercial stores in the Philippines as fireworks explode | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7_dEL86TzhQ",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "CyJUWEJX_tU",
@@ -1075,18 +1087,6 @@
       "durationSeconds": 180
     },
     {
-      "id": "vSEv7tKlIqM",
-      "title": "Temperaturas mais altas são sempre reflexos de ondas de calor?",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vSEv7tKlIqM",
-      "publishedAt": "2026-12-24T10:44:58.000Z",
-      "durationSeconds": 75
-    },
-    {
       "id": "v-igTq5_sLM",
       "title": "El mundo celebra la Navidad entre tradiciones, fe y esperanza",
       "source": "Azteca Noticias",
@@ -1960,6 +1960,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ez99xW4QMLo",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "1InOUsJsehA",
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1InOUsJsehA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/PARpEg3Lelc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gsm2ZR9ZQRE",
-      "title": "Présidentielle 2027 : Emmanuel Macron avait-il vraiment le choix ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gsm2ZR9ZQRE",
       "publishedAt": null,
       "durationSeconds": null
     }
