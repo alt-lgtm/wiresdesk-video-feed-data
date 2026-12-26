@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T05:30:20.607Z",
-  "totalArchiveVideos": 16134,
+  "generatedAt": "2026-12-26T06:00:17.702Z",
+  "totalArchiveVideos": 16135,
   "count": 500,
   "videos": [
+    {
+      "id": "ioRjRr6DoRg",
+      "title": "Un menor resultó lesionado mientras lanzaba cohetes en la vía pública de la alcaldía GAM",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ioRjRr6DoRg",
+      "publishedAt": "2026-12-26T05:50:32.000Z",
+      "durationSeconds": 53
+    },
     {
       "id": "BY8Heq9-SPs",
       "title": "¡Héroes sin capa! Policías rescatan a cinco cachorros de morir entre las llamas en Neza",
@@ -5991,18 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7HXUgaMurXM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Aim7mkKRlbk",
-      "title": "Santa departs Arctic village to deliver Christmas presents",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Aim7mkKRlbk",
       "publishedAt": null,
       "durationSeconds": null
     }
