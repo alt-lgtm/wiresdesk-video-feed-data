@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T03:46:17.724Z",
-  "totalArchiveVideos": 16129,
+  "generatedAt": "2026-12-26T04:29:17.727Z",
+  "totalArchiveVideos": 16130,
   "count": 500,
   "videos": [
     {
@@ -1960,6 +1960,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ez99xW4QMLo",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "k1zmkK62ZUM",
+      "title": "Un buque de guerra estadounidense fue visto frente a las costas de Cuba #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k1zmkK62ZUM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/J-_LN-63ZoA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nIjTX5-_834",
-      "title": "Policial militar de folga é morto durante ocorrência de roubo a residência no Morumbi, SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nIjTX5-_834",
       "publishedAt": null,
       "durationSeconds": null
     }
