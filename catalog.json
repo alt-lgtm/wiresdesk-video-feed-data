@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T19:30:27.352Z",
-  "totalArchiveVideos": 16283,
+  "generatedAt": "2026-12-26T20:00:17.740Z",
+  "totalArchiveVideos": 16288,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,42 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "fRTc2wMnA_c",
+      "title": "Biblioteca Nacional não recebeu músicas para acervo em 2025, apesar de lei obrigar envio #g1",
+      "source": "g1",
+      "category": "Cultura",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fRTc2wMnA_c",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "UOq0W2wQlKk",
+      "title": "Nach Waffenruhe: Russland greift wieder Ukraine an #tagesschau #nachrichten #ukraine #russland",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UOq0W2wQlKk",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "N-nR-BxTpmE",
+      "title": "Passengers film train derailment in Taiwan",
+      "source": "CNN",
+      "category": "Cultura",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N-nR-BxTpmE",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "CX7k_F8rp2k",
@@ -1927,15 +1963,27 @@
       "durationSeconds": null
     },
     {
-      "id": "Z4oxVsdomsQ",
-      "title": "Zelenski acusa a Rusia de atacar Ucrania con más de 80 misiles antes de Navidad",
-      "source": "Milenio",
+      "id": "SzeBKe7__Jw",
+      "title": "Beirut airport road could stay blocked longer as Hezbollah protests escalate",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z4oxVsdomsQ",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/SzeBKe7__Jw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DlOmAqmLCLs",
+      "title": "How I Rave in My Wheelchair",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DlOmAqmLCLs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xdshid95yKY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "umA77zcxXuM",
-      "title": "Dutch court orders Meta to stop selling smart glasses",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/umA77zcxXuM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TQkacAjx2aY",
-      "title": "ZELENSKI desea en su mensaje de Navidad que la tregua con Rusia se convierta en \"duradera\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TQkacAjx2aY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DgRwnUrSZDE",
-      "title": "Familia de MIGRANTE MEXICANO fallecido pide deportar a su otro hijo #shorts",
-      "source": "EL PAÍS",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DgRwnUrSZDE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M5v2hMnWCrk",
-      "title": "Ukrainians wish ceasefire with Russia 'could last longer'. #Ukraine #Russia #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M5v2hMnWCrk",
       "publishedAt": null,
       "durationSeconds": null
     }
