@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T08:46:18.032Z",
-  "totalArchiveVideos": 16149,
+  "generatedAt": "2026-12-26T09:18:27.001Z",
+  "totalArchiveVideos": 16152,
   "count": 500,
   "videos": [
     {
@@ -1936,6 +1936,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/422IWfwyCxc",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "rNxop6yEy2E",
+      "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rNxop6yEy2E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MI358QwazLk",
+      "title": "Controversy over Germany's new civil service law | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MI358QwazLk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "75LCsRxur9E",
+      "title": "US warship off Cuba as fears of military strike mount",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/75LCsRxur9E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/eee4_XOx4bI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eTU7AWz5kdk",
-      "title": "AI can now help you shop for the most difficult person on your list",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eTU7AWz5kdk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "u1yCc_gNLdE",
-      "title": "Finlândia: Pai Natal parte da aldeia ártica para entregar presentes de Natal",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/u1yCc_gNLdE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IX1t-cBTek0",
-      "title": "Tragédia em Pantin: uma das bebés faleceu, irmã continua na unidade de cuidados intensivos",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IX1t-cBTek0",
       "publishedAt": null,
       "durationSeconds": null
     }
