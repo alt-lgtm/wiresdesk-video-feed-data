@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T01:30:17.867Z",
-  "totalArchiveVideos": 16117,
+  "generatedAt": "2026-12-26T02:00:26.993Z",
+  "totalArchiveVideos": 16120,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,30 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "kTYwFoFhmRw",
+      "title": "Incêndio em lar de idosos em SC: 13 mortos seriam idosos que viviam na casa, diz bombeiro",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kTYwFoFhmRw",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "mBLjVw18mtc",
+      "title": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina | CNN Brasil",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mBLjVw18mtc",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "dIAXhLIqfOU",
@@ -1948,6 +1972,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iejL7rKkKh8",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "vdIZQJU7t3A",
+      "title": "Russia launches new attack on Ukraine ending\nholiday ceasefire",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vdIZQJU7t3A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lq5DE4bUHos",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3H9rfOfYszY",
-      "title": "Canadá llama a consultas al embajador ruso tras un ataque con dron",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3H9rfOfYszY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gs1Cqb0CPo4",
-      "title": "El Patriarca Latino de Jerusalén llega a la Plaza del Pesebre de Belén #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gs1Cqb0CPo4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7STOKGgLijE",
-      "title": "International Stabilisation Force to deploy in Gaza by February, official says",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7STOKGgLijE",
       "publishedAt": null,
       "durationSeconds": null
     }
