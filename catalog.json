@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T10:30:18.018Z",
-  "totalArchiveVideos": 16162,
+  "generatedAt": "2026-12-26T11:00:17.661Z",
+  "totalArchiveVideos": 16166,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,30 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "OOl5sqdozAc",
+      "title": "Adolescente de 16 anos morre baleado na Cidade de Deus; família diz que tiro partiu de PM",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OOl5sqdozAc",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "QasQiu1dsu4",
+      "title": "Eure : un enfant et sa mère grièvement blessés après avoir été percutés par deux trains",
+      "source": "Franceinfo",
+      "category": "Sociedad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QasQiu1dsu4",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "-zYArHR9mdE",
@@ -1936,6 +1960,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/N_c8tDUaSyA",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "qYTC98myCp4",
+      "title": "Clashes Continue to Delay the Return of Displaced Families in Southern Ethiopia",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qYTC98myCp4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "edfqU-2uZO8",
+      "title": "Fireworks explode during large fire in Philippines",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/edfqU-2uZO8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LX9Nus2Iw9o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xC0HN8vbWcw",
-      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xC0HN8vbWcw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AlUnnjRzyHI",
-      "title": "Huge fire rips through hundreds of homes in Cape Town | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AlUnnjRzyHI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vrSiGOVIfuI",
-      "title": "Curling draws children and adults alike during Christmas festivities near Rome’s Colosseum",
-      "source": "Associated Press",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vrSiGOVIfuI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PqCzb4fzYQw",
-      "title": "Last supermoon of 2026 rises over California",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PqCzb4fzYQw",
       "publishedAt": null,
       "durationSeconds": null
     }
