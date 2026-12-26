@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T16:30:17.755Z",
-  "totalArchiveVideos": 16235,
+  "generatedAt": "2026-12-26T17:00:17.878Z",
+  "totalArchiveVideos": 16243,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "pcjRKJRp43o",
+      "title": "Equador enfrenta inundações e deslizamentos que causam pelo menos 17 mortos",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pcjRKJRp43o",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "bzG33B76vuw",
+      "title": "Gov. Whitmer  says she wants to meet the men who plotted to kidnap her",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bzG33B76vuw",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "yZHu6j8y7Rc",
@@ -1924,6 +1948,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jegaBjZh8V8",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "-o6XqnvVabM",
+      "title": "U.S. warship spotted off the coast of Cuba",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-o6XqnvVabM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WRW_0XgNiVk",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WRW_0XgNiVk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gJWDTY5eNb8",
+      "title": "Ian Bremmer: 'Argentina deveria ser uma joia na América do Sul, mas tornou-se um caso desesperador'",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gJWDTY5eNb8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3WyPhaG0O_8",
+      "title": "Bordeaux : une boucherie halal visée par une vague de haine islamophobe sur les réseaux sociaux",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3WyPhaG0O_8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2s2TQLhcafA",
+      "title": "Moscow rejects longer Christmas truce with Ukraine as Russia’s Kaliningrad locals reflect on peace",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2s2TQLhcafA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "duvGFnXYHbg",
+      "title": "Man kayaks in his basement after storms flood homes",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/duvGFnXYHbg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/uohdt07-cxM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hoGY2gAc-g8",
-      "title": "Un réveillon gastronomique et solidaire sous la Madeleine",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hoGY2gAc-g8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wMD0TzvcIHM",
-      "title": "Nochebuena soleada en varios puntos de España #nochebena #canarias",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wMD0TzvcIHM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7JizuHa9NtE",
-      "title": "The eerie music OpenAI bot made for virtual 'wedding'. #BBCNews",
-      "source": "BBC News",
-      "category": "Cultura",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7JizuHa9NtE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D0M2UMORI2Q",
-      "title": "Man dressed as Santa arrested on suspicion of drunk driving",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D0M2UMORI2Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zReYO52Adi4",
-      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zReYO52Adi4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OZsGwGzJNqY",
-      "title": "Berlín lleva el techno al hielo esta Navidad",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OZsGwGzJNqY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XUpsVnV5U9Y",
-      "title": "Cresce la spesa militare globale, l’Italia è al 12esimo posto",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XUpsVnV5U9Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5DgxtM-N0dk",
-      "title": "Chihuahuas dress as Nativity characters in time for Christmas",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5DgxtM-N0dk",
       "publishedAt": null,
       "durationSeconds": null
     }
