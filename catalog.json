@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-25T23:30:17.666Z",
-  "totalArchiveVideos": 16103,
+  "generatedAt": "2026-12-26T00:00:17.953Z",
+  "totalArchiveVideos": 16105,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "cIeUFNTgcbc",
+      "title": "Veja os destaques do #JornalNacional desta sexta-feira, 25 de dezembro",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cIeUFNTgcbc",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "XSHQYgjCdKs",
@@ -1936,6 +1948,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7ylVMeqS0K4",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "aLIE_JB8nYY",
+      "title": "Heavy rain caused Hudson River to overflow in upstate New York",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aLIE_JB8nYY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/86l3m1In_WM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "F7PwDZRzg1U",
-      "title": "Rusia bombardea Ucrania antes de la entrada en vigor del alto el fuego navideño #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/F7PwDZRzg1U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jb5hWyhiWYw",
-      "title": "Weihnachten: So kannst du Streit mit der Familie vermeiden #tagesschau #nachrichten #weihnachten",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jb5hWyhiWYw",
       "publishedAt": null,
       "durationSeconds": null
     }
