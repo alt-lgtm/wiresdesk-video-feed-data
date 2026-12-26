@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T13:30:17.933Z",
-  "totalArchiveVideos": 16188,
+  "generatedAt": "2026-12-26T14:00:27.032Z",
+  "totalArchiveVideos": 16195,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,54 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "tddz2RE2zKc",
+      "title": "Natal teve calor recorde em 291 cidades, incluindo 16 capitais",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tddz2RE2zKc",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "7bbnnsNg7x4",
+      "title": "Cuba : “On va se défendre militairement” en cas d’intervention américaine, assure l’ambassadrice",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7bbnnsNg7x4",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "qdrN2H6kvQY",
+      "title": "Charles III rompt avec la tradition pour Noël",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qdrN2H6kvQY",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "c-9CFT5AvSk",
+      "title": "Strait of Hormuz explained: from ancient spice route to energy chokepoint",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c-9CFT5AvSk",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "R3pzwKWQD6Q",
@@ -1963,15 +2011,39 @@
       "durationSeconds": null
     },
     {
-      "id": "CrvT9tlC8ys",
-      "title": "26 miners rescued from flooded mine in Bolivia | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
+      "id": "wnljAjGpQK0",
+      "title": "U.S. warship spotted near Cuba",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wnljAjGpQK0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AJgFX2LiZJ4",
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CrvT9tlC8ys",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/AJgFX2LiZJ4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "J2lYDSLdP1c",
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J2lYDSLdP1c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pl",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/v7pRL8ge4uo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zNAg9icHJgo",
-      "title": "Les nouveaux chiffres du complotisme en France",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zNAg9icHJgo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VVGy7Acrero",
-      "title": "Harald Lesch über Atomkraft: „Kurzfristiger Egoismus“ | #lanz #precht #podcast",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/VVGy7Acrero",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eJdJCglNtCE",
-      "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eJdJCglNtCE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oGIHkJYju1A",
-      "title": "The Rise, Fall and Return of Vending Machines in New York",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oGIHkJYju1A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "009st5Q56hk",
-      "title": "Magiczne świąteczne życzenia dla widzów TVN24 #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/009st5Q56hk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "510rikLDuvs",
-      "title": "Christmas Eve celebrations in Bethlehem's Manger Square",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/510rikLDuvs",
       "publishedAt": null,
       "durationSeconds": null
     }
