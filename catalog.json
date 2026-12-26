@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T01:00:27.068Z",
-  "totalArchiveVideos": 16114,
+  "generatedAt": "2026-12-26T01:30:17.867Z",
+  "totalArchiveVideos": 16117,
   "count": 500,
   "videos": [
     {
@@ -137,6 +137,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "dIAXhLIqfOU",
+      "title": "Prima da jabuticabeira considerada extinta no mundo é encontrada na Mata Atlântica do Rio",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dIAXhLIqfOU",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "PX5xJqWPuWA",
@@ -1939,39 +1951,27 @@
       "durationSeconds": null
     },
     {
-      "id": "b91X38VrjZY",
-      "title": "Il Grinch “arrestato” dai Carabinieri: “Nessuno può rubare la magia del Natale”",
-      "source": "RaiNews",
+      "id": "hMt-7IyEepo",
+      "title": "Camisa de algodão escura reduz radiação solar em até 90%; veja cuidados para quem trabalha no sol",
+      "source": "g1",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b91X38VrjZY",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/hMt-7IyEepo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Q5lj91JjVxQ",
-      "title": "Natale tra influenza, Covid e altri virus: come riconoscere i sintomi e \"salvare le feste\"",
-      "source": "RaiNews",
+      "id": "xVlrWV5VF18",
+      "title": "Israeli military officer tells class to shoot four-year-old children | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Q5lj91JjVxQ",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "6sOZHM38A9M",
-      "title": "Faux parfums : une usine clandestine découverte en Seine-Saint-Denis",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6sOZHM38A9M",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/xVlrWV5VF18",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
