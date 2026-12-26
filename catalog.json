@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T22:30:17.871Z",
-  "totalArchiveVideos": 16317,
+  "generatedAt": "2026-12-26T23:00:17.974Z",
+  "totalArchiveVideos": 16322,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "piL6g7PIZls",
+      "title": "Surveillance footage captures landslide on Christmas Day",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/piL6g7PIZls",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "Y0sL_VN0IRA",
@@ -1939,27 +1951,51 @@
       "durationSeconds": null
     },
     {
-      "id": "Nq68J18oC9U",
-      "title": "The UN’s blue helmets: Who risks their lives to keep the peace? | #AJ Shorts",
+      "id": "cbuf-fGUC00",
+      "title": "Fortes chuvas deixam 45 cidades em situação de emergência no MS",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cbuf-fGUC00",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0TU6PW1SFXs",
+      "title": "Serbian firefighter on four days searching for survivors after Baric explosion | My Story",
       "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nq68J18oC9U",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/0TU6PW1SFXs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "zqeiDJrpYHI",
-      "title": "Suspected suicide bomber kills dozens in Pakistan | DW News",
-      "source": "DW News",
+      "id": "t4baksZkNxk",
+      "title": "How Pedro Pascal Got Cello Playing Right",
+      "source": "The New York Times",
       "category": "Actualidad",
-      "country": "global",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zqeiDJrpYHI",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/t4baksZkNxk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "3Mk3x-uQLpg",
+      "title": "Zaire Franklin speaks out about controversial play against Bears",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/3Mk3x-uQLpg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5iW4EVZoWWA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QDQY_86UeJM",
-      "title": "Rosalía regala por Navidad la película del 'Lux Tour' #shorts",
-      "source": "EL PAÍS",
-      "category": "Cultura",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QDQY_86UeJM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6Oml3yqYYwE",
-      "title": "Rio tem previsão de 31ºC para a Noite de Natal e 26ºC para a madrugada #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6Oml3yqYYwE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HXeL89bjCoE",
-      "title": "São Paulo terá chuvas isoladas e temperaturas entre 21ºC e 24ºC na noite de Natal #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HXeL89bjCoE",
       "publishedAt": null,
       "durationSeconds": null
     }
