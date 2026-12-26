@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T18:00:27.957Z",
-  "totalArchiveVideos": 16266,
+  "generatedAt": "2026-12-26T18:30:17.904Z",
+  "totalArchiveVideos": 16273,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,42 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "ILT9gqtcROY",
+      "title": "¡Caótica persecución en un tráiler robado! 🚛",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ILT9gqtcROY",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "WQ58qk1HkjQ",
+      "title": "Finlândia aponta suspeita violação do espaço aéreo por avião militar russo",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WQ58qk1HkjQ",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "pvXUiTIfe_0",
+      "title": "How ‘East of Eden’ Humanizes a Villain",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pvXUiTIfe_0",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "Db7ElCkDYPU",
@@ -1903,51 +1939,51 @@
       "durationSeconds": null
     },
     {
-      "id": "hcr-p--IYKI",
-      "title": "Three dead, seven injured in Damascus taxi explosion",
+      "id": "jB3slgPh7ow",
+      "title": "Maura Bloom a Magnetica",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jB3slgPh7ow",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zkBwDRSsSGI",
+      "title": "Disparition de Joy: son téléphone, sa trottinette et sa cigarette électronique repêchés",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zkBwDRSsSGI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hJNoSQX1hk8",
+      "title": "Sudan-Ethiopia border crossing closed after clashes between Sudanese army and RSF",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hJNoSQX1hk8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LDsGcv_1d-w",
+      "title": "Russian missiles target Kyiv after Christmas truce ends",
       "source": "Euronews English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hcr-p--IYKI",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "EIQSkgZt1NQ",
-      "title": "New parents share double the joy with surprise twin reveal",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EIQSkgZt1NQ",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "82XC5X9mFFU",
-      "title": "Last supermoon of 2026 lights up California night sky",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/82XC5X9mFFU",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "ETRblNaWOts",
-      "title": "Are A.I. Cameras the Future of Farming?",
-      "source": "The New York Times",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ETRblNaWOts",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/LDsGcv_1d-w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ygx-urYd15U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VcNNSzy2uBY",
-      "title": "¡Hasta el Metro CDMX se puso en modo Navidad! 🎄🚇",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VcNNSzy2uBY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hOTg_Z1orR4",
-      "title": "Man dressed as Santa Claus arrested for DUI",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hOTg_Z1orR4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c9wj-aNd4wc",
-      "title": "Irão rejeita pressão dos EUA: Araghchi diz à Euronews que Teerão não vai render-se",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c9wj-aNd4wc",
       "publishedAt": null,
       "durationSeconds": null
     }
