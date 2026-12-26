@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T22:00:18.019Z",
-  "totalArchiveVideos": 16310,
+  "generatedAt": "2026-12-26T22:30:17.871Z",
+  "totalArchiveVideos": 16317,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,42 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "Y0sL_VN0IRA",
+      "title": "Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Y0sL_VN0IRA",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "sMYcLrNwsNU",
+      "title": "25 años del Racing campeón de 2001: el recuerdo de \"Mostaza\" Merlo",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sMYcLrNwsNU",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "34XRBITOXQw",
+      "title": "Assunto do vídeo (ênfase palavras chave) | Nome do Programa",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/34XRBITOXQw",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "Basd76AzmbE",
@@ -1927,15 +1963,51 @@
       "durationSeconds": null
     },
     {
-      "id": "9oFgo8WpJLw",
-      "title": "¿Dónde está Santa Claus ahora mismo?",
+      "id": "oBmdANsD7H4",
+      "title": "Serbian firefighter recounts four days of rescue work after Baric deadly blasts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oBmdANsD7H4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9ZqME3lXc1Y",
+      "title": "Zelenskyy warns of ‘massive’ Russian attack as first ceasefire ends",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9ZqME3lXc1Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8_307EY1_Ro",
+      "title": "US credit card debt: Renewed push to cap soaring interest rates in 2027",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8_307EY1_Ro",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jVO35MKuy4E",
+      "title": "¿PERIODISMO BAJO AMENAZA? Los riesgos para la libertad de prensa en México",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9oFgo8WpJLw",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/jVO35MKuy4E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HXeL89bjCoE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZFbU6Re_IUg",
-      "title": "Philadelphia airport helps travelers drop emotional baggage",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZFbU6Re_IUg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tqTrkUwGuLc",
-      "title": "Comment Stallone est devenu Rocky ?",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tqTrkUwGuLc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sjawQZGvujo",
-      "title": "OpenAI CEO calls for federal agency to protect the public from AI",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sjawQZGvujo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "P3wrrvkY3HE",
-      "title": "Christmas ceasefire between Ukraine and Russia ‘largely holding’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/P3wrrvkY3HE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tiLBHmdHeJA",
-      "title": "Después de 26 años lejos de México, don Daniel regresó para reencontrarse con sus hijos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tiLBHmdHeJA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WvUtffYd3cQ",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WvUtffYd3cQ",
       "publishedAt": null,
       "durationSeconds": null
     }
