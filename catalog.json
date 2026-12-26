@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T07:25:17.717Z",
-  "totalArchiveVideos": 16144,
+  "generatedAt": "2026-12-26T08:00:18.208Z",
+  "totalArchiveVideos": 16146,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "Ey3cCcGCV0w",
+      "title": "Patxi López abre la boca y condena al PSOE a años de hundimiento: el mejor aliado del PP",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ey3cCcGCV0w",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "4Ulad39sOkA",
@@ -161,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
       "publishedAt": "2026-12-25T00:00:02.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "gEVh5CNwj1A",
+      "title": "Estados Unidos: aeroporto de Filadélfia cria balcão para ‘despachar’ bagagem emocional",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gEVh5CNwj1A",
+      "publishedAt": "2026-12-25",
+      "durationSeconds": null
     },
     {
       "id": "9-qegwWZN4E",
@@ -1911,18 +1935,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/422IWfwyCxc",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "4CTVwZiWr24",
-      "title": "Madre que busca a su hijo tendrá contacto con la Embajada de Rusia, plantea Sheinbaum",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4CTVwZiWr24",
       "publishedAt": "2026-12-24",
       "durationSeconds": null
     },
@@ -5991,18 +6003,6 @@
       "lang": "it",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qlraW6jJ-VQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xoELIGg14fQ",
-      "title": "25 ouvriers secourus après l'inondation d'une mine en Bolivie",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xoELIGg14fQ",
       "publishedAt": null,
       "durationSeconds": null
     }
