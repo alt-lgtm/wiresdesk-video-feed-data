@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T06:59:17.778Z",
-  "totalArchiveVideos": 16139,
+  "generatedAt": "2026-12-26T07:25:17.717Z",
+  "totalArchiveVideos": 16144,
   "count": 500,
   "videos": [
     {
@@ -1927,39 +1927,63 @@
       "durationSeconds": null
     },
     {
-      "id": "8kIY6gjJALc",
-      "title": "Deux Youtubeurs australiens auraient placé un mouchard dans un porte-avions britannique",
-      "source": "BFMTV",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8kIY6gjJALc",
-      "publishedAt": "2026-12-24",
-      "durationSeconds": null
-    },
-    {
-      "id": "VrkjRtdQrZc",
-      "title": "Abre el túnel de la A-5 en Madrid tras dos años de obras para soterrar 3,8 kilómetros",
-      "source": "El Mundo",
+      "id": "HFI-7__tmFU",
+      "title": "AI is advancing and job redundancy is on the rise - what do you recommend for the everyday worker?",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VrkjRtdQrZc",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/HFI-7__tmFU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "N2HZqdRsZbY",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance | AJ #shorts",
+      "id": "3S5Hs3TRebQ",
+      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas | #AJ shorts",
       "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/N2HZqdRsZbY",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/3S5Hs3TRebQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Bi2QxQ8T4GQ",
+      "title": "Religion et thérapie : faut-il choisir ? • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bi2QxQ8T4GQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vC6YPk-EKjk",
+      "title": "New discovery at Saqqara, one of Egypt's most important burial grounds, reveals royal sarcophagi",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vC6YPk-EKjk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g2GudGC3Dus",
+      "title": "Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g2GudGC3Dus",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xoELIGg14fQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YUYqzFif4ks",
-      "title": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YUYqzFif4ks",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mE2bJ6XL4C4",
-      "title": "Atentado suicida durante un funeral en Pakistán deja al menos 19 muertos #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mE2bJ6XL4C4",
       "publishedAt": null,
       "durationSeconds": null
     }
