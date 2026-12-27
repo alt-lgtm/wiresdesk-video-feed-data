@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T19:30:17.944Z",
-  "totalArchiveVideos": 16523,
+  "generatedAt": "2026-12-27T20:00:17.904Z",
+  "totalArchiveVideos": 16528,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "_GMGbofkkbE",
+      "title": "Will the US try in Cuba what it did in Venezuela? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_GMGbofkkbE",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "MuBeksHsbO0",
@@ -1876,6 +1888,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Exl0OhuHzYQ",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZVHpkFsonHM",
+      "title": "Naval blockade and IRGC controls choke off vital oil route in Hormuz",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZVHpkFsonHM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "N9ueU9svBHI",
+      "title": "Anti-government protest in Israel turns violent",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N9ueU9svBHI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zJD83OHNU3g",
+      "title": "How soon will the House Armed Services Committee question Pete Hegseth?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zJD83OHNU3g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PCucjb2l_0Y",
+      "title": "Democrats tell Trump not to take military action against Cuba",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PCucjb2l_0Y",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SsfNDRbaGKU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FvVXVgwX_wQ",
-      "title": "Flávia Oliveira fala sobre acúmulo de lixo no RJ: 'É uma questão da prefeitura'",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FvVXVgwX_wQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r-V9z-w5hQM",
-      "title": "L’impatto del cambiamento climatico ad alta quota",
-      "source": "Fanpage.it",
-      "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r-V9z-w5hQM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UHXh6CnOnzE",
-      "title": "Avoir 30 ans il y a 30 ans et aujourd'hui",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UHXh6CnOnzE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8kmjN0z9DmM",
-      "title": "Steinmeier: Dankbarkeit als Gegenmittel zu Hass | #Weihnachtsansprache #Steinmeier #ZDFheute",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8kmjN0z9DmM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "O5kbSu3aLks",
-      "title": "Roma abre una pista de hielo frente al Coliseo",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/O5kbSu3aLks",
       "publishedAt": null,
       "durationSeconds": null
     }
