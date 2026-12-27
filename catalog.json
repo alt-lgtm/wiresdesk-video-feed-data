@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T15:30:17.900Z",
-  "totalArchiveVideos": 16453,
+  "generatedAt": "2026-12-27T16:00:18.035Z",
+  "totalArchiveVideos": 16461,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,54 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "J5i5CenP-T0",
+      "title": "Queda de balão provoca incêndio em terminal de São Paulo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J5i5CenP-T0",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "bNGm-YFzLmo",
+      "title": "Elefante-marinho 'descansa' em praia de Niterói, no Rio de Janeiro",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bNGm-YFzLmo",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZLoDJsPgXKM",
+      "title": "Taraji P. Henson on what the future holds for her",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZLoDJsPgXKM",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "BTy2yq3qLPw",
+      "title": "La hipocresía del PSOE con los pinganillos: amenaza con ir al constitucional, en 2022 votó en contra",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BTy2yq3qLPw",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "qjdD92AgGrA",
@@ -1852,6 +1900,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/WvESmeTxsHs",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "H_Ublp82JR4",
+      "title": "Chaos at New Jersey mall after alleged gunfire, police say",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H_Ublp82JR4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1t1zzBy-vXQ",
+      "title": "Nor'easter storm set to disrupt holiday travel",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1t1zzBy-vXQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Kf9oXEjLwSs",
+      "title": "El juez Villegas estalla contra armengol por plantear ilegalizar a Vox: \"¡A cerrar la boca!\"",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Kf9oXEjLwSs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "e3MMpOkII24",
+      "title": "Syria’s sports officials pledge to restore stadiums and revive the league",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/e3MMpOkII24",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "de",
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/So8Z7IEBS1A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "djbijN4KA2g",
-      "title": "Bangladesh fire destroys shelters in Rohingya refugee camp | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/djbijN4KA2g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rpo0oj26hEQ",
-      "title": "Cubans face anxious Christmas amid US pressure",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rpo0oj26hEQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Cg_OfNFQuAE",
-      "title": "Natal será celebrado com temperaturas acima de 30ºC em todo o Brasil",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Cg_OfNFQuAE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BJlud4HkYXw",
-      "title": "Illa reivindica la \"confianza, perseverancia y apertura\" de Macià ante el cambio de época #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BJlud4HkYXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qLr4PBhIFsM",
-      "title": "Ucrania recibe la tregua navideña entre el alivio y el temor #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qLr4PBhIFsM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zfNTmMmYMDM",
-      "title": "La policía dispersa una protesta en contra del Gobierno de Eisenkot en Jerusalén #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zfNTmMmYMDM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tJ8wLv65Lxg",
-      "title": "Deadly Flash Floods Kill at Least 115 in DR Congo’s Capital",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tJ8wLv65Lxg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z2HzuvWAY-I",
-      "title": "British royal family attends Christmas church service",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z2HzuvWAY-I",
       "publishedAt": null,
       "durationSeconds": null
     }
