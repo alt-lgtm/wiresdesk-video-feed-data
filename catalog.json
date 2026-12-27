@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T13:00:18.742Z",
-  "totalArchiveVideos": 16417,
+  "generatedAt": "2026-12-27T13:30:27.155Z",
+  "totalArchiveVideos": 16424,
   "count": 500,
   "videos": [
+    {
+      "id": "PX-rfvkFJQ0",
+      "title": "De Diderot a Dalí: un viejo molino medieval perdura por siglos y aún produce su papel",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PX-rfvkFJQ0",
+      "publishedAt": "2026-12-27T13:27:28.000Z",
+      "durationSeconds": 124
+    },
     {
       "id": "Fs7fHX0AkGE",
       "title": "Hezbollah confirma morte de chefe do estado-maior",
@@ -41,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "5wu7ZuEvPiY",
+      "title": "France steps up efforts to tackle illegal wildlife trade fuelled by social media",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5wu7ZuEvPiY",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "UvngXRGqBqU",
@@ -1936,6 +1960,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/k60fJn0sgYI",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "SMejK1uzs-4",
+      "title": "Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SMejK1uzs-4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4LCDuI_IdNY",
+      "title": "El PSOE da la espalda al frente amplio y elige a Rufián como socio preferente de la legislatura",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4LCDuI_IdNY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "j0qETznw0l4",
+      "title": "José Bono y su misterioso palacete en Marruecos: las revelaciones de albert castillón",
+      "source": "ESdiario TV",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/j0qETznw0l4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jueXN3v8QXs",
+      "title": "Sérvios elegem próximo presidente com Lista dos Estudantes a querer consolidar vitória",
+      "source": "Euronews Português",
+      "category": "Política",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jueXN3v8QXs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CSKq4Vy2H8E",
+      "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CSKq4Vy2H8E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0TLN1kHsMj0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2f0Saa1EJQk",
-      "title": "Le Rasonque autorisé",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2f0Saa1EJQk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YJDouGA9zlM",
-      "title": "\"Vielfalt ist unsere Stärke\"",
-      "source": "DW Deutsch",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YJDouGA9zlM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TEUz5pXwdeE",
-      "title": "🐾🎄 Chihuahuas bring Nativity scene to life in Mexican Christmas play",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TEUz5pXwdeE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ChzLAPlbnXo",
-      "title": "German democracy 'stronger than some believe' — President Steinmeier's Christmas message | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ChzLAPlbnXo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "enHstUgq1jA",
-      "title": "#YaTDigo: Exfans de Harry Potter",
-      "source": "RTVE Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/enHstUgq1jA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WzSxIdS9Bg8",
-      "title": "Padre Júlio Lancellotti pede que Tarcísio de Freitas sancione lei para bebedouros nas ruas de SP",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WzSxIdS9Bg8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yOPiF7OyUAA",
-      "title": "Serial \"Harry Potter i Kamień Filozoficzny\" już jest! Czy warto?  #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yOPiF7OyUAA",
       "publishedAt": null,
       "durationSeconds": null
     }
