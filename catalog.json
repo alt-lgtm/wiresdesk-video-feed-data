@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T06:04:17.656Z",
-  "totalArchiveVideos": 16364,
+  "generatedAt": "2026-12-27T06:52:17.742Z",
+  "totalArchiveVideos": 16366,
   "count": 500,
   "videos": [
     {
@@ -2008,6 +2008,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "Gow_O3BmY4g",
+      "title": "Are Indonesia's geothermal projects really creating local jobs? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Gow_O3BmY4g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "C6y0g_5KJ-4",
+      "title": "Do AI models have a kill switch?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C6y0g_5KJ-4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/p5WPYU_Ll7I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OBFKuu5HyiE",
-      "title": "Pope Leo leads Christmas Eve Mass at St. Peter’s",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OBFKuu5HyiE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NAWbGmcvNcE",
-      "title": "Un buque de combate de la armada estadunidense navega frente a las costas del norte de Cuba",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NAWbGmcvNcE",
       "publishedAt": null,
       "durationSeconds": null
     }
