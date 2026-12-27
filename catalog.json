@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T04:40:17.703Z",
-  "totalArchiveVideos": 16358,
+  "generatedAt": "2026-12-27T05:30:17.891Z",
+  "totalArchiveVideos": 16361,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "CRc71JWEvtE",
+      "title": "¡Cuba al borde del colapso! PIB cae, inflación se dispara y los apagones golpean a millones",
+      "source": "Azteca Noticias",
+      "category": "Economía",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CRc71JWEvtE",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "ncTCRjIkysk",
@@ -1972,6 +1984,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "s4px91-GrC0",
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s4px91-GrC0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8aL0OZzMJ_E",
+      "title": "India: Young innovators take on microplastics | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8aL0OZzMJ_E",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lsgEfdvEnPs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fg7s1iI5Ffc",
-      "title": "Lula faz pronunciamento de Natal em rede nacional",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fg7s1iI5Ffc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7Q7Y4GY_Zn8",
-      "title": "Trump answers children's calls about Santa on Christmas Eve. #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7Q7Y4GY_Zn8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2BThXykOj3k",
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2BThXykOj3k",
       "publishedAt": null,
       "durationSeconds": null
     }
