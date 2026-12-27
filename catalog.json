@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T03:22:17.973Z",
-  "totalArchiveVideos": 16353,
+  "generatedAt": "2026-12-27T04:00:17.932Z",
+  "totalArchiveVideos": 16355,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "ncTCRjIkysk",
+      "title": "¡CRISIS AL LÍMITE! Apagones, falta de agua y medicamentos, así sobreviven miles de cubanos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ncTCRjIkysk",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "dQOuGRWmQdc",
@@ -1960,6 +1972,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "fuRKmjt-N0M",
+      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Cultura",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fuRKmjt-N0M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qHrfuZ-yrKE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gap5Vx5MwCA",
-      "title": "TRAGEDIA EN TEXAS: Dos mexicanos mueren tras el derrumbe de una bodega",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gap5Vx5MwCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qSvgYO6vBlI",
-      "title": "Projeto aprovado no Congresso pode reduzir em 61% o número de vagas para jovens aprendizes #g1",
-      "source": "g1",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qSvgYO6vBlI",
       "publishedAt": null,
       "durationSeconds": null
     }
