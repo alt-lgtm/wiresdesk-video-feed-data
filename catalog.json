@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T19:00:17.907Z",
-  "totalArchiveVideos": 16516,
+  "generatedAt": "2026-12-27T19:30:17.944Z",
+  "totalArchiveVideos": 16523,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,54 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "MuBeksHsbO0",
+      "title": "Tensión en Ucrania. Rusia lanzó un poderoso ataque contra Kiev tras el alto al fuego por Navidad",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MuBeksHsbO0",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "KWK9qWKF-Hg",
+      "title": "El descargo de la mujer que fue agredida con una botella de vidrio en Villa Gesell",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KWK9qWKF-Hg",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "XVoBEt8lTd8",
+      "title": "Virales. Inauguraron un mural en homenaje a Franco Colapinto y a su padre",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XVoBEt8lTd8",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "5IyiYI97rhA",
+      "title": "Israël : une nouvelle manifestation à l'appel de Benjamin Netanyahu dégénère",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5IyiYI97rhA",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "ymJJc96GnAY",
@@ -1411,18 +1459,6 @@
       "durationSeconds": 59
     },
     {
-      "id": "xWTRTkMOHDM",
-      "title": "Trump, sobre Cuba: \"Es una nación fallida\" #trump #cuba",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xWTRTkMOHDM",
-      "publishedAt": "2026-12-25T16:57:32.000Z",
-      "durationSeconds": 67
-    },
-    {
       "id": "gEVh5CNwj1A",
       "title": "Estados Unidos: aeroporto de Filadélfia cria balcão para ‘despachar’ bagagem emocional",
       "source": "Euronews Português",
@@ -1843,63 +1879,39 @@
       "durationSeconds": null
     },
     {
-      "id": "_OjMUtn8ev4",
-      "title": "Comodoro Rivadavia y una Navidad en alerta: múltiples incendios  provocados por pirotecnia",
-      "source": "LA NACION",
+      "id": "8COGk8tvw7M",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_OjMUtn8ev4",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "_5L6CTbj5ok",
-      "title": "Milei aseguró que la inflación se acerca a su “inevitable final” y pidió reafirmar el rumbo en 2027",
-      "source": "LA NACION",
-      "category": "Economía",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_5L6CTbj5ok",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "oKx_51P917E",
-      "title": "¡Grecia Quiroz busca gobernar Michoacán!",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oKx_51P917E",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "SVNxfX29Q8Q",
-      "title": "Bei Überschwemmungen in der DR Kongo sind mindestens 115 Menschen ums Leben gekommen.",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SVNxfX29Q8Q",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "rDdtOd5ugkc",
-      "title": "Why does Christmas dinner make you sleepy? #Christmas #News #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rDdtOd5ugkc",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/8COGk8tvw7M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TfPFp-Q850s",
+      "title": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TfPFp-Q850s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "y_NEtKEZ26Q",
+      "title": "Peter Gabriel raconte sa vision de la musique",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/y_NEtKEZ26Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/O5kbSu3aLks",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jb2Ku_IIoL8",
-      "title": "Sudanese army says it repelled RSF assaults near Ethiopian border amid drone attacks in Gedaref",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jb2Ku_IIoL8",
       "publishedAt": null,
       "durationSeconds": null
     }
