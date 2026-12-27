@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T02:44:17.744Z",
-  "totalArchiveVideos": 16351,
+  "generatedAt": "2026-12-27T03:22:17.973Z",
+  "totalArchiveVideos": 16353,
   "count": 500,
   "videos": [
     {
@@ -1960,6 +1960,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "vbaYO95fv0I",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vbaYO95fv0I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u2Y-k8HSYHw",
+      "title": "Dangerous storms threaten post-holiday rush home",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u2Y-k8HSYHw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qSvgYO6vBlI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kiDAJ83Kmwo",
-      "title": "Lithium battery-powdered device causes fire on flight",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kiDAJ83Kmwo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2rb8wRGT4Fo",
-      "title": "The story behind Magic Johnson’s shopping sprees for families",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2rb8wRGT4Fo",
       "publishedAt": null,
       "durationSeconds": null
     }
