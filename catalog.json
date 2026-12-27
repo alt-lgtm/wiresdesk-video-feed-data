@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T01:30:17.903Z",
-  "totalArchiveVideos": 16343,
+  "generatedAt": "2026-12-27T01:56:18.013Z",
+  "totalArchiveVideos": 16347,
   "count": 500,
   "videos": [
     {
@@ -1975,15 +1975,51 @@
       "durationSeconds": null
     },
     {
-      "id": "lGFkZMY1N2k",
-      "title": "UNA SILLA VACÍA: Las ausencias que dejó el COVID-19 en Navidad",
+      "id": "Bx_nmmxvxeg",
+      "title": "¡El 81% no cumple sus propósitos! ¿Cómo lograr tus metas este 2027?",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lGFkZMY1N2k",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/Bx_nmmxvxeg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lMDBYqbj0_s",
+      "title": "Japão alerta população por causa de forte nevasca",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lMDBYqbj0_s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HPgqPFwFd9o",
+      "title": "New Harry Potter television series sparks full range of emotion",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HPgqPFwFd9o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wwpCEyLZgCM",
+      "title": "Clashes erupt at anti-government protests in Israel | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wwpCEyLZgCM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6Mgp4c49dQs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aebpOEsBBOE",
-      "title": "Sensores e drones monitoram riscos de enchentes e deslizamentos no RS #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aebpOEsBBOE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TjdGWegZtV8",
-      "title": "Palestinian Christians in Gaza pray for peace on Christmas Eve amid war",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TjdGWegZtV8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QIjtbL278Qs",
-      "title": "Fumaça de queimadas encobre Santarém, no Pará, e deixa qualidade do ar em nível péssimo #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QIjtbL278Qs",
       "publishedAt": null,
       "durationSeconds": null
     }
