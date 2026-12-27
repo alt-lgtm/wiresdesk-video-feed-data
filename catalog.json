@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T21:50:27.507Z",
-  "totalArchiveVideos": 16543,
+  "generatedAt": "2026-12-27T22:21:17.975Z",
+  "totalArchiveVideos": 16546,
   "count": 500,
   "videos": [
     {
@@ -1936,6 +1936,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QmiR5coCrmw",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "RUssQwdq7zg",
+      "title": "Times Square reveals 2027 New Year's Eve Ball design",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RUssQwdq7zg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "A9K76F3zchw",
+      "title": "¿CENSURA DESDE PALACIO? Así es el retiro de espacios a periodistas críticos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A9K76F3zchw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qe6HQNbxThY",
+      "title": "Parlamentares dos EUA temem ataque a Cuba",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qe6HQNbxThY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-5YRtcjBGHM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BKKbpwZtjDk",
-      "title": "Rio enfrenta calor extremo, e atendimentos médicos aumentam 31%",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BKKbpwZtjDk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OhvhkxT-uVI",
-      "title": "China ameaça retaliar os EUA se Trump sancionar lei que controla exportação de chips de IA",
-      "source": "g1",
-      "category": "Tecnología",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OhvhkxT-uVI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "V5WaWWVjnIs",
-      "title": "Heiligabend stürzten sich in Florida als Weihnachtsmänner verkleidete Surfer in die Wellen.",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/V5WaWWVjnIs",
       "publishedAt": null,
       "durationSeconds": null
     }
