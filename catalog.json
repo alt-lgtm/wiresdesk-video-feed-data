@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T01:00:17.643Z",
-  "totalArchiveVideos": 16340,
+  "generatedAt": "2026-12-27T01:30:17.903Z",
+  "totalArchiveVideos": 16343,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "RGSegWu-j2Q",
+      "title": "Tempestade deixa 120 mil casas sem energia nos EUA",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RGSegWu-j2Q",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "-dSa_CPyvBQ",
@@ -965,18 +977,6 @@
       "url": "https://www.youtube.com/shorts/HCO7zCMEBqs",
       "publishedAt": "2026-12-25T01:56:29.000Z",
       "durationSeconds": 30
-    },
-    {
-      "id": "1jTW8g5lrJQ",
-      "title": "Esto opina Diego Garrido del voto a favor a la Ley de Rentas Justas en CdMx de Movimiento Ciudadano",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1jTW8g5lrJQ",
-      "publishedAt": "2026-12-25T00:00:02.000Z",
-      "durationSeconds": 33
     },
     {
       "id": "gEVh5CNwj1A",
@@ -1987,15 +1987,27 @@
       "durationSeconds": null
     },
     {
-      "id": "DVKzBAr5Mus",
-      "title": "EL ROMANCE AVANZA: Katy Perry convive con la familia de Justin Trudeau",
-      "source": "Azteca Noticias",
+      "id": "ipx3B-r5Yh8",
+      "title": "Indigenous weavers in Mexico's Oaxaca work to preserve traditions amid environmental threats",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DVKzBAr5Mus",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/ipx3B-r5Yh8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IPqgcUq_b7U",
+      "title": "Israel targets senior Hezbollah figure in strike near Beirut | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IPqgcUq_b7U",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QIjtbL278Qs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EWqTzS2yPQc",
-      "title": "First responders work to rescue driver from flooded car",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EWqTzS2yPQc",
       "publishedAt": null,
       "durationSeconds": null
     }
