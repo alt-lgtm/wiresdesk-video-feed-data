@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T23:00:17.947Z",
-  "totalArchiveVideos": 16552,
+  "generatedAt": "2026-12-27T23:19:17.713Z",
+  "totalArchiveVideos": 16554,
   "count": 500,
   "videos": [
     {
@@ -1924,6 +1924,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nBgpxhNsJzk",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "Qc4qOwxE4I8",
+      "title": "Suspect in semi-truck leads police on 100-mile chase through Tennessee",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Qc4qOwxE4I8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-gpA-i-stl0",
+      "title": "Israeli attacks kill at least 5 Palestinians in Gaza, including 2 children",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-gpA-i-stl0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ACTw3P948vs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zDnaTtC8-Ow",
-      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zDnaTtC8-Ow",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pWmGhM_uUF0",
-      "title": "Ukrainian boy sees his first Christmas tree during holiday ceasefire",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pWmGhM_uUF0",
       "publishedAt": null,
       "durationSeconds": null
     }
