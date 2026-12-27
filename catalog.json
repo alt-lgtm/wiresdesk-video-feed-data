@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-26T23:53:17.734Z",
-  "totalArchiveVideos": 16328,
+  "generatedAt": "2026-12-27T00:30:17.873Z",
+  "totalArchiveVideos": 16333,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,30 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "YWcH5CFQIJQ",
+      "title": "Mato Grosso do Sul ainda tem 45 municípios em situação de emergência #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YWcH5CFQIJQ",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "P_loDGMdVQE",
+      "title": "Chuvas deixam 81 mil pessoas sem energia elétrica no Rio Grande do Sul #g1 #shorts",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P_loDGMdVQE",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "piL6g7PIZls",
@@ -1912,6 +1936,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/87qZD3my7n4",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "YRcmbETS6YE",
+      "title": "Arab bus driver attacked by group of yeshiva Jews | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YRcmbETS6YE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "29NrkmgWHKk",
+      "title": "¡La piñata no tuvo piedad! Le cae toda la harina en la cara durante una posada",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/29NrkmgWHKk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fCenhWjuV1w",
+      "title": "SP: guarda civil comemora atropelamento de suspeitos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fCenhWjuV1w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2IpBVWQk7Yk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mmwqcIlfCXw",
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mmwqcIlfCXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rC8thRY9T0g",
-      "title": "¡SIN GASTAR VACACIONES! Estos son los puentes y días festivos de 2027",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rC8thRY9T0g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mG_wSYIaZ14",
-      "title": "El ritual de Navidad que necesita lentejas y una llave",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mG_wSYIaZ14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qIpzokmQ2l4",
-      "title": "Delta plane slides off runway at Minneapolis airport",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qIpzokmQ2l4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M1JctJwzeTE",
-      "title": "Justiça decreta prisão de responsável por obra ao lado de casa que desabou em SP",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M1JctJwzeTE",
       "publishedAt": null,
       "durationSeconds": null
     }
