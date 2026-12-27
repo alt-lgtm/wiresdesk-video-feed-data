@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T21:30:17.815Z",
-  "totalArchiveVideos": 16540,
+  "generatedAt": "2026-12-27T21:50:27.507Z",
+  "totalArchiveVideos": 16543,
   "count": 500,
   "videos": [
     {
@@ -1939,15 +1939,39 @@
       "durationSeconds": null
     },
     {
-      "id": "FZE_IhAqvs8",
-      "title": "Helicóptero registra resgate de turistas em situação de perigo no mar de Guarujá; veja vídeo",
+      "id": "Zx02niKX4BM",
+      "title": "Sérvia: movimento estudantil proclama vitória presidencial de Radomir Saičić",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Zx02niKX4BM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0iUFtbk-_vI",
+      "title": "Foto mostra Letícia Villar sorrindo com advogados após deixar prisão na Rússia e voltar ao Brasil",
       "source": "g1",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FZE_IhAqvs8",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/0iUFtbk-_vI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LwkN9uTUR88",
+      "title": "Some of the best good news moments of 2026",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LwkN9uTUR88",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/V5WaWWVjnIs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pqecn8XTMsQ",
-      "title": "Why the EU is protecting cash while launching a digital currency | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pqecn8XTMsQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bxpeCWH0MKw",
-      "title": "Several injured in strikes on Ukraine's Zaporizhzhia, authorities say",
-      "source": "Reuters",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bxpeCWH0MKw",
       "publishedAt": null,
       "durationSeconds": null
     }
