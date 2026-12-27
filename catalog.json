@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T10:30:17.757Z",
-  "totalArchiveVideos": 16384,
+  "generatedAt": "2026-12-27T10:52:17.755Z",
+  "totalArchiveVideos": 16386,
   "count": 500,
   "videos": [
     {
@@ -2032,6 +2032,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_Av-vXlz7C0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "CHDhTaOJfvw",
+      "title": "Une nouvelle manifestation à Tel-Aviv",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CHDhTaOJfvw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "K7r-AIpVyXk",
+      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K7r-AIpVyXk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iNqVqw2gW-E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TgyNvb4cdNE",
-      "title": "Ukraine: Hope mixes with widespread skepticism amid Christmas ceasefire | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TgyNvb4cdNE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HgQnXkwTaco",
-      "title": "Uneasy Christmas near Ukraine front line as ceasefire begins. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HgQnXkwTaco",
       "publishedAt": null,
       "durationSeconds": null
     }
