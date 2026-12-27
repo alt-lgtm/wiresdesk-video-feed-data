@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T18:30:27.133Z",
-  "totalArchiveVideos": 16512,
+  "generatedAt": "2026-12-27T19:00:17.907Z",
+  "totalArchiveVideos": 16516,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "ymJJc96GnAY",
+      "title": "Polícia Militar usa agentes químicos para dispersar aglomeração em Jaú; veja vídeo",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ymJJc96GnAY",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "LvST2i6fYNc",
@@ -1888,6 +1900,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/rDdtOd5ugkc",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "yDw7IMiGRJQ",
+      "title": "Câmera registra homem ateando fogo em loja no Rio de Janeiro; dois bombeiros morrem",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yDw7IMiGRJQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rndROhiUfyo",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rndROhiUfyo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "oTaIXJRCnj0",
+      "title": "Video captures landslide in Indonesia",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oTaIXJRCnj0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jb2Ku_IIoL8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jj1LGBMwaIU",
-      "title": "Concerns about AI toys this holiday season",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jj1LGBMwaIU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E2fPjZX2_N4",
-      "title": "Il messaggio di Natale di Re Carlo III: \"Non lasciamo che la tecnologia eclissi la nostra umanità\"",
-      "source": "RaiNews",
-      "category": "Tecnología",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E2fPjZX2_N4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "fEalOzBzC5s",
-      "title": "Coups de feu à Villejuif",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fEalOzBzC5s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jchMt1qfslA",
-      "title": "Uzbekistan honours chess champion Sindarov and sets €430bn GDP target",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jchMt1qfslA",
       "publishedAt": null,
       "durationSeconds": null
     }
