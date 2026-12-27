@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T02:30:17.712Z",
-  "totalArchiveVideos": 16348,
+  "generatedAt": "2026-12-27T02:44:17.744Z",
+  "totalArchiveVideos": 16351,
   "count": 500,
   "videos": [
     {
@@ -1963,27 +1963,39 @@
       "durationSeconds": null
     },
     {
-      "id": "Kf-suPYJ_Ak",
-      "title": "Christmas Eve spacewalk for ISS repair work",
-      "source": "ABC News",
-      "category": "Ciencia",
-      "country": "us",
-      "lang": "en",
+      "id": "XLiwgD4nJwk",
+      "title": "Roupa Nova anuncia aposentadoria dos palcos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Kf-suPYJ_Ak",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/XLiwgD4nJwk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "aZMot4nJvxw",
-      "title": "Trump and first lady participate in NORAD Santa calls",
-      "source": "NBC News",
-      "category": "Política",
+      "id": "RP7uC7a616w",
+      "title": "Sudan-Ethiopia border crossing closed as fighting intensifies and tensions rise",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RP7uC7a616w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Gk1Tydj9rqY",
+      "title": "First responders find multiple stabbing victims in Florida apartment",
+      "source": "CNN",
+      "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aZMot4nJvxw",
-      "publishedAt": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/Gk1Tydj9rqY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2rb8wRGT4Fo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bRYCQGefmWc",
-      "title": "A Christmas message from the International Space Station | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Ciencia",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bRYCQGefmWc",
       "publishedAt": null,
       "durationSeconds": null
     }
