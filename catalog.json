@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T20:00:17.904Z",
-  "totalArchiveVideos": 16528,
+  "generatedAt": "2026-12-27T20:30:17.787Z",
+  "totalArchiveVideos": 16531,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "-8pIdug9xUQ",
+      "title": "Incêndio causado por balão destrói teto de terminal de ônibus na Zona Leste de SP; veja vídeo",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-8pIdug9xUQ",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "_GMGbofkkbE",
@@ -1888,6 +1900,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Exl0OhuHzYQ",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "QAcFL9k2CCY",
+      "title": "El belén viviente de Corbera de Llobregat con más de 60 años de historia",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QAcFL9k2CCY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "IBwN0qUb0T4",
+      "title": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/IBwN0qUb0T4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TaBMWwYHIgc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "AjSoso-xaEs",
-      "title": "Winter storm hits US East Coast on Christmas",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AjSoso-xaEs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jhYl6xGmY3c",
-      "title": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jhYl6xGmY3c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SsfNDRbaGKU",
-      "title": "Pancadaria no Natal: província peruana celebra data com socos e chutes",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SsfNDRbaGKU",
       "publishedAt": null,
       "durationSeconds": null
     }
