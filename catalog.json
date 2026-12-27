@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T01:56:18.013Z",
-  "totalArchiveVideos": 16347,
+  "generatedAt": "2026-12-27T02:30:17.712Z",
+  "totalArchiveVideos": 16348,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/SquQsfk-Aks",
       "publishedAt": "2026-12-26T00:58:18.000Z",
       "durationSeconds": 57
+    },
+    {
+      "id": "dQOuGRWmQdc",
+      "title": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dQOuGRWmQdc",
+      "publishedAt": "2026-12-26",
+      "durationSeconds": null
     },
     {
       "id": "RGSegWu-j2Q",
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/bRYCQGefmWc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6Mgp4c49dQs",
-      "title": "Chuvas em Mato Grosso do Sul deixam quase mil pessoas fora de casa e bloqueiam rodovias #g1 #shorts",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6Mgp4c49dQs",
       "publishedAt": null,
       "durationSeconds": null
     }
