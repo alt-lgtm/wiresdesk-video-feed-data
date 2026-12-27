@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T04:00:17.932Z",
-  "totalArchiveVideos": 16355,
+  "generatedAt": "2026-12-27T04:16:26.943Z",
+  "totalArchiveVideos": 16357,
   "count": 500,
   "videos": [
     {
@@ -1972,6 +1972,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lmxQT_Ox9N0",
       "publishedAt": "2026-12-24",
+      "durationSeconds": null
+    },
+    {
+      "id": "49dL912TNrQ",
+      "title": "Israel releases footage of deadly airstrike in southern Syria | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/49dL912TNrQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dkK0Xkp3Dbk",
+      "title": "Cubans on edge after U.S. warships spotted",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dkK0Xkp3Dbk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/tupFqWwF2as",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "p-L9n56LtIc",
-      "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p-L9n56LtIc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qHrfuZ-yrKE",
-      "title": "Conector atascado complica caminata espacial para reparar falla térmica #shorts",
-      "source": "EL PAÍS",
-      "category": "Ciencia",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qHrfuZ-yrKE",
       "publishedAt": null,
       "durationSeconds": null
     }
