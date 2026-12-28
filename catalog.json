@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T22:00:17.718Z",
-  "totalArchiveVideos": 17004,
+  "generatedAt": "2026-12-28T22:30:27.011Z",
+  "totalArchiveVideos": 17007,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "5xtL-sQiXTQ",
+      "title": "Super Niño: se complica la situación en el Litoral con inundaciones que no dan tregua",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5xtL-sQiXTQ",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "eLg3TPBd3UY",
+      "title": "Partout dans le monde, des rassemblements en soutien à Cuba",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eLg3TPBd3UY",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "wGu4liClfTE",
@@ -1936,6 +1960,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jZZ6zKEJ11Q",
       "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "HPz8K27EIOc",
+      "title": "Congressional backlash to strikes on Cuba",
+      "source": "ABC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HPz8K27EIOc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/f1YY_-DwNCg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kFnWFVRugyg",
-      "title": "Concerto de Tiakola em Yaoundé termina em tragédia com 21 mortes",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kFnWFVRugyg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UPGRT-cqgmo",
-      "title": "Heavy fighting in Taiz marks critical phase in Yemen’s War",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UPGRT-cqgmo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bWfiOZUFN5o",
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bWfiOZUFN5o",
       "publishedAt": null,
       "durationSeconds": null
     }
