@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T02:00:17.990Z",
-  "totalArchiveVideos": 16568,
+  "generatedAt": "2026-12-28T02:22:27.058Z",
+  "totalArchiveVideos": 16571,
   "count": 500,
   "videos": [
     {
@@ -1903,15 +1903,39 @@
       "durationSeconds": null
     },
     {
-      "id": "kt46GZ6WKQs",
-      "title": "Pope Leo Warns of A.I. Risks in Christmas Message",
-      "source": "The New York Times",
+      "id": "LNJJ1jcgnqU",
+      "title": "Somalia 2026: Political divisions and security challenges deepen",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kt46GZ6WKQs",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/LNJJ1jcgnqU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pZG52hawuMg",
+      "title": "Three explosions in Beirut's southern suburbs | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pZG52hawuMg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Gwb2xHGNwhg",
+      "title": "Bombeiro passa mal durante combate a incêndio em loja no Méier, no Rio de Janeiro",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Gwb2xHGNwhg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CMff9F5TOsk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DXaPFbyt930",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DXaPFbyt930",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dnNykXBiWbU",
-      "title": "Projeto propõe extinguir notas de R$ 50, R$ 100 e R$ 200",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dnNykXBiWbU",
       "publishedAt": null,
       "durationSeconds": null
     }
