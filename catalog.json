@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T07:30:17.686Z",
-  "totalArchiveVideos": 16589,
+  "generatedAt": "2026-12-28T08:00:27.818Z",
+  "totalArchiveVideos": 16591,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "TfIcS4OfB78",
+      "title": "Proteste in Tel Aviv: Mehr als 120 Verletzte | #isreal #telaviv #ausschreitungen",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TfIcS4OfB78",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "uOutcyVSAJg",
@@ -161,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "kzoth18mYc4",
+      "title": "#ÚltimaHora | Donald Trump anuncia un ataque militar de Estados Unidos contra Cuba",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kzoth18mYc4",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "gYyIpbcpfxI",
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LpuMERTmDcs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QztRyz-N-Ic",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QztRyz-N-Ic",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uRJZY2BEAQo",
-      "title": "At least 19 killed in Nigeria stampede at Christmas event",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uRJZY2BEAQo",
       "publishedAt": null,
       "durationSeconds": null
     }
