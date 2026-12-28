@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T09:00:27.298Z",
-  "totalArchiveVideos": 16602,
+  "generatedAt": "2026-12-28T09:30:17.661Z",
+  "totalArchiveVideos": 16609,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "xR3Y-Jb39ew",
+      "title": "TRUMP ATACA CUBA: Estados Unidos advierte sobre una ofensiva aún más severa",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xR3Y-Jb39ew",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "eIf2OWUP8-4",
@@ -1759,18 +1771,6 @@
       "durationSeconds": null
     },
     {
-      "id": "4Ulad39sOkA",
-      "title": "¡México supera a la IA! El “Tamal Klein” que causó sensación en Navidad",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4Ulad39sOkA",
-      "publishedAt": "2026-12-25T23:10:00.000Z",
-      "durationSeconds": 21
-    },
-    {
       "id": "gEVh5CNwj1A",
       "title": "Estados Unidos: aeroporto de Filadélfia cria balcão para ‘despachar’ bagagem emocional",
       "source": "Euronews Português",
@@ -1891,27 +1891,75 @@
       "durationSeconds": null
     },
     {
-      "id": "kWzD4HsXxxs",
-      "title": "Notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação; entenda a proposta | CNN Brasil",
-      "source": "CNN Brasil",
+      "id": "DPHmu-c8GRg",
+      "title": "Cuba: les premières images du bombardement américain sur le port de La Havane",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kWzD4HsXxxs",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/DPHmu-c8GRg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "cIeUFNTgcbc",
-      "title": "Veja os destaques do #JornalNacional desta sexta-feira, 25 de dezembro",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "0-ute9YjCyY",
+      "title": "U.S. launches ‘precision’ strike against Cuba",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cIeUFNTgcbc",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/0-ute9YjCyY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "emb1makHIDU",
+      "title": "Ousted Bangladesh PM Hasina denied entry to her homeland | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/emb1makHIDU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VhQgnqVVyFU",
+      "title": "El movimiento estudiantil conquista la Presidencia de Serbia",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VhQgnqVVyFU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "d3XC-Cf8IGE",
+      "title": "Duma Boko: the Botswanan leader stabilising 40 years of misrule",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/d3XC-Cf8IGE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Vq7Qg3ATrhM",
+      "title": "Irán condena el ataque estadounidense contra Cuba #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Vq7Qg3ATrhM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0XJu8W4WSrU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BiTiT5FF03A",
-      "title": "Excesso de chuva causa falta d'água: enchente atinge captação, e Dourados (MS) tem racionamento",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BiTiT5FF03A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XaJ8JWP8sn8",
-      "title": "King Charles warns of technology’s potential for harm in his Christmas message | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XaJ8JWP8sn8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Fu0gwRupflw",
-      "title": "Sudan's army says RSF attacked from Ethiopia as heavy fighting hits Gedaref border crossing",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Fu0gwRupflw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aLIE_JB8nYY",
-      "title": "Heavy rain caused Hudson River to overflow in upstate New York",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aLIE_JB8nYY",
       "publishedAt": null,
       "durationSeconds": null
     }
