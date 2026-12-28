@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T05:30:18.125Z",
-  "totalArchiveVideos": 16578,
+  "generatedAt": "2026-12-28T06:00:17.886Z",
+  "totalArchiveVideos": 16580,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "LSkl0ipFS4Q",
+      "title": "AUSTERIDAD DE DISEÑADOR: Jesús Ernesto López y el contraste con el discurso de AMLO",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LSkl0ipFS4Q",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "8XHGi9ZrsTU",
@@ -1891,27 +1903,15 @@
       "durationSeconds": null
     },
     {
-      "id": "t5bln5bg1Sw",
-      "title": "¡Falsos policías con tenis montaron un retén para asaltar tráileres!",
-      "source": "Azteca Noticias",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
+      "id": "QVQ1N7TG-QM",
+      "title": "Hundreds mourn Hezbollah commander killed in Israeli strike",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/t5bln5bg1Sw",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "vY4yIB-J_QA",
-      "title": "Veja os destaques do #g1em1minuto desta sexta-feira, 25 de dezembro. #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vY4yIB-J_QA",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/QVQ1N7TG-QM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
