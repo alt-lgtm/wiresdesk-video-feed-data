@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T06:00:17.886Z",
-  "totalArchiveVideos": 16580,
+  "generatedAt": "2026-12-28T07:00:27.000Z",
+  "totalArchiveVideos": 16584,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "JBCVsQWGSTA",
+      "title": "Drivers warned to slow down for horses as deaths increase",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JBCVsQWGSTA",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "LSkl0ipFS4Q",
@@ -1900,6 +1912,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2heJx1dtQ0o",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "r4oYJp2O_2Q",
+      "title": "Serbia's Radomir Saicic wins presidential vote",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r4oYJp2O_2Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FIR5gN1MORw",
+      "title": "Residents flee flooded homes in Paraguay as river rises to a record level | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FIR5gN1MORw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "B5b2y-4J6n8",
+      "title": "From longevity mirrors to robotic surgeons: The new tech changing healthcare in 2026",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/B5b2y-4J6n8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/27fftamogok",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Crcq2mtV0gI",
-      "title": "États-Unis: un semi-remorque volé entraîne la police dans une course-poursuite",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Crcq2mtV0gI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "T6XRMBFb5Xo",
-      "title": "L'A69 boudée par les automobilistes",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T6XRMBFb5Xo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VJVnBOqxbtM",
-      "title": "Club de lectura con Jacobo García, autor de 'Años luz' | EL PAÍS",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VJVnBOqxbtM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e2I0NMOr-DQ",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e2I0NMOr-DQ",
       "publishedAt": null,
       "durationSeconds": null
     }
