@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T13:30:24.203Z",
-  "totalArchiveVideos": 16745,
+  "generatedAt": "2026-12-28T14:00:17.911Z",
+  "totalArchiveVideos": 16753,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,66 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "bfIn3GeesP4",
+      "title": "Un residente de La Habana contó como fue el ataque de EE.UU. a la capital de Cuba",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bfIn3GeesP4",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "sYseFf0CKOY",
+      "title": "En Miami, los cubanos festejaron el ataque de EE.UU",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sYseFf0CKOY",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "06OK4mf0auI",
+      "title": "Kubańczycy świętują na ulicach Miami #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/06OK4mf0auI",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "hlCbaLInSPA",
+      "title": "Colpito un deposito militare a L'Avana",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hlCbaLInSPA",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "k8trTrQC-5Q",
+      "title": "Los cubanos de Miami celebran el ataque de EE.UU a la Habana",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k8trTrQC-5Q",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "ZkkuKoC7Glk",
@@ -1852,6 +1912,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/bxVAqPyWeIo",
       "publishedAt": "2026-12-26",
+      "durationSeconds": null
+    },
+    {
+      "id": "nj9B6f9sizE",
+      "title": "La reacción de los cubanos tras el ataque de Estados Unidos a La Habana",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nj9B6f9sizE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "yUW66T3fHmU",
+      "title": "Así se vivió en La Habana el ataque de Estados Unidos",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yUW66T3fHmU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QY7AAS-hlU8",
+      "title": "Embaixada dos EUA em Cuba alerta americanos: ‘Informe amigos e familiares sobre sua segurança’",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QY7AAS-hlU8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/d9RM2tLmCp4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pr_EylJYDXA",
-      "title": "Zelenski: \"Podría haber un ataque masivo antes de Año Nuevo\" #ucrania",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pr_EylJYDXA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "D1-oMsR6Daw",
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D1-oMsR6Daw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YAAX_gdaC18",
-      "title": "¡Arde tianguis navideño! Explota pirotecnia y desata FUERTE incendio en Palmarito Tochapan",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YAAX_gdaC18",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SEx5UonxEl0",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SEx5UonxEl0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oV3lvrutBdU",
-      "title": "Subastan el icónico vestido de la venganza",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oV3lvrutBdU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dWHH9mBSGys",
-      "title": "Lorca, homosexual en su época, en La Comentada con Manuel F. Reina | RTVE Noticias",
-      "source": "RTVE Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dWHH9mBSGys",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KhsB-tRpiuM",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KhsB-tRpiuM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HB4g553zXA4",
-      "title": "Österreich: Schneefall sorgt für Lawinengefahr | #österreich #lawinen #zdf",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HB4g553zXA4",
       "publishedAt": null,
       "durationSeconds": null
     }
