@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-27T23:19:17.713Z",
-  "totalArchiveVideos": 16554,
+  "generatedAt": "2026-12-28T00:30:18.017Z",
+  "totalArchiveVideos": 16558,
   "count": 500,
   "videos": [
+    {
+      "id": "tm75LGwwqcg",
+      "title": "Temperatura dentro de loja que pegou fogo no Rio pode chegar a 800 °C, conta porta-voz dos Bombeiros",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
+      "publishedAt": "2026-12-28T00:04:09.000Z",
+      "durationSeconds": 49
+    },
     {
       "id": "uOutcyVSAJg",
       "title": "Abascal cree que habrá investidura hacia el 11 de enero: el nuevo Gobierno está ya muy próximo",
@@ -137,6 +149,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "OLnrFPhQzhA",
+      "title": "Prendieron bengalas en un estadio cerrado en una final de básquetbol de Turquía: la suspendieron",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OLnrFPhQzhA",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "D1cIwyP2gEk",
@@ -1915,15 +1939,27 @@
       "durationSeconds": null
     },
     {
-      "id": "nBgpxhNsJzk",
-      "title": "How can you tell if your wrapping paper is recyclable? #BBCNews",
-      "source": "BBC News",
+      "id": "h5zBDibmb6E",
+      "title": "India’s young female protesters fighting for change | 101 East #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nBgpxhNsJzk",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/h5zBDibmb6E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tMsyHdUxNIg",
+      "title": "Argentina's $1 billion gold mystery | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tMsyHdUxNIg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yMY1CcrkqZs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rWsxKqT1lQY",
-      "title": "\"¡Feliz Navidad!\": el papa León XIV dio su misa en la Basílica de San Pedro y saludó en 10 idiomas",
-      "source": "LA NACION",
-      "category": "Salud",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rWsxKqT1lQY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XJn9xTvUOKg",
-      "title": "Televisão, vestido de noiva e dentadura: o que passageiros esquecem em rodoviária e aeroporto",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XJn9xTvUOKg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ACTw3P948vs",
-      "title": "Fumaça de incêndios: Santarém tem ar em nível péssimo e quase 1,2 mil atendimentos por intoxicação",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ACTw3P948vs",
       "publishedAt": null,
       "durationSeconds": null
     }
