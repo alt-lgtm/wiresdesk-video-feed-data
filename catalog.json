@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T00:56:27.027Z",
-  "totalArchiveVideos": 16561,
+  "generatedAt": "2026-12-28T01:30:17.663Z",
+  "totalArchiveVideos": 16564,
   "count": 500,
   "videos": [
     {
@@ -149,6 +149,30 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "gOQaytvHxr0",
+      "title": "Polícia prende suspeito de atear fogo em loja no RJ",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gOQaytvHxr0",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "1anhzMvgQaU",
+      "title": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1anhzMvgQaU",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "OLnrFPhQzhA",
@@ -1591,18 +1615,6 @@
       "durationSeconds": 21
     },
     {
-      "id": "RqhLl20Q-ig",
-      "title": "Influenciador disse em vídeo que sairia sem capacete horas antes de morrer em batida de motos em SP",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RqhLl20Q-ig",
-      "publishedAt": "2026-12-25T19:14:04.000Z",
-      "durationSeconds": 59
-    },
-    {
       "id": "gEVh5CNwj1A",
       "title": "Estados Unidos: aeroporto de Filadélfia cria balcão para ‘despachar’ bagagem emocional",
       "source": "Euronews Português",
@@ -1912,6 +1924,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5iLG3oV8Oeo",
       "publishedAt": "2026-12-25",
+      "durationSeconds": null
+    },
+    {
+      "id": "XmgsdxMRsuI",
+      "title": "MÉXICO BAJO HECHIZO: La locura por el K-pop que marcó 2026",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XmgsdxMRsuI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1HqEes3tQo4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FPa2ORI5MqM",
-      "title": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FPa2ORI5MqM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w7psVB1wcO8",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w7psVB1wcO8",
       "publishedAt": null,
       "durationSeconds": null
     }
