@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T08:30:18.071Z",
-  "totalArchiveVideos": 16597,
+  "generatedAt": "2026-12-28T09:00:27.298Z",
+  "totalArchiveVideos": 16602,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "eIf2OWUP8-4",
+      "title": "Más del 90 % de los envíos mundiales de robots humanoides proceden de China",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eIf2OWUP8-4",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "hjJOZKvcqaE",
@@ -1903,27 +1915,51 @@
       "durationSeconds": null
     },
     {
-      "id": "XSHQYgjCdKs",
-      "title": "Au moins deux explosions entendues à Kiev peu après la fin de la trêve de Noël",
-      "source": "BFMTV",
+      "id": "sDeiigQ5e9c",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XSHQYgjCdKs",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/sDeiigQ5e9c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "Ypjcwm0M_Tw",
-      "title": "How Ukrainians celebrated Christmas during brief ceasefire",
-      "source": "CNN",
+      "id": "-shu6JpAKwI",
+      "title": "Schweres Unglück in Leverkusen: Suche nach Verschütteten | #leverkusen #einsturz #zdfheute",
+      "source": "ZDFheute",
       "category": "Actualidad",
-      "country": "us",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-shu6JpAKwI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "V0GVRJi0Xq0",
+      "title": "Can Europe catch up in space? | DW News",
+      "source": "DW News",
+      "category": "Ciencia",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ypjcwm0M_Tw",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/V0GVRJi0Xq0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YO8Pye6um4U",
+      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YO8Pye6um4U",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/aLIE_JB8nYY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7Ef8fjgOhwo",
-      "title": "Prefeito do RJ explica que fornecedora de caminhões de lixo não estava entregando veículos",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7Ef8fjgOhwo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uj9f6sVId_A",
-      "title": "Turning migration tragedies into hope in Senegal | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uj9f6sVId_A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "oRk_oLqgVv8",
-      "title": "🏈 Superman actor David Corenswet plays another hero in 'Mr. Irrelevant'",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oRk_oLqgVv8",
       "publishedAt": null,
       "durationSeconds": null
     }
