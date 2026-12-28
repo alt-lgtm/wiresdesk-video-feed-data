@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T03:00:27.829Z",
-  "totalArchiveVideos": 16573,
+  "generatedAt": "2026-12-28T03:30:17.681Z",
+  "totalArchiveVideos": 16574,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "ONFkIMIbTfo",
+      "title": "Hezbollah supporters mourn military chief killed in Israeli strike",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ONFkIMIbTfo",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "p6G_4WKBVLM",
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_MhCPMDcSKs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gMaE-wzFXpQ",
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gMaE-wzFXpQ",
       "publishedAt": null,
       "durationSeconds": null
     }
