@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-28T07:00:27.000Z",
-  "totalArchiveVideos": 16584,
+  "generatedAt": "2026-12-28T07:30:17.686Z",
+  "totalArchiveVideos": 16589,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/zqsIINWreIk",
       "publishedAt": "2026-12-27T05:50:25.000Z",
       "durationSeconds": 36
+    },
+    {
+      "id": "gYyIpbcpfxI",
+      "title": "Russia and Ukraine resume attacks after Christmas truce | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gYyIpbcpfxI",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": null
     },
     {
       "id": "JBCVsQWGSTA",
@@ -1891,27 +1903,51 @@
       "durationSeconds": null
     },
     {
-      "id": "K0atXS9Qj2M",
-      "title": "Guerre en Ukraine: ces quatre soldats ukrainiens sont restés coupés du monde pendant 320 jours",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K0atXS9Qj2M",
-      "publishedAt": "2026-12-25",
-      "durationSeconds": null
-    },
-    {
-      "id": "2heJx1dtQ0o",
-      "title": "Ukrainians celebrate Christmas amid fragile truce with Russia | DW News",
-      "source": "DW News",
+      "id": "7KH-hbKDNuk",
+      "title": "🎈Snoopy and McDull take over Hong Kong waterfront",
+      "source": "Reuters",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2heJx1dtQ0o",
-      "publishedAt": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/7KH-hbKDNuk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NQDVFHwnZEA",
+      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NQDVFHwnZEA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "hv91HDiAZxA",
+      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/hv91HDiAZxA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "c_66MEC2ViM",
+      "title": "Israeli air strike interrupts live report in eastern Lebanon | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c_66MEC2ViM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/uRJZY2BEAQo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sAyvpiqL6Uc",
-      "title": "Christmas storm causes holiday travel chaos",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sAyvpiqL6Uc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3Qxsno-Lolk",
-      "title": "Finland’s president says Russia ‘highly likely’ to have fired downed cruise missile",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3Qxsno-Lolk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "27fftamogok",
-      "title": "Riders convocan una huelga el día de Navidad para \"visibilizar la precariedad del sector\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/27fftamogok",
       "publishedAt": null,
       "durationSeconds": null
     }
