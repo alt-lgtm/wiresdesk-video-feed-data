@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T06:25:18.079Z",
-  "totalArchiveVideos": 17090,
+  "generatedAt": "2026-12-29T06:51:17.951Z",
+  "totalArchiveVideos": 17092,
   "count": 500,
   "videos": [
     {
@@ -1807,15 +1807,27 @@
       "durationSeconds": null
     },
     {
-      "id": "kzoth18mYc4",
-      "title": "#ÚltimaHora | Donald Trump anuncia un ataque militar de Estados Unidos contra Cuba",
-      "source": "Azteca Noticias",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
+      "id": "coxIGVcnUj4",
+      "title": "Ballerina Farm recalls food products over botulism risk",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kzoth18mYc4",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/coxIGVcnUj4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wMK0V9sx9ms",
+      "title": "Cuba, la farsa dei droni di Trump",
+      "source": "Fanpage.it",
+      "category": "Política",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wMK0V9sx9ms",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Xux3TeCQbuU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rkXCYRhL1ow",
-      "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rkXCYRhL1ow",
       "publishedAt": null,
       "durationSeconds": null
     }
