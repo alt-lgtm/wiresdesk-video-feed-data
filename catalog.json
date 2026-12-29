@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T05:00:25.794Z",
-  "totalArchiveVideos": 17080,
+  "generatedAt": "2026-12-29T05:30:17.891Z",
+  "totalArchiveVideos": 17086,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/q5G1RB_bYwU",
       "publishedAt": "2026-12-28T10:24:27.000Z",
       "durationSeconds": 110
+    },
+    {
+      "id": "iXy7V5DIS6A",
+      "title": "¡32 bombazos en Cuba! Estados Unidos destruye drones y Trump en alerta por misiles",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iXy7V5DIS6A",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "z_MtE6psAS8",
+      "title": "¡Cuba rompe con Estados Unidos! Díaz-Canel descarta represalias y convoca movilización",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z_MtE6psAS8",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "awpbfAdWt4g",
@@ -1795,15 +1819,51 @@
       "durationSeconds": null
     },
     {
-      "id": "JBCVsQWGSTA",
-      "title": "Drivers warned to slow down for horses as deaths increase",
-      "source": "Sky News",
+      "id": "jVRB3BgpIwM",
+      "title": "Thousands march in Havana to condemn US military strikes | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jVRB3BgpIwM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4pNJgnWM59A",
+      "title": "La cuisine allemande a aussi de quoi faire rêver !",
+      "source": "Franceinfo",
       "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4pNJgnWM59A",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Rl1YV-Giyqo",
+      "title": "CCTV footage shows moment of US strike on Cuba. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JBCVsQWGSTA",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/Rl1YV-Giyqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wCSPr0j9MF8",
+      "title": "US strikes on Cuba deepen fear, uncertainty amid blackouts and shortages",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wCSPr0j9MF8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NQDVFHwnZEA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hv91HDiAZxA",
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hv91HDiAZxA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "c_66MEC2ViM",
-      "title": "Israeli air strike interrupts live report in eastern Lebanon | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c_66MEC2ViM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "r4oYJp2O_2Q",
-      "title": "Serbia's Radomir Saicic wins presidential vote",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r4oYJp2O_2Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FIR5gN1MORw",
-      "title": "Residents flee flooded homes in Paraguay as river rises to a record level | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FIR5gN1MORw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "B5b2y-4J6n8",
-      "title": "From longevity mirrors to robotic surgeons: The new tech changing healthcare in 2026",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B5b2y-4J6n8",
       "publishedAt": null,
       "durationSeconds": null
     }
