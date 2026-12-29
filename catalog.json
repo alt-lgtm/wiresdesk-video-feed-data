@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T04:00:17.953Z",
-  "totalArchiveVideos": 17070,
+  "generatedAt": "2026-12-29T04:25:17.947Z",
+  "totalArchiveVideos": 17077,
   "count": 500,
   "videos": [
     {
@@ -89,18 +89,6 @@
       "url": "https://www.youtube.com/shorts/q5G1RB_bYwU",
       "publishedAt": "2026-12-28T10:24:27.000Z",
       "durationSeconds": 110
-    },
-    {
-      "id": "fnaeUlMkWWA",
-      "title": "Yosemite transforms into winter wonderland in timelapse video",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/fnaeUlMkWWA",
-      "publishedAt": "2026-12-28T02:54:13.000Z",
-      "durationSeconds": 33
     },
     {
       "id": "kOzSaAN0FxA",
@@ -1831,27 +1819,87 @@
       "durationSeconds": null
     },
     {
-      "id": "_qZuE7M12Mc",
-      "title": "Serbia’s student-backed candidate set to win presidential election | DW News",
-      "source": "DW News",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_qZuE7M12Mc",
-      "publishedAt": "2026-12-27",
-      "durationSeconds": null
-    },
-    {
-      "id": "ONFkIMIbTfo",
-      "title": "Hezbollah supporters mourn military chief killed in Israeli strike",
+      "id": "iZzChcc9Gsk",
+      "title": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
       "source": "CNN",
       "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ONFkIMIbTfo",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/iZzChcc9Gsk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-5WpkfQ9tSE",
+      "title": "Cuba rejects US pressure as Trump threatens further action | DW News",
+      "source": "DW News",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-5WpkfQ9tSE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RmRxTK6dE8M",
+      "title": "Protests erupt worldwide after US strikes on Cuba | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RmRxTK6dE8M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kn67-UUgZqw",
+      "title": "Protesters across U.S. rally against airstrikes in Cuba",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kn67-UUgZqw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wzDkQTLFnmo",
+      "title": "Jesús Ernesto López, hijo de AMLO, fue captado en una boutique de lujo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wzDkQTLFnmo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qFZQqhSECKw",
+      "title": "Jennifer Welch says the right tried to get her canceled",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qFZQqhSECKw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "edMlKW8pBfc",
+      "title": "Bomb cyclone wreaks havoc in the Northeast",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/edMlKW8pBfc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QVQ1N7TG-QM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "S3gF11iQLRc",
-      "title": "Red rebellion: Fans protest as United climb off bottom of table | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S3gF11iQLRc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-MtpWCYLy7I",
-      "title": "Storms on both U.S. coasts threaten post-holiday travel",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-MtpWCYLy7I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dQQJuGTq9_A",
-      "title": "Alleged patient charged in brutal attack on Virginia doctor",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dQQJuGTq9_A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LNJJ1jcgnqU",
-      "title": "Somalia 2026: Political divisions and security challenges deepen",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LNJJ1jcgnqU",
       "publishedAt": null,
       "durationSeconds": null
     }
