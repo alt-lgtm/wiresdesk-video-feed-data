@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T04:25:17.947Z",
-  "totalArchiveVideos": 17077,
+  "generatedAt": "2026-12-29T05:00:25.794Z",
+  "totalArchiveVideos": 17080,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/q5G1RB_bYwU",
       "publishedAt": "2026-12-28T10:24:27.000Z",
       "durationSeconds": 110
+    },
+    {
+      "id": "awpbfAdWt4g",
+      "title": "#CierraTuDía | Murió Ana Gabriela Amato, esposa del futbolista Julián Quiñones",
+      "source": "Azteca Noticias",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/awpbfAdWt4g",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "kOzSaAN0FxA",
@@ -1795,27 +1807,27 @@
       "durationSeconds": null
     },
     {
-      "id": "LSkl0ipFS4Q",
-      "title": "AUSTERIDAD DE DISEÑADOR: Jesús Ernesto López y el contraste con el discurso de AMLO",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "id": "Owwtf25avx4",
+      "title": "What's next after US strikes on Cuba? #Cuba #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LSkl0ipFS4Q",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/Owwtf25avx4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "8XHGi9ZrsTU",
-      "title": "Franceinfood : En Italie, pour les fêtes, on ne mange pas \"maigre\" !",
-      "source": "Franceinfo",
+      "id": "a9fLW0UFfJI",
+      "title": "Athens lights up the sky with wishes for 2027",
+      "source": "NBC News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8XHGi9ZrsTU",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/a9fLW0UFfJI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/B5b2y-4J6n8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QVQ1N7TG-QM",
-      "title": "Hundreds mourn Hezbollah commander killed in Israeli strike",
-      "source": "Reuters",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QVQ1N7TG-QM",
       "publishedAt": null,
       "durationSeconds": null
     }
