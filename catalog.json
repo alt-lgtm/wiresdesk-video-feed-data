@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T06:51:17.951Z",
-  "totalArchiveVideos": 17092,
+  "generatedAt": "2026-12-29T07:26:25.492Z",
+  "totalArchiveVideos": 17094,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/e68IJxqJZeQ",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "pIzWuZNrAo4",
+      "title": "Nepal nach der Sturzflut #nepal #nachrichten",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pIzWuZNrAo4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aD0la-SKIvQ",
+      "title": "Thousands of Cubans march in Havana to oppose US attack",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aD0la-SKIvQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wGfnmjwksQk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wxdsL7J8itU",
-      "title": "Ousted Bangladesh Prime Minister Sheikh Hasina arrives at India-Bangladesh border",
-      "source": "Reuters",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wxdsL7J8itU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Xux3TeCQbuU",
-      "title": "Cuba: les États-Unis ont mené une \"frappe de précision\" sur le port de La Havane, annonce Trump",
-      "source": "BFMTV",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xux3TeCQbuU",
       "publishedAt": null,
       "durationSeconds": null
     }
