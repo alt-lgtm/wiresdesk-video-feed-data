@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T02:00:17.840Z",
-  "totalArchiveVideos": 17053,
+  "generatedAt": "2026-12-29T02:30:17.970Z",
+  "totalArchiveVideos": 17060,
   "count": 500,
   "videos": [
     {
@@ -103,16 +103,40 @@
       "durationSeconds": 33
     },
     {
-      "id": "tm75LGwwqcg",
-      "title": "Temperatura dentro de loja que pegou fogo no Rio pode chegar a 800 °C, conta porta-voz dos Bombeiros",
+      "id": "HZpuIMRGYGg",
+      "title": "Ataque dos EUA a Cuba amplia divisão na América Latina, diz professora da Unifesp",
       "source": "GloboNews",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
-      "publishedAt": "2026-12-28T00:04:09.000Z",
-      "durationSeconds": 49
+      "url": "https://www.youtube.com/shorts/HZpuIMRGYGg",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "PrWmzOyDwbI",
+      "title": "Após pedido de Rússia e China, ONU fará reunião de emergência sobre Cuba nesta terça-feira (29)",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PrWmzOyDwbI",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "7FVD_MbqjUo",
+      "title": "Festival na Espanha transforma disputa política em guerra de ovos e farinha",
+      "source": "GloboNews",
+      "category": "Cultura",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7FVD_MbqjUo",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "0zDGx4ijFls",
@@ -1831,15 +1855,51 @@
       "durationSeconds": null
     },
     {
-      "id": "OLnrFPhQzhA",
-      "title": "Prendieron bengalas en un estadio cerrado en una final de básquetbol de Turquía: la suspendieron",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "id": "eggdG2xCMPM",
+      "title": "Cubans protest against US military strike in Havana",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OLnrFPhQzhA",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/eggdG2xCMPM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mCU1xxt8WFU",
+      "title": "Powerful nor’easter threatens year-end travel",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mCU1xxt8WFU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FwoFVfNwgLA",
+      "title": "Did US strikes on Cuba violate international law? | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FwoFVfNwgLA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OFPkeTik_Ck",
+      "title": "'Terrible experience' - Cubans describe moment of US strike. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OFPkeTik_Ck",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/S1rGyl4NdPY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hm7Xo10HRFA",
-      "title": "Véspera de Natal foi a mais quente já registrada em 291 cidades do Brasil, incluindo 16 capitais",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hm7Xo10HRFA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ccGMpXrcceM",
-      "title": "Serbia’s Saicic set to win presidential vote | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ccGMpXrcceM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "h5zBDibmb6E",
-      "title": "India’s young female protesters fighting for change | 101 East #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/h5zBDibmb6E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tMsyHdUxNIg",
-      "title": "Argentina's $1 billion gold mystery | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tMsyHdUxNIg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Qc4qOwxE4I8",
-      "title": "Suspect in semi-truck leads police on 100-mile chase through Tennessee",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Qc4qOwxE4I8",
       "publishedAt": null,
       "durationSeconds": null
     }
