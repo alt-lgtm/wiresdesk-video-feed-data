@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T00:30:17.665Z",
-  "totalArchiveVideos": 17034,
+  "generatedAt": "2026-12-29T01:00:17.693Z",
+  "totalArchiveVideos": 17039,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "RGxPDx1P-VQ",
+      "title": "Camioneta sin freno de mano avanzó en reversa y embistió a un adulto mayor",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RGxPDx1P-VQ",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "P5UdyMBT6f8",
+      "title": "Lawyers for Elizabeth Holmes head to court over attempt to throw out conviction",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P5UdyMBT6f8",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "x8BGtJ1oGjY",
@@ -1831,39 +1855,39 @@
       "durationSeconds": null
     },
     {
-      "id": "prDMXcJmQbI",
-      "title": "Bombeiros mortos em incêndio no Méier tentavam resgatar invasor de loja, diz subcomandante",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/prDMXcJmQbI",
-      "publishedAt": "2026-12-27",
-      "durationSeconds": null
-    },
-    {
-      "id": "5TQWr9wyHSE",
-      "title": "At least 21 killed in Cameroon concert crush | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
+      "id": "kZ9l7INMGSY",
+      "title": "Exiled Cuban dissident says his heart is still in Cuba after US strikes",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5TQWr9wyHSE",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/kZ9l7INMGSY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "aSOxRRjRA0s",
-      "title": "¡Agua que se congela en segundos! El fenómeno que sorprende a turistas en China a -40 grados",
+      "id": "BtrxakOps80",
+      "title": "Sin libertad ni prensa libre, el sistema militar mantiene Cuba en crisis de comida y salud",
       "source": "Azteca Noticias",
-      "category": "Actualidad",
+      "category": "Salud",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aSOxRRjRA0s",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/BtrxakOps80",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "U_M7Mq8J4OI",
+      "title": "Trump ordena ataque a Cuba, Sheinbaum lo condena y él responde con amenaza a México",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/U_M7Mq8J4OI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LwkN9uTUR88",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lpNALxnDkoM",
-      "title": "🧸 Estos son los juguetes más sorprendentes de estas Navidades",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lpNALxnDkoM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lzTpEh_H7Vc",
-      "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
-      "source": "Euronews English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lzTpEh_H7Vc",
       "publishedAt": null,
       "durationSeconds": null
     }
