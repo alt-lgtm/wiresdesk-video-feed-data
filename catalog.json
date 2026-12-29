@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T03:00:17.961Z",
-  "totalArchiveVideos": 17064,
+  "generatedAt": "2026-12-29T03:30:27.731Z",
+  "totalArchiveVideos": 17067,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/fnaeUlMkWWA",
       "publishedAt": "2026-12-28T02:54:13.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "ErIwV1BhDmk",
+      "title": "Video shows moment of US strikes on Cuba",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ErIwV1BhDmk",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "BlhQz32E5-k",
@@ -1840,6 +1852,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/p6G_4WKBVLM",
       "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "9K34JxJjPWI",
+      "title": "ONU condena ataque de precisión de EU a Cuba y pide evitar escalada militar",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9K34JxJjPWI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0abReA39Rm0",
+      "title": "Trump defends US strikes on Cuba as Havana cuts diplomatic ties",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0abReA39Rm0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Gwb2xHGNwhg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9ydVORcaPxY",
-      "title": "CUATRO GRANDES DESEOS: Ricardo B. Salinas Pliego comparte su mensaje para México en 2027",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9ydVORcaPxY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JuJv3XaMGN0",
-      "title": "BAJO TONELADAS DE TIERRA: Buscan sobrevivientes tras explosión en mina clandestina de India",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JuJv3XaMGN0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BP9wAK6KZOg",
-      "title": "Sudan declares Ethiopia an 'aggressor state' over cross-border attacks",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BP9wAK6KZOg",
       "publishedAt": null,
       "durationSeconds": null
     }
