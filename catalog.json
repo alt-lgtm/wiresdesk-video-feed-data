@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T01:30:18.037Z",
-  "totalArchiveVideos": 17043,
+  "generatedAt": "2026-12-29T02:00:17.840Z",
+  "totalArchiveVideos": 17053,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "0zDGx4ijFls",
+      "title": "What We Know About the U.S. Attack on Cuba",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0zDGx4ijFls",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "QZZTNbj-uvE",
@@ -1699,30 +1711,6 @@
       "durationSeconds": null
     },
     {
-      "id": "uOutcyVSAJg",
-      "title": "Abascal cree que habrá investidura hacia el 11 de enero: el nuevo Gobierno está ya muy próximo",
-      "source": "ESdiario TV",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uOutcyVSAJg",
-      "publishedAt": "2026-12-27T22:51:33.000Z",
-      "durationSeconds": 158
-    },
-    {
-      "id": "oDkx2XgIScc",
-      "title": "Inmet emite alerta vermelho para calor extremo | CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oDkx2XgIScc",
-      "publishedAt": "2026-12-27T22:44:04.000Z",
-      "durationSeconds": 157
-    },
-    {
       "id": "kzoth18mYc4",
       "title": "#ÚltimaHora | Donald Trump anuncia un ataque militar de Estados Unidos contra Cuba",
       "source": "Azteca Noticias",
@@ -1852,6 +1840,114 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OLnrFPhQzhA",
       "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "VCOEXeb1ycM",
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VCOEXeb1ycM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZH_WNKE_tRk",
+      "title": "Tom Llamas reflects on Cuba’s latest chapter",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZH_WNKE_tRk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "dzNwtNYJotA",
+      "title": "Trump faces bipartisan backlash over strikes on Cuba",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dzNwtNYJotA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Og-s7Z7hTaE",
+      "title": "1 dead and 5 injured in shooting at California Sikh temple",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Og-s7Z7hTaE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bIQI9HffuPo",
+      "title": "What we know so far about the drones targeted in Cuba",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bIQI9HffuPo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MJfkRUmGGjM",
+      "title": "U.S. lawmakers react to Cuba strikes",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MJfkRUmGGjM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8QgcQGg4UZs",
+      "title": "El CEO de Vicuña habló sobre la inversión minera de 8700 dólares: \"Estaba temblando\"",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8QgcQGg4UZs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Xb8BprGZWuE",
+      "title": "Protests against US strikes on Cuba flare up around the world",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Xb8BprGZWuE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SsSpgdl_6IE",
+      "title": "La presidenta dice que no hay alertamiento por alguna intervención de EU a México",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SsSpgdl_6IE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Qc4qOwxE4I8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-gpA-i-stl0",
-      "title": "Israeli attacks kill at least 5 Palestinians in Gaza, including 2 children",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-gpA-i-stl0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_6TI1NaQh0g",
-      "title": "Un proyecto en Grecia salva a crías de rayas atrapadas en redes",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_6TI1NaQh0g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ChQZIJjg7s8",
-      "title": "College students trade full-time studying for ‘vibeschooling’",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ChQZIJjg7s8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lt1P9Mf7duo",
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lt1P9Mf7duo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qJV1W_9MMaw",
-      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qJV1W_9MMaw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RUssQwdq7zg",
-      "title": "Times Square reveals 2027 New Year's Eve Ball design",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RUssQwdq7zg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "A9K76F3zchw",
-      "title": "¿CENSURA DESDE PALACIO? Así es el retiro de espacios a periodistas críticos",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/A9K76F3zchw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qe6HQNbxThY",
-      "title": "Parlamentares dos EUA temem ataque a Cuba",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qe6HQNbxThY",
       "publishedAt": null,
       "durationSeconds": null
     }
