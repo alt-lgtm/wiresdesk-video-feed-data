@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T06:00:18.028Z",
-  "totalArchiveVideos": 17089,
+  "generatedAt": "2026-12-29T06:25:18.079Z",
+  "totalArchiveVideos": 17090,
   "count": 500,
   "videos": [
     {
@@ -1807,18 +1807,6 @@
       "durationSeconds": null
     },
     {
-      "id": "TfIcS4OfB78",
-      "title": "Proteste in Tel Aviv: Mehr als 120 Verletzte | #isreal #telaviv #ausschreitungen",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TfIcS4OfB78",
-      "publishedAt": "2026-12-28",
-      "durationSeconds": null
-    },
-    {
       "id": "kzoth18mYc4",
       "title": "#ÚltimaHora | Donald Trump anuncia un ataque militar de Estados Unidos contra Cuba",
       "source": "Azteca Noticias",
@@ -1828,6 +1816,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kzoth18mYc4",
       "publishedAt": "2026-12-27",
+      "durationSeconds": null
+    },
+    {
+      "id": "7OVEec6xpGk",
+      "title": "US strikes give us ‘hope’: Fidel Castro’s exiled daughter says",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7OVEec6xpGk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
