@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T01:00:17.693Z",
-  "totalArchiveVideos": 17039,
+  "generatedAt": "2026-12-29T01:30:18.037Z",
+  "totalArchiveVideos": 17043,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/tm75LGwwqcg",
       "publishedAt": "2026-12-28T00:04:09.000Z",
       "durationSeconds": 49
+    },
+    {
+      "id": "QZZTNbj-uvE",
+      "title": "Powerful nor'easter forces 1,000+ flight cancellations",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QZZTNbj-uvE",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "RGxPDx1P-VQ",
@@ -1843,15 +1855,39 @@
       "durationSeconds": null
     },
     {
-      "id": "D1cIwyP2gEk",
-      "title": "Câmeras registram momento de novo tremor de terra em Barretos (SP); moradores gritam com o susto",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "id": "rmZ4EIilf84",
+      "title": "Trump says Cuban drones posed national security threat",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/D1cIwyP2gEk",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/rmZ4EIilf84",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0bZjiybIY7c",
+      "title": "CNN reports from the attack site in Cuba",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0bZjiybIY7c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rjHvn2QRx-4",
+      "title": "Protesters in London demand UK to condemn US attacks on Cuba",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rjHvn2QRx-4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/qe6HQNbxThY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Zx02niKX4BM",
-      "title": "Sérvia: movimento estudantil proclama vitória presidencial de Radomir Saičić",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Zx02niKX4BM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0iUFtbk-_vI",
-      "title": "Foto mostra Letícia Villar sorrindo com advogados após deixar prisão na Rússia e voltar ao Brasil",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0iUFtbk-_vI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LwkN9uTUR88",
-      "title": "Some of the best good news moments of 2026",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LwkN9uTUR88",
       "publishedAt": null,
       "durationSeconds": null
     }
