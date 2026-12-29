@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T02:30:17.970Z",
-  "totalArchiveVideos": 17060,
+  "generatedAt": "2026-12-29T03:00:17.961Z",
+  "totalArchiveVideos": 17064,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/fnaeUlMkWWA",
       "publishedAt": "2026-12-28T02:54:13.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "BlhQz32E5-k",
+      "title": "Miguel Díaz-Canel, presidente de Cuba, manda mensaje tras atque de EU",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BlhQz32E5-k",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "HZpuIMRGYGg",
@@ -1831,27 +1843,39 @@
       "durationSeconds": null
     },
     {
-      "id": "gOQaytvHxr0",
-      "title": "Polícia prende suspeito de atear fogo em loja no RJ",
-      "source": "GloboNews",
+      "id": "b9i2Iqpx7pM",
+      "title": "El eco de Celia Cruz tras el ataque en La Habana: su mensaje de 'Cuba libre' y su exilio desde 1960",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "mx",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gOQaytvHxr0",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/b9i2Iqpx7pM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "1anhzMvgQaU",
-      "title": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
-      "source": "CNN",
+      "id": "_m0jjbV7e9g",
+      "title": "El sonido de explosiones alarma a los habitantes de La Habana #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1anhzMvgQaU",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/_m0jjbV7e9g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YRtSX8ZdvIk",
+      "title": "Em manifestação, presidente cubano volta a condenar ataques dos EUA",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YRtSX8ZdvIk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/BP9wAK6KZOg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XmgsdxMRsuI",
-      "title": "MÉXICO BAJO HECHIZO: La locura por el K-pop que marcó 2026",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XmgsdxMRsuI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "S1rGyl4NdPY",
-      "title": "Habló la madre de la víctima del choque mortal en Pilar: “No voy a parar hasta que le den perpetua”",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S1rGyl4NdPY",
       "publishedAt": null,
       "durationSeconds": null
     }
