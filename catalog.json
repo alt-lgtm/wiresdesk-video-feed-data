@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T03:30:27.731Z",
-  "totalArchiveVideos": 17067,
+  "generatedAt": "2026-12-29T04:00:17.953Z",
+  "totalArchiveVideos": 17070,
   "count": 500,
   "videos": [
     {
@@ -101,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/fnaeUlMkWWA",
       "publishedAt": "2026-12-28T02:54:13.000Z",
       "durationSeconds": 33
+    },
+    {
+      "id": "kOzSaAN0FxA",
+      "title": "Análise: Ataque de Trump a Cuba é ilegal e pode ser inútil",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kOzSaAN0FxA",
+      "publishedAt": "2026-12-28",
+      "durationSeconds": null
     },
     {
       "id": "ErIwV1BhDmk",
@@ -1843,15 +1855,27 @@
       "durationSeconds": null
     },
     {
-      "id": "p6G_4WKBVLM",
-      "title": "Diego Santilli habló sobre la condena de Cristina Kirchner: \"Tiene que cumplirla\"",
-      "source": "LA NACION",
+      "id": "-SyGg7V3jCk",
+      "title": "¡Avistan ballenas jorobadas en Acapulco Diamante! Captan a cetáceos nadando juntos",
+      "source": "Azteca Noticias",
       "category": "Actualidad",
-      "country": "ar",
+      "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/p6G_4WKBVLM",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/-SyGg7V3jCk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sZFt553pHSE",
+      "title": "Cámaras de seguridad de un gimnasio en La Habana captan el momento de los ataques",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sZFt553pHSE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LNJJ1jcgnqU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pZG52hawuMg",
-      "title": "Three explosions in Beirut's southern suburbs | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pZG52hawuMg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Gwb2xHGNwhg",
-      "title": "Bombeiro passa mal durante combate a incêndio em loja no Méier, no Rio de Janeiro",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Gwb2xHGNwhg",
       "publishedAt": null,
       "durationSeconds": null
     }
