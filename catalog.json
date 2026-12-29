@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T07:26:25.492Z",
-  "totalArchiveVideos": 17094,
+  "generatedAt": "2026-12-29T07:32:17.934Z",
+  "totalArchiveVideos": 17095,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/e68IJxqJZeQ",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "lnC9-0qILU0",
+      "title": "China's foreign minister opposes US strike on Cuba",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lnC9-0qILU0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/YO8Pye6um4U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wGfnmjwksQk",
-      "title": "ATAQUE CUBA | Las imágenes que difunde EE UU sobre los supuestos drones de Cuba #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wGfnmjwksQk",
       "publishedAt": null,
       "durationSeconds": null
     }
