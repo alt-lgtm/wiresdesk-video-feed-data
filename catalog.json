@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-29T08:30:17.891Z",
-  "totalArchiveVideos": 17103,
+  "generatedAt": "2026-12-29T09:00:17.766Z",
+  "totalArchiveVideos": 17107,
   "count": 500,
   "videos": [
+    {
+      "id": "q6POrGCWCdA",
+      "title": "Nigeria plane crash kills four people",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/q6POrGCWCdA",
+      "publishedAt": "2026-12-29",
+      "durationSeconds": null
+    },
     {
       "id": "iyU4snQDA1Y",
       "title": "Pasteleiros alemães preparam porquinhos da sorte feitos de maçapão para o Ano Novo",
@@ -1792,6 +1804,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xR3Y-Jb39ew",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "uIUyUjdlu94",
+      "title": "Istanbul: un immeuble de onze étages s'effondre sur une autoroute lors de sa démolition",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uIUyUjdlu94",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "t-1-j4-5vLw",
+      "title": "Was 2026 the year we lost control of AI?",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/t-1-j4-5vLw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "FgEm_ayM2ts",
+      "title": "Edificios en llamas tras los ataques estadounidenses en Cuba #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FgEm_ayM2ts",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/DPHmu-c8GRg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0-ute9YjCyY",
-      "title": "U.S. launches ‘precision’ strike against Cuba",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0-ute9YjCyY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "emb1makHIDU",
-      "title": "Ousted Bangladesh PM Hasina denied entry to her homeland | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/emb1makHIDU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VhQgnqVVyFU",
-      "title": "El movimiento estudiantil conquista la Presidencia de Serbia",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VhQgnqVVyFU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d3XC-Cf8IGE",
-      "title": "Duma Boko: the Botswanan leader stabilising 40 years of misrule",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d3XC-Cf8IGE",
       "publishedAt": null,
       "durationSeconds": null
     }
