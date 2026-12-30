@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T23:00:27.972Z",
-  "totalArchiveVideos": 17896,
+  "generatedAt": "2026-12-30T23:30:23.055Z",
+  "totalArchiveVideos": 17902,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "-CwlAVIAUTI",
+      "title": "“El peor enemigo del duelo es la incomprensión”.",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-CwlAVIAUTI",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "BXaB-ncHQ4c",
+      "title": "LeBron James posts triple-double on eve of 42nd birthday",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BXaB-ncHQ4c",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "I9QN78n1QvU",
+      "title": "What's next for Trump and the Cuba crisis?",
+      "source": "Sky News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/I9QN78n1QvU",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "oR2BcKc9drE",
@@ -964,6 +1000,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "YALStBYyeno",
+      "title": "Viúva de goleiro do Santos relata momentos de desespero em acidente de lancha em Búzios",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YALStBYyeno",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RDeNHoMvpGM",
+      "title": "Ukrainian POWs return home in the largest Russia-Ukraine prisoner exchange",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RDeNHoMvpGM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "vrcBaC78Exo",
+      "title": "Un hombre saltó en paracaídas desde la Torre de Pisa y deberá pagar una multa de miles de euros",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/vrcBaC78Exo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/UxVxC0VL5Tc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ocHLHHpA1hQ",
-      "title": "Birmanie: une star de la K-pop appelée à annuler un concert du Nouvel an",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ocHLHHpA1hQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7GhZMrVBb2Q",
-      "title": "¡Somos más los buenos! Policía de tránsito de la CDMX reparte pollos en Navidad a vulnerables",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7GhZMrVBb2Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lb7BLDXSC18",
-      "title": "Sheinbaum recalca que su apoyo es histórico y hace un llamado a la paz en América Latina",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lb7BLDXSC18",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9lLAb_KsjGg",
-      "title": "Kassab: \"Falar em Tarcísio para 2030 agora é especulação\"",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9lLAb_KsjGg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TgE8Wyd-SaU",
-      "title": "Évasion de Mohamed Amra: 51 suspects entre les mains de la justice après deux autres mises en examen",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TgE8Wyd-SaU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YXJfZD8mB4c",
-      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YXJfZD8mB4c",
       "publishedAt": null,
       "durationSeconds": null
     }
