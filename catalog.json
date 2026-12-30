@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T04:00:17.982Z",
-  "totalArchiveVideos": 17522,
+  "generatedAt": "2026-12-30T04:30:17.886Z",
+  "totalArchiveVideos": 17527,
   "count": 500,
   "videos": [
     {
@@ -436,6 +436,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/B-5XW-4XqAY",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "FM3rFGZH-Nk",
+      "title": "ONU debate ataques en La Habana: choque entre China, Rusia y EU mientras persiste la crisis cubana",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/FM3rFGZH-Nk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZVXb1UNNTFE",
+      "title": "Hawaii National Guard helicopters battle the Kona fire",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZVXb1UNNTFE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "K2SZSGOHiNE",
+      "title": "Train hits SUV stuck on tracks in New York",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K2SZSGOHiNE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "a75cvPkF1yQ",
+      "title": "Rubio suggests democracy is the endgame goal in Cuba",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a75cvPkF1yQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "peXPipLMUaM",
+      "title": "At least 41 killed in truck crash in central Nigeria | AJ Shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/peXPipLMUaM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/6bUwxvonwgc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hV0_rryyj9g",
-      "title": "PARAGUAY alcanza INUNDACIONES con niveles récord #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hV0_rryyj9g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tsNqNX0879A",
-      "title": "Entre 2023 y 2025, México envió 500 mdd en petróleo a Cuba y gastó 1,576 mdp en medicinas",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tsNqNX0879A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "d940a7LzfKQ",
-      "title": "Miami resident to Trump: ‘Mr. President, you started. We need you finish, baby’",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/d940a7LzfKQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nVgqOppfvqM",
-      "title": "Cuba: des manifestants à New York dénoncent les frappes des États-Unis à Cuba",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nVgqOppfvqM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iAlNnXcu63o",
-      "title": "Trump says US may 'go all the way' on Cuba",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iAlNnXcu63o",
       "publishedAt": null,
       "durationSeconds": null
     }
