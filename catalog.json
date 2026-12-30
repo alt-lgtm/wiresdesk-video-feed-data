@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T06:25:56.996Z",
-  "totalArchiveVideos": 17542,
+  "generatedAt": "2026-12-30T07:00:18.003Z",
+  "totalArchiveVideos": 17547,
   "count": 500,
   "videos": [
     {
@@ -355,15 +355,63 @@
       "durationSeconds": null
     },
     {
-      "id": "QZZTNbj-uvE",
-      "title": "Powerful nor'easter forces 1,000+ flight cancellations",
-      "source": "ABC News",
+      "id": "eqtMCxeDPZA",
+      "title": "União Europeia aplica lei anti-desflorestação após anos de resistência",
+      "source": "Euronews Português",
       "category": "Actualidad",
-      "country": "us",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eqtMCxeDPZA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1J1HidXNQA0",
+      "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1J1HidXNQA0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "itlMfl6Plz4",
+      "title": "La UE pone en marcha su ley contra la deforestación: qué productos afecta y quién asumirá el coste",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/itlMfl6Plz4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "inUnsUHu2FY",
+      "title": "Taxista de San Luis Potosí se lanzó contra una mujer que lo estaba grabando",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/inUnsUHu2FY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gc5L95dbvkQ",
+      "title": "EU anti-deforestation rules kick in after years of resistance",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QZZTNbj-uvE",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/gc5L95dbvkQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/bIQI9HffuPo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MJfkRUmGGjM",
-      "title": "U.S. lawmakers react to Cuba strikes",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MJfkRUmGGjM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8QgcQGg4UZs",
-      "title": "El CEO de Vicuña habló sobre la inversión minera de 8700 dólares: \"Estaba temblando\"",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8QgcQGg4UZs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Xb8BprGZWuE",
-      "title": "Protests against US strikes on Cuba flare up around the world",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Xb8BprGZWuE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SsSpgdl_6IE",
-      "title": "La presidenta dice que no hay alertamiento por alguna intervención de EU a México",
-      "source": "Milenio",
-      "category": "Política",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SsSpgdl_6IE",
       "publishedAt": null,
       "durationSeconds": null
     }
