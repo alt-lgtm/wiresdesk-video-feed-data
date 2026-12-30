@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T05:00:17.956Z",
-  "totalArchiveVideos": 17531,
+  "generatedAt": "2026-12-30T05:30:17.673Z",
+  "totalArchiveVideos": 17536,
   "count": 500,
   "videos": [
     {
@@ -391,15 +391,63 @@
       "durationSeconds": null
     },
     {
-      "id": "x8BGtJ1oGjY",
-      "title": "Crisis en Cuba: el sueldo médico no alcanza ni para leche",
+      "id": "vEo_rZADuMw",
+      "title": "¡Ya ni la báscula perdonaron! Ladrones se llevaron este equipo de una tortillería en Querétaro",
       "source": "Azteca Noticias",
       "category": "Actualidad",
       "country": "mx",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x8BGtJ1oGjY",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/vEo_rZADuMw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TlC0HCvSEnA",
+      "title": "¡Hipocresía de la 4T! José Ramón López Beltrán defiende a Cuba pero vacaciona en hotel de lujo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TlC0HCvSEnA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LhlWjr7x9Eg",
+      "title": "Sin México, Trump y aliados afirman que negocian con Cuba y advierten \"todas las opciones\"",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LhlWjr7x9Eg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NYde6xUNhys",
+      "title": "Des momies toxiques vendues sur Internet",
+      "source": "Franceinfo",
+      "category": "Tecnología",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NYde6xUNhys",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DWDnLf6yibM",
+      "title": "Female weightlifter in Pakistan break barriers | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DWDnLf6yibM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kZ9l7INMGSY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "BtrxakOps80",
-      "title": "Sin libertad ni prensa libre, el sistema militar mantiene Cuba en crisis de comida y salud",
-      "source": "Azteca Noticias",
-      "category": "Salud",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/BtrxakOps80",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "U_M7Mq8J4OI",
-      "title": "Trump ordena ataque a Cuba, Sheinbaum lo condena y él responde con amenaza a México",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U_M7Mq8J4OI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kxShYG8Nj70",
-      "title": "Trump blames Cuba for funding Black Lives Matter protests | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kxShYG8Nj70",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IsXVY9pJG8k",
-      "title": "'Totally unsatisfying': Sen. Warner reacts to briefing about US strikes on Cuba",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IsXVY9pJG8k",
       "publishedAt": null,
       "durationSeconds": null
     }
