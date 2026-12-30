@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T00:30:18.182Z",
-  "totalArchiveVideos": 17480,
+  "generatedAt": "2026-12-30T01:00:20.846Z",
+  "totalArchiveVideos": 17486,
   "count": 500,
   "videos": [
     {
@@ -556,6 +556,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/c_rHBza2a1c",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "yYNnV61XNeY",
+      "title": "American stranded in Cuba details her experience following Monday's U.S. airstrike",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/yYNnV61XNeY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8QkQQg11RZE",
+      "title": "La presidenta revela en 'La Mañanera del Pueblo' su charla con Díaz-Canel y pide apoyo para Cuba",
+      "source": "Milenio",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8QkQQg11RZE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "63Q5fI5lYrw",
+      "title": "Two F-16 fighter jets collide on Tucson runway",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/63Q5fI5lYrw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cEMn_jOpa1c",
+      "title": "Blockbuster NBA trade involves Anthony Davis and Draymond Green",
+      "source": "CNN",
+      "category": "Deportes",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cEMn_jOpa1c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jYltbOk3yMo",
+      "title": "New baby pygmy hippo makes public debut at Metro Richmond Zoo",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jYltbOk3yMo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gyfRfQGqpPg",
+      "title": "Porch pirate bear walks off with Florida family's dog food",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gyfRfQGqpPg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/o2Y797D7SCc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "O3kN-qfX8KY",
-      "title": "Rooftop security camera captures U.S. strikes on Cuba",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/O3kN-qfX8KY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PF5ANfUAjqE",
-      "title": "Sheriff in Florida Keys urges citizens to be calm after US strikes on Cuba",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PF5ANfUAjqE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2HTaLEPIsPo",
-      "title": "Australian conservationist captures 'furry gremlin' breaking into tent",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2HTaLEPIsPo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eqKNz9Y8OrM",
-      "title": "¡Tren embiste a camión de transporte público en Ciudad Juárez! Quedó atorado sobre las vías",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eqKNz9Y8OrM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "cMMMdyy0Z0Q",
-      "title": "¡Oxidándose! López Obrador lamenta más los actos en Cuba que el caso de Tren Interoceánico",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/cMMMdyy0Z0Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FK3VfJGqXhQ",
-      "title": "Could there be further military action against Cuba?",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FK3VfJGqXhQ",
       "publishedAt": null,
       "durationSeconds": null
     }
