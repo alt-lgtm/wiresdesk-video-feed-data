@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T06:00:17.708Z",
-  "totalArchiveVideos": 17539,
+  "generatedAt": "2026-12-30T06:25:56.996Z",
+  "totalArchiveVideos": 17542,
   "count": 500,
   "videos": [
     {
@@ -364,6 +364,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/QZZTNbj-uvE",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "tf-GtE8CnHU",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba. #Cuba #BBCNews",
+      "source": "BBC News",
+      "category": "Política",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tf-GtE8CnHU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bK2Ku1BiT-E",
+      "title": "Will Bluetooth finally just work? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bK2Ku1BiT-E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-ICAvUQ9mlI",
+      "title": "Trump says US patience with Cuba is not unlimited",
+      "source": "Reuters",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-ICAvUQ9mlI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SsSpgdl_6IE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rmZ4EIilf84",
-      "title": "Trump says Cuban drones posed national security threat",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rmZ4EIilf84",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0bZjiybIY7c",
-      "title": "CNN reports from the attack site in Cuba",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0bZjiybIY7c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rjHvn2QRx-4",
-      "title": "Protesters in London demand UK to condemn US attacks on Cuba",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rjHvn2QRx-4",
       "publishedAt": null,
       "durationSeconds": null
     }
