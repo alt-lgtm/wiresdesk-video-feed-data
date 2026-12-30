@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T01:00:20.846Z",
-  "totalArchiveVideos": 17486,
+  "generatedAt": "2026-12-30T01:30:17.754Z",
+  "totalArchiveVideos": 17492,
   "count": 500,
   "videos": [
     {
@@ -523,39 +523,75 @@
       "durationSeconds": null
     },
     {
-      "id": "muvG__QPqIY",
-      "title": "Mario Mario: “Un milione di euro sono pochi, ho guadagnato molto di più” | Confidential",
-      "source": "Fanpage.it",
+      "id": "Ms7ldf2LmdI",
+      "title": "Emma Watson earns Master’s Degree",
+      "source": "ABC News",
       "category": "Actualidad",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/muvG__QPqIY",
-      "publishedAt": "2026-12-28",
-      "durationSeconds": null
-    },
-    {
-      "id": "sxYQKU1FU5w",
-      "title": "Rassemblement en soutien à Cuba : un drapeau américain brûlé à Paris",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sxYQKU1FU5w",
-      "publishedAt": "2026-12-28",
-      "durationSeconds": null
-    },
-    {
-      "id": "c_rHBza2a1c",
-      "title": "Protests around the world after U.S. strikes Cuba",
-      "source": "NBC News",
-      "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/c_rHBza2a1c",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/Ms7ldf2LmdI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6W8gX25HdPM",
+      "title": "Baby hippo's big debut at Virginia zoo",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6W8gX25HdPM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "aeFAqJagwsI",
+      "title": "Investigators give details in fatal shooting of unarmed woman by Oregon officer",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aeFAqJagwsI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pB5qqRBN5Dg",
+      "title": "Trump diz que paciência dos EUA com Cuba não é ilimitada",
+      "source": "CNN Brasil",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pB5qqRBN5Dg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UpET_S7uS4g",
+      "title": "Nor'easter that's left over 500,000 without power turns deadly",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UpET_S7uS4g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "zxRmqmqKro0",
+      "title": "Three injured after car drives through Hobby Lobby store in Colorado",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zxRmqmqKro0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/E35gIRqJYP4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6TMykzi5y4k",
-      "title": "Ada Colau sobre Abascal: \"Su política internacional es la sumisión a un psicópata\" #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6TMykzi5y4k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6ExQvDGMA94",
-      "title": "Los DOCENTES en HUELGA despiden el año con una cabalgata en Madrid #shorts",
-      "source": "EL PAÍS",
-      "category": "Sociedad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6ExQvDGMA94",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "o2Y797D7SCc",
-      "title": "Díaz-Canel asegura que \"nunca\" atacará EEUU, pero no renuncia al derecho a defenderse #DíazCanel",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/o2Y797D7SCc",
       "publishedAt": null,
       "durationSeconds": null
     }
