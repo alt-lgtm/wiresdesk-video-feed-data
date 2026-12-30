@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T07:00:18.003Z",
-  "totalArchiveVideos": 17547,
+  "generatedAt": "2026-12-30T07:30:17.747Z",
+  "totalArchiveVideos": 17552,
   "count": 500,
   "videos": [
     {
@@ -352,6 +352,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0zDGx4ijFls",
       "publishedAt": "2026-12-28",
+      "durationSeconds": null
+    },
+    {
+      "id": "XEHEViXn4Ik",
+      "title": "Minnie Driver says men have driven women 'absolutely nuts for millennia'",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XEHEViXn4Ik",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kCQgtv_n9NY",
+      "title": "Seoul’s trees are bundling up for winter ... literally",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kCQgtv_n9NY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0Q0grgujKvc",
+      "title": "Vikings lead traditional torchlight procession in Scotland | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0Q0grgujKvc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "A-pxHxQqQbw",
+      "title": "Peru deploys helicopters to rescue people amid record El Nino rains | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A-pxHxQqQbw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xAmoV9-iujc",
+      "title": "Cubans deported by US to Mexico left stranded in legal limbo",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xAmoV9-iujc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OFPkeTik_Ck",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VCOEXeb1ycM",
-      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VCOEXeb1ycM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZH_WNKE_tRk",
-      "title": "Tom Llamas reflects on Cuba’s latest chapter",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZH_WNKE_tRk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dzNwtNYJotA",
-      "title": "Trump faces bipartisan backlash over strikes on Cuba",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dzNwtNYJotA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Og-s7Z7hTaE",
-      "title": "1 dead and 5 injured in shooting at California Sikh temple",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Og-s7Z7hTaE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bIQI9HffuPo",
-      "title": "What we know so far about the drones targeted in Cuba",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bIQI9HffuPo",
       "publishedAt": null,
       "durationSeconds": null
     }
