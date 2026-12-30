@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T03:30:18.352Z",
-  "totalArchiveVideos": 17520,
+  "generatedAt": "2026-12-30T04:00:17.982Z",
+  "totalArchiveVideos": 17522,
   "count": 500,
   "videos": [
     {
@@ -439,15 +439,27 @@
       "durationSeconds": null
     },
     {
-      "id": "-_smbH0IUVI",
-      "title": "1 dead, 5 injured in shooting at Sikh temple in California, Sheriff says",
-      "source": "ABC News",
-      "category": "Actualidad",
+      "id": "C8VYOOUr_Ew",
+      "title": "EMERGENCIA EN CANCÚN | Se incendia embarcación en la Laguna de Nichupté; rescatan y sofocan el fuego",
+      "source": "Azteca Noticias",
+      "category": "Sociedad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C8VYOOUr_Ew",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "b7UHBTiinKU",
+      "title": "Americans stranded in Cuba describe moment they learned about strike",
+      "source": "CNN",
+      "category": "Sociedad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-_smbH0IUVI",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/b7UHBTiinKU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/iAlNnXcu63o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bdExrTos0Bc",
-      "title": "Díaz-Canel reacciona al ataque de EE UU",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bdExrTos0Bc",
       "publishedAt": null,
       "durationSeconds": null
     }
