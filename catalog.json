@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T18:30:17.999Z",
-  "totalArchiveVideos": 17816,
+  "generatedAt": "2026-12-30T19:00:17.672Z",
+  "totalArchiveVideos": 17824,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "LagtE-diSRI",
+      "title": "¿Qué color vas a usar para recibir el 2027?",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LagtE-diSRI",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "ggxulbAVv_g",
+      "title": "Diogenes morto, arrestato il pilota del motoscafo: se n’era scappato a nuoto abbandonando gli altri",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ggxulbAVv_g",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "4GtM6EMog3c",
+      "title": "Family sentenced for neglecting 84 dogs",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4GtM6EMog3c",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "mYkdptQughc",
@@ -676,6 +712,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "2of9KANANtc",
+      "title": "Ebola crisis in DR Congo: families face disease, war and hunger | My Story",
+      "source": "Al Jazeera English",
+      "category": "Salud",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2of9KANANtc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rEsaXvzxsMg",
+      "title": "Devastación y pérdidas en Itatí: “Es desesperante ver el agua entrar a tu casa y que siga avanzando”",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rEsaXvzxsMg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qO_ZSRAZXng",
+      "title": "Un fuerte temporal azotó Córdoba: granizos, árboles derribados, inundaciones y cortes en la ciudad",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qO_ZSRAZXng",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "apIsLVpx6d8",
+      "title": "NYPD prepares for New Year's Eve amid 'threat environment' tied to Iran war",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/apIsLVpx6d8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SQuydXexPRI",
+      "title": "Eleven year old becomes Mongolia's top Buddhist leader. #Buddhism #Mongolia #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SQuydXexPRI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/7PKVPsaWn14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LUKtROVEfXw",
-      "title": "Chinese trail runner stripped of 100km title over missing cable. #China #Running #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LUKtROVEfXw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w5TsLhedhXo",
-      "title": "Cuba diz que ataque nos EUA põe em perigo a segurança da América Latina #shorts #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w5TsLhedhXo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "58nyAuC_du4",
-      "title": "¿Comete Trump un error de cálculo al equiparar Cuba con Venezuela?",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/58nyAuC_du4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "30Z0CnZXsk4",
-      "title": "El mensaje de George Clooney en el Vaticano sobre los refugiados",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/30Z0CnZXsk4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0AtJ9w7ZmSY",
-      "title": "¡Alerta en Toluca! Vuelca pipa de gas al intentar ganarle el paso al tren en Paseo Tollocan",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0AtJ9w7ZmSY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ww75qJUI0EM",
-      "title": "Falta de luz atinge pelo menos 140 bairros do Rio de Janeiro #shorts #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ww75qJUI0EM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YLOmmz0W5jI",
-      "title": "Saying 'good riddance' before the new year",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YLOmmz0W5jI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "znSH5CGXrfc",
-      "title": "Trump amenaza con ir hasta el final en Cuba y Díaz-Canel no cede",
-      "source": "Euronews en español",
-      "category": "Política",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/znSH5CGXrfc",
       "publishedAt": null,
       "durationSeconds": null
     }
