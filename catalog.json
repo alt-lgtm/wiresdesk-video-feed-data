@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T08:00:18.041Z",
-  "totalArchiveVideos": 17558,
+  "generatedAt": "2026-12-30T08:30:18.109Z",
+  "totalArchiveVideos": 17561,
   "count": 500,
   "videos": [
     {
@@ -307,27 +307,39 @@
       "durationSeconds": null
     },
     {
-      "id": "HZpuIMRGYGg",
-      "title": "Ataque dos EUA a Cuba amplia divisão na América Latina, diz professora da Unifesp",
-      "source": "GloboNews",
+      "id": "L0hKUi9Mp1s",
+      "title": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+      "source": "El Mundo",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HZpuIMRGYGg",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/L0hKUi9Mp1s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "PrWmzOyDwbI",
-      "title": "Após pedido de Rússia e China, ONU fará reunião de emergência sobre Cuba nesta terça-feira (29)",
-      "source": "GloboNews",
+      "id": "9rwBsmn_erM",
+      "title": "Figures we lost in 2026",
+      "source": "Sky News",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "gb",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PrWmzOyDwbI",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/9rwBsmn_erM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iLr60tbp1zA",
+      "title": "2026 was one of the safest years in aviation history – here's why",
+      "source": "The Telegraph",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iLr60tbp1zA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/_m0jjbV7e9g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "YRtSX8ZdvIk",
-      "title": "Em manifestação, presidente cubano volta a condenar ataques dos EUA",
-      "source": "CNN Brasil",
-      "category": "Política",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/YRtSX8ZdvIk",
       "publishedAt": null,
       "durationSeconds": null
     }
