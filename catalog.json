@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T20:00:18.733Z",
-  "totalArchiveVideos": 17854,
+  "generatedAt": "2026-12-30T20:30:18.388Z",
+  "totalArchiveVideos": 17862,
   "count": 500,
   "videos": [
     {
@@ -77,6 +77,18 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "z-jwZ-Jsbnc",
+      "title": "Journalist in Havana shares Cubans' view of U.S. military action",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z-jwZ-Jsbnc",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "n8rR2bcCnjs",
@@ -844,6 +856,90 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "ZXry-kUP7iA",
+      "title": "Greece to ban social media for children under 15",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZXry-kUP7iA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gGG2CNt72PI",
+      "title": "Vídeo mostra lancha em que estava Diógenes 'inclinada' antes de acidente",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gGG2CNt72PI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Mw4TuG75ekA",
+      "title": "Au Japon, les cafés à animaux soulèvent l'inquiétude des autorités",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Mw4TuG75ekA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gf07dzJzhss",
+      "title": "Meta’s AI chief apologizes for using slur to describe humans",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gf07dzJzhss",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QluvWaWxl8A",
+      "title": "Des jeunes de lycée pro au Panthéon • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QluvWaWxl8A",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "E_Ji8eLjo7I",
+      "title": "Gaza 2023: Naming a Genocide | Al Jazeera: Stories Untold",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/E_Ji8eLjo7I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Ee1IBHy2lCA",
+      "title": "Houseboat floats to Boston airport during storm. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Ee1IBHy2lCA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/5IhmeUJvvak",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UIrJAxh9l0A",
-      "title": "Fountain of lava pours from Hawaii’s Kilauea volcano. #Volcano #Hawaii #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UIrJAxh9l0A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zkDIKJ8jrz8",
-      "title": "Trump has given 'major boost' to China's Taiwan strategy",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zkDIKJ8jrz8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_VtAWfDhZtc",
-      "title": "Uliczna demolka świątecznej dekoracji #faktytvn #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_VtAWfDhZtc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "irBnZOJZMHs",
-      "title": "U.S. Ambassador to the U.N. Mike Waltz speaks on strikes in Cuba",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/irBnZOJZMHs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KvnDuKo14O8",
-      "title": "Can we keep up with more extreme weather?",
-      "source": "Sky News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KvnDuKo14O8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XmOKtsDjBh0",
-      "title": "Could Trump’s actions in Cuba embolden Putin and Xi?",
-      "source": "The Telegraph",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XmOKtsDjBh0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Nb6yeEZEhC4",
-      "title": "Grécia: redes sociais proibidas para menores de 15 anos a partir de sexta-feira",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nb6yeEZEhC4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9HqBLZUNnEk",
-      "title": "Entenda riscos de espécie venenosa que pode ser comercializada #shorts #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9HqBLZUNnEk",
       "publishedAt": null,
       "durationSeconds": null
     }
