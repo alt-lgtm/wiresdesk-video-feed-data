@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T10:30:17.718Z",
-  "totalArchiveVideos": 18022,
+  "generatedAt": "2026-12-31T11:00:20.108Z",
+  "totalArchiveVideos": 18028,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,42 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "H7R7eWzMi7M",
+      "title": "Entra em vigor o cessar-fogo de Ano Novo entre a Rússia e a Ucrânia, mediado pelos EUA",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H7R7eWzMi7M",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "aTXBevPfVm0",
+      "title": "Tym żył świat w 2026 roku. Zobacz podsumowanie #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aTXBevPfVm0",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "7qyqgKeM_LM",
+      "title": "Turquie: 23 morts après la chute d'un autocar dans un ravin",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7qyqgKeM_LM",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "4qpLJz6lZVs",
@@ -1420,6 +1456,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "x-1I-AUvYqo",
+      "title": "Tour bus crashes in eastern Turkey, killing 23 and injuring 25. #Turkey #News #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x-1I-AUvYqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XgzbUg0VrcE",
+      "title": "Los propósitos de Aida Bao para 2027, que seamos capaces de ver la escala de grises",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XgzbUg0VrcE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4YFo5A9RtfQ",
+      "title": "Al menos 23 muertos y 26 heridos al caer un autobús por un acantilado en Turquía #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4YFo5A9RtfQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nGt1IaZzbdo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IOJJiHjAvFs",
-      "title": "Two Arizona Air National Guard fighter jets collide in Tucson",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IOJJiHjAvFs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FM3rFGZH-Nk",
-      "title": "ONU debate ataques en La Habana: choque entre China, Rusia y EU mientras persiste la crisis cubana",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/FM3rFGZH-Nk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZVXb1UNNTFE",
-      "title": "Hawaii National Guard helicopters battle the Kona fire",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZVXb1UNNTFE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "K2SZSGOHiNE",
-      "title": "Train hits SUV stuck on tracks in New York",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K2SZSGOHiNE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "a75cvPkF1yQ",
-      "title": "Rubio suggests democracy is the endgame goal in Cuba",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a75cvPkF1yQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "peXPipLMUaM",
-      "title": "At least 41 killed in truck crash in central Nigeria | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/peXPipLMUaM",
       "publishedAt": null,
       "durationSeconds": null
     }
