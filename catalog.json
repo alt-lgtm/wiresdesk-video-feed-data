@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T17:30:17.770Z",
-  "totalArchiveVideos": 18171,
+  "generatedAt": "2026-12-31T18:00:17.702Z",
+  "totalArchiveVideos": 18176,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "6hFi95AOIBQ",
+      "title": "Tailandeses comemoram chegada de 2027 com queima de fogos; confira",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6hFi95AOIBQ",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "NLJ-LuRnPRY",
@@ -797,18 +809,6 @@
       "url": "https://www.youtube.com/shorts/02W9C6z2l3o",
       "publishedAt": "2026-12-30T15:28:06.000Z",
       "durationSeconds": 37
-    },
-    {
-      "id": "ynkC1rcnuJw",
-      "title": "Pedro Sánchez visita la tumba de Manuel Azaña en Francia en uno de sus últimos actos oficiales",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
-      "publishedAt": "2026-12-30T12:59:21.000Z",
-      "durationSeconds": 47
     },
     {
       "id": "oTkU3XcZWXM",
@@ -1927,39 +1927,51 @@
       "durationSeconds": null
     },
     {
-      "id": "LRHCK0z1Qoc",
-      "title": "CBF lamenta morte de Diógenes, família e babá; veja nota oficial #shorts #g1",
-      "source": "g1",
+      "id": "GkPQcci9A14",
+      "title": "Zum Neujahr: Merz ruft zu mehr Geduld auf",
+      "source": "DW Deutsch",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "de",
+      "lang": "de",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LRHCK0z1Qoc",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/GkPQcci9A14",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "v6ZXQsHhS74",
-      "title": "Santos se solidariza com familiares e amigos do goleiro Diógenes e decreta luto oficial de 3 dias",
+      "id": "OLz2dul8aUA",
+      "title": "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues. #Pakistan #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OLz2dul8aUA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qNJ8XzoJFck",
+      "title": "Ciclone deixa 2 mortos no RS e cancela Réveillon de Porto Alegre; prefeito decreta emergência",
       "source": "GloboNews",
       "category": "Actualidad",
       "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v6ZXQsHhS74",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/qNJ8XzoJFck",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "kzpZHKxzwL8",
-      "title": "Un garçon de 11 ans leader bouddhiste",
-      "source": "Franceinfo",
+      "id": "hS4a3fJYZho",
+      "title": "Australia and New Zealand ring in the New Year",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kzpZHKxzwL8",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/hS4a3fJYZho",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/1QTIYsv7I4o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "btBJuWfjgow",
-      "title": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/btBJuWfjgow",
       "publishedAt": null,
       "durationSeconds": null
     }
