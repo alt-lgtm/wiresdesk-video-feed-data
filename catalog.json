@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T03:00:18.080Z",
-  "totalArchiveVideos": 17951,
+  "generatedAt": "2026-12-31T03:30:17.960Z",
+  "totalArchiveVideos": 17958,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,30 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "6HLnEB8Mt00",
+      "title": "Marina rebate Lulae diz que não está cansada de ser ministra",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6HLnEB8Mt00",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "0Qb2__EMSzI",
+      "title": "Orcas swim close to shore in New Zealand",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0Qb2__EMSzI",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "WN58iUYS5Uo",
@@ -1216,6 +1240,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "-clwVhL4xEo",
+      "title": "El año viejo: la historia de Tony Camargo y su compositor",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-clwVhL4xEo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "esKbB-o2jsQ",
+      "title": "DOJ investigates alleged scheme targeting U.S officials",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/esKbB-o2jsQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DOjqCqtwKt0",
+      "title": "Sheikh Hasina: Is India interfering in Bangladesh? | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DOjqCqtwKt0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2oJxptK5pkk",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2oJxptK5pkk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "M9Dv_dKWVNQ",
+      "title": "Ecuadorian military plane crashes into building",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/M9Dv_dKWVNQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/dve9IJ-OxfI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HG2x29fiLM4",
-      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HG2x29fiLM4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7m4gGcQ3A4g",
-      "title": "Fidel Castro’s daughter reacts to U.S. strikes on Cuba",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7m4gGcQ3A4g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "obr1TkKMK78",
-      "title": "Mike Waltz: US intelligence ‘evolved’ to show Cuba as ‘more of a threat’ before strike",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/obr1TkKMK78",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3hB1bLFVTjM",
-      "title": "Bomb threat aboard plane at LaGuardia Airport, FAA says",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3hB1bLFVTjM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "88MPUoQ8bdQ",
-      "title": "David Muir reports from Miami's Little Havana in wake of US attack on Cuba",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/88MPUoQ8bdQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7Ax40_LY6yQ",
-      "title": "Polymarket bets on Cuba raise red flags for insider trading",
-      "source": "NBC News",
-      "category": "Economía",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7Ax40_LY6yQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NVKsWhrI5wU",
-      "title": "U.N. Ambassador Waltz says threat from Cuba was ‘building’",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NVKsWhrI5wU",
       "publishedAt": null,
       "durationSeconds": null
     }
