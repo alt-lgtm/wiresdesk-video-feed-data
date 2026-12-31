@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T21:49:27.052Z",
-  "totalArchiveVideos": 18251,
+  "generatedAt": "2026-12-31T22:30:17.801Z",
+  "totalArchiveVideos": 18256,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "G70cmSjL7fs",
+      "title": "Water floods stairs at Madonna Inn amid storm in California",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/G70cmSjL7fs",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "OH8CF4L4-t4",
@@ -1939,15 +1951,51 @@
       "durationSeconds": null
     },
     {
-      "id": "1wETQyroX4E",
-      "title": "O que se sabe sobre o acidente que provocou a morte do goleiro Diógenes #shorts #g1",
-      "source": "g1",
+      "id": "sswRzCLWovc",
+      "title": "Florida gay bar raises 100 Pride and trans flags after city takes down two",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1wETQyroX4E",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/sswRzCLWovc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "s6g4TUeXfx8",
+      "title": "Iran’s foreign minister sends warning to US on visit to Minab school",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/s6g4TUeXfx8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9geJu4Nxng4",
+      "title": "The bones of 3,700 friars become art below this church in Rome",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9geJu4Nxng4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NfESlAzPwao",
+      "title": "400-pound Peep takes New Year's Eve plunge",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NfESlAzPwao",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/a5wAhJI-fyk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_5PbwUgkb1Q",
-      "title": "GeoGuess: Follow the clues and figure out this place! | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_5PbwUgkb1Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lHG2BkL2Cbw",
-      "title": "Jennifer Welch’s theory on interior design and the decline of TV news",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lHG2BkL2Cbw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IxyR6zUPaFk",
-      "title": "En RDC, de jeunes danseurs font vivre le Breakdance • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IxyR6zUPaFk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pD71SKvEnck",
-      "title": "Rússia e Ucrânia trocam 700 prisioneiros de guerra antes de tréguas de Ano Novo",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pD71SKvEnck",
       "publishedAt": null,
       "durationSeconds": null
     }
