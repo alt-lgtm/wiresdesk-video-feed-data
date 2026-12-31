@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T02:30:17.947Z",
-  "totalArchiveVideos": 17947,
+  "generatedAt": "2026-12-31T03:00:18.080Z",
+  "totalArchiveVideos": 17951,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,42 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "WN58iUYS5Uo",
+      "title": "Alina Fernández, hija de Fidel Castro, apoya una incursión extranjera en Cuba desde su exilio",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WN58iUYS5Uo",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "MGyiLkkqZuE",
+      "title": "ANUARIO 2026: Horacio Vogelfang, el médico que transformó la cirugía cardíaca infantil",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/MGyiLkkqZuE",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "eNLjcmaNVWc",
+      "title": "¡Carísimas las 12 uvas! El kilo ronda los $120 en Año Nuevo y ya buscan alternativas",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eNLjcmaNVWc",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "DVVcUeuDY1A",
@@ -1180,6 +1216,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "H1p6QZWn4rE",
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/H1p6QZWn4rE",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NVKsWhrI5wU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0KiVl5ZRCc0",
-      "title": "HAWÁI: INCENDIO FORESTAL consume cientos de hectáreas #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0KiVl5ZRCc0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "daAoEmRYB1M",
-      "title": "Cómo cayó la secta que mató a un niño de 11 años",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/daAoEmRYB1M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bRpLXHaQT4o",
-      "title": "¡Otra vez el Puente de la Concordia! Fuerte incendio bajo el distribuidor vial en Iztapalapa | CDMX",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bRpLXHaQT4o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mWTfTiMHLXg",
-      "title": "La Russie intensifie les frappes sur l'Ukraine à l'approche de la trêve",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mWTfTiMHLXg",
       "publishedAt": null,
       "durationSeconds": null
     }
