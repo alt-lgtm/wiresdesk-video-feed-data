@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T01:00:17.921Z",
-  "totalArchiveVideos": 17925,
+  "generatedAt": "2026-12-31T01:30:26.944Z",
+  "totalArchiveVideos": 17932,
   "count": 500,
   "videos": [
+    {
+      "id": "A-xZQCchsHg",
+      "title": "Lindsay Clancy back in Massachusetts court ahead of retrial",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
+      "publishedAt": "2026-12-31T01:27:20.000Z",
+      "durationSeconds": 109
+    },
     {
       "id": "es-zT8IV84o",
       "title": "Así fue el accidente en el que murió el arquero del Santos y parte de su familia",
@@ -89,6 +101,18 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "EHDZFCf0qzk",
+      "title": "Djavan promete show com grandes sucessos no Réveillon de Copacabana",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EHDZFCf0qzk",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "Ggf89bcuQDg",
@@ -1096,6 +1120,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "RHBM3WKqi90",
+      "title": "Lance Bass shares how NSYNC started",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RHBM3WKqi90",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lmwOs807rCA",
+      "title": "Annual New Year's Day Rose Parade postponed due to weather",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lmwOs807rCA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "iiBV26s4zec",
+      "title": "Rose Parade postponed amid severe West Coast weather",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iiBV26s4zec",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HCNr9YKWH_M",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HCNr9YKWH_M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Muj8ntHnUaY",
+      "title": "State Department issues warning to Americans in Cuba",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Muj8ntHnUaY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HBXrVZelD94",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FP8H_gFK2BU",
-      "title": "Billy Evans ‘optimistic’ about new evidence in Holmes trial",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FP8H_gFK2BU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w4QDv72wibI",
-      "title": "¡Quedó casi en libertad! | Pablo Lyle sale de prisión pero el ICE definirá su futuro",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w4QDv72wibI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7KPm8riq8H4",
-      "title": "¡¿Marcha por Cuba y no por México?! Estalla reclamo contra Ariadna Montiel y Morena hoy",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7KPm8riq8H4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "w8E04oQbcwI",
-      "title": "El caso del auto regalado por MrBeast en vivo",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/w8E04oQbcwI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bsVdKc8kUPg",
-      "title": "Auxílio-moradia quase dobra, e Julia diz: Se não quer apartamento funcional, paga hotel do bolso",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bsVdKc8kUPg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kUc3jJHjJMc",
-      "title": "Mike Waltz defends timing of US strikes on Cuba",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kUc3jJHjJMc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JmRPb8L6ZIg",
-      "title": "Driver rescued alive after four days buried under snow in Kashmir",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JmRPb8L6ZIg",
       "publishedAt": null,
       "durationSeconds": null
     }
