@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T03:48:17.826Z",
-  "totalArchiveVideos": 17959,
+  "generatedAt": "2026-12-31T04:15:17.989Z",
+  "totalArchiveVideos": 17962,
   "count": 500,
   "videos": [
     {
@@ -1240,6 +1240,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "Iy2RxWqJhtI",
+      "title": "CEO of Gucci’s parent company apologizes for comments",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Iy2RxWqJhtI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "8__Ml5yV-yw",
+      "title": "The battle for control of Cuba’s economy",
+      "source": "DW News",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8__Ml5yV-yw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "a1u9ai_ii2M",
+      "title": "Cuba 'in limbo' - BBC reports from island after US strikes. #Cuba #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a1u9ai_ii2M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CBJACDVPlR4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FHKzQm4bhpc",
-      "title": "Cubans in Havana share mixed views on US strikes. #Cuba #BBCNews",
-      "source": "BBC News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FHKzQm4bhpc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ilu7tSCLjvM",
-      "title": "Emergency UN Security Council meeting about US strikes on Cuba | DW News",
-      "source": "DW News",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ilu7tSCLjvM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GiKc5CDD3PE",
-      "title": "Jeffries says Democrats will challenge Trump on Cuba strikes",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GiKc5CDD3PE",
       "publishedAt": null,
       "durationSeconds": null
     }
