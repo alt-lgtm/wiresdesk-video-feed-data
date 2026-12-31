@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T02:00:17.658Z",
-  "totalArchiveVideos": 17941,
+  "generatedAt": "2026-12-31T02:30:17.947Z",
+  "totalArchiveVideos": 17947,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "DVVcUeuDY1A",
+      "title": "Life-threatening storm bearing down on millions in California into the New Year",
+      "source": "ABC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DVVcUeuDY1A",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "DzC-YdvwrBQ",
@@ -1168,6 +1180,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "HIusUHYRgMs",
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HIusUHYRgMs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6_Ms41laHkQ",
+      "title": "2026: The year Trump’s fake image frenzy intensified",
+      "source": "CNN",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6_Ms41laHkQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fFqQWkpu1OY",
+      "title": "Lithium batteries ignite on flights as millions travel for New Year",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fFqQWkpu1OY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OHsE32ZGNXs",
+      "title": "Trump tariff threats leave businesses facing uncertainty into 2027",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OHsE32ZGNXs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "m8-kKa1EvxI",
+      "title": "New report released on Epstein's Zorro Ranch",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/m8-kKa1EvxI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mWTfTiMHLXg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tDVF4KOcU2w",
-      "title": "U.S. didn’t share evidence of imminent threat from Cuba",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tDVF4KOcU2w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7-IrpCo7wh8",
-      "title": "U.N. ambassador calls Cuban regime ‘a failing state’",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7-IrpCo7wh8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j6pxS5KLiQ0",
-      "title": "Sheinbaum responde a la amenaza de Trump de intervenir en la seguridad de México",
-      "source": "Milenio",
-      "category": "Deportes",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j6pxS5KLiQ0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zIT3P8F-SF8",
-      "title": "Cuban government orders US diplomats to leave the embassy in Havana",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zIT3P8F-SF8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NXqhmyk080Y",
-      "title": "Em meio à falta de energia, Light admite que não preparou rede para calor extremo no Rio #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NXqhmyk080Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qHZoHu3qI-g",
-      "title": "#publicidade | Andressa Prato e sua Conta Global BB",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qHZoHu3qI-g",
       "publishedAt": null,
       "durationSeconds": null
     }
