@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T10:00:17.694Z",
-  "totalArchiveVideos": 18014,
+  "generatedAt": "2026-12-31T10:30:17.718Z",
+  "totalArchiveVideos": 18022,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,30 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "4qpLJz6lZVs",
+      "title": "Diese 3 Dinge ändern sich im Januar #tagesschau #nachrichten #2027",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4qpLJz6lZVs",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "70B_3KM2epo",
+      "title": "Massive fire hits oil facility in Texas",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/70B_3KM2epo",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "8oYD0tSfhNI",
@@ -1396,6 +1420,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "nh1cApjIAXI",
+      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nh1cApjIAXI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "18km7rYwL3o",
+      "title": "Ho passato le vacanze di Natale con un chatbot | Abisso",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/18km7rYwL3o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "DKJoSRo_-0E",
+      "title": "Tempête Éric: 56 départements placés en vigilance orange",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DKJoSRo_-0E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "gixpQaFQJFM",
+      "title": "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gixpQaFQJFM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "g1fjkRT1s9U",
+      "title": "Unsere Moderatoren sagen: Danke | #neujahr #silvester #zdfheute",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/g1fjkRT1s9U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "F-L_UputSP0",
+      "title": "Mongolia installs 11-year-old spiritual leader",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/F-L_UputSP0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5907,102 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/peXPipLMUaM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "C8VYOOUr_Ew",
-      "title": "EMERGENCIA EN CANCÚN | Se incendia embarcación en la Laguna de Nichupté; rescatan y sofocan el fuego",
-      "source": "Azteca Noticias",
-      "category": "Sociedad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/C8VYOOUr_Ew",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b7UHBTiinKU",
-      "title": "Americans stranded in Cuba describe moment they learned about strike",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b7UHBTiinKU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MfGiYRY8a6U",
-      "title": "Falta de água em meio à onda de calor provoca protestos na Grande BH",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MfGiYRY8a6U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8PaWuXfbRjI",
-      "title": "Ameaça de drones cubanos aos EUA vira meme nas redes sociais",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8PaWuXfbRjI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tRaweuJU53g",
-      "title": "Pela primeira vez em 41 anos, São Paulo não registra casos de transmissão de HIV de mãe para filho",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tRaweuJU53g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-S8dcRzCz0o",
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-S8dcRzCz0o",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8OiDKfoACe8",
-      "title": "Cuba backlash at UN meeting puts distance between US and European allies. #Cuba #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8OiDKfoACe8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hN3FHe5XQKw",
-      "title": "Panamanian president corrects Trump’s comment on Panama Canal",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hN3FHe5XQKw",
       "publishedAt": null,
       "durationSeconds": null
     }
