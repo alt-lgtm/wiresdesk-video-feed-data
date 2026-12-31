@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T04:15:17.989Z",
-  "totalArchiveVideos": 17962,
+  "generatedAt": "2026-12-31T05:00:17.910Z",
+  "totalArchiveVideos": 17968,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "5TSs00xkmiY",
+      "title": "Exdirector de la DEA pide incluir a México en Escudo de las Américas; muere portero de Santos FC",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5TSs00xkmiY",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "6HLnEB8Mt00",
@@ -1240,6 +1252,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "Rg4soQAGU0s",
+      "title": "Lula acusa a Estados Unidos de \"Inventar historias\" para atacar Cuba #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Rg4soQAGU0s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Kv7H3YSxuFs",
+      "title": "Antonio Guterres bids farewell as the UN Secretary-General",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Kv7H3YSxuFs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-M8oceOefq0",
+      "title": "The people whose lives depend on a dying wetland | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-M8oceOefq0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eH3pyuSAPD4",
+      "title": "Emergency evacuations ordered after fire at Texas facility",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eH3pyuSAPD4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ok0pLaDIwD4",
+      "title": "Explota tráiler tras chocar en La Pochota, Tuxtla Gutiérrez: cuatro sin vida y seis heridos",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ok0pLaDIwD4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "pt",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OMa0q_jdHAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DRx2Qanmvos",
-      "title": "Astronauts complete spacewalk to repair ISS cooling system | AJ Shorts",
-      "source": "Al Jazeera English",
-      "category": "Ciencia",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DRx2Qanmvos",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E6UIOSSaMEs",
-      "title": "F-16 fighter jets collide while taxiing, FAA says",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E6UIOSSaMEs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "i-n6ZKz8f2I",
-      "title": "Trump wants regime change in Cuba. Can he get it?",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/i-n6ZKz8f2I",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7GbBsXweYxU",
-      "title": "Sudan accuses Ethiopia of backing RSF as border attacks fuel war fears",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7GbBsXweYxU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Uj2eatPSEPo",
-      "title": "Prefeitura do Rio entra na Justiça por falhas no fornecimento de energia elétrica",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Uj2eatPSEPo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CBJACDVPlR4",
-      "title": "Geopolítica redesenha comércio global do agro",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CBJACDVPlR4",
       "publishedAt": null,
       "durationSeconds": null
     }
