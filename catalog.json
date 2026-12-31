@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T03:30:17.960Z",
-  "totalArchiveVideos": 17958,
+  "generatedAt": "2026-12-31T03:48:17.826Z",
+  "totalArchiveVideos": 17959,
   "count": 500,
   "videos": [
     {
@@ -1240,6 +1240,18 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "aQczluiv9MY",
+      "title": "Tony Ramos conta como percebe a fama em situações cotidianas: ‘No aeroporto’",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/aQczluiv9MY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/GiKc5CDD3PE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "dve9IJ-OxfI",
-      "title": "Economia no Brasil e os caminhos da IA: o que esperar em 2027?",
-      "source": "CNN Brasil",
-      "category": "Economía",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/dve9IJ-OxfI",
       "publishedAt": null,
       "durationSeconds": null
     }
