@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T11:30:18.315Z",
-  "totalArchiveVideos": 18040,
+  "generatedAt": "2026-12-31T12:00:18.049Z",
+  "totalArchiveVideos": 18047,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,42 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "pGASKfVKdt4",
+      "title": "Llegó el 2027 a una parte de Kiribati, Nueva Zelanda y Samoa Occidental con fuegos artificiales!",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pGASKfVKdt4",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "NwVpP-wfV6I",
+      "title": "Centenas de pessoas manifestam-se em Lisboa contra ataque dos EUA a Cuba",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NwVpP-wfV6I",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "S0Iqt_XCojY",
+      "title": "Já é 2027 na Nova Zelândia: país dá as boas-vindas ao ano novo; confira momento",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/S0Iqt_XCojY",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "Tk7L_3l_ioo",
@@ -1504,6 +1540,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "JuJNHE2SkcA",
+      "title": "Survivors and bereaved brace for first anniversary of Swiss bar fire that killed 41",
+      "source": "Euronews English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JuJNHE2SkcA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GcEQHToKtJM",
+      "title": "Nouvel an: l'Australie et la Nouvelle-Zélande célèbrent le passage en 2027",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GcEQHToKtJM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "nJI7oohzHBQ",
+      "title": "Varios muertos en un accidente de avión en Cuenca, Ecuador",
+      "source": "El Mundo",
+      "category": "Ciencia",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nJI7oohzHBQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TQkbHaR0j1s",
+      "title": "Zginął kierowca, w jego mieszkaniu znaleziono ciała dzieci #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TQkbHaR0j1s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xAmoV9-iujc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eqtMCxeDPZA",
-      "title": "União Europeia aplica lei anti-desflorestação após anos de resistência",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eqtMCxeDPZA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1J1HidXNQA0",
-      "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1J1HidXNQA0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "itlMfl6Plz4",
-      "title": "La UE pone en marcha su ley contra la deforestación: qué productos afecta y quién asumirá el coste",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/itlMfl6Plz4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "inUnsUHu2FY",
-      "title": "Taxista de San Luis Potosí se lanzó contra una mujer que lo estaba grabando",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/inUnsUHu2FY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gc5L95dbvkQ",
-      "title": "EU anti-deforestation rules kick in after years of resistance",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gc5L95dbvkQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tf-GtE8CnHU",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba. #Cuba #BBCNews",
-      "source": "BBC News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tf-GtE8CnHU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bK2Ku1BiT-E",
-      "title": "Will Bluetooth finally just work? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bK2Ku1BiT-E",
       "publishedAt": null,
       "durationSeconds": null
     }
