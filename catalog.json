@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T22:30:17.801Z",
-  "totalArchiveVideos": 18256,
+  "generatedAt": "2026-12-31T23:00:17.665Z",
+  "totalArchiveVideos": 18259,
   "count": 500,
   "videos": [
     {
@@ -161,6 +161,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "-g4w5xaB6gI",
+      "title": "Austrália celebra chegada do Ano Novo",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-g4w5xaB6gI",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "G70cmSjL7fs",
@@ -1927,27 +1939,27 @@
       "durationSeconds": null
     },
     {
-      "id": "B3Ybwt8IIwo",
-      "title": "Flu activity elevated nationally, CDC says",
-      "source": "ABC News",
+      "id": "Yqh4m8Ml7FQ",
+      "title": "New Year’s Eve celebrations across Asia and the Middle East",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Yqh4m8Ml7FQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "69q_E8jvJyo",
+      "title": "Where are the 'Blue Zones?'",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/B3Ybwt8IIwo",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "OK5iGvSF5GQ",
-      "title": "Rusia y Ucrania intercambian 700 prisioneros de guerra antes de la tregua de Año Nuevo",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OK5iGvSF5GQ",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/69q_E8jvJyo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ip-cQUvsvqU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "a5wAhJI-fyk",
-      "title": "López Miras destaca la \"oportunidad histórica\" con la investidura de Feijóo en esta nueva etapa",
-      "source": "El Mundo",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/a5wAhJI-fyk",
       "publishedAt": null,
       "durationSeconds": null
     }
