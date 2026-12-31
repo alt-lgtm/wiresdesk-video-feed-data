@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T09:30:17.984Z",
-  "totalArchiveVideos": 18008,
+  "generatedAt": "2026-12-31T10:00:17.694Z",
+  "totalArchiveVideos": 18014,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,30 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "8oYD0tSfhNI",
+      "title": "Bagliore nella notte: è la scia del meteorite che solca il cielo sopra il Piemonte",
+      "source": "RaiNews",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8oYD0tSfhNI",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "oHrFTQJ_3Pk",
+      "title": "Turquie: 23 morts après la chute d'un autocar dans un ravin",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oHrFTQJ_3Pk",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "fvXyK6VIUUA",
@@ -1372,6 +1396,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "rVz2qp3sBIg",
+      "title": "Handala rises over Istanbul ahead of New Year's Day Palestine march | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rVz2qp3sBIg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CJLOhlh5yFg",
+      "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CJLOhlh5yFg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5OuoI0_shRk",
+      "title": "Dozens feared dead after avalanche buries Kashmir village. #Kashmir #Avalance #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5OuoI0_shRk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0QMSYMOAxjo",
+      "title": "Delivery driver's reaction to overturned box of snacks goes viral",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0QMSYMOAxjo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/hN3FHe5XQKw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2X4vPIugwwU",
-      "title": "Trump says weapons in Cuba could have come from Iran",
-      "source": "NBC News",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2X4vPIugwwU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tQiBk7sqLUs",
-      "title": "Gari morre após passar mal durante coleta de lixo sob calor de 38°C na Paraíba",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tQiBk7sqLUs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-D3QcW3wjvk",
-      "title": "La conmovedora carta de una niña a Lionel Messi por las inundaciones en Corrientes",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-D3QcW3wjvk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E3bUpOXkgjo",
-      "title": "Un tráiler derribó una rama de 15 metros en la calle Bélgica, colonia Portales, en la CDMX",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E3bUpOXkgjo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8hkSpf_uJWg",
-      "title": "Falhas no ar-condicionado deixam pacientes expostos ao calor extremo em hospitais públicos de SP",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8hkSpf_uJWg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "j164rjqyOFs",
-      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/j164rjqyOFs",
       "publishedAt": null,
       "durationSeconds": null
     }
