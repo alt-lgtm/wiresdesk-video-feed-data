@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T05:00:17.910Z",
-  "totalArchiveVideos": 17968,
+  "generatedAt": "2026-12-31T05:30:17.963Z",
+  "totalArchiveVideos": 17974,
   "count": 500,
   "videos": [
     {
@@ -113,6 +113,18 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "jwK2Z1XISrk",
+      "title": "José Ramón López Beltrán defiende sus viajes de lujo tras críticas por su apoyo al gobierno cubano",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jwK2Z1XISrk",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "5TSs00xkmiY",
@@ -1252,6 +1264,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "J2me16FNC4E",
+      "title": "Small plane crashes near Michigan road",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/J2me16FNC4E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_NSisbtgfHM",
+      "title": "Peine de mort au Japon",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_NSisbtgfHM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "SwOEE_aaRYI",
+      "title": "Brazilian footballer Diogenes dies in speedboat accident",
+      "source": "Al Jazeera English",
+      "category": "Deportes",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/SwOEE_aaRYI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "jFSZ8w-8gZY",
+      "title": "An up-close look at the NYE Ball in Times Square",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jFSZ8w-8gZY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Uj3CVonLhsI",
+      "title": "Times Square New Year’s Eve ball undergoes final test",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Uj3CVonLhsI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/L8zn7RNgsWY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3LKQngac-Ss",
-      "title": "¿Quién está detrás de la cobija del tigre?",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3LKQngac-Ss",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HDHfLaatiW8",
-      "title": "Consejo de Seguridad de la ONU por el ataque de EU a Cuba Guterres, Waltz y la postura de México",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HDHfLaatiW8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eGyQXFayFP8",
-      "title": "Apagão no RJ: Light atribui falhas no fornecimento de energia ao calor extremo",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eGyQXFayFP8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nizpLqkI688",
-      "title": "Marco Aurélio deverá retomar ativismo do Ministério da Justiça de Lula 4",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nizpLqkI688",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vi5_4GaJsWs",
-      "title": "¿Cuba \"democracia plena\"? Xóchitl Zagal desata polémica: ¿Sabe realmente qué es una democracia?",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vi5_4GaJsWs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OMa0q_jdHAg",
-      "title": "Acidente entre duas lanchas em Búzios deixa mortos e feridos; goleiro do Santos está desaparecido",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OMa0q_jdHAg",
       "publishedAt": null,
       "durationSeconds": null
     }
