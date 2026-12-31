@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T08:52:17.825Z",
-  "totalArchiveVideos": 18001,
+  "generatedAt": "2026-12-31T09:30:17.984Z",
+  "totalArchiveVideos": 18008,
   "count": 500,
   "videos": [
+    {
+      "id": "P74_cQMZYvU",
+      "title": "Crans-Montana: un an après le drame, un hommage aux victimes aura lieu cette nuit",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P74_cQMZYvU",
+      "publishedAt": "2026-12-31T09:21:48.000Z",
+      "durationSeconds": 70
+    },
     {
       "id": "KySxgQQhFaQ",
       "title": "Law Roach reveals he hasn’t charged Zendaya for styling in a decade",
@@ -29,6 +41,30 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "fvXyK6VIUUA",
+      "title": "2026 w polskiej polityce. Zobacz najważniejsze momenty #tvn24",
+      "source": "TVN24",
+      "category": "Actualidad",
+      "country": "pl",
+      "lang": "pl",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fvXyK6VIUUA",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "nuMii-4Iop0",
+      "title": "The price of development in the fragile Himalayas | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/nuMii-4Iop0",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "es-zT8IV84o",
@@ -1336,6 +1372,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "ReyTztV0kEU",
+      "title": "Una explosión en Madrid deja nueve intoxicados por humo y una mujer hospitalizada #shorts",
+      "source": "EL PAÍS",
+      "category": "Salud",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ReyTztV0kEU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xts9p6LdQDw",
+      "title": "Au moins 23 m0rts après la chute d'un car dans un ravin en Turquie",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xts9p6LdQDw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RCZY-vi5hSQ",
+      "title": "Über Einsamkeit sprechen - wie geht das, Leon Windscheid? | heute journal - der Podcast",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/RCZY-vi5hSQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WzYs3I_eLu0",
+      "title": "ANUARIO 2026: Amina Helmi, la astrofísica galáctica nacida en Bahía Blanca",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WzYs3I_eLu0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/j164rjqyOFs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_gLc_S_hiX8",
-      "title": "Cubano en México relata llamada de su madre en La Habana tras acción militar de EU",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_gLc_S_hiX8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "f1v4DwL_uIQ",
-      "title": "Elizabeth Holmes' partner says he's 'optimistic' about new evidence",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/f1v4DwL_uIQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gykkAKo4Uzg",
-      "title": "Acidente em Búzios: delegado investiga falta de coletes salva-vidas em lancha com goleiro do Santos",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gykkAKo4Uzg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gRKMnaU18O0",
-      "title": "Trump comparó su intervención en Cuba con el intento fallido de Kennedy",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gRKMnaU18O0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e4K-pQR_WnY",
-      "title": "Milei dio un discurso en la Cumbre del Escudo de las Américas",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e4K-pQR_WnY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "TF9isWsXZ14",
-      "title": "#FATOOUFAKE: vídeos mostram tanques e destroços de Cuba supostamente após ataques dos EUA",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/TF9isWsXZ14",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zyWFz7vYsVs",
-      "title": "Análise: Day after de ataque a Cuba desafia Brasil",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zyWFz7vYsVs",
       "publishedAt": null,
       "durationSeconds": null
     }
