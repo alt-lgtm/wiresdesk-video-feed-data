@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-30T23:30:23.055Z",
-  "totalArchiveVideos": 17902,
+  "generatedAt": "2026-12-31T00:00:27.109Z",
+  "totalArchiveVideos": 17909,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/ynkC1rcnuJw",
       "publishedAt": "2026-12-30T12:59:21.000Z",
       "durationSeconds": 47
+    },
+    {
+      "id": "x7DRHXFKCY4",
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/x7DRHXFKCY4",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "GDk935nkgk4",
+      "title": "Meta AI chief apologizes for using a slur at private event",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GDk935nkgk4",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "bOhO5U7pGQY",
+      "title": "Meet the New Year Honours recipients",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bOhO5U7pGQY",
+      "publishedAt": "2026-12-30",
+      "durationSeconds": null
     },
     {
       "id": "-CwlAVIAUTI",
@@ -1000,6 +1036,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "N_nDjH8-0bI",
+      "title": "Claudia Sheinbaum despide su última conferencia matutina del 2026",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/N_nDjH8-0bI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "sFNFMHnZwfQ",
+      "title": "Rubio calls ‘Raulito’ as Cuban government entrenches American efforts",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/sFNFMHnZwfQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "PW-rnsndpx4",
+      "title": "Hong Kong holds largest-ever drone show",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PW-rnsndpx4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fKatnykxze8",
+      "title": "Explosión de tráiler sin frenos deja al menos 4 muertos en la entrada poniente de Tuxtla Gutiérrez",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fKatnykxze8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OMt3gXatOR4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7S_BOj3egoQ",
-      "title": "Watch key moments from emergency UN meeting on Cuba",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7S_BOj3egoQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UXin0b-pcyk",
-      "title": "Los astronautas salen por tercera vez al espacio para reparar el sistema de refrigeración de la EEI",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UXin0b-pcyk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yxnRaO08lpE",
-      "title": "Glücksklee-Produktion auf Hochtouren",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yxnRaO08lpE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "KT32uYDWW1Y",
-      "title": "El momento en que un italiano se lanza en un pequeño paracaídas desde lo alto de la Torre de Pisa",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/KT32uYDWW1Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2d5DgKTAS8Q",
-      "title": "Zelensky on how Ukraine has had a strong two years in the war against Russia",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2d5DgKTAS8Q",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6FMvMTGF3AY",
-      "title": "Dutch shoppers cross German border to buy fireworks despite nationwide ban",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6FMvMTGF3AY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UxVxC0VL5Tc",
-      "title": "La “flemme” de l’école ? • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UxVxC0VL5Tc",
       "publishedAt": null,
       "durationSeconds": null
     }
