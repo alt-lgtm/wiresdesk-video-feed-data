@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T07:43:18.110Z",
-  "totalArchiveVideos": 17993,
+  "generatedAt": "2026-12-31T08:29:18.007Z",
+  "totalArchiveVideos": 17999,
   "count": 500,
   "videos": [
     {
@@ -1336,6 +1336,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/cssvGlAvcDo",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "9fFEyuFlYw8",
+      "title": "Nouvel an: Laurent Nuñez annonce \"93.000\" forces de l'ordre mobilisées pour  le réveillon",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9fFEyuFlYw8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2LDXVD4uhxE",
+      "title": "Dozens killed after tour bus plunges down slope in Turkiye | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2LDXVD4uhxE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XaTD-tzWASk",
+      "title": "Des nuages nacrés aux couleurs irisées dans le ciel d'Oslo",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XaTD-tzWASk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AtUqXFuYRg0",
+      "title": "Guterres steps down after decade as UN faces growing challenges",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AtUqXFuYRg0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pb1JvgFECDY",
+      "title": "Meet Zara, the body safety doll | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pb1JvgFECDY",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QTXtQARnK9Q",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QTXtQARnK9Q",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Z_x_KZl4pec",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "67iE9-oOWVk",
-      "title": "Woman finds stranger living under her home",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/67iE9-oOWVk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Hf7q0mFuB84",
-      "title": "Fighter jet collision in Tucson, bomb threat on passenger plane as millions fly",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Hf7q0mFuB84",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "T1yyUSpb-0c",
-      "title": "Dangerous storms slam both coasts amid travel chaos",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/T1yyUSpb-0c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mXm5Wm7kqdI",
-      "title": "Man arrested in connection with 1970 cold case murder",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mXm5Wm7kqdI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RN59O6H8Khg",
-      "title": "Piloto de lancha é preso após acidente que deixou três mortos em Búzios; goleiro segue desaparecido",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RN59O6H8Khg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GV1Va3C4i_0",
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GV1Va3C4i_0",
       "publishedAt": null,
       "durationSeconds": null
     }
