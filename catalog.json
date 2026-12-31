@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T19:00:23.168Z",
-  "totalArchiveVideos": 18197,
+  "generatedAt": "2026-12-31T19:30:18.072Z",
+  "totalArchiveVideos": 18204,
   "count": 500,
   "videos": [
     {
@@ -125,6 +125,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "jmhVCcnwSjA",
+      "title": "In 2026 we said goodbye to some big names in music, TV and film. #2026 #BBCNews",
+      "source": "BBC News",
+      "category": "Cultura",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jmhVCcnwSjA",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "In_3-fln_oc",
@@ -1960,6 +1972,78 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/fvFv_MSlTGE",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "5anwUsVfSQ0",
+      "title": "“Hoy no sabe cómo sobrevivir”: Ricardo Pascoe revela por qué 2026 marca el colapso real de Cuba",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5anwUsVfSQ0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eMF1WyI6IwE",
+      "title": "Cuba: la isla que se fue al carajo | Javier Alatorre analiza el fracaso del modelo castrista",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eMF1WyI6IwE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "EGSjnmgyR38",
+      "title": "Gracias por este año: un mensaje para quienes compartieron 2026 con nosotros",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EGSjnmgyR38",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GgSptp7idkA",
+      "title": "ChatGPT no PEGN",
+      "source": "g1",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GgSptp7idkA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-IVQluWmQKA",
+      "title": "L'échange de prisonniers de guerre",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-IVQluWmQKA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "37j8X8fwFoA",
+      "title": "The everyday people getting New Year's honours",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/37j8X8fwFoA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5919,90 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nLQ417Z4Cpw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "3PQC-p5ENs8",
-      "title": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3PQC-p5ENs8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uPbloFY1dfI",
-      "title": "Guerre en Ukraine : les frappes m0rtelles se poursuivent",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uPbloFY1dfI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "pWUb73CODNc",
-      "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/pWUb73CODNc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "_oSOR0Nl1dg",
-      "title": "Silvester mit Haustieren: Ruhig bleiben trotz Böller-Lärm  | #hund #katze #silvester #böller",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_oSOR0Nl1dg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SqkXr5Y1hOw",
-      "title": "Russia fires missiles on Kyiv, hours before New Year | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SqkXr5Y1hOw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "H2wROtPgb98",
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H2wROtPgb98",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ThlKMJPUPNk",
-      "title": "SÁNCHEZ retoma su agenda pública para rendir homenaje a Manuel Azaña en Francia #shorts",
-      "source": "EL PAÍS",
-      "category": "Política",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ThlKMJPUPNk",
       "publishedAt": null,
       "durationSeconds": null
     }
