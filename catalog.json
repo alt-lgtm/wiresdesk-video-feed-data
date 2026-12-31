@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T21:30:18.990Z",
-  "totalArchiveVideos": 18249,
+  "generatedAt": "2026-12-31T21:49:27.052Z",
+  "totalArchiveVideos": 18251,
   "count": 500,
   "videos": [
     {
@@ -1051,18 +1051,6 @@
       "durationSeconds": 180
     },
     {
-      "id": "U9yWFX4Xji8",
-      "title": "Dune 3 diffusé en Chine malgré la polémique autour d'un costume inspiré par la tenue du Dalaï-Lama",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/U9yWFX4Xji8",
-      "publishedAt": "2026-12-30T15:52:32.000Z",
-      "durationSeconds": 83
-    },
-    {
       "id": "oTkU3XcZWXM",
       "title": "Incendie de Crans-Montana: Bachar, 18 ans, rescapé, témoigne un an après les faits",
       "source": "BFMTV",
@@ -1963,15 +1951,27 @@
       "durationSeconds": null
     },
     {
-      "id": "XpRtDy8Ljxs",
-      "title": "L'ancien maire de Saint-Étienne Gaël Perdriau remis en liberté",
-      "source": "Franceinfo",
+      "id": "3EOS0eblvJQ",
+      "title": "Abu Dhabi welcomes 2027 with fireworks",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XpRtDy8Ljxs",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/3EOS0eblvJQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HJhmo-a55CM",
+      "title": "Cuba gets combat-ready in anticipation of any further US strikes",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HJhmo-a55CM",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
