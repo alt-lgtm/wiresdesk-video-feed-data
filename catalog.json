@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T09:58:17.723Z",
-  "totalArchiveVideos": 18355,
+  "generatedAt": "2027-01-01T10:29:17.945Z",
+  "totalArchiveVideos": 18360,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/z-jwZ-Jsbnc",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "UyyLWiW9B6Y",
+      "title": "Guerre en Ukraine: Vladimir Poutine et Volodymyr Zelensky promettent la victoire lors de leurs voeux",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UyyLWiW9B6Y",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "1yIr0z-v_G0",
+      "title": "Une nuit chargée d’émotion à Crans-Montana",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1yIr0z-v_G0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "eWTl4oq-gS8",
+      "title": "UK Introduces New Employment Rights in 2027",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/eWTl4oq-gS8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CMS4zjY-T4E",
+      "title": "Müllhalde Orbit: Verbauen wir uns den Weg ins All? | #lanz #precht #podcast",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "opinion",
+      "url": "https://www.youtube.com/shorts/CMS4zjY-T4E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fOj8FwlYgP0",
+      "title": "Congo Brazza : vers un apaisement du climat politique ? • FRANCE 24",
+      "source": "France 24",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fOj8FwlYgP0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/ZXry-kUP7iA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gGG2CNt72PI",
-      "title": "Vídeo mostra lancha em que estava Diógenes 'inclinada' antes de acidente",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gGG2CNt72PI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Mw4TuG75ekA",
-      "title": "Au Japon, les cafés à animaux soulèvent l'inquiétude des autorités",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Mw4TuG75ekA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gf07dzJzhss",
-      "title": "Meta’s AI chief apologizes for using slur to describe humans",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gf07dzJzhss",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "QluvWaWxl8A",
-      "title": "Des jeunes de lycée pro au Panthéon • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/QluvWaWxl8A",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "E_Ji8eLjo7I",
-      "title": "Gaza 2023: Naming a Genocide | Al Jazeera: Stories Untold",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/E_Ji8eLjo7I",
       "publishedAt": null,
       "durationSeconds": null
     }
