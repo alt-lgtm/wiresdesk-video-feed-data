@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T19:30:17.781Z",
-  "totalArchiveVideos": 18499,
+  "generatedAt": "2027-01-01T20:00:17.679Z",
+  "totalArchiveVideos": 18505,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "AYwaZTvFHow",
+      "title": "Thousands take part in Dutch new year dive into sea | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AYwaZTvFHow",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "7AEfbCxQaUo",
+      "title": "Tornado touches down in California amid massive storm",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7AEfbCxQaUo",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "MYWXuYSpdyc",
@@ -1876,6 +1900,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nuMii-4Iop0",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "jrVPInnpmb0",
+      "title": "Cuba admite que fabricaba DRONES en la base atacada por EE UU",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jrVPInnpmb0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_vOD537ORHs",
+      "title": "Feijóo y Abascal acaban con Sánchez: 15 días para decidir si Vox entra en el gobierno",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_vOD537ORHs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xW0THOeO7VU",
+      "title": "18 Palestinians killed in Israeli strikes on Gaza on New Year's Day",
+      "source": "Euronews English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xW0THOeO7VU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "mHqlMJ1MY-M",
+      "title": "Protests erupt in Indian-administered Kashmir over slow response to deadly avalanches",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mHqlMJ1MY-M",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0QMSYMOAxjo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ReyTztV0kEU",
-      "title": "Una explosión en Madrid deja nueve intoxicados por humo y una mujer hospitalizada #shorts",
-      "source": "EL PAÍS",
-      "category": "Salud",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ReyTztV0kEU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "xts9p6LdQDw",
-      "title": "Au moins 23 m0rts après la chute d'un car dans un ravin en Turquie",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/xts9p6LdQDw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RCZY-vi5hSQ",
-      "title": "Über Einsamkeit sprechen - wie geht das, Leon Windscheid? | heute journal - der Podcast",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/RCZY-vi5hSQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "WzYs3I_eLu0",
-      "title": "ANUARIO 2026: Amina Helmi, la astrofísica galáctica nacida en Bahía Blanca",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WzYs3I_eLu0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PGrz6P89kVc",
-      "title": "Guatemala receives final deportation flights of 2026 as nearly 73,000 migrants return",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PGrz6P89kVc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "y77tK49vsVA",
-      "title": "Flooding, power outages hit California",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/y77tK49vsVA",
       "publishedAt": null,
       "durationSeconds": null
     }
