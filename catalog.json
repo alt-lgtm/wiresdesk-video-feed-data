@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T06:52:27.032Z",
-  "totalArchiveVideos": 18339,
+  "generatedAt": "2027-01-01T07:27:18.007Z",
+  "totalArchiveVideos": 18341,
   "count": 500,
   "videos": [
     {
@@ -1864,6 +1864,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/79K0_LJUO5I",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "0uxR9pxXdQo",
+      "title": "Crans-Montana: un an après l'incendie, le traumatisme et l'attente de vérité",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0uxR9pxXdQo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "u4G3j2XqmrA",
+      "title": "Nigerian capital welcomes 2027 with first New Year fireworks | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/u4G3j2XqmrA",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/DxnJf3Vo9iE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "l4r044awLVQ",
-      "title": "ANUARIO 2026: Mariano Zegarelli, el diagnóstico de su hijo lo llevó de la adversidad al legado",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/l4r044awLVQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CDJBIMlA1O4",
-      "title": "Clancy jury will not be sequestered during retrial",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CDJBIMlA1O4",
       "publishedAt": null,
       "durationSeconds": null
     }
