@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T10:29:17.945Z",
-  "totalArchiveVideos": 18360,
+  "generatedAt": "2027-01-01T11:00:17.883Z",
+  "totalArchiveVideos": 18363,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "1a00O_EN4YQ",
+      "title": "Teenager describes escaping deadly nightclub blaze on New Year's 2026",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1a00O_EN4YQ",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "FLM4c-NS64g",
@@ -1795,15 +1807,27 @@
       "durationSeconds": null
     },
     {
-      "id": "z-jwZ-Jsbnc",
-      "title": "Journalist in Havana shares Cubans' view of U.S. military action",
-      "source": "ABC News",
+      "id": "iAkmO_CQYEc",
+      "title": "Tak witano 2027 rok w Polsce! A wy gdzie spędzaliście sylwestra?  #tvn24",
+      "source": "TVN24",
       "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
+      "country": "pl",
+      "lang": "pl",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z-jwZ-Jsbnc",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/iAkmO_CQYEc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "wVT7KuOLnxY",
+      "title": "El vestido de Pedroche deslumbra, literalmente, la entrada del Año Nuevo",
+      "source": "El Mundo",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/wVT7KuOLnxY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/zqjmJarnwIc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Nau5W9RURVI",
-      "title": "La Policía francesa crea una unidad contra los 'botes-taxi' de inmigrantes en el Canal de la Mancha",
-      "source": "Euronews en español",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Nau5W9RURVI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZXry-kUP7iA",
-      "title": "Greece to ban social media for children under 15",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZXry-kUP7iA",
       "publishedAt": null,
       "durationSeconds": null
     }
