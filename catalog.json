@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T03:30:27.074Z",
-  "totalArchiveVideos": 18300,
+  "generatedAt": "2027-01-01T04:00:17.849Z",
+  "totalArchiveVideos": 18304,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "fA2k2HGxGXk",
+      "title": "São Paulo recebe 2027 com queima de fogos na Avenida Paulista",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fA2k2HGxGXk",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "rbI0rTIaepM",
@@ -1867,15 +1879,39 @@
       "durationSeconds": null
     },
     {
-      "id": "Aj-8GA1v-m4",
-      "title": "Grief-stricken owners mourn dog killed after escaping New York City doggy daycare",
-      "source": "ABC News",
+      "id": "axRb-KfAx88",
+      "title": "Anderson Cooper sends a message to those who are grieving",
+      "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Aj-8GA1v-m4",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/axRb-KfAx88",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CrBhr7F-HyI",
+      "title": "En Acapulco convierten la fila del súper en una gran serenata masiva previa al Año Nuevo",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CrBhr7F-HyI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "10jD25381pw",
+      "title": "Andy and Anderson try blind taste test with ‘Top Chef’s’ Kristen Kish",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/10jD25381pw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/HlhFTfR_HeE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "tprMtiiXwfU",
-      "title": "Cosa c’entrano i raid a cuba con Taiwan e i chip",
-      "source": "Fanpage.it",
-      "category": "Tecnología",
-      "country": "it",
-      "lang": "it",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tprMtiiXwfU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Z0R_z3l4aQk",
-      "title": "Missile strike devastates residential neighborhood in Taiz",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Z0R_z3l4aQk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4zETy_sqUGw",
-      "title": "Trauer in Leverkusen nach Hauseinsturz – Haftbefehl gegen 56-Jährigen Hausbewohner",
-      "source": "Tagesschau",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4zETy_sqUGw",
       "publishedAt": null,
       "durationSeconds": null
     }
