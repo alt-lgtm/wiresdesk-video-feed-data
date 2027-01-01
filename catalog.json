@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T01:00:17.985Z",
-  "totalArchiveVideos": 18277,
+  "generatedAt": "2027-01-01T01:30:17.703Z",
+  "totalArchiveVideos": 18283,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "oU7DINOzqMM",
+      "title": "¿El costo de apoyar a Díaz-Canel en Cuba? Ricardo Pascoe advierte riesgos con Trump",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oU7DINOzqMM",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "QxsnyE2ufRo",
@@ -1900,6 +1912,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lMaZzW8nGZk",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "W8vk08r6hZM",
+      "title": "Cuba recibe 2027 bajo tensión y pide paz tras el ataque de Estados Unidos #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/W8vk08r6hZM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "9ASBJCqEHqo",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/9ASBJCqEHqo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "qLQbSSKXJzM",
+      "title": "Fireworks lit up the Parisian sky over the Arc de Triomphe",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/qLQbSSKXJzM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QaEmYHpwuqc",
+      "title": "Paris rings in 2027",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QaEmYHpwuqc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZEImAPO0ljo",
+      "title": "Arizona officer saves 3-month-old choking baby",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZEImAPO0ljo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/b1RCfz8UIeI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "X16hniyK2_Y",
-      "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
-      "source": "Euronews English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X16hniyK2_Y",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hiu4w8qHcA0",
-      "title": "Teurer Sprit ab Neujahr: Großer Andrang an den Tankstellen | #spritpreise #tanken #neujahr",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hiu4w8qHcA0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SWApW9pyEpw",
-      "title": "Donald Trump veut interdire les transferts d’argent vers la Somalie • FRANCE 24",
-      "source": "France 24",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SWApW9pyEpw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0Qp_wmzjXvI",
-      "title": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0Qp_wmzjXvI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yBHXwPF4_Ic",
-      "title": "El llamado del papa León XIV ante la situación en Cuba",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yBHXwPF4_Ic",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rBHD1tU9Ra4",
-      "title": "Mass protests sweep Europe as students and workers demand change.",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rBHD1tU9Ra4",
       "publishedAt": null,
       "durationSeconds": null
     }
