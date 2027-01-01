@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T11:00:17.883Z",
-  "totalArchiveVideos": 18363,
+  "generatedAt": "2027-01-01T11:21:18.075Z",
+  "totalArchiveVideos": 18367,
   "count": 500,
   "videos": [
     {
@@ -1804,6 +1804,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/aWUp2yPf4ik",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "EN6wMvlvEqE",
+      "title": "Crans-Montana: \"Nous sommes arrivés à 12, nous sommes ressortis à 6\", témoigne Charlotte, rescapée",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EN6wMvlvEqE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "rO9NohHzJ6o",
+      "title": "Dubaï, Rio, Londres : les images des célébrations du Nouvel-An",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rO9NohHzJ6o",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Dw4gpBorcTo",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Dw4gpBorcTo",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "57vMZOQAd2I",
+      "title": "Ayuso lanza una pulla a los profesores en huelga durante su discurso de fin de año",
+      "source": "El Mundo",
+      "category": "Sociedad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/57vMZOQAd2I",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VBlzZgKaCZM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8mTLDylGdzU",
-      "title": "Sheinbaum abre el Servicio Universal de Salud a toda la población, estos son los beneficios",
-      "source": "Milenio",
-      "category": "Salud",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8mTLDylGdzU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "7debvk8ATxM",
-      "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7debvk8ATxM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "siAQvBce2e0",
-      "title": "Italie: il saute en parachute du haut de la tour de Pise",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/siAQvBce2e0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zqjmJarnwIc",
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zqjmJarnwIc",
       "publishedAt": null,
       "durationSeconds": null
     }
