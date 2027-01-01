@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T21:30:17.761Z",
-  "totalArchiveVideos": 18529,
+  "generatedAt": "2027-01-01T21:52:27.157Z",
+  "totalArchiveVideos": 18534,
   "count": 500,
   "videos": [
     {
@@ -1864,6 +1864,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/pLe2RhlJEzM",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "rX5AY_NC1JM",
+      "title": "New year storm hits California",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rX5AY_NC1JM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WWB62Il1qns",
+      "title": "Several injured after truck explodes in New York | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WWB62Il1qns",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "GvZ4HeC4exk",
+      "title": "Rose Bowl postponed as severe storms batter California",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GvZ4HeC4exk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "uNOR9NaBPlE",
+      "title": "Onda de calor perde força, mas persiste em parte do país | CNN BRASIL",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/uNOR9NaBPlE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "BwvaCNWvAG0",
+      "title": "Los Angeles braces for more extreme weather",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/BwvaCNWvAG0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/xp2Q3arEX1w",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "poUju-ckJCQ",
-      "title": "Estaba yo pensando...¿Es el GTA el summum del realismo artístico?",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/poUju-ckJCQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "weB-9U8TbYs",
-      "title": "Brazilian soccer player, family members die in accident",
-      "source": "NBC News",
-      "category": "Deportes",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/weB-9U8TbYs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0KB_ICjnD2s",
-      "title": "Cette hackeuse allemande supprime 75.000 vidéos de femmes filmées à leur insu",
-      "source": "BFMTV",
-      "category": "Cultura",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0KB_ICjnD2s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "i5AH3OZBibE",
-      "title": "Ian Brossat, invité du 8.30 franceinfo",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/i5AH3OZBibE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VQJKFjHnm4s",
-      "title": "Displaced Gaza families face another winter without homes",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VQJKFjHnm4s",
       "publishedAt": null,
       "durationSeconds": null
     }
