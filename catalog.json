@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T08:38:18.048Z",
-  "totalArchiveVideos": 18349,
+  "generatedAt": "2027-01-01T09:30:18.246Z",
+  "totalArchiveVideos": 18354,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,42 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "FLM4c-NS64g",
+      "title": "Nouvel an: le passage à l'année 2027 à travers le monde",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/FLM4c-NS64g",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "jFwRRBRQt84",
+      "title": "Incendie de Crans-Montana: l'hommage un an après le drame",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/jFwRRBRQt84",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "r6x4RjGRYWE",
+      "title": "Explosion dans l'Oise, une vingtaine de blessés",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/r6x4RjGRYWE",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "SEEE7fujToc",
@@ -1315,30 +1351,6 @@
       "durationSeconds": 42
     },
     {
-      "id": "3WnOLX5bWAE",
-      "title": "La historia detrás de la crisis en Cuba: embargo comercial frente a la confiscación de negocios",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/3WnOLX5bWAE",
-      "publishedAt": "2026-12-30T19:39:50.000Z",
-      "durationSeconds": 123
-    },
-    {
-      "id": "S3wbq4a9yOY",
-      "title": "Imagens de satélite mostram estragos de ataque dos EUA em Cuba; veja antes e depois #g1 #g1mundo",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/S3wbq4a9yOY",
-      "publishedAt": "2026-12-30T19:35:52.000Z",
-      "durationSeconds": 75
-    },
-    {
       "id": "oTkU3XcZWXM",
       "title": "Incendie de Crans-Montana: Bachar, 18 ans, rescapé, témoigne un an après les faits",
       "source": "BFMTV",
@@ -1795,39 +1807,27 @@
       "durationSeconds": null
     },
     {
-      "id": "n8rR2bcCnjs",
-      "title": "Meta exec apologizes for reported comments on humans and future of AI",
-      "source": "ABC News",
+      "id": "vySx8XlCMOQ",
+      "title": "New York rings in new year as US begins to welcome 2027. #BBCNews",
+      "source": "BBC News",
       "category": "Actualidad",
-      "country": "us",
+      "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n8rR2bcCnjs",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/vySx8XlCMOQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "bF1KL7NxHlM",
-      "title": "El fósil de 47 millones de años que intriga a expertos",
-      "source": "Milenio",
+      "id": "13qeiaDXjLI",
+      "title": "¿Por qué todo parece tener su fecha y para qué sirve un Día Mundial? #shorts",
+      "source": "EL PAÍS",
       "category": "Actualidad",
-      "country": "mx",
+      "country": "es",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bF1KL7NxHlM",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "aFCteOe2wZI",
-      "title": "Vietnam: 13 tigres détenus illégalement, quatre personnes arrêtées",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aFCteOe2wZI",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/13qeiaDXjLI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
