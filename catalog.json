@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T01:30:17.703Z",
-  "totalArchiveVideos": 18283,
+  "generatedAt": "2027-01-01T01:54:19.422Z",
+  "totalArchiveVideos": 18288,
   "count": 500,
   "videos": [
     {
@@ -1912,6 +1912,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/lMaZzW8nGZk",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "CUJMUDHMUoU",
+      "title": "Fux propõe fim das Turmase limitação de decisões individuais no STF",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CUJMUDHMUoU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "buPY9C1OR5A",
+      "title": "Análise: O Brasil e o mundo em 2027",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/buPY9C1OR5A",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "WoPQm2gZFr0",
+      "title": "Dutch shoppers cross into Germany for fireworks banned in the Netherlands",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WoPQm2gZFr0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "5mtEXg811ro",
+      "title": "London welcomes 2027",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5mtEXg811ro",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UUagM5KJ2uY",
+      "title": "Andy Cohen tells Anderson Cooper about the moment he knew he’d found his husband",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UUagM5KJ2uY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/wfoBbCBj-X4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8uXpOAOocL8",
-      "title": "¡Nadie le avisó! Tío sufre aparatosa caída desde una barda al sostener piñata para una mujer",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8uXpOAOocL8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JVWm3UEuaOs",
-      "title": "¡Se robó la piñata! Perrito brinca hasta alcanzarla y huye con ella en el hocico en plena fiesta",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JVWm3UEuaOs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "bASP6RDYPQg",
-      "title": "Could Montenegro become the EU’s 28th member by 2028?",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/bASP6RDYPQg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RxkHX_H-LCU",
-      "title": "Conductor huye tras atropellar a una mujer en calles de la alcaldía Iztapalapa",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RxkHX_H-LCU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "b1RCfz8UIeI",
-      "title": "Why does Trump keep calling Taiwan part of China?",
-      "source": "CNN",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b1RCfz8UIeI",
       "publishedAt": null,
       "durationSeconds": null
     }
