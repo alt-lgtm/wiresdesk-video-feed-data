@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T00:00:17.682Z",
-  "totalArchiveVideos": 18266,
+  "generatedAt": "2027-01-01T00:30:17.707Z",
+  "totalArchiveVideos": 18269,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "XxjyqpNCa7c",
+      "title": "Cuba al límite: apagones, control militar y el giro diplomático de México bajo la lupa",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XxjyqpNCa7c",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "iWMYln3l-8g",
@@ -1900,6 +1912,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Os5hQnBjcaQ",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "c6LY9m54dCI",
+      "title": "Danes brave icy North Sea for New Year's Eve swim | AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/c6LY9m54dCI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "cF3OeRCt4R8",
+      "title": "Al Jazeera cameraman killed in Sudan: The life and work of Eltayib Hassan",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/cF3OeRCt4R8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/e-pAvEkZ9Mk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2PVfi_gjCCE",
-      "title": "Meta AI chief apologizes for disparaging humans",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2PVfi_gjCCE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VQGVf5ccs1g",
-      "title": "Giraffe slurps up raindrops at a Sydney Zoo",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VQGVf5ccs1g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "8jJyY2ljza0",
-      "title": "Monster storm slams millions during busy holiday travel",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8jJyY2ljza0",
       "publishedAt": null,
       "durationSeconds": null
     }
