@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2026-12-31T23:30:17.876Z",
-  "totalArchiveVideos": 18263,
+  "generatedAt": "2027-01-01T00:00:17.682Z",
+  "totalArchiveVideos": 18266,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "iWMYln3l-8g",
+      "title": "De la URSS a Hugo Chávez: ¿quiénes han sido el salvavidas económico de Cuba ante la presión de EU?",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iWMYln3l-8g",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "-g4w5xaB6gI",
@@ -1891,15 +1903,27 @@
       "durationSeconds": null
     },
     {
-      "id": "4tCTmTLZfi0",
-      "title": "Russia and Ukraine complete largest prisoner exchange since 2022",
-      "source": "ABC News",
+      "id": "Z7BXiiSCQfw",
+      "title": "An icy dip in the North Sea to welcome 2027 | DW News",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4tCTmTLZfi0",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/Z7BXiiSCQfw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Bx9AEsPUodw",
+      "title": "Capodanno, i fuochi d'artificio accendono Napoli",
+      "source": "Fanpage.it",
+      "category": "Actualidad",
+      "country": "it",
+      "lang": "it",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Bx9AEsPUodw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8jJyY2ljza0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "sxHqS9Y0RhA",
-      "title": "Three injured after car crashes into Hobby Lobby",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/sxHqS9Y0RhA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Ip-cQUvsvqU",
-      "title": "What we know about Google's AI hack",
-      "source": "Sky News",
-      "category": "Tecnología",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Ip-cQUvsvqU",
       "publishedAt": null,
       "durationSeconds": null
     }
