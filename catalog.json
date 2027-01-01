@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T20:30:17.782Z",
-  "totalArchiveVideos": 18519,
+  "generatedAt": "2027-01-01T21:00:27.004Z",
+  "totalArchiveVideos": 18524,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "meIMuL9gBB8",
+      "title": "Sheinbaum envía mensaje por 2027 acompañada de su perro \"Rollo\"",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/meIMuL9gBB8",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "4DJvTdqhbGE",
@@ -1855,27 +1867,51 @@
       "durationSeconds": null
     },
     {
-      "id": "4qpLJz6lZVs",
-      "title": "Diese 3 Dinge ändern sich im Januar #tagesschau #nachrichten #2027",
-      "source": "Tagesschau",
+      "id": "HRg-j5ycC2s",
+      "title": "Italie : un refuge pour animaux dénonce les nuisances des feux d'artifice",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4qpLJz6lZVs",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/HRg-j5ycC2s",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "70B_3KM2epo",
-      "title": "Massive fire hits oil facility in Texas",
-      "source": "ABC News",
+      "id": "YaR1dzxZIGE",
+      "title": "Sánchez no se va, se aferra al poder: se guarda una fechoría justo antes de la Investidura de Feijóo",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YaR1dzxZIGE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2GyLoeNPI_c",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/70B_3KM2epo",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/2GyLoeNPI_c",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JSpiSXVhht0",
+      "title": "Punta del Este: lanzaron fuegos artificiales desdeel techo de auto en movimiento durante Año Nuevo",
+      "source": "LA NACION",
+      "category": "Actualidad",
+      "country": "ar",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JSpiSXVhht0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/x-1I-AUvYqo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XgzbUg0VrcE",
-      "title": "Los propósitos de Aida Bao para 2027, que seamos capaces de ver la escala de grises",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XgzbUg0VrcE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4YFo5A9RtfQ",
-      "title": "Al menos 23 muertos y 26 heridos al caer un autobús por un acantilado en Turquía #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4YFo5A9RtfQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nh1cApjIAXI",
-      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nh1cApjIAXI",
       "publishedAt": null,
       "durationSeconds": null
     }
