@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T06:30:17.981Z",
-  "totalArchiveVideos": 18334,
+  "generatedAt": "2027-01-01T06:52:27.032Z",
+  "totalArchiveVideos": 18339,
   "count": 500,
   "videos": [
     {
@@ -1867,27 +1867,63 @@
       "durationSeconds": null
     },
     {
-      "id": "hFuTlOmBdIM",
-      "title": "¡Santa Claus dejó al mejor reemplazo! Perrito se duerme en el trineo navideño de Xicotepec hoy",
-      "source": "Azteca Noticias",
+      "id": "JSN0JmQLBI0",
+      "title": "Hezbollah supporters protest disarmament on New Year's Eve in Beirut | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hFuTlOmBdIM",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/JSN0JmQLBI0",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "8Xr4CFM9nd8",
-      "title": "Her face broke out in a rash when a data center moved in next door",
+      "id": "2CbR5BGjrY4",
+      "title": "London sets off 12,000 fireworks in Europe's biggest spectacle",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2CbR5BGjrY4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "C1FMULTOz6Q",
+      "title": "Mayor Mamdani kicks off Times Square countdown",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/C1FMULTOz6Q",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KRU_QI7sjvI",
+      "title": "Watch as the world rings in 2027",
       "source": "CNN",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/8Xr4CFM9nd8",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/KRU_QI7sjvI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "LoGaDI5WKJs",
+      "title": "Andy and Anderson suss out real or fake wedding announcements with singer Ashe",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LoGaDI5WKJs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/CDJBIMlA1O4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "0kNbFOjWi5g",
-      "title": "¿Por qué Cuba está en crisis? El debate entre el embargo de EU y la ofensiva de 1968",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "opinion",
-      "url": "https://www.youtube.com/shorts/0kNbFOjWi5g",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CxPCIEn1Hxc",
-      "title": "Veja os destaques do #g1em1minuto desta quarta-feira, 30 de dezembro #g1",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CxPCIEn1Hxc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jQzc_DncTY8",
-      "title": "Destruction as car crashes through Colorado craft store. #Colorado #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jQzc_DncTY8",
       "publishedAt": null,
       "durationSeconds": null
     }
