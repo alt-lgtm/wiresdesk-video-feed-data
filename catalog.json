@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T01:54:19.422Z",
-  "totalArchiveVideos": 18288,
+  "generatedAt": "2027-01-01T02:30:17.731Z",
+  "totalArchiveVideos": 18292,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,30 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "7pldHsLi9Bk",
+      "title": "Nigeria's capital hosts first ever New Year's fireworks",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7pldHsLi9Bk",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "dzQTLozF5Mg",
+      "title": "New Year's celebrations around the world",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/dzQTLozF5Mg",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "oU7DINOzqMM",
@@ -1879,39 +1903,27 @@
       "durationSeconds": null
     },
     {
-      "id": "-3qYT7FUBK0",
-      "title": "États-Unis: Donald Trump veut interdire les transferts d'argent vers la Somalie",
-      "source": "BFMTV",
-      "category": "Política",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-3qYT7FUBK0",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "X_OQwFpi1A8",
-      "title": "Pendant six jours, Evelyne est restée prisonnière de son appartement",
-      "source": "Franceinfo",
+      "id": "xnKEQuLL0pU",
+      "title": "Fireworks light up the world as 2027 begins",
+      "source": "DW News",
       "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/X_OQwFpi1A8",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "lMaZzW8nGZk",
-      "title": "When Donald Trump butt-dialled Sky News...",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lMaZzW8nGZk",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/xnKEQuLL0pU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "k_KZFY5HNQs",
+      "title": "Tornado touches down in California neighborhood still recovering from wildfire",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/k_KZFY5HNQs",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jk3Bg57DlWA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wfoBbCBj-X4",
-      "title": "Hija de Clint Eastwood comparte vídeo inédito de su padre tocando el piano #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wfoBbCBj-X4",
       "publishedAt": null,
       "durationSeconds": null
     }
