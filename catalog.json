@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T07:55:17.758Z",
-  "totalArchiveVideos": 18344,
+  "generatedAt": "2027-01-01T08:15:18.002Z",
+  "totalArchiveVideos": 18348,
   "count": 500,
   "videos": [
     {
@@ -1843,27 +1843,51 @@
       "durationSeconds": null
     },
     {
-      "id": "CCuJ3Mft4eE",
-      "title": "Times Square ball drop tested ahead of New Year’s Eve celebrations",
-      "source": "Associated Press",
+      "id": "5ai-bQELMwI",
+      "title": "Frohes Neues! | #NewYear #FrohesNeues #feuerwerk #ZDFheute",
+      "source": "ZDFheute",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/5ai-bQELMwI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "NLfXRm2ivAo",
+      "title": "From Havana: Cuba on edge amid fears of another US attack | #AJ shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
       "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CCuJ3Mft4eE",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/NLfXRm2ivAo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "79K0_LJUO5I",
-      "title": "Can porn ever be positive? This feminist director thinks so",
-      "source": "CNN",
+      "id": "JkwuKpv84V0",
+      "title": "Palestinians in Gaza hope for better living conditions in 2027",
+      "source": "Reuters",
       "category": "Actualidad",
-      "country": "us",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/79K0_LJUO5I",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/JkwuKpv84V0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TB_d0STqAy8",
+      "title": "China’s EconomicPressures Mount as 2027 Begins",
+      "source": "Al Jazeera English",
+      "category": "Economía",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TB_d0STqAy8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Ee1IBHy2lCA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JAOHgH3fKEM",
-      "title": "Ausência de Marina Silva no Meio Ambiente frustra artistas e ativistas",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JAOHgH3fKEM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jQeeYA0lFZU",
-      "title": "Fasiąg przewożący 16 turystów wpadł do potoku w Białym Dunajcu",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jQeeYA0lFZU",
       "publishedAt": null,
       "durationSeconds": null
     }
