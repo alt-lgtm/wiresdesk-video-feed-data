@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T03:00:17.963Z",
-  "totalArchiveVideos": 18296,
+  "generatedAt": "2027-01-01T03:30:27.074Z",
+  "totalArchiveVideos": 18300,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,30 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "rbI0rTIaepM",
+      "title": "Copacabana celebra a virada com 12 minutos de fogos e  2,5 milhões de pessoas",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rbI0rTIaepM",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "JS5JT76SbwY",
+      "title": "Final score of 2026: Pickle juice 1, Anderson Cooper 0",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JS5JT76SbwY",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "6OGlkbJJKp0",
@@ -1855,15 +1879,27 @@
       "durationSeconds": null
     },
     {
-      "id": "AjKWAlyB1Iw",
-      "title": "Em outubro, goleiro Diógenes dedicou vitória do Santos à esposa",
-      "source": "GloboNews",
+      "id": "4NbE-u4OTVc",
+      "title": "Patti LaBelle describes the excitement of making a new album",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/AjKWAlyB1Iw",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/4NbE-u4OTVc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tzXKWh-9_7c",
+      "title": "Lawyer suspected in Chinese spy scheme asserts innocence",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tzXKWh-9_7c",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "de",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/4zETy_sqUGw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OVAbZFsEIs4",
-      "title": "Xi’s world-beating superpower is failing at home",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OVAbZFsEIs4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "XMmBlwgd74U",
-      "title": "Cuban state TV video gives close-up look of US strike damage",
-      "source": "Al Jazeera English",
-      "category": "Sociedad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/XMmBlwgd74U",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "jk3Bg57DlWA",
-      "title": "Dad charged with assaulting elderly man who patted his daughter's head. #Singapore #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jk3Bg57DlWA",
       "publishedAt": null,
       "durationSeconds": null
     }
