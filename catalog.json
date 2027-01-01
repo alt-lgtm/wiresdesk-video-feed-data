@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T04:19:18.000Z",
-  "totalArchiveVideos": 18308,
+  "generatedAt": "2027-01-01T05:00:17.925Z",
+  "totalArchiveVideos": 18314,
   "count": 500,
   "videos": [
     {
@@ -173,6 +173,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "rE9MYMEZ9IY",
+      "title": "Rio de Janeiro rings in New Year with fireworks",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rE9MYMEZ9IY",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "fA2k2HGxGXk",
@@ -1864,6 +1876,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/mYkdptQughc",
       "publishedAt": "2026-12-30",
+      "durationSeconds": null
+    },
+    {
+      "id": "4snktnIc5F8",
+      "title": "Réveillon em Copacabana: queima de fogos de 12 minutos marca a chegada de 2027 no Rio de Janeiro",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4snktnIc5F8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "4n3n7yvJMok",
+      "title": "Drew Carey on what it takes to be picked for ‘The Price Is Right’",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4n3n7yvJMok",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "OLBisWI0cBw",
+      "title": "Andy Cohen and former NY mayor Bill de Blasio squash their beef",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/OLBisWI0cBw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VPZvC9Y7b14",
+      "title": "Colman Domingo reveals his favorite scene, look and date for 2026",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VPZvC9Y7b14",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "0PiBmd8pBFo",
+      "title": "UK PM Andy Burnham promises a ‘year of doing’ in his 2027 New Year speech",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/0PiBmd8pBFo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/5JAuW68Dkw8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1PuLXbln2cY",
-      "title": "Volunteers rescue horses from frozen Wyoming lake",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1PuLXbln2cY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PSNs8Oaao30",
-      "title": "Cafe in Kyiv displays Xmas tree made of bombed-out windows",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PSNs8Oaao30",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "OI6HJPbM4mo",
-      "title": "Snow and ice hits Scotland amid Storm Eric weather warning",
-      "source": "Sky News",
-      "category": "Sociedad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/OI6HJPbM4mo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MKYogQkVHlI",
-      "title": "Rival protesters clash in UK demonstrations over Cuba",
-      "source": "The Telegraph",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MKYogQkVHlI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hHi-f5tywUI",
-      "title": "Sheinbaum presume cómo fue que se dio el famoso saludo de ella con los jóvenes \"six seven\"",
-      "source": "Milenio",
-      "category": "Salud",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hHi-f5tywUI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "imjzMtunl6U",
-      "title": "França lança unidade policial marítima para travar ‘barcos-táxi’ de migrantes no Canal da Mancha",
-      "source": "Euronews Português",
-      "category": "Sociedad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/imjzMtunl6U",
       "publishedAt": null,
       "durationSeconds": null
     }
