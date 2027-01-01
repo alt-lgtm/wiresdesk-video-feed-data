@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T21:00:27.004Z",
-  "totalArchiveVideos": 18524,
+  "generatedAt": "2027-01-01T21:30:17.761Z",
+  "totalArchiveVideos": 18529,
   "count": 500,
   "videos": [
+    {
+      "id": "tmVEGGUxIL4",
+      "title": "French police investigate new year explosion that injured dozens",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tmVEGGUxIL4",
+      "publishedAt": "2027-01-01T21:28:00.000Z",
+      "durationSeconds": 46
+    },
     {
       "id": "__IwXfQhMsY",
       "title": "¡Piso el acelerador de más! Joven pierde control de su caballo y vuela sobre una pickup en Brasil",
@@ -53,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "zTYUFEh3LFY",
+      "title": "Grécia proíbe redes sociais para menores de 15 anos",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zTYUFEh3LFY",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "pv-VCAw6N_I",
+      "title": "25 Jahre Euro – so lief die Einführung #euro #tagesschau",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pv-VCAw6N_I",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "meIMuL9gBB8",
@@ -1831,39 +1867,27 @@
       "durationSeconds": null
     },
     {
-      "id": "H7R7eWzMi7M",
-      "title": "Entra em vigor o cessar-fogo de Ano Novo entre a Rússia e a Ucrânia, mediado pelos EUA",
-      "source": "Euronews Português",
+      "id": "icr78Qs1mes",
+      "title": "v",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/H7R7eWzMi7M",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/icr78Qs1mes",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "aTXBevPfVm0",
-      "title": "Tym żył świat w 2026 roku. Zobacz podsumowanie #tvn24",
-      "source": "TVN24",
+      "id": "XR6nkxa4ME8",
+      "title": "Las palabras de Irene Montero sobre Cuba retumban: esto dijo",
+      "source": "ESdiario TV",
       "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aTXBevPfVm0",
-      "publishedAt": "2026-12-31",
-      "durationSeconds": null
-    },
-    {
-      "id": "7qyqgKeM_LM",
-      "title": "Turquie: 23 morts après la chute d'un autocar dans un ravin",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/7qyqgKeM_LM",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/XR6nkxa4ME8",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/VQJKFjHnm4s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "9Rzu0GToaQk",
-      "title": "Die Neujahrsansprache des Bundeskanzlers | #silvester #neujahr #merz #bundeskanzler",
-      "source": "ZDFheute",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/9Rzu0GToaQk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "x-1I-AUvYqo",
-      "title": "Tour bus crashes in eastern Turkey, killing 23 and injuring 25. #Turkey #News #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/x-1I-AUvYqo",
       "publishedAt": null,
       "durationSeconds": null
     }
