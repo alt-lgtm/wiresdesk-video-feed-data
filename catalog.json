@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T16:37:34.698Z",
-  "totalArchiveVideos": 18448,
+  "generatedAt": "2027-01-01T17:00:17.788Z",
+  "totalArchiveVideos": 18455,
   "count": 500,
   "videos": [
     {
@@ -41,6 +41,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "NZKe2zbpsXw",
+      "title": "¡Arrancó el 2027 en la Gran Manzana! De esta forma se celebró el Año Nuevo en Nueva York",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/NZKe2zbpsXw",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "vk2vof_Ixd8",
@@ -1819,39 +1831,75 @@
       "durationSeconds": null
     },
     {
-      "id": "WN58iUYS5Uo",
-      "title": "Alina Fernández, hija de Fidel Castro, apoya una incursión extranjera en Cuba desde su exilio",
-      "source": "Azteca Noticias",
+      "id": "53QIU7NcuVI",
+      "title": "Tempête Éric: une impressionnante tempête d'écume dans le Finistère",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
+      "country": "fr",
+      "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/WN58iUYS5Uo",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/53QIU7NcuVI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "MGyiLkkqZuE",
-      "title": "ANUARIO 2026: Horacio Vogelfang, el médico que transformó la cirugía cardíaca infantil",
+      "id": "VYuN_ihzWAk",
+      "title": "Revelers in Times Square ring in 2027",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VYuN_ihzWAk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "ZOD8_py_jIk",
+      "title": "2 teens arrested after Dallas officer 'ambushed'",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ZOD8_py_jIk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "lMXThnFHZCw",
+      "title": "Tips for nursing a New Year's hangover, setting healthy goals for 2027",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lMXThnFHZCw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "z5dK2_fLz_E",
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/z5dK2_fLz_E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MZwmgJp-MhY",
+      "title": "Milei descartó un “plan platita” para el año electoral durante un streaming en la madrugada",
       "source": "LA NACION",
       "category": "Actualidad",
       "country": "ar",
       "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MGyiLkkqZuE",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "eNLjcmaNVWc",
-      "title": "¡Carísimas las 12 uvas! El kilo ronda los $120 en Año Nuevo y ya buscan alternativas",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eNLjcmaNVWc",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/MZwmgJp-MhY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/-clwVhL4xEo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "esKbB-o2jsQ",
-      "title": "DOJ investigates alleged scheme targeting U.S officials",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/esKbB-o2jsQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DOjqCqtwKt0",
-      "title": "Sheikh Hasina: Is India interfering in Bangladesh? | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DOjqCqtwKt0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2oJxptK5pkk",
-      "title": "Israeli president condemns racist attacks against Arab minority",
-      "source": "Al Jazeera English",
-      "category": "Política",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2oJxptK5pkk",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "M9Dv_dKWVNQ",
-      "title": "Ecuadorian military plane crashes into building",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/M9Dv_dKWVNQ",
       "publishedAt": null,
       "durationSeconds": null
     }
