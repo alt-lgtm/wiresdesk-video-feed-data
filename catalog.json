@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T12:59:18.251Z",
-  "totalArchiveVideos": 18381,
+  "generatedAt": "2027-01-01T13:30:17.690Z",
+  "totalArchiveVideos": 18387,
   "count": 500,
   "videos": [
     {
@@ -29,6 +29,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "GVuYuWbZRK8",
+      "title": "One year on from Swiss bar fire | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/GVuYuWbZRK8",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "ey_HqKk_6EE",
@@ -1783,15 +1795,63 @@
       "durationSeconds": null
     },
     {
-      "id": "6Wjsspf4D8U",
-      "title": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
-      "source": "BBC News",
+      "id": "1TtFupDzN54",
+      "title": "Pope Leo warns against ‘worship of power’ in New Year address | AJ #shorts",
+      "source": "Al Jazeera English",
       "category": "Actualidad",
-      "country": "gb",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6Wjsspf4D8U",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/1TtFupDzN54",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2BHtMfxoL9w",
+      "title": "2026: Al Jazeera’s year in numbers | AJ #shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2BHtMfxoL9w",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "-XafRtJRDKw",
+      "title": "Sujetos armados asaltan farmacia en Acajete, Puebla; robo queda grabado en video",
+      "source": "Milenio",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-XafRtJRDKw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Gj9mWB5RKK0",
+      "title": "Hongrie: le Premier ministre appelle au calme après le meurtre d'une fillette rom",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Gj9mWB5RKK0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "a-DSo9LvQCo",
+      "title": "Crans-Montana : le témoignage poignant de Charlotte, 17 ans",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/a-DSo9LvQCo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/LbX3dcYOKdI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "6zPPoLjIQyQ",
-      "title": "Ministério Público pede bloqueio de R$ 10 bilhões da Light em meio à crise de falta de energia no RJ",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6zPPoLjIQyQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hTFUEFHkeWU",
-      "title": "Judge rejects jury sequestration for Lindsay Clancy retrial",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hTFUEFHkeWU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1Q6XFOHRceY",
-      "title": "Thousands of travelers stranded in Cuba face uncertainty",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1Q6XFOHRceY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VF4OrybJpJ4",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VF4OrybJpJ4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "UvyAWU5EbO0",
-      "title": "La demanda de cuidadoras llega al pico en Año Nuevo y familias con adultos mayores se desesperan",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/UvyAWU5EbO0",
       "publishedAt": null,
       "durationSeconds": null
     }
