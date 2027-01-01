@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T18:25:18.054Z",
-  "totalArchiveVideos": 18483,
+  "generatedAt": "2027-01-01T19:00:18.037Z",
+  "totalArchiveVideos": 18489,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "rNjHEopIUhg",
+      "title": "¡Tu bolsillo en riesgo! México libra la lista gris del GAFI, pero el peligro financiero continúa",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/rNjHEopIUhg",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "EhYxsYsdVbI",
+      "title": "Crans-Montana: \"On attend une condamnation à la hauteur des actes\", assure Coline, rescapée",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/EhYxsYsdVbI",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "PDlcNIUEiRk",
+      "title": "Thousands take an icy New Year's dip in the North Sea",
+      "source": "Associated Press",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/PDlcNIUEiRk",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "mbw0d8COl1Q",
@@ -1807,15 +1843,39 @@
       "durationSeconds": null
     },
     {
-      "id": "oTkU3XcZWXM",
-      "title": "Incendie de Crans-Montana: Bachar, 18 ans, rescapé, témoigne un an après les faits",
+      "id": "APpDqDelhGw",
+      "title": "União Europeia proíbe gás natural liquefeito russo, mas contas continuam altas",
+      "source": "Euronews Português",
+      "category": "Actualidad",
+      "country": "pt",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/APpDqDelhGw",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "MI-BGy6z8zE",
+      "title": "Crans-Montana: \"On s'est dirigés en courant jusqu'aux escaliers\", se souvient Coline Lanseigne",
       "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/oTkU3XcZWXM",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/MI-BGy6z8zE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2WEnnJEs-nQ",
+      "title": "'Weather bomb' hits UK - but what is it? And where is affected?",
+      "source": "Sky News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2WEnnJEs-nQ",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8LBczvCT_P4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eBlQiGL_QxM",
-      "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eBlQiGL_QxM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "aaWUDJQdCVA",
-      "title": "La tempête Eric perturbe le Nouvel An",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/aaWUDJQdCVA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gYDjXWWDEpI",
-      "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gYDjXWWDEpI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "96K-ssUv3fY",
-      "title": "Why is Palestine uniting football’s fiercest rivals? | #AJ shorts",
-      "source": "Al Jazeera English",
-      "category": "Deportes",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/96K-ssUv3fY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "NfFWgVV0Yi8",
-      "title": "Pakistan: The women using AI to protect forests | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NfFWgVV0Yi8",
       "publishedAt": null,
       "durationSeconds": null
     }
