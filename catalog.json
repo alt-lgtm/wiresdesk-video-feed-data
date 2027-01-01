@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T06:00:18.014Z",
-  "totalArchiveVideos": 18333,
+  "generatedAt": "2027-01-01T06:30:17.981Z",
+  "totalArchiveVideos": 18334,
   "count": 500,
   "videos": [
     {
@@ -197,6 +197,18 @@
       "url": "https://www.youtube.com/shorts/A-xZQCchsHg",
       "publishedAt": "2026-12-31T01:27:20.000Z",
       "durationSeconds": 109
+    },
+    {
+      "id": "7yaHVFggB1w",
+      "title": "2027: ils ont célébré le passage à la nouvelle année sur les Champs-Élysées",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7yaHVFggB1w",
+      "publishedAt": "2026-12-31",
+      "durationSeconds": null
     },
     {
       "id": "BCe5pRn7ng4",
@@ -1875,18 +1887,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/8Xr4CFM9nd8",
-      "publishedAt": "2026-12-30",
-      "durationSeconds": null
-    },
-    {
-      "id": "r8byGQ3Yp6M",
-      "title": "Behind Trump’s Western Hemisphere Power Play",
-      "source": "The New York Times",
-      "category": "Política",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r8byGQ3Yp6M",
       "publishedAt": "2026-12-30",
       "durationSeconds": null
     },
