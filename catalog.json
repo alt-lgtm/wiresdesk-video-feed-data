@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T06:00:18.010Z",
-  "totalArchiveVideos": 18624,
+  "generatedAt": "2027-01-02T07:30:17.956Z",
+  "totalArchiveVideos": 18627,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "70UwrqjTb1I",
+      "title": "Moyen-Orient: ce que l'on sait des frappes contre l'Iran lancées par Israël et les États-Unis",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/70UwrqjTb1I",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "WLipw8tjcSU",
@@ -1147,18 +1159,6 @@
       "durationSeconds": 125
     },
     {
-      "id": "b1fdhRwxJbw",
-      "title": "Inde : au moins 65 morts dans une avalanche dans le Cachemire • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/b1fdhRwxJbw",
-      "publishedAt": "2026-12-31T15:28:43.000Z",
-      "durationSeconds": 58
-    },
-    {
       "id": "7yaHVFggB1w",
       "title": "2027: ils ont célébré le passage à la nouvelle année sur les Champs-Élysées",
       "source": "BFMTV",
@@ -1819,15 +1819,27 @@
       "durationSeconds": null
     },
     {
-      "id": "36QV50vG6lI",
-      "title": "Año Nuevo: las cábalas para atraer la buena suerte en 2027",
-      "source": "LA NACION",
+      "id": "-ESnQDZxEWg",
+      "title": "Israel on high alert after waves of Iranian missile attacks",
+      "source": "CNN",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "us",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/36QV50vG6lI",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/-ESnQDZxEWg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "_Wn8v6m5w_k",
+      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/_Wn8v6m5w_k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5991,18 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/IIz9c_PHpqw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "yIH-X4X1MpM",
-      "title": "El ejército indio busca supervivientes tras una avalancha en Cachemira #shorts",
-      "source": "EL PAÍS",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/yIH-X4X1MpM",
       "publishedAt": null,
       "durationSeconds": null
     }
