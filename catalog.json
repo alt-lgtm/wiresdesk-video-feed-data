@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T07:30:17.956Z",
-  "totalArchiveVideos": 18627,
+  "generatedAt": "2027-01-02T08:00:18.117Z",
+  "totalArchiveVideos": 18630,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "YeND-njUJpU",
+      "title": "Iran retaliates as US-Israeli strikes target senior leaders | DW News",
+      "source": "DW News",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YeND-njUJpU",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "70UwrqjTb1I",
@@ -1816,6 +1828,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/shyE3qDdEjQ",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "7stg6qLbxtU",
+      "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7stg6qLbxtU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "bF2HxOGJThg",
+      "title": "Ataques israelíes en Gaza matan al menos a 18 palestinos en el primer día de 2027",
+      "source": "Euronews en español",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bF2HxOGJThg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5967,42 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/0W3EYTcSkPQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "gWnp_lcgpaw",
-      "title": "Nadir Hifi, l'autre star du basket français",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/gWnp_lcgpaw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "DyBGyZIE8vw",
-      "title": "Strasbourg : un homme interpellé après avoir crié \"Allah Akbar\"",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/DyBGyZIE8vw",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IIz9c_PHpqw",
-      "title": "Snapchat's $500 million settlement over claims of being addictive to children",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IIz9c_PHpqw",
       "publishedAt": null,
       "durationSeconds": null
     }
