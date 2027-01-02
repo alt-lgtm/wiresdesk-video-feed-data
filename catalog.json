@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T01:30:17.678Z",
-  "totalArchiveVideos": 18569,
+  "generatedAt": "2027-01-02T02:00:17.675Z",
+  "totalArchiveVideos": 18575,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,54 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "Op4uPHICGK8",
+      "title": "Irán lanza ofensiva sobre Tel Aviv tras ataques de EU. e Israel; Trump anuncia conferencia urgente",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Op4uPHICGK8",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "Fvjd6me9Lpo",
+      "title": "¿Cómo responde México a la idea del \"patio trasero\" de EU? La postura de Sheinbaum",
+      "source": "Milenio",
+      "category": "Deportes",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Fvjd6me9Lpo",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "bPsUnd3s5dc",
+      "title": "Footage shows U.S. attack on Iran",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bPsUnd3s5dc",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "2DIDSGLn0_s",
+      "title": "U.S. launches new strikes on Iran",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2DIDSGLn0_s",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "iCh6vfjCxWY",
@@ -1819,15 +1867,27 @@
       "durationSeconds": null
     },
     {
-      "id": "I2Xp26YSLr4",
-      "title": "Rusia e Ucrania hicieron un histórico intercambio de prisioneros en vísperas de Año Nuevo",
-      "source": "LA NACION",
+      "id": "buGgGxZ29hM",
+      "title": "Imagens mostram Domo de Ferro interceptando mísseis iranianos sobre Tel Aviv",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
+      "country": "br",
+      "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/I2Xp26YSLr4",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/buGgGxZ29hM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YVREj2pcZnk",
+      "title": "US and Israel launch strikes on Iran | BBC News",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YVREj2pcZnk",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/Z0Uv0RAfFTA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "rcKOds2lo-E",
-      "title": "Dozens killed after avalanche buries village in Kashmir | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/rcKOds2lo-E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1F9-0LD31kA",
-      "title": "Por que o mar do RS fica tão marrom? Influenciadora viraliza com mergulhos no 'chocolatão'",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1F9-0LD31kA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "IQDxsqT7t1s",
-      "title": "Donald Tusk jak Bogusław Linda. Wyciek poufnej rozmowy i koniec \"ogłoszeń parafialnych\"",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/IQDxsqT7t1s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "4DxOG5xxyR0",
-      "title": "Au moins deux m0rts dans le crash d'un avion militaire en Equateur",
-      "source": "Franceinfo",
-      "category": "Ciencia",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/4DxOG5xxyR0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "2AnKs9f18Tc",
-      "title": "Two people injured after train crashes into semi-truck",
-      "source": "NBC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/2AnKs9f18Tc",
       "publishedAt": null,
       "durationSeconds": null
     }
