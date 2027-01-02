@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T10:30:17.792Z",
-  "totalArchiveVideos": 18666,
+  "generatedAt": "2027-01-02T11:00:18.696Z",
+  "totalArchiveVideos": 18673,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,42 @@
       "url": "https://www.youtube.com/shorts/FVlowAMA-LU",
       "publishedAt": "2027-01-02T02:28:38.000Z",
       "durationSeconds": 54
+    },
+    {
+      "id": "E6zbLbYySMc",
+      "title": "Corée du Nord: Kim Jong-un participe aux célébrations du Nouvel an à Pyongyang",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/E6zbLbYySMc",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "CwRRZi4h_Kc",
+      "title": "Air France suspend les vols en partance et à destination de plusieurs pays du Moyen-Orient",
+      "source": "BFMTV",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CwRRZi4h_Kc",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "4u5iNe98KXU",
+      "title": "Fragen zum Angriff auf Iran #Nachrichten #tagesschau #Iran #USA #Israel",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/4u5iNe98KXU",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
     },
     {
       "id": "3s0WaL0gAmM",
@@ -1759,15 +1795,51 @@
       "durationSeconds": null
     },
     {
-      "id": "NLJ-LuRnPRY",
-      "title": "Jeffrey Epstein: comment les autorités ont fermé les yeux sur son Zorro Ranch",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
+      "id": "T4TgGc_D94I",
+      "title": "El PSOE, organización criminal por su cloaca: la campanada que obligó a Sánchez a ir a las urnas",
+      "source": "ESdiario TV",
+      "category": "Política",
+      "country": "es",
+      "lang": "es",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/NLJ-LuRnPRY",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/T4TgGc_D94I",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "YSe2SkKLxrA",
+      "title": "What we know so far about new US-Israel strikes on Iran #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/YSe2SkKLxrA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "JBLroxSWRN0",
+      "title": "Los israelíes buscan refugio ante la contraofensiva iraní #shorts",
+      "source": "EL PAÍS",
+      "category": "Actualidad",
+      "country": "es",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/JBLroxSWRN0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7jT7RfxQwmU",
+      "title": "Multiple drone attacks target US embassy in Baghdad, Iraqi military says",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7jT7RfxQwmU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/OLz2dul8aUA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "qNJ8XzoJFck",
-      "title": "Ciclone deixa 2 mortos no RS e cancela Réveillon de Porto Alegre; prefeito decreta emergência",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/qNJ8XzoJFck",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "hS4a3fJYZho",
-      "title": "Australia and New Zealand ring in the New Year",
-      "source": "Reuters",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/hS4a3fJYZho",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "67wj14C-j7M",
-      "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-      "source": "Euronews English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/67wj14C-j7M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lRO_zOBbS3M",
-      "title": "Seoul rings in the new year with 2027 fireworks display",
-      "source": "ABC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lRO_zOBbS3M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "lfD3j9_WJgg",
-      "title": "Millions in path of life-threatening New Year's storm",
-      "source": "ABC News",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/lfD3j9_WJgg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "z3XzTom2g-s",
-      "title": "\"La selección de jueces es crucial\": Rosenkrantz pidió transparencia en el proceso",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/z3XzTom2g-s",
       "publishedAt": null,
       "durationSeconds": null
     }
