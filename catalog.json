@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T05:30:18.298Z",
-  "totalArchiveVideos": 18618,
+  "generatedAt": "2027-01-02T06:00:18.010Z",
+  "totalArchiveVideos": 18624,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "WLipw8tjcSU",
+      "title": "El 2027 arrancó con mala calidad del aire en el Valle de México; recomiendan evitar actividades",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/WLipw8tjcSU",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "mJ-YWrMpky8",
+      "title": "What I Saw at the Cuban Military Site Bombed by the U.S.",
+      "source": "The New York Times",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/mJ-YWrMpky8",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "lz28STyk_iI",
@@ -1804,6 +1828,54 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/36QV50vG6lI",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "K00SQT4kQ5g",
+      "title": "How a Bangladeshi doctor stood up to online bullying | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/K00SQT4kQ5g",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "tMf56jl0q0E",
+      "title": "Why did Trump attack Iran now? | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tMf56jl0q0E",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "QroIbHMvekc",
+      "title": "A un año de la captura de Nicolás Maduro: avanza su juicio en Nueva York y piden inmunidad judicial",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/QroIbHMvekc",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "XNoUSZeR_Uw",
+      "title": "US military drops 'mother of all bombs' on IRGC-held Iranian island",
+      "source": "Reuters",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/XNoUSZeR_Uw",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/yIH-X4X1MpM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "JTyhiUjD3PA",
-      "title": "Merz zum Neujahr: \"Spaltung nicht zulassen\"",
-      "source": "DW Deutsch",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/JTyhiUjD3PA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "Jd_cU9ohrfI",
-      "title": "Germany's New Year's Eve fireworks spark growing calls for a ban",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Jd_cU9ohrfI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zRQw3WZYmMs",
-      "title": "At least 65 feared dead in Indian-administered Kashmir avalanche",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zRQw3WZYmMs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5hrv2AyrGJs",
-      "title": "ANUARIO 2026: Papa León XIV, el año en que el sumo pontífice de perfil bajo encontró su propia voz",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5hrv2AyrGJs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "62I5hOzroAg",
-      "title": "Esto se sabe de las víboras de cascabel en Edomex",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/62I5hOzroAg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "nxFs-V6-43k",
-      "title": "Police find banned alcohol hidden beneath toilet in underground cellar in India. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/nxFs-V6-43k",
       "publishedAt": null,
       "durationSeconds": null
     }
