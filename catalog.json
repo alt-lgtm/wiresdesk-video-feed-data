@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T23:46:17.716Z",
-  "totalArchiveVideos": 18550,
+  "generatedAt": "2027-01-02T00:30:20.939Z",
+  "totalArchiveVideos": 18555,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,42 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "AzA3ctnsVXU",
+      "title": "EU e Israel reanudan ataques en Irán; Trump se adjudica la ofensiva y reportan explosiones",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AzA3ctnsVXU",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "ttwGInRNCDA",
+      "title": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/ttwGInRNCDA",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "-MnC2hhna4I",
+      "title": "Dozens Are Rescued From California Floods",
+      "source": "The New York Times",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-MnC2hhna4I",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "0oL4Z6KUKVA",
@@ -1816,6 +1852,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jUPBvE8vpVk",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "kLvg-7ZN9hA",
+      "title": "Explosions reported in Tel Aviv and Jerusalem | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kLvg-7ZN9hA",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "luguqYOjHOU",
+      "title": "Box truck explosion rattles Manhattan",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/luguqYOjHOU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/FTwjvBjYyf8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "toSQrkm5fts",
-      "title": "La patron de Kering s'excuse après des propos polémiques",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/toSQrkm5fts",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PyopkniEW_c",
-      "title": "Russischer Angriff aus Kaliningrad? Ex-NATO-General ordnet ein | #russland #putin #zdfheute",
-      "source": "ZDFheute",
-      "category": "Política",
-      "country": "de",
-      "lang": "de",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PyopkniEW_c",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wxyz5XUL4EM",
-      "title": "Al menos 23 muertos y 25 heridos al caer un autobús turístico por un barranco en Turquía",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wxyz5XUL4EM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "vEiLAtHHDuU",
-      "title": "5,000 drones light up Hong Kong’s skyline | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/vEiLAtHHDuU",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kS30yZ-b_iM",
-      "title": "New Zealand welcomes in 2027 with fireworks display in Auckland. #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kS30yZ-b_iM",
       "publishedAt": null,
       "durationSeconds": null
     }
