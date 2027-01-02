@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T00:30:20.939Z",
-  "totalArchiveVideos": 18555,
+  "generatedAt": "2027-01-02T01:00:18.677Z",
+  "totalArchiveVideos": 18563,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "1uxC70fA83g",
+      "title": "Llegan las Cuadrántidas con 120 meteoros y la Tierra alcanza su punto más cercano al Sol en 202",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1uxC70fA83g",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "P83VyKhy9v0",
+      "title": "Video shows aftermath of explosion in Iranian city of Mashhad",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/P83VyKhy9v0",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "AzA3ctnsVXU",
@@ -928,18 +952,6 @@
       "kind": "opinion",
       "url": "https://www.youtube.com/shorts/BMN4hOMLvMg",
       "publishedAt": "2026-12-31T13:18:26.000Z",
-      "durationSeconds": 73
-    },
-    {
-      "id": "tPBFVonlgr4",
-      "title": "🦅 El águila imperial ibérica sigue recuperando terreno en Andalucía  #LaBuenaNoticiaA3N",
-      "source": "Antena 3 Noticias",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/tPBFVonlgr4",
-      "publishedAt": "2026-12-31T12:24:16.000Z",
       "durationSeconds": 73
     },
     {
@@ -1819,39 +1831,75 @@
       "durationSeconds": null
     },
     {
-      "id": "r3eE1jrf36s",
-      "title": "Centenas de pessoas manifestam-se em Lisboa contra ataque dos EUA a Cuba",
-      "source": "Euronews Português",
+      "id": "qT1D8L0Mg_A",
+      "title": "Israel aciona alerta máximo após Irã reagir com mísseisa ataque conjunto",
+      "source": "GloboNews",
       "category": "Actualidad",
-      "country": "pt",
+      "country": "br",
       "lang": "pt",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/r3eE1jrf36s",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/qT1D8L0Mg_A",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "_sRhxPSwe2Y",
-      "title": "Auckland, New Zealand welcomes 2027 with fireworks",
-      "source": "ABC News",
+      "id": "LnwA4rr2m2k",
+      "title": "Israel: mísseis e interceptadores tomam céu de Tel Aviv | CNN BRASIL",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/LnwA4rr2m2k",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "VvXguHdUOcI",
+      "title": "Rep. Dingell comments on Trump’s possible impeachment over Cuba",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/VvXguHdUOcI",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "t-cpFZqHJvU",
+      "title": "Explosion and large plume of smoke seen in Iran",
+      "source": "NBC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/_sRhxPSwe2Y",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/t-cpFZqHJvU",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "jUPBvE8vpVk",
-      "title": "'I was just ecstatic': Shirley Ballas reacts to MBE",
+      "id": "oBidFxDpHrs",
+      "title": "Israel anticipating retaliatory attack from Iran",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oBidFxDpHrs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xTxivOHE8IY",
+      "title": "Sky correspondent witnesses missile interceptions over Israel",
       "source": "Sky News",
       "category": "Actualidad",
       "country": "gb",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/jUPBvE8vpVk",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/xTxivOHE8IY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5955,54 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SULoyw1BaGM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VXdBhTCGBz8",
-      "title": "Al menos 65 muertos por una devastadora avalancha de nieve en la Cachemira india",
-      "source": "El Mundo",
-      "category": "Actualidad",
-      "country": "es",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VXdBhTCGBz8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "94bnwHPcq_4",
-      "title": "Morning call: Will Trump use this 'window' to resume Iran war?",
-      "source": "Sky News",
-      "category": "Política",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/94bnwHPcq_4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ZHbd_UkWHdo",
-      "title": "La televisión cubana mostró los daños tras los ataques de EE.UU. en La Habana",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ZHbd_UkWHdo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "FTwjvBjYyf8",
-      "title": "Une avalanche fait au moins 60 morts dans le Cachemire indien",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/FTwjvBjYyf8",
       "publishedAt": null,
       "durationSeconds": null
     }
