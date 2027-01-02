@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T05:00:17.979Z",
-  "totalArchiveVideos": 18610,
+  "generatedAt": "2027-01-02T05:30:18.298Z",
+  "totalArchiveVideos": 18618,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,42 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "lz28STyk_iI",
+      "title": "Elecciones 2027 en México: más de 20 mil cargos en juego entre críticas al INE y acusaciones",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/lz28STyk_iI",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "xGEtdOFC8YA",
+      "title": "Irán ataca a Israel con misiles tras muerte de Saed Jalili; Domo de Hierro intercepta el ataque",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/xGEtdOFC8YA",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "oRdNw99kuDo",
+      "title": "Detienen a Ramón “N” por presunto asalto a la casa de Jaziel Baxín Sánchez, “El Unicornio Negro”",
+      "source": "Azteca Noticias",
+      "category": "Política",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/oRdNw99kuDo",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "DcsuPISVG8Q",
@@ -1771,39 +1807,63 @@
       "durationSeconds": null
     },
     {
-      "id": "6DaCq4Jkeqw",
-      "title": "Em meio ao calorão no Rio, criminosos roubam dois caminhões carregados de ar-condicionado",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/6DaCq4Jkeqw",
-      "publishedAt": "2026-12-31",
-      "durationSeconds": null
-    },
-    {
-      "id": "5p2ptaGTK7k",
-      "title": "Potrącił dwóch 18-latków i uciekł.Gdy go zatrzymali, miał ponad trzy promile #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5p2ptaGTK7k",
-      "publishedAt": "2026-12-31",
-      "durationSeconds": null
-    },
-    {
-      "id": "v1cVx2GHNgI",
-      "title": "NYPD heightened plans to keep New Year's celebrations safe",
+      "id": "5F4G-KgZzCU",
+      "title": "Large crowd gathers in Los Angeles to watch 'smoking sign' change",
       "source": "ABC News",
       "category": "Actualidad",
       "country": "us",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/v1cVx2GHNgI",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/5F4G-KgZzCU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "pQg6csHt6aE",
+      "title": "Iran War: Why is it back on?",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/pQg6csHt6aE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "Jwut5uoQ-YU",
+      "title": "US and Israel launch new strikes against Iran",
+      "source": "CNN",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/Jwut5uoQ-YU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "KNix8InYpE0",
+      "title": "Israel divulga primeiras imagens de novas ondas de ataques contra o Irã",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/KNix8InYpE0",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "2IYc7aw9gqc",
+      "title": "Le nautile fabrique des perles",
+      "source": "Franceinfo",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2IYc7aw9gqc",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/nxFs-V6-43k",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "uH8NzQWkLp8",
-      "title": "Montreal gallery launches 'Tinder' for art app. #Montreal #BBCNews",
-      "source": "BBC News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/uH8NzQWkLp8",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "73vKhAqD3yg",
-      "title": "Strasbourg: un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/73vKhAqD3yg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "kdE7ZHASTNs",
-      "title": "Jerusalem Daily: Ben-Gvir boasts of 20,000 home demolitions | AJ #shorts",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/kdE7ZHASTNs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "iO8AO5tMiXg",
-      "title": "At least 23 killed after bus plunges off cliff in Turkey",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/iO8AO5tMiXg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "RY82EWcXEdo",
-      "title": "Berlin police are on high alert ahead of New Year’s Eve | DW News",
-      "source": "DW News",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/RY82EWcXEdo",
       "publishedAt": null,
       "durationSeconds": null
     }
