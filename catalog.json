@@ -2,10 +2,22 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T02:30:18.052Z",
-  "totalArchiveVideos": 18583,
+  "generatedAt": "2027-01-02T03:00:17.682Z",
+  "totalArchiveVideos": 18589,
   "count": 500,
   "videos": [
+    {
+      "id": "kXMxx9Bk1NA",
+      "title": "Estados Unidos usam 'mãe de todas as bombas' em novo ataque ao Irã",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kXMxx9Bk1NA",
+      "publishedAt": "2027-01-02T02:37:24.000Z",
+      "durationSeconds": 112
+    },
     {
       "id": "FVlowAMA-LU",
       "title": "At least 19 Palestinians killed in Israeli strikes, highest daily toll health officials say",
@@ -77,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "8GYUIt_STh4",
+      "title": "US and Israel renew attacks on Iran | DW News",
+      "source": "DW News",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/8GYUIt_STh4",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "bkMvOeAwdsU",
+      "title": "Passengers evacuate after JetBlue flight lands with collapsed gear",
+      "source": "ABC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/bkMvOeAwdsU",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "nKfMe8ofX8c",
@@ -1828,6 +1864,42 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/TaJsxW2QLRA",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "tiNL0PT6XZM",
+      "title": "JetBlue plane lands with front landing gear up in Florida",
+      "source": "CNN",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/tiNL0PT6XZM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "UapDwM-RLZU",
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/UapDwM-RLZU",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "21ZTBFekU5w",
+      "title": "Explosions heard in Tehran after new US, Israeli strikes",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/21ZTBFekU5w",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "es",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SPYqnjbb8nM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "CRVSVyczNYY",
-      "title": "El Gobierno cierra su mejor año en el Congreso; bajó la morosidad bancaria de las familias",
-      "source": "LA NACION",
-      "category": "Política",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CRVSVyczNYY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "apR52XhzwEQ",
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/apR52XhzwEQ",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "LHIPGedZUQY",
-      "title": "Crans-Montana : l'émotion un après",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/LHIPGedZUQY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HGUufjvPfAc",
-      "title": "EU to ban Russian LNG contracts, raising reliance on US gas",
-      "source": "Al Jazeera English",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HGUufjvPfAc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GwQauaft6Yc",
-      "title": "500 personas se manifiestan en Lisboa contra el ataque de EE.UU. a Cuba",
-      "source": "Euronews en español",
-      "category": "Actualidad",
-      "country": "global",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GwQauaft6Yc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "zj9BxCKiRWs",
-      "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/zj9BxCKiRWs",
       "publishedAt": null,
       "durationSeconds": null
     }
