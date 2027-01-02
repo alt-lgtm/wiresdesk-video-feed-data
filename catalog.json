@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-01T23:30:18.465Z",
-  "totalArchiveVideos": 18548,
+  "generatedAt": "2027-01-01T23:46:17.716Z",
+  "totalArchiveVideos": 18550,
   "count": 500,
   "videos": [
     {
@@ -1816,6 +1816,30 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/jUPBvE8vpVk",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "AuKNk0XXhvs",
+      "title": "Trump says US and Israel have resumed strikes on Iran | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AuKNk0XXhvs",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "6Vx07AsvKk4",
+      "title": "Iran state media says explosions reported in Tehran and across country | BBC News",
+      "source": "BBC News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/6Vx07AsvKk4",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/kS30yZ-b_iM",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "n_Nryk5UVp4",
-      "title": "Birds and beaches coated after oil spill off South Korean coast",
-      "source": "CNN",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/n_Nryk5UVp4",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "HmqO7XwmP4w",
-      "title": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/HmqO7XwmP4w",
       "publishedAt": null,
       "durationSeconds": null
     }
