@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T04:30:17.892Z",
-  "totalArchiveVideos": 18603,
+  "generatedAt": "2027-01-02T05:00:17.979Z",
+  "totalArchiveVideos": 18610,
   "count": 500,
   "videos": [
     {
@@ -89,6 +89,30 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "DcsuPISVG8Q",
+      "title": "¡Se salvaron de milagro! Cohetón estalla en el piso junto a personas en Tecate, Baja California",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/DcsuPISVG8Q",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
+    },
+    {
+      "id": "1jMrE1Ll9rg",
+      "title": "Premiê de Israel diz que via diplomática com Irã se esgotou e que ameaça nuclear não pode ser aceita",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/1jMrE1Ll9rg",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "cgj5_2EOoLI",
@@ -1075,18 +1099,6 @@
       "durationSeconds": 58
     },
     {
-      "id": "CbuERRpBums",
-      "title": "El espectacular show de fuegos artificiales en la Ópera de Sídney para recibir el 2027",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/CbuERRpBums",
-      "publishedAt": "2026-12-31T14:27:04.000Z",
-      "durationSeconds": 23
-    },
-    {
       "id": "7yaHVFggB1w",
       "title": "2027: ils ont célébré le passage à la nouvelle année sur les Champs-Élysées",
       "source": "BFMTV",
@@ -1792,6 +1804,66 @@
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/v1cVx2GHNgI",
       "publishedAt": "2026-12-31",
+      "durationSeconds": null
+    },
+    {
+      "id": "-4WU_Fvf_oE",
+      "title": "US and Israeli jets take off - as 'mother of all bombs' used",
+      "source": "Sky News",
+      "category": "Actualidad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/-4WU_Fvf_oE",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "D7fmvH1Id7s",
+      "title": "Temporada de ballenas jorobadas en Oaxaca: fechas y reglas para un avistamiento seguro y responsable",
+      "source": "Azteca Noticias",
+      "category": "Actualidad",
+      "country": "mx",
+      "lang": "es",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/D7fmvH1Id7s",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "X_ONMQ3Y6fk",
+      "title": "Hegseth cita planos terroristas do Irã contra os EUA | CNN BRASIL",
+      "source": "CNN Brasil",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/X_ONMQ3Y6fk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "RueJp9_Ghk8",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/RueJp9_Ghk8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HAMDQplcRiI",
+      "title": "Smoke seen across Iran's capital Tehran after US-Israel strikes. #BBCNews",
+      "source": "BBC News",
+      "category": "Sociedad",
+      "country": "gb",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HAMDQplcRiI",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/RY82EWcXEdo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "MsbR-UkLL04",
-      "title": "Rose Parade CEO on event’s preparations after postponement",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/MsbR-UkLL04",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mm4GNMxAH0E",
-      "title": "Quenianos dominam São Silvestre 2026, e Núbia Oliveira leva o Brasil ao pódio",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mm4GNMxAH0E",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "e-vzQtGfM60",
-      "title": "Veja momento em que palco da festa de Réveillon cai em Porto Alegre",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/e-vzQtGfM60",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "K1-x6QDLfSg",
-      "title": "Nova Zelândia celebra chegada de 2027",
-      "source": "CNN Brasil",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/K1-x6QDLfSg",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "wzG6Pzh3O9s",
-      "title": "2026 was a tough year for cruises. Next year, take trains",
-      "source": "CNN",
-      "category": "Sociedad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/wzG6Pzh3O9s",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PFT9Zh0M-KY",
-      "title": "Derniers vœux d'E. Macron : déjà des départs",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PFT9Zh0M-KY",
       "publishedAt": null,
       "durationSeconds": null
     }
