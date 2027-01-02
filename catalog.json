@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T01:00:18.677Z",
-  "totalArchiveVideos": 18563,
+  "generatedAt": "2027-01-02T01:30:17.678Z",
+  "totalArchiveVideos": 18569,
   "count": 500,
   "videos": [
     {
@@ -65,6 +65,18 @@
       "url": "https://www.youtube.com/shorts/mKj75EX6sao",
       "publishedAt": "2027-01-01T05:25:46.000Z",
       "durationSeconds": 153
+    },
+    {
+      "id": "iCh6vfjCxWY",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes | #AJ shorts",
+      "source": "Al Jazeera English",
+      "category": "Sociedad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iCh6vfjCxWY",
+      "publishedAt": "2027-01-01",
+      "durationSeconds": null
     },
     {
       "id": "1uxC70fA83g",
@@ -1819,15 +1831,63 @@
       "durationSeconds": null
     },
     {
-      "id": "Aj4AzTW0mKk",
-      "title": "Merz: \"Wir stehen für Stabilität in Europa\"",
-      "source": "DW Deutsch",
-      "category": "Actualidad",
-      "country": "de",
-      "lang": "de",
+      "id": "jMZZgu1ZI1M",
+      "title": "Trump reshuffles White House communications team ahead of Democratic-led Congress",
+      "source": "Al Jazeera English",
+      "category": "Política",
+      "country": "global",
+      "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/Aj4AzTW0mKk",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/jMZZgu1ZI1M",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "kQKv5sLt4F4",
+      "title": "US Media reports Israel’s attacks on Iran tried to assassinate Iran’s supreme leader",
+      "source": "Al Jazeera English",
+      "category": "Actualidad",
+      "country": "global",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/kQKv5sLt4F4",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "fu_GwxX00pk",
+      "title": "U.S. launches new strikes on Iran",
+      "source": "NBC News",
+      "category": "Sociedad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fu_GwxX00pk",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "CS5ICyyUwrg",
+      "title": "Video shows people running away after explosions in Iran",
+      "source": "NBC News",
+      "category": "Actualidad",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/CS5ICyyUwrg",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "HzRXRkvVViY",
+      "title": "Rep. Dingell comments on Trump’s possible impeachment over Cuba",
+      "source": "NBC News",
+      "category": "Política",
+      "country": "us",
+      "lang": "en",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/HzRXRkvVViY",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5943,66 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/2AnKs9f18Tc",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "VyRTkLT3Ats",
-      "title": "Centenas de pessoas manifestam-se em Lisboa contra ataque dos EUA a Cuba",
-      "source": "Euronews Português",
-      "category": "Actualidad",
-      "country": "pt",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/VyRTkLT3Ats",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "PeaChfLUJtI",
-      "title": "Velório de Diógenes, da mãe e do filho será reservado a familiares e amigos próximos",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PeaChfLUJtI",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "ys1ZCkNXY38",
-      "title": "W nocy nie kupisz, w dzień zapłacisz więcej #tvn24",
-      "source": "TVN24",
-      "category": "Actualidad",
-      "country": "pl",
-      "lang": "pl",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/ys1ZCkNXY38",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SSO1g-_KpCs",
-      "title": "Mort de Diógenes: la femme du joueur brésilien accable le capitaine du navire",
-      "source": "BFMTV",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SSO1g-_KpCs",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "SULoyw1BaGM",
-      "title": "A military plane crashes near an airport in Ecuador",
-      "source": "NBC News",
-      "category": "Actualidad",
-      "country": "us",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/SULoyw1BaGM",
       "publishedAt": null,
       "durationSeconds": null
     }
