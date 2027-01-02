@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T12:30:18.670Z",
-  "totalArchiveVideos": 18696,
+  "generatedAt": "2027-01-02T13:00:20.213Z",
+  "totalArchiveVideos": 18703,
   "count": 500,
   "videos": [
     {
@@ -53,6 +53,66 @@
       "url": "https://www.youtube.com/shorts/FVlowAMA-LU",
       "publishedAt": "2027-01-02T02:28:38.000Z",
       "durationSeconds": 54
+    },
+    {
+      "id": "2mabK8wmGlQ",
+      "title": "Irã afirma que líder supremo do país está vivo",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/2mabK8wmGlQ",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "gBoRa9Kbp8w",
+      "title": "Repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/gBoRa9Kbp8w",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "iJhwN6zVk7g",
+      "title": "Jornal israelense diz que líder supremo do Irã morreu",
+      "source": "GloboNews",
+      "category": "Actualidad",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/iJhwN6zVk7g",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "TprdyY9XF_g",
+      "title": "Trump diz que 159 locais foram atingidos no Irã e divulga mapa da ofensiva",
+      "source": "GloboNews",
+      "category": "Política",
+      "country": "br",
+      "lang": "pt",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/TprdyY9XF_g",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
+    },
+    {
+      "id": "fG1MULJw0tk",
+      "title": "Les images de l'attaque menée par les Etats-Unis et Israël en Iran",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/fG1MULJw0tk",
+      "publishedAt": "2027-01-02",
+      "durationSeconds": null
     },
     {
       "id": "MfRWS2nnicE",
@@ -1759,15 +1819,27 @@
       "durationSeconds": null
     },
     {
-      "id": "In_3-fln_oc",
-      "title": "Three women accidentally break into Texas home",
-      "source": "ABC News",
+      "id": "zAAy-cq-6SM",
+      "title": "Qu'est-ce que \"la mère de toutes les bombes\", qui a été utilisée par les États-Unis contre l'Iran?",
+      "source": "BFMTV",
       "category": "Actualidad",
-      "country": "us",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/zAAy-cq-6SM",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "xYNLKtsxBfo",
+      "title": "Smoke rises from US embassy in Iraq after reported strikes",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/In_3-fln_oc",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/xYNLKtsxBfo",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5931,78 +6003,6 @@
       "lang": "en",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/NzTln1ov6-M",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "5anwUsVfSQ0",
-      "title": "“Hoy no sabe cómo sobrevivir”: Ricardo Pascoe revela por qué 2026 marca el colapso real de Cuba",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/5anwUsVfSQ0",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "eMF1WyI6IwE",
-      "title": "Cuba: la isla que se fue al carajo | Javier Alatorre analiza el fracaso del modelo castrista",
-      "source": "Azteca Noticias",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/eMF1WyI6IwE",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "EGSjnmgyR38",
-      "title": "Gracias por este año: un mensaje para quienes compartieron 2026 con nosotros",
-      "source": "Milenio",
-      "category": "Actualidad",
-      "country": "mx",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/EGSjnmgyR38",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "GgSptp7idkA",
-      "title": "ChatGPT no PEGN",
-      "source": "g1",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/GgSptp7idkA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "-IVQluWmQKA",
-      "title": "L'échange de prisonniers de guerre",
-      "source": "Franceinfo",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-IVQluWmQKA",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "37j8X8fwFoA",
-      "title": "The everyday people getting New Year's honours",
-      "source": "Sky News",
-      "category": "Actualidad",
-      "country": "gb",
-      "lang": "en",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/37j8X8fwFoA",
       "publishedAt": null,
       "durationSeconds": null
     }
