@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "wd-video-metadata",
   "preview": true,
-  "generatedAt": "2027-01-02T08:54:17.966Z",
-  "totalArchiveVideos": 18644,
+  "generatedAt": "2027-01-02T09:27:18.259Z",
+  "totalArchiveVideos": 18649,
   "count": 500,
   "videos": [
     {
@@ -1183,18 +1183,6 @@
       "durationSeconds": 78
     },
     {
-      "id": "-uZrwQK416M",
-      "title": "Veja a virada de ano em Hong Kong e Taiwan",
-      "source": "GloboNews",
-      "category": "Actualidad",
-      "country": "br",
-      "lang": "pt",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/-uZrwQK416M",
-      "publishedAt": "2026-12-31T16:27:37.000Z",
-      "durationSeconds": 125
-    },
-    {
       "id": "7yaHVFggB1w",
       "title": "2027: ils ont célébré le passage à la nouvelle année sur les Champs-Élysées",
       "source": "BFMTV",
@@ -1759,27 +1747,63 @@
       "durationSeconds": null
     },
     {
-      "id": "PusIP7EBZN0",
-      "title": "L'Italie suspend ses livraisons d'armes à l'Ukraine jusqu'aux élections législatives de 2027",
+      "id": "ENXxALV6RAg",
+      "title": "Frappes américaines et israéliennes: Israël assure avoir visé de “nombreux dirigeants” iraniens",
       "source": "BFMTV",
       "category": "Actualidad",
       "country": "fr",
       "lang": "fr",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/PusIP7EBZN0",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/ENXxALV6RAg",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
-      "id": "0HRRBtbWV-s",
-      "title": "How Steve Irwin inspired his son's New Year's resolution",
-      "source": "CNN",
+      "id": "AtSQmOO4s6U",
+      "title": "Comment l’IA bouleverse les prévisions météo",
+      "source": "Franceinfo",
       "category": "Actualidad",
-      "country": "us",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AtSQmOO4s6U",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "TQhbN_d3IBQ",
+      "title": "Iranian rescue workers search rubble after air strike",
+      "source": "Reuters",
+      "category": "Sociedad",
+      "country": "global",
       "lang": "en",
       "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/0HRRBtbWV-s",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/TQhbN_d3IBQ",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "7BX__PU5Td8",
+      "title": "Comment l’Europe fortifie ses frontières face à la Russie",
+      "source": "Le Monde",
+      "category": "Actualidad",
+      "country": "fr",
+      "lang": "fr",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/7BX__PU5Td8",
+      "publishedAt": null,
+      "durationSeconds": null
+    },
+    {
+      "id": "AONan1DKB0k",
+      "title": "USA und Israel starten Angriffswelle auf Iran",
+      "source": "Tagesschau",
+      "category": "Actualidad",
+      "country": "de",
+      "lang": "de",
+      "kind": "unclassified",
+      "url": "https://www.youtube.com/shorts/AONan1DKB0k",
+      "publishedAt": null,
       "durationSeconds": null
     },
     {
@@ -5979,30 +6003,6 @@
       "lang": "fr",
       "kind": "unclassified",
       "url": "https://www.youtube.com/shorts/SIqtRTUk1lY",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "mhax4mO6qHo",
-      "title": "Sénégal : une jeune pâtissière met en valeur les produits locaux • FRANCE 24",
-      "source": "France 24",
-      "category": "Actualidad",
-      "country": "fr",
-      "lang": "fr",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/mhax4mO6qHo",
-      "publishedAt": null,
-      "durationSeconds": null
-    },
-    {
-      "id": "1x-8ioauhDg",
-      "title": "\"Un juez solo debe depender del derecho\": Rosenkrantz sobre la independencia judicial",
-      "source": "LA NACION",
-      "category": "Actualidad",
-      "country": "ar",
-      "lang": "es",
-      "kind": "unclassified",
-      "url": "https://www.youtube.com/shorts/1x-8ioauhDg",
       "publishedAt": null,
       "durationSeconds": null
     }
